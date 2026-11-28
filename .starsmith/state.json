@@ -1,9 +1,9 @@
 {
-  "contentHash": "fac244cf2959",
+  "contentHash": "f3f0e95b2147",
   "digest": {
     "language": "en",
-    "text": "This week's stars are dominated by **AI agents that make things**. Video leads, with lemo-opuscar and onetake letting coding agents direct films and hypit cloning viral clips end to end. Game development and codebase mapping follow through skill bundles like awesome-gamedev-agent-skills.\n\nA second thread is **privacy-first, self-hosted tooling**. Yip, hysteria and zen-desktop target censorship and surveillance, while local-first apps like openbot and hex keep data on your own machine.",
-    "upTo": "2026-11-27T09:20:12Z"
+    "text": "This week's stars are dominated by agents doing real work. **Video made by coding agents** leads the pack, with video-use, onetake and hypit editing and cloning clips from a terminal. **Agent skills and harnesses** follow close behind, from awesome-gamedev-agent-skills to HarnessRouter and floorplan.\n\n**Privacy and network freedom** show up in yip, hysteria and zen-desktop, while mobile emulation brings winlator and Delta to Android and iOS. **Security tooling** like ARTEX and Claude-BugHunter rounds out the picks.",
+    "upTo": "2026-11-28T18:54:33Z"
   },
   "files": [
     "README.md",
@@ -35,7 +35,7 @@
     "stars/systems-programming-in-go-and-rust.md",
     "stars/testing-and-automation.md"
   ],
-  "newest": "2026-11-27T09:20:12Z",
+  "newest": "2026-11-28T18:54:33Z",
   "repos": {
     "MDEwOlJlcG9zaXRvcnk0MDA1MzYwMg==": {
       "category": "JavaScript and TypeScript Tooling",
@@ -10185,7 +10185,7 @@
     },
     "MDEwOlJlcG9zaXRvcnkxNTM0MzMx": {
       "category": "JavaScript and TypeScript Tooling",
-      "ch": "f50a2da8c3e7",
+      "ch": "4472bdbedf39",
       "description": "Node.js implementation of the tar archive format for creating and extracting tar files.",
       "dh": "621787d2c0ac"
     },
@@ -11493,9 +11493,9 @@
     },
     "MDEwOlJlcG9zaXRvcnkxNzQyMDYxNA==": {
       "category": "Testing and Automation",
-      "ch": "495726641353",
-      "description": "Python framework for end-to-end testing and web scraping, with a pytest plugin and a CDP Mode.",
-      "dh": "6a14d4fcae94"
+      "ch": "e49470d48e49",
+      "description": "Python framework for web testing and automation with pytest support and a CDP mode for stealth browsing.",
+      "dh": "b7967011c59a"
     },
     "MDEwOlJlcG9zaXRvcnkxNzQyMDkxMw==": {
       "category": "Systems Programming in Go and Rust",
@@ -17133,9 +17133,9 @@
     },
     "MDEwOlJlcG9zaXRvcnkyOTExMzc=": {
       "category": "Developer Tools and Editors",
-      "ch": "56cc362cb582",
-      "description": "Community framework for managing zsh configuration, with bundled plugins and themes.",
-      "dh": "5cdbec3b5e04"
+      "ch": "f15398368df9",
+      "description": "Community-driven framework for managing zsh configuration, with plugins and themes for many tools.",
+      "dh": "d86da0de9d74"
     },
     "MDEwOlJlcG9zaXRvcnkyOTEyMTY0MTc=": {
       "category": "Documentation and Knowledge Tools",
@@ -20923,9 +20923,9 @@
     },
     "R_kgDOGzZ-YA": {
       "category": "Frontend UI Libraries",
-      "ch": "69653b8a449d",
-      "description": "Small, feature-rich calendar and date-picker web components.",
-      "dh": "18cb843ff8ed"
+      "ch": "dc71117fae5c",
+      "description": "Small calendar and date picker web components with date range support.",
+      "dh": "a0c850c86fa9"
     },
     "R_kgDOH-UIqg": {
       "category": "Documentation and Knowledge Tools",
@@ -22242,10 +22242,10 @@
       "dh": "256cc09873b1"
     },
     "R_kgDOJ5QMpw": {
-      "category": "Other",
-      "ch": "40cebf92874a",
-      "description": "Social media scheduling tool for planning and publishing posts across platforms, with AI agent features.",
-      "dh": "bd262150d699"
+      "category": "LLM Agents and AI Assistants",
+      "ch": "3da43996eae3",
+      "description": "Social media scheduling tool with AI agent and MCP support, built with Next.js.",
+      "dh": "2d822e8c0628"
     },
     "R_kgDOJ6x1uQ": {
       "category": "LLM Agents and AI Assistants",
@@ -24053,7 +24053,7 @@
     },
     "R_kgDOMbcWiA": {
       "category": "Security and Penetration Testing",
-      "ch": "4335c3804360",
+      "ch": "b0327130a38d",
       "description": "Anti-detect Firefox-based browser for automation with customized browser fingerprints.",
       "dh": "1f846f4a1fde"
     },
@@ -24488,10 +24488,10 @@
       "dh": "839d98c8dc2a"
     },
     "R_kgDONa1RRQ": {
-      "category": "Desktop and Mobile Apps",
-      "ch": "9686ee4a33da",
-      "description": "Open-source, local-first AI notetaking app offered as an alternative to Granola.",
-      "dh": "a0660a573b2a"
+      "category": "LLM Agents and AI Assistants",
+      "ch": "fd2ded4689d5",
+      "description": "Local-first, open-source AI notepad for meetings with BYOK support and local SQLite storage.",
+      "dh": "c72738e9cc22"
     },
     "R_kgDONaEDFA": {
       "category": "AI and Machine Learning",
@@ -25284,10 +25284,10 @@
       "dh": "175e6cc82bf5"
     },
     "R_kgDOPQG3Mw": {
-      "category": "Developer Tools and Editors",
-      "ch": "3fa0b269e4e0",
-      "description": "Library for building terminal user interfaces (TUI).",
-      "dh": "e7f43ec3a236"
+      "category": "Frontend UI Libraries",
+      "ch": "06ebccf2fc28",
+      "description": "Library for building terminal user interfaces (TUI) in TypeScript.",
+      "dh": "2a3108c33d52"
     },
     "R_kgDOPQrONg": {
       "category": "LLM Agents and AI Assistants",
@@ -26649,7 +26649,7 @@
     },
     "R_kgDORkmdKA": {
       "category": "LLM Agents and AI Assistants",
-      "ch": "f66ee505fbef",
+      "ch": "2ab0bc709244",
       "description": "Autonomous experiment loop extension for the pi coding agent.",
       "dh": "74cb4f1f7a52"
     },
@@ -26975,6 +26975,12 @@
       "description": "Command-line client for Too Good To Go that automates the full checkout process.",
       "dh": "d7fb05330077"
     },
+    "R_kgDOScBIVg": {
+      "category": "Security and Penetration Testing",
+      "ch": "95bdd82c02ff",
+      "description": "Playwright-based Python library for headless Firefox automation that evades bot detection and captchas.",
+      "dh": "81c4564173b0"
+    },
     "R_kgDOScehDA": {
       "category": "Security and Penetration Testing",
       "ch": "82dc7994665c",
@@ -27192,10 +27198,10 @@
       "dh": "8494c8e6a4c0"
     },
     "R_kgDOTcCg9w": {
-      "category": "Audio and Video Processing",
-      "ch": "2ce8661828e3",
-      "description": "Local voice dictation app for macOS, Windows, and Linux that runs speech recognition on-device.",
-      "dh": "0216bacfe10e"
+      "category": "AI and Machine Learning",
+      "ch": "9f95d024e7bb",
+      "description": "Local voice dictation for macOS, Windows, and Linux, with meeting transcription and MCP support.",
+      "dh": "d5eb11fcd81c"
     },
     "R_kgDOTe0Vvw": {
       "category": "Frontend UI Libraries",
@@ -27512,6 +27518,12 @@
       "ch": "5bb21a3aaf98",
       "description": "Renders the macOS graphical environment inside a terminal window.",
       "dh": "f0f637a00f66"
+    },
+    "R_kgDOVsb0Wg": {
+      "category": "Other",
+      "ch": "4a908ed1a085",
+      "description": "Runs a real Linux kernel compiled to WebAssembly, booting to a shell in under a second.",
+      "dh": "2ad483dcc3f8"
     }
   },
   "taxonomy": {

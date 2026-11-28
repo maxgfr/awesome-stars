@@ -3,8 +3,16 @@
   <title>maxgfr's latest GitHub stars</title>
   <link href="https://maxgfr.github.io/awesome-stars/"/>
   <id>https://maxgfr.github.io/awesome-stars/</id>
-  <updated>2026-11-27T09:20:12Z</updated>
+  <updated>2026-11-28T18:54:33Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>pithings/unkernel</title>
+    <link href="https://github.com/pithings/unkernel"/>
+    <id>https://github.com/pithings/unkernel</id>
+    <updated>2026-11-28T18:54:33Z</updated>
+    <author><name>pithings</name></author>
+    <summary>Runs a real Linux kernel compiled to WebAssembly, booting to a shell in under a second. · TypeScript</summary>
+  </entry>
   <entry>
     <title>lemomo-ai/lemo-opuscar</title>
     <link href="https://github.com/lemomo-ai/lemo-opuscar"/>
@@ -574,18 +582,5 @@
     <category term="agent"/>
     <category term="react"/>
     <category term="slides"/>
-  </entry>
-  <entry>
-    <title>milind-soni/OpenMausBot</title>
-    <link href="https://github.com/milind-soni/OpenMausBot"/>
-    <id>https://github.com/milind-soni/OpenMausBot</id>
-    <updated>2026-11-10T09:48:17Z</updated>
-    <author><name>milind-soni</name></author>
-    <summary>Open-source alternative to Grok Bot, with a virtual machine that bots can use for computer tasks. · TypeScript · ai-agents, claude-code, codex, computer-use, docker</summary>
-    <category term="ai-agents"/>
-    <category term="claude-code"/>
-    <category term="codex"/>
-    <category term="computer-use"/>
-    <category term="docker"/>
   </entry>
 </feed>

@@ -33,7 +33,7 @@
 | [nalgebra](https://github.com/dimforge/nalgebra) | Linear algebra library for Rust providing vectors, matrices, and related numerical operations. | dimforge | 4.8k |
 | [regex](https://github.com/rust-lang/regex) | Rust regex library using finite automata, guaranteeing linear-time matching on all inputs. | rust-lang | 4.1k |
 | [parking_lot](https://github.com/Amanieu/parking_lot) | Compact, efficient synchronization primitives for Rust, plus an API for building custom ones. | Amanieu | 3.5k |
-| [libc](https://github.com/rust-lang/libc) | Raw Rust bindings to platform C library APIs. | rust-lang | 2.6k |
+| [libc](https://github.com/rust-lang/libc) | Raw Rust bindings to platform C library APIs. | rust-lang | 2.7k |
 | [matrix-rust-sdk](https://github.com/matrix-org/matrix-rust-sdk) | Rust SDK for building Matrix client-server applications. | matrix-org | 2.4k |
 | [lopdf](https://github.com/J-F-Liu/lopdf) | Rust library for manipulating PDF documents. | J-F-Liu | 2.3k |
 | [choose](https://github.com/theryangeary/choose) | Human-friendly, fast alternative to cut for selecting fields from lines of text. | theryangeary | 2.3k |
