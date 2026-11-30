@@ -1,9 +1,9 @@
 {
-  "contentHash": "f3f0e95b2147",
+  "contentHash": "a98ce8b94669",
   "digest": {
     "language": "en",
-    "text": "This week's stars are dominated by agents doing real work. **Video made by coding agents** leads the pack, with video-use, onetake and hypit editing and cloning clips from a terminal. **Agent skills and harnesses** follow close behind, from awesome-gamedev-agent-skills to HarnessRouter and floorplan.\n\n**Privacy and network freedom** show up in yip, hysteria and zen-desktop, while mobile emulation brings winlator and Delta to Android and iOS. **Security tooling** like ARTEX and Claude-BugHunter rounds out the picks.",
-    "upTo": "2026-11-28T18:54:33Z"
+    "text": "This week's stars lean hard into **agents that make things**. Video dominates, with onetake, hypit, and video-use turning coding assistants into editors, while skill bundles like gamedev-skills and floorplan extend them into game development and codebase mapping.\n\nA second thread is **local-first AI**. mlx-serve and mflux run models natively on Apple Silicon, and openbot and hex keep workspaces and dictation on your own machine. Privacy and control also show up in yip, zen-desktop, and unbound.",
+    "upTo": "2026-11-29T19:19:14Z"
   },
   "files": [
     "README.md",
@@ -35,7 +35,7 @@
     "stars/systems-programming-in-go-and-rust.md",
     "stars/testing-and-automation.md"
   ],
-  "newest": "2026-11-28T18:54:33Z",
+  "newest": "2026-11-29T19:19:14Z",
   "repos": {
     "MDEwOlJlcG9zaXRvcnk0MDA1MzYwMg==": {
       "category": "JavaScript and TypeScript Tooling",
@@ -2174,10 +2174,10 @@
       "dh": "0647e6f4bf98"
     },
     "MDEwOlJlcG9zaXRvcnk1NDc3MDk5Mg==": {
-      "category": "Security and Penetration Testing",
-      "ch": "92a1ec8ac736",
-      "description": "A Node.js library for reading smart cards through the PC/SC interface.",
-      "dh": "425c0ccca35f"
+      "category": "Other",
+      "ch": "93dbb1fcfbd1",
+      "description": "Node.js library for reading smart cards through PC/SC, with ISO 7816 and EMV support.",
+      "dh": "13b07442c624"
     },
     "MDEwOlJlcG9zaXRvcnk1NDgwNDUzOQ==": {
       "category": "Documentation and Knowledge Tools",
@@ -2649,9 +2649,9 @@
     },
     "MDEwOlJlcG9zaXRvcnk1OTA1MzMw": {
       "category": "Frontend UI Libraries",
-      "ch": "b54b27d0f5da",
-      "description": "JavaScript library for high-performance animations, including scroll-based effects, on the web.",
-      "dh": "ede91d6b8410"
+      "ch": "2ca46dbb5cb9",
+      "description": "JavaScript library for high-performance animation of DOM, SVG, canvas and other JavaScript objects.",
+      "dh": "2fa99a75531a"
     },
     "MDEwOlJlcG9zaXRvcnk1OTA1Njgx": {
       "category": "JavaScript and TypeScript Tooling",
@@ -3513,7 +3513,7 @@
     },
     "MDEwOlJlcG9zaXRvcnk2Nzk2NjI=": {
       "category": "JavaScript and TypeScript Tooling",
-      "ch": "1681d72a4e67",
+      "ch": "770a95e815e7",
       "description": "Fast LRU cache for JavaScript that automatically evicts the least recently used items.",
       "dh": "16ba597d7558"
     },
@@ -5182,8 +5182,8 @@
       "dh": "d1f32bc01a4b"
     },
     "MDEwOlJlcG9zaXRvcnk4NTcwMTk5Mg==": {
-      "category": "Frontend UI Libraries",
-      "ch": "bfabeb2130f4",
+      "category": "Image and Graphics Processing",
+      "ch": "754a18efd86b",
       "description": "Avatar library for generating customizable avatars for designers and developers.",
       "dh": "dc1582cbba04"
     },
@@ -17565,7 +17565,7 @@
     },
     "MDEwOlJlcG9zaXRvcnkzMDQ5ODEzNDA=": {
       "category": "Other",
-      "ch": "5efc7d5a3150",
+      "ch": "23a9b1b7a4f9",
       "description": "Free open source ERP and CRM software for accounting, invoicing, and customer management, built with Node.js and React.",
       "dh": "44a497458d76"
     },
@@ -17965,9 +17965,9 @@
     },
     "MDEwOlJlcG9zaXRvcnkzMTYyOTc1MQ==": {
       "category": "Testing and Automation",
-      "ch": "538eb72cc4c6",
+      "ch": "8ea9d5544ad7",
       "description": "Testing framework for end-to-end and component tests of anything that runs in a browser.",
-      "dh": "78c476770836"
+      "dh": "4b06bcc774c8"
     },
     "MDEwOlJlcG9zaXRvcnkzMTc2ODUxNA==": {
       "category": "Backend Frameworks and Servers",
@@ -19447,9 +19447,9 @@
     },
     "MDEwOlJlcG9zaXRvcnkzNjYxNDY0NDc=": {
       "category": "Audio and Video Processing",
-      "ch": "ff5c06002738",
-      "description": "Python module that uses Microsoft Edge's online text-to-speech service without requiring Edge.",
-      "dh": "14aee27f4211"
+      "ch": "de68bb947094",
+      "description": "Python library and CLI for Microsoft Edge text-to-speech with neural voices and SRT subtitles.",
+      "dh": "12199878b4f5"
     },
     "MDEwOlJlcG9zaXRvcnkzNjYzMzM3MA==": {
       "category": "Awesome Lists and Learning Resources",
@@ -20689,7 +20689,7 @@
     },
     "R_kgDOGgFgVA": {
       "category": "Documentation and Knowledge Tools",
-      "ch": "e376fb85c4c5",
+      "ch": "a549f445b9be",
       "description": "Self-hosted note-taking app for keeping a personal timeline of thoughts and shared notes.",
       "dh": "74865ec5fe8f"
     },
@@ -22159,9 +22159,9 @@
     },
     "R_kgDOJ0Z1Pg": {
       "category": "AI and Machine Learning",
-      "ch": "e5f65f1912c1",
-      "description": "Tool for running open large language models such as DeepSeek, Gemma, GLM, and Qwen locally.",
-      "dh": "5ba48346fa80"
+      "ch": "d01334d4e621",
+      "description": "Tool for running open models such as DeepSeek, Gemma, GLM, gpt-oss, Qwen and Kimi locally.",
+      "dh": "a03daf898180"
     },
     "R_kgDOJ0ZZNA": {
       "category": "Frontend UI Libraries",
@@ -22903,9 +22903,9 @@
     },
     "R_kgDOK6cnDQ": {
       "category": "Documentation and Knowledge Tools",
-      "ch": "080f85ae7bb0",
-      "description": "Git-based content management system for editing site content and media in a GitHub repository.",
-      "dh": "f7dbc329cef0"
+      "ch": "f9665e4a4502",
+      "description": "Git-based content editor for teams where every save is a commit, needing no API or migration.",
+      "dh": "13b9435ab30b"
     },
     "R_kgDOK6gDfQ": {
       "category": "Frontend UI Libraries",
@@ -24167,7 +24167,7 @@
     },
     "R_kgDOMtGRIQ": {
       "category": "Databases and Data Tools",
-      "ch": "a8f271f3cfb8",
+      "ch": "466b00b6fa96",
       "description": "Postgres extension for real-time analytics using columnar storage and Parquet, Iceberg, and Delta Lake.",
       "dh": "dc8684962456"
     },
@@ -24329,9 +24329,9 @@
     },
     "R_kgDONIn9tw": {
       "category": "LLM Agents and AI Assistants",
-      "ch": "994aa9b96ceb",
-      "description": "Python library for building AI agents that automate browsers, with a hosted cloud API.",
-      "dh": "30d308d9b91a"
+      "ch": "bee456bc54a1",
+      "description": "Open source infrastructure for browser agents, letting AI agents control web browsers.",
+      "dh": "60de44519657"
     },
     "R_kgDONIq5lA": {
       "category": "LLM Agents and AI Assistants",
@@ -24720,10 +24720,10 @@
       "ch": "8a901bddc359"
     },
     "R_kgDOO6IOWQ": {
-      "category": "Security and Penetration Testing",
-      "ch": "6b2e55c30664",
-      "description": "MCP server, API and web UI for searching torrents programmatically, for use by agents and scripts.",
-      "dh": "81f531251bd4"
+      "category": "Other",
+      "ch": "39d7582e4440",
+      "description": "MCP server, API and web UI for searching torrents programmatically.",
+      "dh": "c4c59d7a4519"
     },
     "R_kgDOO6qv7A": {
       "category": "LLM Agents and AI Assistants",
@@ -26027,9 +26027,9 @@
     },
     "R_kgDOQlwGwQ": {
       "category": "Audio and Video Processing",
-      "ch": "9b2298206bec",
-      "description": "Toolkit for making videos with Claude Code: scripts, voiceover, music, clips and rendering.",
-      "dh": "0b7f008cc834"
+      "ch": "dd1ae5cbfe58",
+      "description": "Lets coding agents script, voiceover, score and render videos using low-cost open-source models.",
+      "dh": "c3c83298226f"
     },
     "R_kgDOQngEZw": {
       "category": "Developer Tools and Editors",
@@ -26437,6 +26437,12 @@
       "description": "Text transition effects built with the Motion animation library.",
       "dh": "8acf7451bf5f"
     },
+    "R_kgDORR71uQ": {
+      "category": "AI and Machine Learning",
+      "ch": "5c04de710529",
+      "description": "Zig LLM inference server for Apple Silicon with OpenAI and Anthropic compatible APIs, no Python.",
+      "dh": "e17154658959"
+    },
     "R_kgDORRA-4Q": {
       "category": "LLM Agents and AI Assistants",
       "ch": "618b11a05748",
@@ -26585,7 +26591,7 @@
     },
     "R_kgDORe9Fcg": {
       "category": "Developer Tools and Editors",
-      "ch": "d5c84e1b6d78",
+      "ch": "6846f15adb9f",
       "description": "Command-line client for Twitter/X to read the feed, bookmarks, and user timelines.",
       "dh": "a870b276cea5"
     },
@@ -27553,6 +27559,6 @@
     ],
     "source": "ai"
   },
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-30",
   "version": 1
 }

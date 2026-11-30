@@ -6,25 +6,25 @@
 |---|---|---|---:|
 | [uptime-kuma](https://github.com/louislam/uptime-kuma) | Self-hosted uptime monitoring tool with a responsive dashboard, commonly run in Docker. | louislam | 95k |
 | [netdata](https://github.com/netdata/netdata) | Observability platform for metrics, logs, traces and infrastructure, with anomaly detection. | netdata | 81.7k |
-| [grafana](https://github.com/grafana/grafana) | Open source platform for visualizing metrics, logs, and traces from many data sources. | grafana | 78.2k |
+| [grafana](https://github.com/grafana/grafana) | Open source platform for visualizing metrics, logs, and traces from many data sources. | grafana | 78.3k |
 | [act](https://github.com/nektos/act) | Command-line tool for running GitHub Actions workflows locally using Docker. | nektos | 72.8k |
 | [ansible](https://github.com/ansible/ansible) | IT automation platform for deploying, configuring, and maintaining applications, systems, and networks. | ansible | 71.6k |
-| [prometheus](https://github.com/prometheus/prometheus) | Monitoring system and time series database that collects metrics and evaluates alerting rules. | prometheus | 67.9k |
-| [coolify](https://github.com/coollabsio/coolify) | Self-hostable open-source platform for deploying static sites, databases, and applications on your own servers. | coollabsio | 67.2k |
+| [prometheus](https://github.com/prometheus/prometheus) | Monitoring system and time series database that collects metrics and evaluates alerting rules. | prometheus | 68k |
+| [coolify](https://github.com/coollabsio/coolify) | Self-hostable open-source platform for deploying static sites, databases, and applications on your own servers. | coollabsio | 67.3k |
 | [traefik](https://github.com/traefik/traefik) | A cloud native application proxy and load balancer that integrates with container platforms. | traefik | 65.8k |
 | [windows](https://github.com/dockur/windows) | Docker container that runs Windows in a virtual machine. | dockur | 54.4k |
-| [container](https://github.com/apple/container) | Command-line tool for running Linux containers in lightweight virtual machines on Apple silicon Macs. | apple | 52.1k |
+| [container](https://github.com/apple/container) | Command-line tool for running Linux containers in lightweight virtual machines on Apple silicon Macs. | apple | 52.2k |
 | [terraform](https://github.com/hashicorp/terraform) | Infrastructure-as-code tool for building and changing infrastructure from declarative config files. | hashicorp | 50.4k |
 | [sentry](https://github.com/getsentry/sentry) | Developer-first error tracking and performance monitoring platform. | getsentry | 45.9k |
 | [pm2](https://github.com/Unitech/pm2) | Process manager for Node.js, Bun, and TypeScript applications, with load balancing and monitoring. | Unitech | 43.3k |
 | [diagrams](https://github.com/mingrammer/diagrams) | Python library for drawing cloud system architecture diagrams as code using Graphviz. | mingrammer | 42.8k |
 | [fastlane](https://github.com/fastlane/fastlane) | Tool that automates building, testing, and releasing iOS and Android apps. | fastlane | 42.5k |
+| [compose](https://github.com/docker/compose) | Tool for defining and running multi-container Docker applications from a YAML file. | docker | 39.1k |
 | [harness](https://github.com/harness/harness) | Platform for source control, CI/CD pipelines, hosted dev environments, and artifact registries. | harness | 39k |
-| [compose](https://github.com/docker/compose) | Tool for defining and running multi-container Docker applications from a YAML file. | docker | 39k |
 | [portainer](https://github.com/portainer/portainer) | Management UI for deploying and operating Docker and Kubernetes environments. | portainer | 38.9k |
 | [dokploy](https://github.com/Dokploy/dokploy) | Self-hostable deployment platform and open source alternative to Vercel, Netlify, and Heroku. | Dokploy | 38.8k |
-| [CasaOS](https://github.com/IceWhaleTech/CasaOS) | Open-source personal cloud system with a simple web interface for managing home server apps. | IceWhaleTech | 37.7k |
-| [restic](https://github.com/restic/restic) | Fast, secure and efficient backup program with deduplication and encrypted repositories. | restic | 37.5k |
+| [CasaOS](https://github.com/IceWhaleTech/CasaOS) | Open-source personal cloud system with a simple web interface for managing home server apps. | IceWhaleTech | 37.8k |
+| [restic](https://github.com/restic/restic) | Fast, secure and efficient backup program with deduplication and encrypted repositories. | restic | 37.6k |
 | [nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | Docker container with a web interface for managing Nginx proxy hosts and SSL certificates. | NginxProxyManager | 34.9k |
 | [glances](https://github.com/nicolargo/glances) | Cross-platform system monitoring tool for Linux, BSD, macOS, and Windows with a REST API. | nicolargo | 34k |
 | [podman](https://github.com/podman-container-tools/podman) | Daemonless tool for developing, managing, and running OCI containers and pods on Linux. | podman-container-tools | 33.4k |
@@ -36,7 +36,7 @@
 | [consul](https://github.com/hashicorp/consul) | Service mesh and service discovery tool for connecting and configuring distributed applications. | hashicorp | 30.1k |
 | [loki](https://github.com/grafana/loki) | Log aggregation system inspired by Prometheus, designed to index logs by labels. | grafana | 29.3k |
 | [beszel](https://github.com/henrygd/beszel) | Lightweight server monitoring with historical data, Docker stats, and alerts. | henrygd | 27.7k |
-| [shields](https://github.com/badges/shields) | Generator of concise SVG and raster badges for displaying status and metadata. | badges | 27.4k |
+| [shields](https://github.com/badges/shields) | Generator of concise SVG and raster badges for displaying status and metadata. | badges | 27.5k |
 | [vagrant](https://github.com/hashicorp/vagrant) | Tool for building and managing reproducible development environments on virtual machines. | hashicorp | 27.2k |
 | [nixpkgs](https://github.com/NixOS/nixpkgs) | Collection of Nix packages and the NixOS Linux distribution configuration. | NixOS | 27k |
 | [jenkins](https://github.com/jenkinsci/jenkins) | Automation server for building, testing, and deploying software in CI/CD pipelines. | jenkinsci | 26.8k |
@@ -66,12 +66,12 @@
 | [goreleaser](https://github.com/goreleaser/goreleaser) | Tool that automates building, packaging, and publishing software releases from Go projects. | goreleaser | 16.2k |
 | [Termix](https://github.com/Termix-SSH/Termix) | Self-hosted, plugin-based server management platform with SSH, RDP, and remote desktop access. | Termix-SSH | 16.1k |
 | [mailinabox](https://github.com/mail-in-a-box/mailinabox) | Mail server setup that deploys a complete SMTP and email stack on a single box. | mail-in-a-box | 15.5k |
-| [duf](https://github.com/muesli/duf) | Disk usage and free space utility that shows mounted filesystems in a table, as an alternative to df. | muesli | 15.4k |
 | [openship](https://github.com/oblien/openship) | Self-hosted deployment platform for deploying applications, with AI agent support. | oblien | 15.4k |
+| [duf](https://github.com/muesli/duf) | Disk usage and free space utility that shows mounted filesystems in a table, as an alternative to df. | muesli | 15.4k |
 | [pulsar](https://github.com/apache/pulsar) | Distributed publish-subscribe messaging and event streaming system. | apache | 15.4k |
 | [duplicati](https://github.com/duplicati/duplicati) | Backup client that stores encrypted backups in the cloud and other remote storage. | duplicati | 15.2k |
 | [caprover](https://github.com/caprover/caprover) | Scalable self-hosted PaaS that automates Docker and nginx deployments, an alternative to Heroku. | caprover | 15.2k |
-| [dozzle](https://github.com/amir20/dozzle) | Real-time log viewer for containers, supporting Docker, Swarm, and Kubernetes. | amir20 | 15k |
+| [dozzle](https://github.com/amir20/dozzle) | Real-time log viewer for containers, supporting Docker, Swarm, and Kubernetes. | amir20 | 15.1k |
 | [juicefs](https://github.com/juicedata/juicefs) | Distributed POSIX file system built on Redis and S3 for cloud-native and big data workloads. | juicedata | 14.8k |
 | [kamal](https://github.com/basecamp/kamal) | Deployment tool for web apps on any server. | basecamp | 14.8k |
 | [docker-minecraft-server](https://github.com/itzg/docker-minecraft-server) | Docker image for a Minecraft Java Edition server that auto-installs versions and modpacks. | itzg | 14.6k |
@@ -102,7 +102,7 @@
 | [all-in-one](https://github.com/nextcloud/all-in-one) | Official Docker-based installation method for Nextcloud with built-in backup and restore. | nextcloud | 10.9k |
 | [cdnjs](https://github.com/cdnjs/cdnjs) | Free open source CDN that serves popular public web libraries and assets to developers. | cdnjs | 10.7k |
 | [distribution](https://github.com/distribution/distribution) | Implementation of the OCI Distribution specification, a toolkit for storing and delivering container content. | distribution | 10.7k |
-| [buildkit](https://github.com/moby/buildkit) | Concurrent, cache-efficient container image builder toolkit that works without Dockerfiles. | moby | 10.4k |
+| [buildkit](https://github.com/moby/buildkit) | Concurrent, cache-efficient container image builder toolkit that works without Dockerfiles. | moby | 10.5k |
 | [bpftrace](https://github.com/bpftrace/bpftrace) | High-level tracing language for Linux that uses eBPF to write tracing programs. | bpftrace | 10.4k |
 | [self-hosted](https://github.com/getsentry/self-hosted) | Self-hosted, packaged Sentry error-tracking deployment for low-volume use and proofs of concept. | getsentry | 9.7k |
 | [highlight](https://github.com/highlight/highlight) | Open source full-stack monitoring platform with error monitoring, session replay, logging, and tracing. | highlight | 9.4k |
@@ -126,11 +126,11 @@
 | [zerobyte](https://github.com/nicotsx/zerobyte) | Backup automation tool for self-hosters, built on restic. | nicotsx | 7.4k |
 | [pull](https://github.com/wei/pull) | Keeps forks up to date by automatically opening pull requests with upstream changes. | wei | 7.2k |
 | [docker-py](https://github.com/docker/docker-py) | Python library for the Docker Engine API. | docker | 7.2k |
-| [official-images](https://github.com/docker-library/official-images) | Source of truth for the Docker Official Images program, containing image definitions and metadata. | docker-library | 7k |
+| [official-images](https://github.com/docker-library/official-images) | Source of truth for the Docker Official Images program, containing image definitions and metadata. | docker-library | 7.1k |
 | [runner](https://github.com/actions/runner) | Runner application for executing jobs in GitHub Actions workflows. | actions | 6.4k |
 | [podman-compose](https://github.com/containers/podman-compose) | Script that runs docker-compose.yml files using Podman and rootless containers. | containers | 6.3k |
 | [ssh-action](https://github.com/appleboy/ssh-action) | GitHub Action for running remote SSH commands on a server from a workflow. | appleboy | 6.3k |
-| [cli](https://github.com/docker/cli) | Command-line interface for Docker, the client for the Docker Engine. | docker | 6.1k |
+| [cli](https://github.com/docker/cli) | Command-line interface for Docker, the client for the Docker Engine. | docker | 6.2k |
 | [graphite-web](https://github.com/graphite-project/graphite-web) | Scalable real-time graphing web application that renders time series metrics from Graphite. | graphite-project | 6.1k |
 | [toolkit](https://github.com/actions/toolkit) | Set of TypeScript packages for building GitHub Actions, covering core, logging, and API access. | actions | 5.9k |
 | [dependabot-core](https://github.com/dependabot/dependabot-core) | Core logic that creates dependency update pull requests across many package ecosystems. | dependabot | 5.9k |
@@ -241,7 +241,7 @@
 | [actions](https://github.com/GitTools/actions) | GitHub Action that installs GitVersion and GitReleaseManager for use in workflows. | GitTools | 275 |
 | [hadolint-action](https://github.com/hadolint/hadolint-action) | GitHub Action that runs Hadolint to lint Dockerfiles. | hadolint | 272 |
 | [upload-testflight-build](https://github.com/Apple-Actions/upload-testflight-build) | GitHub Action that uploads an iOS build to Apple TestFlight. | Apple-Actions | 266 |
-| [action](https://github.com/autofix-ci/action) | GitHub Action that automatically commits fixes from formatters and linters to pull requests. | autofix-ci | 243 |
+| [action](https://github.com/autofix-ci/action) | GitHub Action that automatically commits fixes from formatters and linters to pull requests. | autofix-ci | 244 |
 | [multi-semantic-release](https://github.com/dhoulb/multi-semantic-release) | Proof-of-concept wrapper that runs semantic-release across packages in a monorepo. | dhoulb | 222 |
 | [Github-Release-Action](https://github.com/elgohr/Github-Release-Action) | GitHub Action that publishes GitHub releases from within a workflow. | elgohr | 215 |
 | [gh-find-current-pr](https://github.com/jwalton/gh-find-current-pr) | GitHub Action that finds the pull request associated with the current commit SHA. | jwalton | 192 |
@@ -259,6 +259,6 @@
 | [dockerfile-x](https://github.com/devthefuture-org/dockerfile-x) | Dockerfile superset that adds factorization features such as includes and templates. | devthefuture-org | 63 |
 | [elastic-github-actions](https://github.com/elastic/elastic-github-actions) | GitHub Action that starts an Elasticsearch instance for use in later workflow steps. | elastic | 55 |
 | [cli](https://github.com/gitlabhq/cli) | Read-only mirror of glab, the command-line tool for interacting with GitLab from the terminal. | gitlabhq | 53 |
-| [auth-action.js](https://github.com/octokit/auth-action.js) | GitHub Action that authenticates to the GitHub API using a token, built on Octokit. | octokit | 48 |
+| [auth-action.js](https://github.com/octokit/auth-action.js) | GitHub Action that authenticates to the GitHub API using a token, built on Octokit. | octokit | 49 |
 | [actions-clever-cloud](https://github.com/47ng/actions-clever-cloud) | GitHub Action for deploying applications to Clever Cloud. | 47ng | 45 |
 | [actions](https://github.com/stephansama/actions) | A collection of open source GitHub Actions published by stephansama. | stephansama | 4 |

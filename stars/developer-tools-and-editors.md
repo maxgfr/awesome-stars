@@ -13,30 +13,30 @@
 | [neovim](https://github.com/neovim/neovim) | Vim fork focused on extensibility and usability, with a Lua and API-driven plugin system. | neovim | 104k |
 | [archify](https://github.com/tt-a1i/archify) | Agent Skill that turns ideas, plans, or codebases into interactive diagrams and one-page answers. | tt-a1i | 101k |
 | [nvm](https://github.com/nvm-sh/nvm) | POSIX-compliant bash script for installing and switching between multiple Node.js versions. | nvm-sh | 96.3k |
-| [zed](https://github.com/zed-industries/zed) | High-performance collaborative code editor written in Rust, built on the GPUI framework. | zed-industries | 95.9k |
+| [zed](https://github.com/zed-industries/zed) | High-performance collaborative code editor written in Rust, built on the GPUI framework. | zed-industries | 96k |
 | [uv](https://github.com/astral-sh/uv) | Fast Python package and project manager in Rust for managing dependencies and environments. | astral-sh | 92.7k |
-| [fzf](https://github.com/junegunn/fzf) | Command-line fuzzy finder for interactively filtering lists of items in the terminal. | junegunn | 84.6k |
+| [fzf](https://github.com/junegunn/fzf) | Command-line fuzzy finder for interactively filtering lists of items in the terminal. | junegunn | 84.7k |
 | [lazygit](https://github.com/jesseduffield/lazygit) | Terminal UI that provides a simple interface for common git commands. | jesseduffield | 84.2k |
 | [hoppscotch](https://github.com/hoppscotch/hoppscotch) | Open-source platform for testing REST, GraphQL, and other APIs via web, desktop, and CLI. | hoppscotch | 81k |
 | [code-server](https://github.com/coder/code-server) | Runs VS Code in a web browser on a remote machine for remote development. | coder | 80k |
 | [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) | Service that generates dynamic GitHub statistics cards for embedding in profile READMEs. | anuraghazra | 79.8k |
-| [ripgrep](https://github.com/BurntSushi/ripgrep) | Command-line tool that recursively searches directories for a regex pattern, respecting gitignore rules. | BurntSushi | 70.4k |
+| [ripgrep](https://github.com/BurntSushi/ripgrep) | Command-line tool that recursively searches directories for a regex pattern, respecting gitignore rules. | BurntSushi | 70.5k |
 | [alacritty](https://github.com/alacritty/alacritty) | Cross-platform, GPU-accelerated OpenGL terminal emulator. | alacritty | 66.4k |
 | [ghostty](https://github.com/ghostty-org/ghostty) | Fast, cross-platform terminal emulator using platform-native UI and GPU acceleration. | ghostty-org | 64.6k |
-| [git](https://github.com/git/git) | Mirror of the Git version control system source code; contributions go through the mailing list. | git | 64.5k |
+| [git](https://github.com/git/git) | Mirror of the Git version control system source code; contributions go through the mailing list. | git | 64.6k |
 | [marktext](https://github.com/marktext/marktext) | Markdown editor for Linux, macOS, and Windows with focus mode and LaTeX support. | marktext | 64.5k |
-| [bat](https://github.com/sharkdp/bat) | cat clone with syntax highlighting and Git integration for viewing files in the terminal. | sharkdp | 61.5k |
+| [bat](https://github.com/sharkdp/bat) | cat clone with syntax highlighting and Git integration for viewing files in the terminal. | sharkdp | 61.6k |
 | [starship](https://github.com/starship/starship) | Minimal, fast, and customizable cross-shell prompt that displays relevant context for any shell. | starship | 61k |
-| [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | MCP server that gives coding agents access to Chrome DevTools for browser debugging and inspection. | ChromeDevTools | 59.7k |
-| [gitea](https://github.com/go-gitea/gitea) | Self-hosted development platform offering Git hosting, code review, package registry and CI/CD. | go-gitea | 59.3k |
+| [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | MCP server that gives coding agents access to Chrome DevTools for browser debugging and inspection. | ChromeDevTools | 59.8k |
+| [gitea](https://github.com/go-gitea/gitea) | Self-hosted development platform offering Git hosting, code review, package registry and CI/CD. | go-gitea | 59.4k |
 | [rich](https://github.com/Textualize/rich) | Python library for rendering rich text, tables, progress bars, and markdown in the terminal. | Textualize | 57.9k |
 | [PowerShell](https://github.com/PowerShell/PowerShell) | Cross-platform command-line shell and scripting language for Windows, Linux, and macOS. | PowerShell | 56.4k |
 | [powerlevel10k](https://github.com/romkatv/powerlevel10k) | Zsh theme with a configurable, fast prompt and instant prompt support. | romkatv | 55.4k |
 | [dive](https://github.com/wagoodman/dive) | Command-line tool with a terminal UI for exploring the layers of a Docker image. | wagoodman | 54.8k |
 | [lazydocker](https://github.com/jesseduffield/lazydocker) | Terminal UI for managing Docker containers, images, volumes, and logs. | jesseduffield | 53.5k |
 | [prettier](https://github.com/prettier/prettier) | Opinionated code formatter supporting JavaScript, TypeScript, CSS, GraphQL, and other languages. | prettier | 52.5k |
-| [ruff](https://github.com/astral-sh/ruff) | Extremely fast Python linter and code formatter written in Rust. | astral-sh | 51.5k |
-| [tmux](https://github.com/tmux/tmux) | Source code for tmux, a terminal multiplexer that runs multiple terminal sessions in one window. | tmux | 50.6k |
+| [ruff](https://github.com/astral-sh/ruff) | Extremely fast Python linter and code formatter written in Rust. | astral-sh | 51.6k |
+| [tmux](https://github.com/tmux/tmux) | Source code for tmux, a terminal multiplexer that runs multiple terminal sessions in one window. | tmux | 50.7k |
 | [bruno](https://github.com/usebruno/bruno) | Open source IDE for exploring and testing APIs, as a lightweight alternative to Postman. | usebruno | 48.6k |
 | [gogs](https://github.com/gogs/gogs) | Self-hosted Git service that is painless to set up, written in Go. | gogs | 48k |
 | [cli](https://github.com/cli/cli) | GitHub's official command-line tool for working with pull requests, issues, and repositories. | cli | 47.3k |
@@ -49,18 +49,18 @@
 | [yazi](https://github.com/sxyazi/yazi) | Terminal file manager written in Rust, built on async I/O for fast file browsing and management. | sxyazi | 43.7k |
 | [black](https://github.com/psf/black) | Uncompromising Python code formatter that rewrites code into a consistent style. | psf | 42.2k |
 | [it-tools](https://github.com/CorentinTh/it-tools) | Collection of online tools for developers, such as converters and productivity utilities. | CorentinTh | 41.4k |
-| [appsmith](https://github.com/appsmithorg/appsmith) | Low-code platform for building admin panels, internal tools, and dashboards connected to databases and APIs. | appsmithorg | 41.3k |
 | [ToolJet](https://github.com/ToolJet/ToolJet) | Open-source low-code platform for building internal tools, dashboards, and business applications. | ToolJet | 41.3k |
 | [vim](https://github.com/vim/vim) | Official Vim text editor repository, a cross-platform modal text editor. | vim | 41.3k |
+| [appsmith](https://github.com/appsmithorg/appsmith) | Low-code platform for building admin panels, internal tools, and dashboards connected to databases and APIs. | appsmithorg | 41.3k |
 | [nushell](https://github.com/nushell/nushell) | A shell that treats data as structured tables, offering a modern alternative to traditional shells. | nushell | 41.2k |
-| [zoxide](https://github.com/ajeetdsouza/zoxide) | Smarter cd command that learns frequently used directories and supports all major shells. | ajeetdsouza | 40.8k |
+| [zoxide](https://github.com/ajeetdsouza/zoxide) | Smarter cd command that learns frequently used directories and supports all major shells. | ajeetdsouza | 40.9k |
 | [shellcheck](https://github.com/koalaman/shellcheck) | Static analysis tool that finds bugs and warnings in shell scripts. | koalaman | 40.4k |
 | [ink](https://github.com/vadimdemedes/ink) | React renderer for building interactive command-line applications using Flexbox layout. | vadimdemedes | 40.3k |
 | [insomnia](https://github.com/Kong/insomnia) | Cross-platform API client for GraphQL, REST, WebSockets, SSE, and gRPC, with cloud, local, and Git storage. | Kong | 40.2k |
 | [lapce](https://github.com/lapce/lapce) | Fast code editor written in Rust with a focus on performance and built-in Vim-style editing. | lapce | 39.1k |
 | [just](https://github.com/casey/just) | Command runner for project-specific commands, configured through a justfile. | casey | 36.9k |
 | [mise](https://github.com/jdx/mise) | Development tool manager that also handles environment variables and runs tasks. | jdx | 36.6k |
-| [jq](https://github.com/jqlang/jq) | Command-line processor for filtering, transforming, and querying JSON data. | jqlang | 36.4k |
+| [jq](https://github.com/jqlang/jq) | Command-line processor for filtering, transforming, and querying JSON data. | jqlang | 36.5k |
 | [vim-plug](https://github.com/junegunn/vim-plug) | Minimalist plugin manager for Vim. | junegunn | 35.8k |
 | [btop](https://github.com/aristocratos/btop) | Resource monitor for the terminal showing CPU, memory, disk, network and process usage. | aristocratos | 35.6k |
 | [husky](https://github.com/typicode/husky) | Tool for managing Git hooks in a project, such as pre-commit scripts. | typicode | 35.4k |
@@ -77,7 +77,7 @@
 | [micro](https://github.com/micro-editor/micro) | Modern, intuitive terminal-based text editor written in Go. | micro-editor | 30k |
 | [hyperfine](https://github.com/sharkdp/hyperfine) | Command-line benchmarking tool for comparing and measuring the runtime of commands. | sharkdp | 29.4k |
 | [NvChad](https://github.com/NvChad/NvChad) | Neovim framework with defaults and a UI for configuring and extending Neovim. | NvChad | 28.6k |
-| [glow](https://github.com/charmbracelet/glow) | Terminal Markdown renderer that displays Markdown files with styled formatting on the command line. | charmbracelet | 28.2k |
+| [glow](https://github.com/charmbracelet/glow) | Terminal Markdown renderer that displays Markdown files with styled formatting on the command line. | charmbracelet | 28.3k |
 | [LazyVim](https://github.com/LazyVim/LazyVim) | Neovim configuration framework built on lazy.nvim for quick setup of a modern editor. | LazyVim | 27.9k |
 | [fnm](https://github.com/Schniz/fnm) | Fast, simple Node.js version manager written in Rust. | Schniz | 27.5k |
 | [codemirror5](https://github.com/codemirror/codemirror5) 🗄️ | Legacy version 5 of the CodeMirror in-browser code editor. | codemirror | 27.2k |
@@ -101,15 +101,15 @@
 | [zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting) | Fish-like syntax highlighting for zsh that colors commands as you type them. | zsh-users | 23.1k |
 | [gitui](https://github.com/gitui-org/gitui) | Fast terminal UI for Git written in Rust, for viewing and managing repository changes. | gitui-org | 22.7k |
 | [chezmoi](https://github.com/twpayne/chezmoi) | Tool for securely managing dotfiles across multiple machines. | twpayne | 22.4k |
-| [gitbutler](https://github.com/gitbutlerapp/gitbutler) | Git version control client built with Tauri, Rust and Svelte, compatible with Git repositories. | gitbutlerapp | 22k |
+| [gitbutler](https://github.com/gitbutlerapp/gitbutler) | Git version control client built with Tauri, Rust and Svelte, compatible with Git repositories. | gitbutlerapp | 22.1k |
 | [theia](https://github.com/eclipse-theia/theia) | Open-source platform for building custom browser and desktop IDEs and AI-native tools. | eclipse-theia | 21.8k |
 | [tips](https://github.com/git-tips/tips) | Collection of commonly used Git tips and tricks. | git-tips | 21.7k |
-| [vhs](https://github.com/charmbracelet/vhs) | Tool that records scripted terminal sessions as GIFs or other video formats. | charmbracelet | 21.4k |
+| [vhs](https://github.com/charmbracelet/vhs) | Tool that records scripted terminal sessions as GIFs or other video formats. | charmbracelet | 21.5k |
 | [intellij-community](https://github.com/JetBrains/intellij-community) | Source code of the IntelliJ IDEA IDE and the IntelliJ Platform. | JetBrains | 20.8k |
 | [mypy](https://github.com/python/mypy) | Static type checker for Python that checks code annotated with optional type hints. | python | 20.7k |
 | [typer](https://github.com/fastapi/typer) | Python library for building command-line interfaces from type hints. | fastapi | 20.5k |
 | [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) | Extensible fuzzy finder for Neovim to find, filter, preview and pick files and other items. | nvim-telescope | 19.9k |
-| [ccusage](https://github.com/ccusage/ccusage) | Command-line tool run with npx to analyze Claude Code usage data. | ccusage | 19.6k |
+| [ccusage](https://github.com/ccusage/ccusage) | Command-line tool run with npx to analyze Claude Code usage data. | ccusage | 19.7k |
 | [yaak](https://github.com/mountain-loop/yaak) | Desktop API client for organizing and running REST, GraphQL, WebSocket, SSE, and gRPC requests. | mountain-loop | 19.6k |
 | [laravel-debugbar](https://github.com/fruitcake/laravel-debugbar) | Laravel package that integrates PHP Debug Bar to show debug and profiling info in the browser. | fruitcake | 19.3k |
 | [gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) | Turns GitHub repository URLs into interactive architecture diagrams and short explainer videos. | ahmedkhaleel2004 | 19.2k |
@@ -121,11 +121,11 @@
 | [ranger](https://github.com/ranger/ranger) | Vim-inspired console file manager with file preview. | ranger | 17.5k |
 | [wtf](https://github.com/wtfutil/wtf) | Customizable terminal dashboard that displays personal information and developer status widgets. | wtfutil | 17.2k |
 | [rust-analyzer](https://github.com/rust-lang/rust-analyzer) | Rust compiler front-end that provides language server features for IDEs and editors. | rust-lang | 17k |
-| [graphiql](https://github.com/graphql/graphiql) | Tools and reference implementations for GraphiQL and the GraphQL language server protocol. | graphql | 16.9k |
 | [clap](https://github.com/clap-rs/clap) | Full-featured, fast command-line argument parser library for Rust. | clap-rs | 16.9k |
+| [graphiql](https://github.com/graphql/graphiql) | Tools and reference implementations for GraphiQL and the GraphQL language server protocol. | graphql | 16.9k |
 | [gitmoji](https://github.com/carloscuesta/gitmoji) | Emoji guide for commit messages that maps each emoji to the type of change it describes. | carloscuesta | 16.8k |
 | [ast-grep](https://github.com/ast-grep/ast-grep) | Command-line tool for structural code search, linting, and rewriting, written in Rust. | ast-grep | 16.8k |
-| [pr-agent](https://github.com/The-PR-Agent/pr-agent) | Open-source AI tool that reviews pull requests automatically and works with multiple LLM backends. | The-PR-Agent | 16.7k |
+| [pr-agent](https://github.com/The-PR-Agent/pr-agent) | Open-source AI tool that reviews pull requests automatically and works with multiple LLM backends. | The-PR-Agent | 16.8k |
 | [yq](https://github.com/mikefarah/yq) | Portable command-line processor for YAML, JSON, XML, CSV, TOML, HCL and properties files. | mikefarah | 16.4k |
 | [amplication](https://github.com/amplication/amplication) | Platform that generates code and enforces consistent workflows for large-scale software development. | amplication | 16k |
 | [pre-commit](https://github.com/pre-commit/pre-commit) | Framework for managing and running multi-language pre-commit hooks in Git repositories. | pre-commit | 15.7k |
@@ -150,8 +150,8 @@
 | [pyinstaller](https://github.com/pyinstaller/pyinstaller) | Freezes Python programs into standalone executables that run without a Python installation. | pyinstaller | 13.2k |
 | [pipx](https://github.com/pypa/pipx) | Tool for installing and running Python applications in isolated environments. | pypa | 13k |
 | [portless](https://github.com/vercel-labs/portless) | Tool that replaces port numbers with stable named local URLs for developers and agents. | vercel-labs | 13k |
-| [gh-dash](https://github.com/dlvhdr/gh-dash) | Terminal dashboard for viewing and managing GitHub pull requests and issues as a GitHub CLI extension. | dlvhdr | 12.8k |
 | [dust](https://github.com/bootandy/dust) | Intuitive disk usage tool written in Rust, an alternative to du that shows directory sizes as a tree. | bootandy | 12.8k |
+| [gh-dash](https://github.com/dlvhdr/gh-dash) | Terminal dashboard for viewing and managing GitHub pull requests and issues as a GitHub CLI extension. | dlvhdr | 12.8k |
 | [devbox](https://github.com/jetify-com/devbox) | Command-line tool for creating isolated, predictable development environments and build setups. | jetify-com | 12.5k |
 | [jsoneditor](https://github.com/josdejong/jsoneditor) | Web-based tool for viewing, editing, formatting, and validating JSON. | josdejong | 12.3k |
 | [GitUp](https://github.com/git-up/GitUp) | Graphical Git client for macOS for browsing history and managing commits and branches. | git-up | 12.2k |
@@ -172,7 +172,7 @@
 | [vscode-copilot-chat](https://github.com/microsoft/vscode-copilot-chat) 🗄️ | Visual Studio Code extension providing GitHub Copilot chat features. | microsoft | 9.9k |
 | [treg](https://github.com/superdesigndev/treg) | Command-line tool for managing API keys and credentials for agent tools, styled after OpenRouter. | superdesigndev | 9.9k |
 | [ora](https://github.com/sindresorhus/ora) | Terminal spinner library for Node.js that shows loading indicators while asynchronous tasks run. | sindresorhus | 9.8k |
-| [npkill](https://github.com/voidcosmos/npkill) | Command-line tool that finds and removes old, heavy node_modules folders, build artifacts and caches. | voidcosmos | 9.7k |
+| [npkill](https://github.com/voidcosmos/npkill) | Command-line tool that finds and removes old, heavy node_modules folders, build artifacts and caches. | voidcosmos | 9.8k |
 | [oclif](https://github.com/oclif/oclif) | Framework for generating, building, and releasing command-line interfaces, created by Salesforce. | oclif | 9.6k |
 | [terax-ai](https://github.com/crynta/terax-ai) | Lightweight terminal-first development environment with AI agents, built on libghostty for Linux and macOS. | crynta | 9.5k |
 | [gitbucket](https://github.com/gitbucket/gitbucket) | Git platform written in Scala, easy to install, highly extensible and compatible with the GitHub API. | gitbucket | 9.4k |
@@ -201,7 +201,7 @@
 | [ctags](https://github.com/universal-ctags/ctags) | Maintained implementation of ctags that generates tag indexes for code navigation and analysis. | universal-ctags | 7.3k |
 | [sapling](https://github.com/meta/sapling) | Scalable, user-friendly source control system for managing code repositories. | meta | 7.3k |
 | [soft-serve](https://github.com/charmbracelet/soft-serve) 🗄️ | Self-hostable Git server with an SSH-accessible command-line interface. | charmbracelet | 7.3k |
-| [floorplan](https://github.com/haydenschmitty/floorplan) 🆕 | Interactive, plain-English map of a codebase's architecture, drawn by Claude or Codex. | haydenschmitty | 7.1k |
+| [floorplan](https://github.com/haydenschmitty/floorplan) 🆕 | Interactive, plain-English map of a codebase's architecture, drawn by Claude or Codex. | haydenschmitty | 7.3k |
 | [rustfmt](https://github.com/rust-lang/rustfmt) | Tool that formats Rust source code according to a consistent style. | rust-lang | 7.1k |
 | [git-quick-stats](https://github.com/git-quick-stats/git-quick-stats) | Command-line tool that shows statistics about a git repository, such as commits and contributors. | git-quick-stats | 7k |
 | [mermaid-live-editor](https://github.com/mermaid-js/mermaid-live-editor) | Online editor to edit, preview and share Mermaid charts and diagrams. | mermaid-js | 6.9k |
@@ -237,7 +237,7 @@
 | [proselint](https://github.com/amperser/proselint) | Linter that checks prose for style, advice, and language issues. | amperser | 4.6k |
 | [markdown-preview-enhanced](https://github.com/shd101wyy/markdown-preview-enhanced) | Atom package that provides an enhanced markdown preview with math, diagrams, and export options. | shd101wyy | 4.5k |
 | [regex-vis](https://github.com/Bowen7/regex-vis) | Visual editor for regular expressions that shows how a pattern matches. | Bowen7 | 4.4k |
-| [zsh](https://github.com/zsh-users/zsh) | Mirror of the source code repository for the Z shell. | zsh-users | 4.4k |
+| [zsh](https://github.com/zsh-users/zsh) | Mirror of the source code repository for the Z shell. | zsh-users | 4.3k |
 | [prettier-eslint](https://github.com/prettier/prettier-eslint) | Formats code by running Prettier and then ESLint with auto-fix on the output. | prettier | 4.1k |
 | [git-js](https://github.com/steveukx/git-js) | Lightweight Node.js interface for running git commands from any Node.js application. | steveukx | 3.9k |
 | [vscode-file-nesting-config](https://github.com/antfu/vscode-file-nesting-config) | Configuration rules for VS Code's file nesting, grouping related files under a parent file. | antfu | 3.7k |
@@ -247,7 +247,7 @@
 | [vscode-markdown](https://github.com/yzhang-gh/vscode-markdown) | VS Code extension providing Markdown editing features such as shortcuts, preview, and TOC. | yzhang-gh | 3.3k |
 | [ace-builds](https://github.com/ajaxorg/ace-builds) | Packaged build of the Ace code editor for embedding in web pages. | ajaxorg | 3.1k |
 | [Silex](https://github.com/silexlabs/Silex) | Online visual editor for building static websites with dynamic data. | silexlabs | 3k |
-| [twitter-cli](https://github.com/public-clis/twitter-cli) | Command-line client for Twitter/X to read the feed, bookmarks, and user timelines. | public-clis | 3k |
+| [twitter-cli](https://github.com/jackwener/twitter-cli) | Command-line client for Twitter/X to read the feed, bookmarks, and user timelines. | jackwener | 3k |
 | [alacritty-theme](https://github.com/alacritty/alacritty-theme) | Collection of color schemes for the Alacritty terminal emulator. | alacritty | 3k |
 | [serve-sim](https://github.com/EvanBacon/serve-sim) | Headless tool for serving Apple Simulators, described as the npx serve of simulators. | EvanBacon | 3k |
 | [cli-spinners](https://github.com/sindresorhus/cli-spinners) | A collection of spinner animations for use in terminal applications. | sindresorhus | 2.9k |
@@ -301,7 +301,7 @@
 | [pog](https://github.com/JanLunge/pog) | Tool for flashing and configuring KMK keyboard firmware. | JanLunge | 541 |
 | [marked-terminal](https://github.com/mikaelbr/marked-terminal) | Renderer for the marked Markdown parser that outputs formatted Markdown to the terminal. | mikaelbr | 506 |
 | [tiged](https://github.com/tiged/tiged) | Community-driven fork of degit, a tool for copying git repositories without their history. | tiged | 484 |
-| [biome-vscode](https://github.com/biomejs/biome-vscode) | Visual Studio Code extension that integrates the Biome formatter and linter. | biomejs | 432 |
+| [biome-vscode](https://github.com/biomejs/biome-vscode) | Visual Studio Code extension that integrates the Biome formatter and linter. | biomejs | 433 |
 | [sonarqube-scan-action](https://github.com/SonarSource/sonarqube-scan-action) |  | SonarSource | 404 |
 | [vscode-github-markdown-preview-style](https://github.com/mjbvz/vscode-github-markdown-preview-style) | Visual Studio Code extension that restyles the built-in Markdown preview to resemble GitHub's styling. | mjbvz | 372 |
 | [vscode-stylelint](https://github.com/stylelint/vscode-stylelint) | Official Visual Studio Code extension that integrates the Stylelint CSS linter into the editor. | stylelint | 343 |

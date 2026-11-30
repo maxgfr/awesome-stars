@@ -3,8 +3,21 @@
   <title>maxgfr's latest GitHub stars</title>
   <link href="https://maxgfr.github.io/awesome-stars/"/>
   <id>https://maxgfr.github.io/awesome-stars/</id>
-  <updated>2026-11-28T18:54:33Z</updated>
+  <updated>2026-11-29T19:19:14Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>ddalcu/mlx-serve</title>
+    <link href="https://github.com/ddalcu/mlx-serve"/>
+    <id>https://github.com/ddalcu/mlx-serve</id>
+    <updated>2026-11-29T19:19:14Z</updated>
+    <author><name>ddalcu</name></author>
+    <summary>Zig LLM inference server for Apple Silicon with OpenAI and Anthropic compatible APIs, no Python. · Zig · agent, anthropic-api, apple-silicon, claude-code, deepseek-v4</summary>
+    <category term="agent"/>
+    <category term="anthropic-api"/>
+    <category term="apple-silicon"/>
+    <category term="claude-code"/>
+    <category term="deepseek-v4"/>
+  </entry>
   <entry>
     <title>pithings/unkernel</title>
     <link href="https://github.com/pithings/unkernel"/>
@@ -40,12 +53,12 @@
     <category term="launch-video"/>
   </entry>
   <entry>
-    <title>digitalsamba/claude-code-video-toolkit</title>
-    <link href="https://github.com/digitalsamba/claude-code-video-toolkit"/>
-    <id>https://github.com/digitalsamba/claude-code-video-toolkit</id>
+    <title>digitalsamba/agent-video-toolkit</title>
+    <link href="https://github.com/digitalsamba/agent-video-toolkit"/>
+    <id>https://github.com/digitalsamba/agent-video-toolkit</id>
     <updated>2026-11-27T08:45:34Z</updated>
     <author><name>digitalsamba</name></author>
-    <summary>Toolkit for making videos with Claude Code: scripts, voiceover, music, clips and rendering. · Python · agent-skills, ai-video, ai-video-generator, blender, claude</summary>
+    <summary>Lets coding agents script, voiceover, score and render videos using low-cost open-source models. · Python · agent-skills, ai-video, ai-video-generator, blender, claude</summary>
     <category term="agent-skills"/>
     <category term="ai-video"/>
     <category term="ai-video-generator"/>
@@ -571,16 +584,5 @@
     <category term="a2a-protocol"/>
     <category term="a2a-server"/>
     <category term="agents"/>
-  </entry>
-  <entry>
-    <title>open-slide/open-slide</title>
-    <link href="https://github.com/open-slide/open-slide"/>
-    <id>https://github.com/open-slide/open-slide</id>
-    <updated>2026-11-10T10:22:24Z</updated>
-    <author><name>open-slide</name></author>
-    <summary>Slide framework designed for AI agents to build presentations, built with React. · TypeScript · agent, react, slides</summary>
-    <category term="agent"/>
-    <category term="react"/>
-    <category term="slides"/>
   </entry>
 </feed>

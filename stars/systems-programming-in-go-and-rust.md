@@ -14,12 +14,12 @@
 | [ratatui](https://github.com/ratatui/ratatui) | Rust library for building terminal user interfaces (TUIs). | ratatui | 23.5k |
 | [wasmtime](https://github.com/bytecodealliance/wasmtime) | Lightweight, fast, and secure WebAssembly runtime that follows standards. | bytecodealliance | 18.9k |
 | [cargo](https://github.com/rust-lang/cargo) | Package manager for the Rust language that handles dependencies, builds, and tests Rust crates. | rust-lang | 15.8k |
-| [bottom](https://github.com/ClementTsang/bottom) | Cross-platform terminal system monitor showing CPU, memory, network, disk, and process usage. | ClementTsang | 14.3k |
+| [bottom](https://github.com/ClementTsang/bottom) | Cross-platform terminal system monitor showing CPU, memory, network, disk, and process usage. | ClementTsang | 14.4k |
 | [rayon](https://github.com/rayon-rs/rayon) | Data parallelism library for Rust that runs computations across multiple threads. | rayon-rs | 13.5k |
 | [windows-rs](https://github.com/microsoft/windows-rs) | Rust bindings and tools for calling Windows APIs from Rust code. | microsoft | 13k |
 | [gitoxide](https://github.com/GitoxideLabs/gitoxide) | Pure Rust implementation of Git, focused on speed, safety, and a lean codebase. | GitoxideLabs | 12.2k |
 | [reqwest](https://github.com/seanmonstar/reqwest) | Easy-to-use asynchronous and blocking HTTP client library for Rust. | seanmonstar | 12k |
-| [serde](https://github.com/serde-rs/serde) | Serialization framework for Rust with derive macros and support for no-std environments. | serde-rs | 11k |
+| [serde](https://github.com/serde-rs/serde) | Serialization framework for Rust with derive macros and support for no-std environments. | serde-rs | 11.1k |
 | [spotifyd](https://github.com/Spotifyd/spotifyd) | Headless Spotify Connect client that runs as a background daemon. | Spotifyd | 10.8k |
 | [raft](https://github.com/hashicorp/raft) | Go implementation of the Raft consensus protocol for replicated state machines. | hashicorp | 9.2k |
 | [ebpf](https://github.com/cilium/ebpf) | Pure Go library for loading, modifying, and attaching eBPF programs to Linux kernel hooks. | cilium | 8.1k |
