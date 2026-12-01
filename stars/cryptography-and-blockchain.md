@@ -8,12 +8,12 @@
 | [freqtrade](https://github.com/freqtrade/freqtrade) | Free, open-source Python bot for automated cryptocurrency trading and backtesting. | freqtrade | 57.4k |
 | [go-ethereum](https://github.com/ethereum/go-ethereum) | Go implementation of the Ethereum protocol, including the geth node client. | ethereum | 51.5k |
 | [acme.sh](https://github.com/acmesh-official/acme.sh) | Pure Unix shell script ACME client for automating SSL/TLS certificate issuance and renewal. | acmesh-official | 48k |
-| [ccxt](https://github.com/ccxt/ccxt) | Unified trading API library for connecting to over 100 cryptocurrency exchanges in multiple languages. | ccxt | 45k |
-| [certbot](https://github.com/certbot/certbot) | Tool from EFF to obtain Let's Encrypt certificates and automatically enable HTTPS on servers. | certbot | 33.3k |
+| [ccxt](https://github.com/ccxt/ccxt) | Unified trading API library for connecting to over 100 cryptocurrency exchanges in multiple languages. | ccxt | 45.1k |
+| [certbot](https://github.com/certbot/certbot) | Tool from EFF to obtain Let's Encrypt certificates and automatically enable HTTPS on servers. | certbot | 33.4k |
 | [openssl](https://github.com/openssl/openssl) | General-purpose cryptography and TLS library providing SSL and encryption tools. | openssl | 31.6k |
-| [ente](https://github.com/ente/ente) | End-to-end encrypted cloud storage for photos, files and two-factor authentication codes. | ente | 30.6k |
+| [ente](https://github.com/ente/ente) | End-to-end encrypted cloud storage for photos, files and two-factor authentication codes. | ente | 30.7k |
 | [openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts) | Library of reusable, audited Solidity contracts for building secure smart contracts on Ethereum. | OpenZeppelin | 27.4k |
-| [age](https://github.com/FiloSottile/age) | Simple, modern file encryption tool and Go library with small explicit keys and UNIX-style composability. | FiloSottile | 24.5k |
+| [age](https://github.com/FiloSottile/age) | Simple, modern file encryption tool and Go library with small explicit keys and UNIX-style composability. | FiloSottile | 24.6k |
 | [ethereumbook](https://github.com/ethereumbook/ethereumbook) | Book covering Ethereum blockchain development, smart contracts, dapps, and the devp2p network protocol. | ethereumbook | 21.6k |
 | [hummingbot](https://github.com/hummingbot/hummingbot) | Open-source software for building and deploying high-frequency crypto trading bots. | hummingbot | 21.4k |
 | [node-jsonwebtoken](https://github.com/auth0/node-jsonwebtoken) | JSON Web Token implementation for Node.js, used to sign and verify JWTs. | auth0 | 18.2k |
@@ -29,7 +29,7 @@
 | [berty](https://github.com/berty/berty) | Peer-to-peer messaging app that works without internet access or trusted network infrastructure. | berty | 9.4k |
 | [client](https://github.com/keybase/client) | Go library, clients, and service for Keybase's end-to-end encrypted chat and file system. | keybase | 9.3k |
 | [snapshot-v1](https://github.com/snapshot-labs/snapshot-v1) | Legacy version 1 web interface for the Snapshot off-chain voting platform. | snapshot-labs | 9.1k |
-| [jesse](https://github.com/jesse-ai/jesse) | Python trading bot for backtesting and running algorithmic cryptocurrency trading strategies. | jesse-ai | 8.8k |
+| [jesse](https://github.com/jesse-ai/jesse) | Python trading bot for backtesting and running algorithmic cryptocurrency trading strategies. | jesse-ai | 8.9k |
 | [ethers.js](https://github.com/ethers-io/ethers.js) | Complete Ethereum library and wallet implementation in JavaScript and TypeScript. | ethers-io | 8.7k |
 | [electrum](https://github.com/spesmilo/electrum) | Bitcoin wallet with Lightning Network support, written in Python. | spesmilo | 8.7k |
 | [hardhat](https://github.com/NomicFoundation/hardhat) | Development environment to compile, deploy, test, and debug Ethereum smart contracts and dapps. | NomicFoundation | 8.5k |
@@ -79,7 +79,7 @@
 | [nips](https://github.com/nostr-protocol/nips) | Nostr Implementation Possibilities, the repository of specifications for the Nostr protocol. | nostr-protocol | 3.2k |
 | [remix-project](https://github.com/remix-project-org/remix-project) | Browser-based platform for building and debugging Ethereum contracts in Solidity, Noir, and Circom. | remix-project-org | 3.1k |
 | [metamask-mobile](https://github.com/MetaMask/metamask-mobile) | Mobile web browser for accessing Ethereum-based dapps, built with React Native for Android and iOS. | MetaMask | 3.1k |
-| [cryptofeed](https://github.com/bmoscon/cryptofeed) | Python handler that connects to cryptocurrency exchange websockets and normalizes market data feeds. | bmoscon | 3k |
+| [cryptofeed](https://github.com/bmoscon/cryptofeed) | Python handler that connects to cryptocurrency exchange websockets and normalizes market data feeds. | bmoscon | 3.1k |
 | [fabric-samples](https://github.com/hyperledger/fabric-samples) | Sample code and example networks for building applications on Hyperledger Fabric. | hyperledger | 3k |
 | [polymarket-cli](https://github.com/Polymarket/polymarket-cli) |  | Polymarket | 2.9k |
 | [rainbowkit](https://github.com/rainbow-me/rainbowkit) | React library for connecting crypto wallets to decentralized apps on Ethereum. | rainbow-me | 2.8k |
@@ -111,25 +111,25 @@
 | [api](https://github.com/polkadot-js/api) | Promise and RxJS APIs for Polkadot and Substrate chains over RPC, generated from runtime metadata. | polkadot-js | 1.1k |
 | [react-native-quick-crypto](https://github.com/margelo/react-native-quick-crypto) | Fast React Native implementation of Node's crypto module, written in C/C++ with JSI. | margelo | 1.1k |
 | [extension](https://github.com/polkadot-js/extension) | Browser extension for managing Polkadot and Substrate accounts and signing extrinsics with them. | polkadot-js | 1k |
-| [noble-curves](https://github.com/paulmillr/noble-curves) | Audited, minimal TypeScript library implementing elliptic curve cryptography. | paulmillr | 976 |
+| [noble-curves](https://github.com/paulmillr/noble-curves) | Audited, minimal TypeScript library implementing elliptic curve cryptography. | paulmillr | 977 |
 | [binance](https://github.com/sieblyio/binance) | Node.js and JavaScript SDK for Binance REST and WebSocket APIs, with TypeScript typings. | sieblyio | 936 |
 | [moonbeam](https://github.com/moonbeam-foundation/moonbeam) | Ethereum-compatible smart contract parachain on the Polkadot network. | moonbeam-foundation | 932 |
 | [password-hashes](https://github.com/RustCrypto/password-hashes) | Pure Rust implementations of password hashing functions and key derivation functions. | RustCrypto | 925 |
-| [eth-crypto](https://github.com/pubkey/eth-crypto) | JavaScript cryptographic functions for Ethereum, such as encryption and signing. | pubkey | 924 |
+| [eth-crypto](https://github.com/pubkey/eth-crypto) | JavaScript cryptographic functions for Ethereum, such as encryption and signing. | pubkey | 923 |
 | [cello](https://github.com/hyperledger-cello/cello) | Tool for deploying and managing enterprise blockchain networks on Hyperledger infrastructure. | hyperledger-cello | 920 |
 | [unlock](https://github.com/unlock-protocol/unlock) | Blockchain-based protocol for creating and managing memberships and subscriptions. | unlock-protocol | 884 |
 | [polar](https://github.com/jamaljsr/polar) | Desktop app for launching local Bitcoin Lightning networks with one click for development and testing. | jamaljsr | 862 |
-| [Smart-Contract-Security-Audits](https://github.com/softstack/Smart-Contract-Security-Audits) | Collection of published security audit reports for smart contracts on many blockchains. | softstack | 798 |
+| [Smart-Contract-Security-Audits](https://github.com/softstack/Smart-Contract-Security-Audits) | Collection of published security audit reports for smart contracts on many blockchains. | softstack | 799 |
 | [block-ciphers](https://github.com/RustCrypto/block-ciphers) | Pure Rust implementations of block cipher algorithms. | RustCrypto | 788 |
 | [traits](https://github.com/RustCrypto/traits) | Rust crate collection of common traits for cryptographic algorithms. | RustCrypto | 763 |
 | [binance-api-node](https://github.com/ccxt/binance-api-node) | Tested Node.js wrapper with TypeScript typings for the Binance REST and WebSocket APIs. | ccxt | 710 |
 | [solidity-by-example.github.io](https://github.com/Cyfrin/solidity-by-example.github.io) | Interactive tutorial and examples for learning the Solidity smart contract programming language. | Cyfrin | 681 |
 | [rs-clob-client](https://github.com/Polymarket/rs-clob-client) 🗄️ | Rust client for the Polymarket CLOB API. | Polymarket | 676 |
 | [luds](https://github.com/lnurl/luds) | Specifications for LNURL, a protocol for Lightning Network interactions. | lnurl | 670 |
-| [openzeppelin-upgrades](https://github.com/OpenZeppelin/openzeppelin-upgrades) | Plugins for Hardhat and Foundry that deploy and manage upgradeable smart contracts on Ethereum. | OpenZeppelin | 661 |
+| [openzeppelin-upgrades](https://github.com/OpenZeppelin/openzeppelin-upgrades) | Plugins for Hardhat and Foundry that deploy and manage upgradeable smart contracts on Ethereum. | OpenZeppelin | 663 |
 | [metaplex-program-library](https://github.com/metaplex-foundation/metaplex-program-library) | Solana smart contracts for digital assets and NFTs maintained by the Metaplex team. | metaplex-foundation | 644 |
 | [tenderly-cli](https://github.com/Tenderly/tenderly-cli) | CLI tool for smart contract error tracking, monitoring, and alerting during development. | Tenderly | 589 |
-| [contract-metadata](https://github.com/MetaMask/contract-metadata) | Mapping of Ethereum contract addresses to icons used by wallet interfaces. | MetaMask | 587 |
+| [contract-metadata](https://github.com/MetaMask/contract-metadata) | Mapping of Ethereum contract addresses to icons used by wallet interfaces. | MetaMask | 586 |
 | [pem](https://github.com/Dexus/pem) | Node.js library for creating private keys, certificates, and certificate signing requests. | Dexus | 574 |
 | [matic.js](https://github.com/0xPolygon/matic.js) | JavaScript library for interacting with the Matic Network, a Polygon sidechain, from applications. | 0xPolygon | 567 |
 | [noble-ed25519](https://github.com/paulmillr/noble-ed25519) | Minimal, fast JavaScript implementation of Ed25519 digital signatures. | paulmillr | 526 |

@@ -36,19 +36,20 @@
 | [cert-manager](https://github.com/cert-manager/cert-manager) | Controller that automatically issues and renews TLS certificates in Kubernetes clusters. | cert-manager | 14.2k |
 | [rook](https://github.com/rook/rook) | Storage orchestration for Kubernetes, managing Ceph and other storage systems. | rook | 13.7k |
 | [aws-cdk](https://github.com/aws/aws-cdk) | Framework for defining AWS cloud infrastructure in code using languages such as TypeScript. | aws | 13k |
+| [encore](https://github.com/encoredev/encore) | Platform for AI agents and developers to build, validate and deploy backends to AWS or GCP accounts. | encoredev | 12.8k |
 | [eureka](https://github.com/Netflix/eureka) | Service registry from Netflix for discovery, load balancing, and failover of mid-tier services. | Netflix | 12.8k |
 | [crossplane](https://github.com/crossplane/crossplane) | Cloud-native control plane for provisioning and managing infrastructure through Kubernetes APIs. | crossplane | 12.3k |
 | [kustomize](https://github.com/kubernetes-sigs/kustomize) | Tool for customizing Kubernetes YAML configurations without templates, using overlays and patches. | kubernetes-sigs | 12.2k |
 | [functions-samples](https://github.com/firebase/functions-samples) | Sample apps demonstrating common use cases with Cloud Functions for Firebase. | firebase | 12.2k |
 | [kubeshark](https://github.com/kubeshark/kubeshark) | eBPF-based network observability for Kubernetes that indexes L4/L7 traffic and decrypts TLS. | kubeshark | 12.2k |
 | [WasmEdge](https://github.com/WasmEdge/WasmEdge) | Lightweight, high-performance WebAssembly runtime for cloud native, edge, and decentralized applications. | WasmEdge | 10.9k |
-| [keda](https://github.com/kedacore/keda) | Kubernetes-based event-driven autoscaling component that scales any container on event sources. | kedacore | 10.7k |
+| [keda](https://github.com/kedacore/keda) | Kubernetes-based event-driven autoscaling component that scales any container on event sources. | kedacore | 10.8k |
 | [kompose](https://github.com/kubernetes/kompose) | Tool that converts Docker Compose files into Kubernetes resource definitions. | kubernetes | 10.7k |
 | [Reloader](https://github.com/stakater/Reloader) | Kubernetes controller that performs rolling upgrades on pods when their ConfigMaps or Secrets change. | stakater | 10.6k |
 | [aws-doc-sdk-examples](https://github.com/awsdocs/aws-doc-sdk-examples) | Code examples for AWS documentation and SDK guides, covering C++, .NET, Go, and other languages. | awsdocs | 10.5k |
 | [charts](https://github.com/bitnami/charts) | Helm charts for deploying Bitnami packaged applications on Kubernetes. | bitnami | 10.4k |
 | [velero](https://github.com/velero-io/velero) | Tool for backing up and migrating Kubernetes applications and their persistent volumes. | velero-io | 10.4k |
-| [tilt](https://github.com/tilt-dev/tilt) | Tool for defining a development environment as code for microservice applications running on Kubernetes. | tilt-dev | 10.1k |
+| [tilt](https://github.com/tilt-dev/tilt) | Tool for defining a development environment as code for microservice applications running on Kubernetes. | tilt-dev | 10.2k |
 | [s3fs-fuse](https://github.com/s3fs-fuse/s3fs-fuse) | FUSE-based file system that mounts Amazon S3 buckets as a local file system. | s3fs-fuse | 10k |
 | [prometheus-operator](https://github.com/prometheus-operator/prometheus-operator) | Kubernetes operator that creates, configures, and manages Prometheus monitoring clusters. | prometheus-operator | 10k |
 | [mcp](https://github.com/awslabs/mcp) | Open-source MCP servers for AWS services, for use with MCP clients and hosts. | awslabs | 10k |
@@ -93,7 +94,7 @@
 | [lxd](https://github.com/canonical/lxd) | Manager for system containers and virtual machines with a unified API, built on LXC. | canonical | 4.9k |
 | [krr](https://github.com/robusta-dev/krr) | Tool that generates Kubernetes resource recommendations from Prometheus metrics to reduce costs. | robusta-dev | 4.8k |
 | [azure-cli](https://github.com/Azure/azure-cli) | Command-line interface for managing Azure resources and services. | Azure | 4.7k |
-| [crun](https://github.com/containers/crun) | Fast, lightweight OCI runtime and C library for running containers. | containers | 4.2k |
+| [crun](https://github.com/containers/crun) | Fast, lightweight OCI runtime and C library for running containers. | containers | 4.3k |
 | [kubeadm](https://github.com/kubernetes/kubeadm) | Issue tracker aggregating reports and feature requests for the kubeadm cluster bootstrapping tool. | kubernetes | 4k |
 | [enhancements](https://github.com/kubernetes/enhancements) | Tracks Kubernetes enhancement proposals and their status across releases and SIGs. | kubernetes | 4k |
 | [kube](https://github.com/kube-rs/kube) | Rust client library and controller runtime for interacting with Kubernetes clusters. | kube-rs | 3.9k |
@@ -137,8 +138,8 @@
 | [fluentd-kubernetes-daemonset](https://github.com/fluent/fluentd-kubernetes-daemonset) | Ready-made DaemonSet and Docker image for running Fluentd log collection on Kubernetes nodes. | fluent | 1.3k |
 | [kapp](https://github.com/carvel-dev/kapp) | CLI deployment tool that manages sets of Kubernetes resources grouped by a shared label. | carvel-dev | 1.1k |
 | [scaleway-cli](https://github.com/scaleway/scaleway-cli) | Command-line interface for managing Scaleway cloud resources. | scaleway | 1k |
-| [onyxia](https://github.com/InseeFrLab/onyxia) | Data science environment for Kubernetes that provides datalab tools deployed via Helm. | InseeFrLab | 909 |
-| [vscode-kubernetes-tools](https://github.com/vscode-kubernetes-tools/vscode-kubernetes-tools) | A Visual Studio Code extension for working with Kubernetes clusters. | vscode-kubernetes-tools | 776 |
+| [onyxia](https://github.com/InseeFrLab/onyxia) | Data science environment for Kubernetes that provides datalab tools deployed via Helm. | InseeFrLab | 911 |
+| [vscode-kubernetes-tools](https://github.com/vscode-kubernetes-tools/vscode-kubernetes-tools) | A Visual Studio Code extension for working with Kubernetes clusters. | vscode-kubernetes-tools | 777 |
 | [kube-image-keeper](https://github.com/enix/kube-image-keeper) | Kubernetes system for routing, mirroring, and caching container images and replicating them across registries. | enix | 756 |
 | [helm-charts](https://github.com/codecentric/helm-charts) | Curated collection of Helm charts for deploying applications such as Jenkins, Keycloak and MailHog on Kubernetes. | codecentric | 748 |
 | [k8s](https://github.com/nats-io/k8s) | Helm charts and tooling for deploying NATS on Kubernetes. | nats-io | 669 |

@@ -1,9 +1,9 @@
 {
-  "contentHash": "a98ce8b94669",
+  "contentHash": "cd6ae68bcf5d",
   "digest": {
     "language": "en",
-    "text": "This week's stars lean hard into **agents that make things**. Video dominates, with onetake, hypit, and video-use turning coding assistants into editors, while skill bundles like gamedev-skills and floorplan extend them into game development and codebase mapping.\n\nA second thread is **local-first AI**. mlx-serve and mflux run models natively on Apple Silicon, and openbot and hex keep workspaces and dictation on your own machine. Privacy and control also show up in yip, zen-desktop, and unbound.",
-    "upTo": "2026-11-29T19:19:14Z"
+    "text": "Agents dominate this week's stars. **Coding-agent skills and toolkits** lead, with Claude Code bundles like lemo-opuscar, onetake, and floorplan turning agents into filmmakers and architects, while engram adds **persistent memory for agents** across tools. **Local inference** is another thread: mlx-serve and mflux run models natively on Apple Silicon without Python.\n\nBeyond AI, the list leans toward **privacy and censorship resistance**, with yip, hysteria, and zen-desktop, plus a strong run of Android PC gaming projects like Winlator and GameNative.",
+    "upTo": "2026-11-30T18:32:16Z"
   },
   "files": [
     "README.md",
@@ -35,7 +35,7 @@
     "stars/systems-programming-in-go-and-rust.md",
     "stars/testing-and-automation.md"
   ],
-  "newest": "2026-11-29T19:19:14Z",
+  "newest": "2026-11-30T18:32:16Z",
   "repos": {
     "MDEwOlJlcG9zaXRvcnk0MDA1MzYwMg==": {
       "category": "JavaScript and TypeScript Tooling",
@@ -6405,7 +6405,7 @@
     },
     "MDEwOlJlcG9zaXRvcnkxMDAzODU4Mzg=": {
       "category": "Cryptography and Blockchain",
-      "ch": "301b0fe3b156",
+      "ch": "1f4dfc0b863b",
       "description": "Node.js and JavaScript SDK for Binance REST and WebSocket APIs, with TypeScript typings.",
       "dh": "8bf9acea6f31"
     },
@@ -7073,9 +7073,9 @@
     },
     "MDEwOlJlcG9zaXRvcnkxMDkzNDMwOTg=": {
       "category": "Mac Utilities",
-      "ch": "14de84c0004d",
-      "description": "Curated list of open source applications for macOS.",
-      "dh": "f9c24b2b3383"
+      "ch": "1322ae0a635c",
+      "description": "Curated list of open source macOS applications, organized by category.",
+      "dh": "a536fb0dd9b0"
     },
     "MDEwOlJlcG9zaXRvcnkxMDkzNDQ4NTg=": {
       "category": "Frontend UI Libraries",
@@ -7210,10 +7210,10 @@
       "dh": "2a9de9a0d216"
     },
     "MDEwOlJlcG9zaXRvcnkxMTE1ODM1OTM=": {
-      "category": "Audio and Video Processing",
-      "ch": "444c89ac0d4a",
-      "description": "Command-line tool to display and control Android devices from a computer over USB or TCP/IP.",
-      "dh": "775511cadd6a"
+      "category": "Desktop and Mobile Apps",
+      "ch": "e67ed8c77a7e",
+      "description": "Displays and controls Android devices from a computer, with camera mirroring via FFmpeg and libav.",
+      "dh": "3d6d0bfd9075"
     },
     "MDEwOlJlcG9zaXRvcnkxMTE1OTY3MzI=": {
       "category": "Testing and Automation",
@@ -11235,9 +11235,9 @@
     },
     "MDEwOlJlcG9zaXRvcnkxNzA0MTE0MTg=": {
       "category": "Cloud and Kubernetes",
-      "ch": "2d08451c9a7a",
+      "ch": "34f8ea94333b",
       "description": "Kubernetes-based event-driven autoscaling component that scales any container on event sources.",
-      "dh": "31ada7eac45a"
+      "dh": "b45bfa79a108"
     },
     "MDEwOlJlcG9zaXRvcnkxNzA0ODU2MTY=": {
       "category": "DevOps and Infrastructure",
@@ -11493,9 +11493,9 @@
     },
     "MDEwOlJlcG9zaXRvcnkxNzQyMDYxNA==": {
       "category": "Testing and Automation",
-      "ch": "e49470d48e49",
-      "description": "Python framework for web testing and automation with pytest support and a CDP mode for stealth browsing.",
-      "dh": "b7967011c59a"
+      "ch": "1fe33f339e1a",
+      "description": "Python APIs for web automation, testing and bot-detection bypass, using CDP and ChromeDriver.",
+      "dh": "bd8ef445dc6e"
     },
     "MDEwOlJlcG9zaXRvcnkxNzQyMDkxMw==": {
       "category": "Systems Programming in Go and Rust",
@@ -16242,8 +16242,8 @@
       "dh": "838fddd79911"
     },
     "MDEwOlJlcG9zaXRvcnkyNzA1MzA4NTA=": {
-      "category": "Other",
-      "ch": "085b9b565b15",
+      "category": "AI and Machine Learning",
+      "ch": "0dadaa0cbb46",
       "description": "High-performance JavaScript framework for building WhatsApp bots with chat, media, and recognition features.",
       "dh": "597b769506d5"
     },
@@ -17463,9 +17463,9 @@
     },
     "MDEwOlJlcG9zaXRvcnkzMDEyNDQ0MDU=": {
       "category": "Developer Tools and Editors",
-      "ch": "87238ea399c1",
-      "description": "Shell history replacement that stores, syncs, and searches command history for bash, zsh, and fish.",
-      "dh": "d8370edaa47a"
+      "ch": "9d6f09be410d",
+      "description": "Searchable, syncable shell history and AI agent session store with resume support across machines.",
+      "dh": "c40dedd25da5"
     },
     "MDEwOlJlcG9zaXRvcnkzMDI2MDkzMTI=": {
       "category": "Other",
@@ -18307,9 +18307,9 @@
     },
     "MDEwOlJlcG9zaXRvcnkzMjc3NzUyNjk=": {
       "category": "Security and Penetration Testing",
-      "ch": "00762d768b6a",
-      "description": "Open source vulnerability database and triage service for open source packages.",
-      "dh": "4cb0169dc199"
+      "ch": "dd629bc1f09a",
+      "description": "Open source vulnerability database and triage service using the OSV schema.",
+      "dh": "f2a9c78f07c3"
     },
     "MDEwOlJlcG9zaXRvcnkzMjc4NTk1Nzc=": {
       "category": "DevOps and Infrastructure",
@@ -18430,10 +18430,10 @@
       "dh": "de06d878f666"
     },
     "MDEwOlJlcG9zaXRvcnkzMzE0": {
-      "category": "Backend Frameworks and Servers",
-      "ch": "ab3e6dac83e4",
-      "description": "Self-hosted open-source commerce platform for DTC, B2B, and marketplaces with REST APIs.",
-      "dh": "e98bf0259655"
+      "category": "Other",
+      "ch": "b453300692c7",
+      "description": "Open source commerce platform with REST APIs, TypeScript SDKs and a Next.js storefront.",
+      "dh": "1c9de9ed47fc"
     },
     "MDEwOlJlcG9zaXRvcnkzMzE2NjA0MQ==": {
       "category": "Audio and Video Processing",
@@ -18704,10 +18704,10 @@
       "dh": "3f281e63ecfa"
     },
     "MDEwOlJlcG9zaXRvcnkzMzk3ODY5NTA=": {
-      "category": "Backend Frameworks and Servers",
-      "ch": "b2b765f7ba6e",
-      "description": "Backend framework that provisions cloud infrastructure from local development to production.",
-      "dh": "f9bbf902a6eb"
+      "category": "Cloud and Kubernetes",
+      "ch": "00127bda7fc8",
+      "description": "Platform for AI agents and developers to build, validate and deploy backends to AWS or GCP accounts.",
+      "dh": "ace80625f50f"
     },
     "MDEwOlJlcG9zaXRvcnkzMzk5MjAyODc=": {
       "category": "Image and Graphics Processing",
@@ -21607,7 +21607,7 @@
     },
     "R_kgDOI78thQ": {
       "category": "Desktop and Mobile Apps",
-      "ch": "b2108c114aec",
+      "ch": "175c8660c9ca",
       "description": "Desktop operating system based on Fedora, aimed at gaming and everyday use on PCs and handhelds.",
       "dh": "f564d838edfa"
     },
@@ -21925,9 +21925,9 @@
     },
     "R_kgDOIbbQxA": {
       "category": "Security and Penetration Testing",
-      "ch": "e38150765a2e",
-      "description": "Go-based vulnerability scanner that checks project dependencies against data from osv.dev.",
-      "dh": "6b87357956f1"
+      "ch": "f30d69f0be88",
+      "description": "Go vulnerability scanner that checks project dependencies against data from osv.dev.",
+      "dh": "d31196aba84a"
     },
     "R_kgDOIcVD8g": {
       "category": "AI and Machine Learning",
@@ -22590,12 +22590,6 @@
       "ch": "4cabff958fe4",
       "description": "Curated list of ChatGPT resources, tools, and projects. Submissions are currently paused.",
       "dh": "8b6d39e97710"
-    },
-    "R_kgDOJdKNUA": {
-      "category": "Frontend UI Libraries",
-      "ch": "a41af4ba0e01",
-      "description": "Populates Next.js environment variables at runtime rather than build time.",
-      "dh": "76625cb9a39f"
     },
     "R_kgDOJdvJPA": {
       "category": "Browser Extensions and Scripts",
@@ -23800,10 +23794,10 @@
       "dh": "52b0cfec6b50"
     },
     "R_kgDOLunVBg": {
-      "category": "AI and Machine Learning",
-      "ch": "f776c977671c",
-      "description": "API for searching, scraping and crawling web data and accessing 550+ data providers for AI agents.",
-      "dh": "07335c3a3243"
+      "category": "LLM Agents and AI Assistants",
+      "ch": "a1948c24caf9",
+      "description": "Knowledge infrastructure connecting AI agents to web data, with crawling, scraping and search.",
+      "dh": "b8407d5a5ec4"
     },
     "R_kgDOLuyr4g": {
       "category": "JavaScript and TypeScript Tooling",
@@ -25386,8 +25380,8 @@
       "dh": "bbb372b22c44"
     },
     "R_kgDOPazVLw": {
-      "category": "LLM Agents and AI Assistants",
-      "ch": "251a40280e99",
+      "category": "AI and Machine Learning",
+      "ch": "bd18bde4ec30",
       "description": "MCP server with 39 tools for screeners, technical analysis, backtests, and sentiment data.",
       "dh": "d504e0335ca0"
     },
@@ -25537,9 +25531,9 @@
     },
     "R_kgDOQ2MNCA": {
       "category": "LLM Agents and AI Assistants",
-      "ch": "6c3a7afe5f68",
-      "description": "Situational awareness dashboard that aggregates news and tracks geopolitics and infrastructure.",
-      "dh": "e3441732e3b2"
+      "ch": "4b975853ac32",
+      "description": "Live dashboard on geopolitics, conflicts, markets and country risk, with REST API and MCP server.",
+      "dh": "71d3adc6051c"
     },
     "R_kgDOQ2bIeQ": {
       "category": "LLM Agents and AI Assistants",
@@ -26455,6 +26449,12 @@
       "description": "Production-grade engineering skills for AI coding agents such as Claude Code, Codex, and Cursor.",
       "dh": "76d3cfa62ab3"
     },
+    "R_kgDORRiFLA": {
+      "category": "AI and Machine Learning",
+      "ch": "b61c8f856e7f",
+      "description": "Persistent memory for AI coding agents, offering SQLite FTS5 search via MCP, HTTP API, CLI and TUI.",
+      "dh": "c5c6eeb71590"
+    },
     "R_kgDORTmcrA": {
       "category": "LLM Agents and AI Assistants",
       "ch": "c0d1d2ae9066",
@@ -26661,9 +26661,9 @@
     },
     "R_kgDORkolAw": {
       "category": "LLM Agents and AI Assistants",
-      "ch": "d50deb206297",
-      "description": "Claude Code configuration with 23 tools for roles like CEO, designer, engineering manager and QA.",
-      "dh": "5253ed7f15cb"
+      "ch": "e0bdd29b0d79",
+      "description": "Review, QA, a destructive-command guard and self-documenting PRs for agent-written code.",
+      "dh": "a8000422af1b"
     },
     "R_kgDORlCbiQ": {
       "category": "Other",
@@ -27437,9 +27437,9 @@
     },
     "R_kgDOVBmRqg": {
       "category": "Security and Penetration Testing",
-      "ch": "79f85feb3cd3",
-      "description": "Self-hosted AI system that runs autonomous penetration tests and reports evidence-backed findings.",
-      "dh": "3d379d8131bb"
+      "ch": "1fca7118bbde",
+      "description": "Model-agnostic autonomous penetration testing system that reports evidence-backed findings.",
+      "dh": "906bf43f77ed"
     },
     "R_kgDOVDuGdA": {
       "category": "Other",
@@ -27503,9 +27503,9 @@
     },
     "R_kgDOVYQpxw": {
       "category": "LLM Agents and AI Assistants",
-      "ch": "914bdd3ca725",
-      "description": "Library of behaviors for agents to build and drive user interfaces using accessibility and ARIA.",
-      "dh": "9d9d76951290"
+      "ch": "410eb259b9a2",
+      "description": "Library of behaviors that lets agents build and drive user interfaces, with accessibility support.",
+      "dh": "f142b0b908cf"
     },
     "R_kgDOVZKfmA": {
       "category": "Developer Tools and Editors",
@@ -27559,6 +27559,6 @@
     ],
     "source": "ai"
   },
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "version": 1
 }

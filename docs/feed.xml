@@ -3,8 +3,17 @@
   <title>maxgfr's latest GitHub stars</title>
   <link href="https://maxgfr.github.io/awesome-stars/"/>
   <id>https://maxgfr.github.io/awesome-stars/</id>
-  <updated>2026-11-29T19:19:14Z</updated>
+  <updated>2026-11-30T18:32:16Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>Gentleman-Programming/engram</title>
+    <link href="https://github.com/Gentleman-Programming/engram"/>
+    <id>https://github.com/Gentleman-Programming/engram</id>
+    <updated>2026-11-30T18:32:16Z</updated>
+    <author><name>Gentleman-Programming</name></author>
+    <summary>Persistent memory for AI coding agents, offering SQLite FTS5 search via MCP, HTTP API, CLI and TUI. · Go · gentle-shell-package</summary>
+    <category term="gentle-shell-package"/>
+  </entry>
   <entry>
     <title>ddalcu/mlx-serve</title>
     <link href="https://github.com/ddalcu/mlx-serve"/>
@@ -262,7 +271,7 @@
     <id>https://github.com/BaaRai/ARTEX</id>
     <updated>2026-11-22T10:59:28Z</updated>
     <author><name>BaaRai</name></author>
-    <summary>Self-hosted AI system that runs autonomous penetration tests and reports evidence-backed findings. · Go · ai, ai-agents, artex, autonomous-agents, bug-bounty</summary>
+    <summary>Model-agnostic autonomous penetration testing system that reports evidence-backed findings. · Go · ai, ai-agents, artex, autonomous-agents, bug-bounty</summary>
     <category term="ai"/>
     <category term="ai-agents"/>
     <category term="artex"/>
@@ -434,12 +443,12 @@
     <id>https://github.com/vercel-labs/ui</id>
     <updated>2026-11-17T10:23:03Z</updated>
     <author><name>vercel-labs</name></author>
-    <summary>Library of behaviors for agents to build and drive user interfaces using accessibility and ARIA. · TypeScript · accessibility, agent, agents, ai, aria</summary>
+    <summary>Library of behaviors that lets agents build and drive user interfaces, with accessibility support. · TypeScript · accessibility, agent, agents, ai, angular</summary>
     <category term="accessibility"/>
     <category term="agent"/>
     <category term="agents"/>
     <category term="ai"/>
-    <category term="aria"/>
+    <category term="angular"/>
   </entry>
   <entry>
     <title>nightly-labs/openbot</title>
@@ -571,18 +580,5 @@
     <category term="agent-ui"/>
     <category term="agentic-workflow"/>
     <category term="ai-agents"/>
-  </entry>
-  <entry>
-    <title>a2aproject/A2A</title>
-    <link href="https://github.com/a2aproject/A2A"/>
-    <id>https://github.com/a2aproject/A2A</id>
-    <updated>2026-11-10T19:32:45Z</updated>
-    <author><name>a2aproject</name></author>
-    <summary>Open protocol for communication and interoperability between opaque agentic applications. · Shell · a2a, a2a-mcp, a2a-protocol, a2a-server, agents</summary>
-    <category term="a2a"/>
-    <category term="a2a-mcp"/>
-    <category term="a2a-protocol"/>
-    <category term="a2a-server"/>
-    <category term="agents"/>
   </entry>
 </feed>
