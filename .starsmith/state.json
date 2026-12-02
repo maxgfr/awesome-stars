@@ -1,9 +1,9 @@
 {
-  "contentHash": "cd6ae68bcf5d",
+  "contentHash": "1a36f5a7d784",
   "digest": {
     "language": "en",
-    "text": "Agents dominate this week's stars. **Coding-agent skills and toolkits** lead, with Claude Code bundles like lemo-opuscar, onetake, and floorplan turning agents into filmmakers and architects, while engram adds **persistent memory for agents** across tools. **Local inference** is another thread: mlx-serve and mflux run models natively on Apple Silicon without Python.\n\nBeyond AI, the list leans toward **privacy and censorship resistance**, with yip, hysteria, and zen-desktop, plus a strong run of Android PC gaming projects like Winlator and GameNative.",
-    "upTo": "2026-11-30T18:32:16Z"
+    "text": "This week's stars lean heavily on **AI agents and their tooling**, from Claude Code skill bundles like gamedev-skills/awesome-gamedev-agent-skills to MCP servers such as mcp-gsc and qgis-mcp. **Local inference** is another thread, with mlx-serve running LLMs natively on Apple Silicon and mflux bringing image and video models to MLX.\n\nA second cluster centers on **self-hosting and privacy**, including Endurain, zen-desktop, and the censorship-resistant proxy hysteria. Rust keeps growing too, seen in bevy, rig, and feroxbuster, while **PC gaming on Android** surfaces in winlator and GameNative.",
+    "upTo": "2026-12-02T14:29:12Z"
   },
   "files": [
     "README.md",
@@ -35,7 +35,7 @@
     "stars/systems-programming-in-go-and-rust.md",
     "stars/testing-and-automation.md"
   ],
-  "newest": "2026-11-30T18:32:16Z",
+  "newest": "2026-12-02T14:29:12Z",
   "repos": {
     "MDEwOlJlcG9zaXRvcnk0MDA1MzYwMg==": {
       "category": "JavaScript and TypeScript Tooling",
@@ -6405,9 +6405,9 @@
     },
     "MDEwOlJlcG9zaXRvcnkxMDAzODU4Mzg=": {
       "category": "Cryptography and Blockchain",
-      "ch": "1f4dfc0b863b",
-      "description": "Node.js and JavaScript SDK for Binance REST and WebSocket APIs, with TypeScript typings.",
-      "dh": "8bf9acea6f31"
+      "ch": "ff434f5fddb7",
+      "description": "Node.js and JavaScript SDK for Binance REST and WebSocket APIs, with TypeScript support.",
+      "dh": "fde0433af356"
     },
     "MDEwOlJlcG9zaXRvcnkxMDAzODk1MDM=": {
       "category": "Frontend UI Libraries",
@@ -7529,9 +7529,9 @@
     },
     "MDEwOlJlcG9zaXRvcnkxMTQ3NDI0MjI=": {
       "category": "Networking and Wireless",
-      "ch": "74bf4f334bd4",
-      "description": "Desktop and mobile client app for Mullvad VPN, supporting WireGuard and OpenVPN connections.",
-      "dh": "87a8ffffc487"
+      "ch": "b025f1373fb8",
+      "description": "Desktop and mobile client app for the Mullvad VPN service, built with Electron and Rust.",
+      "dh": "bc0dd5d85ac1"
     },
     "MDEwOlJlcG9zaXRvcnkxMTQ3NDcyMjY=": {
       "category": "AI and Machine Learning",
@@ -9906,6 +9906,12 @@
       "ch": "72de204ac893",
       "description": "Small HTTP client for JavaScript built on the Fetch API, with a concise JSON-focused interface.",
       "dh": "200e84f3954d"
+    },
+    "MDEwOlJlcG9zaXRvcnkxNDg0OTk5Mg==": {
+      "category": "Other",
+      "ch": "fdab394227ac",
+      "description": "Mirror of the KiCad electronics design suite source code; pull requests are not accepted here.",
+      "dh": "0bc38762a592"
     },
     "MDEwOlJlcG9zaXRvcnkxNDg1NDU4MDc=": {
       "category": "Cloud and Kubernetes",
@@ -14765,6 +14771,12 @@
       "description": "Commerce platform for developers and AI agents, built as a flexible framework.",
       "dh": "8260fa62e2ad"
     },
+    "MDEwOlJlcG9zaXRvcnkyMzQ3OTg2NzU=": {
+      "category": "Other",
+      "ch": "fe55124785d8",
+      "description": "Data-driven game engine written in Rust for building games with a simple, direct design.",
+      "dh": "7e4965a83a95"
+    },
     "MDEwOlJlcG9zaXRvcnkyMzQ4MzQwMQ==": {
       "category": "JavaScript and TypeScript Tooling",
       "ch": "1c3453f7c966",
@@ -16947,12 +16959,6 @@
       "description": "Python utility for transparently streaming large files from S3, HDFS, HTTP, and compressed formats.",
       "dh": "87bd8a4f2ccc"
     },
-    "MDEwOlJlcG9zaXRvcnkyODcxNzgwNzU=": {
-      "category": "Frontend UI Libraries",
-      "ch": "47ee62df8915",
-      "description": "Boilerplate template for initializing a Next.js app with TypeScript and Chakra UI preconfigured.",
-      "dh": "135347ae2bd6"
-    },
     "MDEwOlJlcG9zaXRvcnkyODcxOTk4": {
       "category": "JavaScript and TypeScript Tooling",
       "ch": "0147011fcdca",
@@ -17006,6 +17012,12 @@
       "ch": "5ca9f28ed99d",
       "description": "Python rate limiting library with multiple strategies and storage backends such as Redis and Memcached.",
       "dh": "6ed1b826fc6f"
+    },
+    "MDEwOlJlcG9zaXRvcnkyODk1MTYxMTY=": {
+      "category": "Security and Penetration Testing",
+      "ch": "218793393aba",
+      "description": "Fast recursive content discovery tool in Rust for finding hidden web paths during pentests.",
+      "dh": "35c3a93b8167"
     },
     "MDEwOlJlcG9zaXRvcnkyODk2NDQ1MA==": {
       "category": "Frontend UI Libraries",
@@ -18587,7 +18599,7 @@
     },
     "MDEwOlJlcG9zaXRvcnkzMzc0MTQ0OTU=": {
       "category": "Backend Frameworks and Servers",
-      "ch": "00fd3ce2a361",
+      "ch": "a33d44d04c6b",
       "description": "Open-source backend-as-a-service with GraphQL, authentication, storage and PostgreSQL.",
       "dh": "88eff0789d9b"
     },
@@ -21421,9 +21433,9 @@
     },
     "R_kgDOHrVm_A": {
       "category": "Databases and Data Tools",
-      "ch": "70d105bfbfc8",
-      "description": "AI-native database for LLM apps, offering hybrid search over dense, sparse, and full-text data.",
-      "dh": "e2c98713fa4d"
+      "ch": "5ef1eb23a03e",
+      "description": "AI-native database for LLM apps with fast hybrid search over dense, sparse, and full-text data.",
+      "dh": "f057a267f565"
     },
     "R_kgDOHrXAmQ": {
       "category": "Security and Penetration Testing",
@@ -21661,9 +21673,9 @@
     },
     "R_kgDOI8xhwA": {
       "category": "LLM Agents and AI Assistants",
-      "ch": "e43fdc98e588",
-      "description": "Self-hosted ChatGPT-style interface supporting many AI providers, agents, and artifacts.",
-      "dh": "cf340ddd290e"
+      "ch": "cd2bcba52f3f",
+      "description": "Self-hosted AI chat platform with unified access to OpenAI, Claude, Gemini, and local models.",
+      "dh": "f738abcf89aa"
     },
     "R_kgDOI9DLBw": {
       "category": "Systems Programming in Go and Rust",
@@ -23197,9 +23209,9 @@
     },
     "R_kgDOKbBfeQ": {
       "category": "Other",
-      "ch": "af6df6f3b3c4",
-      "description": "Free open-source electronic signature platform as an alternative to DocuSign.",
-      "dh": "a37346dbc50a"
+      "ch": "bb70041419be",
+      "description": "Free open-source platform for e-signing documents, serving as a DocuSign alternative.",
+      "dh": "52945933af87"
     },
     "R_kgDOKbIFZQ": {
       "category": "Developer Tools and Editors",
@@ -23453,7 +23465,7 @@
     },
     "R_kgDOLB_5lQ": {
       "category": "Audio and Video Processing",
-      "ch": "59e3c5aa27d8",
+      "ch": "6bc530347fd5",
       "description": "Cross-platform desktop app for transcribing audio locally using AI models.",
       "dh": "bf8c6ff19e89"
     },
@@ -23855,7 +23867,7 @@
     },
     "R_kgDOM3y1wA": {
       "category": "Backend Frameworks and Servers",
-      "ch": "afbdf91633b1",
+      "ch": "3a52211710ab",
       "description": "Type-safe, contract-first API library for TypeScript, with support for Bun, Deno, and Cloudflare.",
       "dh": "5496c3f67394"
     },
@@ -24011,9 +24023,9 @@
     },
     "R_kgDOMZ43Xw": {
       "category": "Testing and Automation",
-      "ch": "50712ec3e40a",
-      "description": "Tool for natural-language end-to-end testing and AI-driven browser and UI automation.",
-      "dh": "7d678c18fc49"
+      "ch": "4971211e1949",
+      "description": "Tool for end-to-end UI testing in natural language, letting GUI agents act like users.",
+      "dh": "e596c3a72aeb"
     },
     "R_kgDOM_ZVxw": {
       "category": "Desktop and Mobile Apps",
@@ -25380,10 +25392,10 @@
       "dh": "bbb372b22c44"
     },
     "R_kgDOPazVLw": {
-      "category": "AI and Machine Learning",
-      "ch": "bd18bde4ec30",
-      "description": "MCP server with 39 tools for screeners, technical analysis, backtests, and sentiment data.",
-      "dh": "d504e0335ca0"
+      "category": "LLM Agents and AI Assistants",
+      "ch": "8e26b22f217d",
+      "description": "MCP server giving AI assistants 13 tools for market quotes, options, and backtests.",
+      "dh": "8f0e1ef16de8"
     },
     "R_kgDOPbFNkw": {
       "category": "LLM Agents and AI Assistants",
@@ -25597,9 +25609,9 @@
     },
     "R_kgDOQ5YdJw": {
       "category": "LLM Agents and AI Assistants",
-      "ch": "b49c9e37261f",
-      "description": "Open-source alternative to Claude Cowork, an AI agent app powered by opencode.",
-      "dh": "5834c5a70717"
+      "ch": "5246c3325d3e",
+      "description": "Open-source desktop app for AI agent work, an alternative to Claude Cowork powered by opencode.",
+      "dh": "a04766294a1b"
     },
     "R_kgDOQ5_BBQ": {
       "category": "LLM Agents and AI Assistants",
@@ -26655,7 +26667,7 @@
     },
     "R_kgDORkmdKA": {
       "category": "LLM Agents and AI Assistants",
-      "ch": "2ab0bc709244",
+      "ch": "f66ee505fbef",
       "description": "Autonomous experiment loop extension for the pi coding agent.",
       "dh": "74cb4f1f7a52"
     },
@@ -26889,9 +26901,9 @@
     },
     "R_kgDOSEljpA": {
       "category": "Documentation and Knowledge Tools",
-      "ch": "5153d80c0df4",
-      "description": "Editorial diagram skill for AI coding agents, producing self-contained HTML and SVG diagrams.",
-      "dh": "2a4e64254adb"
+      "ch": "ed1a05987a24",
+      "description": "Skill for generating editorial diagrams as self-contained HTML and SVG, with 54 diagram types.",
+      "dh": "71ed9fe77f05"
     },
     "R_kgDOSFybrw": {
       "category": "LLM Agents and AI Assistants",
@@ -27353,6 +27365,12 @@
       "description": "Tailwind class merging and conflict resolution library that replaces tailwind-merge and clsx.",
       "dh": "2e3d6b068a8b"
     },
+    "R_kgDOUKGY4A": {
+      "category": "Documentation and Knowledge Tools",
+      "ch": "c6736221e1c8",
+      "description": "Self-hosted workspace for chat, issues, and docs; an alternative to Slack, Linear, and Notion.",
+      "dh": "aeb246ed2e93"
+    },
     "R_kgDOUOpwng": {
       "category": "Browser Extensions and Scripts",
       "ch": "e509831989a8",
@@ -27559,6 +27577,6 @@
     ],
     "source": "ai"
   },
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "version": 1
 }

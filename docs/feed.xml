@@ -3,8 +3,60 @@
   <title>maxgfr's latest GitHub stars</title>
   <link href="https://maxgfr.github.io/awesome-stars/"/>
   <id>https://maxgfr.github.io/awesome-stars/</id>
-  <updated>2026-11-30T18:32:16Z</updated>
+  <updated>2026-12-02T14:29:12Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>bevyengine/bevy</title>
+    <link href="https://github.com/bevyengine/bevy"/>
+    <id>https://github.com/bevyengine/bevy</id>
+    <updated>2026-12-02T14:29:12Z</updated>
+    <author><name>bevyengine</name></author>
+    <summary>Data-driven game engine written in Rust for building games with a simple, direct design. · Rust · bevy, game-development, game-engine, gamedev, open-source</summary>
+    <category term="bevy"/>
+    <category term="game-development"/>
+    <category term="game-engine"/>
+    <category term="gamedev"/>
+    <category term="open-source"/>
+  </entry>
+  <entry>
+    <title>KiCad/kicad-source-mirror</title>
+    <link href="https://github.com/KiCad/kicad-source-mirror"/>
+    <id>https://github.com/KiCad/kicad-source-mirror</id>
+    <updated>2026-12-01T14:25:51Z</updated>
+    <author><name>KiCad</name></author>
+    <summary>Mirror of the KiCad electronics design suite source code; pull requests are not accepted here. · C++ · cad, eda, electronics, engineering, kicad</summary>
+    <category term="cad"/>
+    <category term="eda"/>
+    <category term="electronics"/>
+    <category term="engineering"/>
+    <category term="kicad"/>
+  </entry>
+  <entry>
+    <title>coollabsio/orbit</title>
+    <link href="https://github.com/coollabsio/orbit"/>
+    <id>https://github.com/coollabsio/orbit</id>
+    <updated>2026-12-01T11:07:14Z</updated>
+    <author><name>coollabsio</name></author>
+    <summary>Self-hosted workspace for chat, issues, and docs; an alternative to Slack, Linear, and Notion. · Rust · alternative, linear, mail, notion, self-hosted</summary>
+    <category term="alternative"/>
+    <category term="linear"/>
+    <category term="mail"/>
+    <category term="notion"/>
+    <category term="self-hosted"/>
+  </entry>
+  <entry>
+    <title>epi052/feroxbuster</title>
+    <link href="https://github.com/epi052/feroxbuster"/>
+    <id>https://github.com/epi052/feroxbuster</id>
+    <updated>2026-12-01T11:04:26Z</updated>
+    <author><name>epi052</name></author>
+    <summary>Fast recursive content discovery tool in Rust for finding hidden web paths during pentests. · Rust · content-discovery, enumeration, hacktoberfest, pentest, pentesting-tool</summary>
+    <category term="content-discovery"/>
+    <category term="enumeration"/>
+    <category term="hacktoberfest"/>
+    <category term="pentest"/>
+    <category term="pentesting-tool"/>
+  </entry>
   <entry>
     <title>Gentleman-Programming/engram</title>
     <link href="https://github.com/Gentleman-Programming/engram"/>
@@ -495,12 +547,12 @@
     <id>https://github.com/mullvad/mullvadvpn-app</id>
     <updated>2026-11-16T14:13:10Z</updated>
     <author><name>mullvad</name></author>
-    <summary>Desktop and mobile client app for Mullvad VPN, supporting WireGuard and OpenVPN connections. · Rust · electron, nodejs, openvpn, rust, vpn</summary>
+    <summary>Desktop and mobile client app for the Mullvad VPN service, built with Electron and Rust. · Rust · android, electron, gotatun, ios, nodejs</summary>
+    <category term="android"/>
     <category term="electron"/>
+    <category term="gotatun"/>
+    <category term="ios"/>
     <category term="nodejs"/>
-    <category term="openvpn"/>
-    <category term="rust"/>
-    <category term="vpn"/>
   </entry>
   <entry>
     <title>valhalla/valhalla</title>
@@ -533,52 +585,5 @@
     <updated>2026-11-12T22:01:13Z</updated>
     <author><name>VirusTotal</name></author>
     <summary>Pattern matching engine for classifying malware using rules over text or binary data. · C</summary>
-  </entry>
-  <entry>
-    <title>0xERR0R/blocky</title>
-    <link href="https://github.com/0xERR0R/blocky"/>
-    <id>https://github.com/0xERR0R/blocky</id>
-    <updated>2026-11-12T21:05:20Z</updated>
-    <author><name>0xERR0R</name></author>
-    <summary>Lightweight DNS proxy that blocks ads on a local network, with DNS-over-HTTPS and other features. · Go · ad-blocker, adblock, adblocker, dns, dns-over-https</summary>
-    <category term="ad-blocker"/>
-    <category term="adblock"/>
-    <category term="adblocker"/>
-    <category term="dns"/>
-    <category term="dns-over-https"/>
-  </entry>
-  <entry>
-    <title>AminForou/mcp-gsc</title>
-    <link href="https://github.com/AminForou/mcp-gsc"/>
-    <id>https://github.com/AminForou/mcp-gsc</id>
-    <updated>2026-11-12T12:38:55Z</updated>
-    <author><name>AminForou</name></author>
-    <summary>Google Search Console analysis for SEO professionals through Claude AI. · Python · chatgpt-plugin, chatgpt-seo, claude, claude-code, claude-desktop</summary>
-    <category term="chatgpt-plugin"/>
-    <category term="chatgpt-seo"/>
-    <category term="claude"/>
-    <category term="claude-code"/>
-    <category term="claude-desktop"/>
-  </entry>
-  <entry>
-    <title>GoogleChrome/modern-web-guidance</title>
-    <link href="https://github.com/GoogleChrome/modern-web-guidance"/>
-    <id>https://github.com/GoogleChrome/modern-web-guidance</id>
-    <updated>2026-11-12T11:13:43Z</updated>
-    <author><name>GoogleChrome</name></author>
-    <summary>Guidance on current web development best practices, provided for use by coding agents.</summary>
-  </entry>
-  <entry>
-    <title>ag-ui-protocol/ag-ui</title>
-    <link href="https://github.com/ag-ui-protocol/ag-ui"/>
-    <id>https://github.com/ag-ui-protocol/ag-ui</id>
-    <updated>2026-11-10T19:32:53Z</updated>
-    <author><name>ag-ui-protocol</name></author>
-    <summary>Protocol for connecting AI agents to frontend applications, covering agent-user interaction. · TypeScript · ag-ui-protocol, agent-frontend, agent-ui, agentic-workflow, ai-agents</summary>
-    <category term="ag-ui-protocol"/>
-    <category term="agent-frontend"/>
-    <category term="agent-ui"/>
-    <category term="agentic-workflow"/>
-    <category term="ai-agents"/>
   </entry>
 </feed>
