@@ -16,18 +16,18 @@
 | [ClickHouse](https://github.com/ClickHouse/ClickHouse) | Column-oriented real-time analytics database management system for large-scale data processing. | ClickHouse | 51.3k |
 | [metabase](https://github.com/metabase/metabase) | Open source business intelligence and embedded analytics tool for querying and dashboarding data. | metabase | 50.8k |
 | [pandas](https://github.com/pandas-dev/pandas) | Python library for data analysis and manipulation with labeled data structures like DataFrames. | pandas-dev | 50.7k |
-| [orm](https://github.com/prisma/orm) | TypeScript ORM for querying databases with type-safe, human-readable queries instead of raw SQL. | prisma | 47.8k |
 | [airflow](https://github.com/apache/airflow) | Platform for programmatically authoring, scheduling, and monitoring data workflows as DAGs. | apache | 47.8k |
+| [orm](https://github.com/prisma/orm) | TypeScript ORM for querying databases with type-safe, human-readable queries instead of raw SQL. | prisma | 47.8k |
 | [milvus](https://github.com/milvus-io/milvus) | Cloud-native vector database for scalable approximate nearest neighbor search over embeddings. | milvus-io | 46.8k |
 | [streamlit](https://github.com/streamlit/streamlit) | Python framework for building data apps and dashboards for data analysis and business intelligence. | streamlit | 46.6k |
 | [spark](https://github.com/apache/spark) | Unified analytics engine for large-scale data processing with Java, Scala, Python, and R APIs. | apache | 44.7k |
-| [duckdb](https://github.com/duckdb/duckdb) | Embedded analytical SQL database system for fast OLAP queries within a single process. | duckdb | 43.6k |
+| [duckdb](https://github.com/duckdb/duckdb) | Embedded analytical SQL database system for fast OLAP queries within a single process. | duckdb | 43.7k |
 | [tidb](https://github.com/pingcap/tidb) | Distributed SQL database offering ACID transactions, analytics, and vector search for AI workloads. | pingcap | 40.8k |
 | [polars](https://github.com/pola-rs/polars) | Fast DataFrame query engine written in Rust, with lazy and out-of-core processing. | pola-rs | 40.7k |
-| [umami](https://github.com/umami-software/umami) | Self-hostable, privacy-focused web analytics platform that tracks traffic without cookies. | umami-software | 40.5k |
+| [umami](https://github.com/umami-software/umami) | Self-hostable, privacy-focused web analytics platform that tracks traffic without cookies. | umami-software | 40.6k |
 | [drawdb](https://github.com/drawdb-io/drawdb) | Online database diagram editor that generates SQL from designed schemas. | drawdb-io | 40.5k |
 | [leveldb](https://github.com/google/leveldb) | Fast C++ key-value storage library providing an ordered mapping from string keys to values. | google | 39.6k |
-| [rustfs](https://github.com/rustfs/rustfs) | S3-compatible, high-performance object storage that supports migration from MinIO and Ceph. | rustfs | 36.8k |
+| [rustfs](https://github.com/rustfs/rustfs) | S3-compatible, high-performance object storage that supports migration from MinIO and Ceph. | rustfs | 36.9k |
 | [typeorm](https://github.com/typeorm/typeorm) | ORM for TypeScript and JavaScript on Node.js, supporting many SQL databases. | typeorm | 36.7k |
 | [drizzle-orm](https://github.com/drizzle-team/drizzle-orm) | TypeScript ORM for MySQL and PostgreSQL databases, usable from Node.js and Bun. | drizzle-team | 36.5k |
 | [seaweedfs](https://github.com/seaweedfs/seaweedfs) | A distributed storage system for object storage, file systems, and billions of files. | seaweedfs | 36.4k |
@@ -63,7 +63,7 @@
 | [rxdb](https://github.com/pubkey/rxdb) | Local-first JavaScript database that replicates with existing backends across JS runtimes. | pubkey | 23.5k |
 | [chartdb](https://github.com/chartdb/chartdb) | Web editor for visualizing and designing database schemas as entity relationship diagrams. | chartdb | 23.2k |
 | [yjs](https://github.com/yjs/yjs) | Library of shared data types for building collaborative, offline-first software with CRDTs. | yjs | 23.1k |
-| [postgres](https://github.com/postgres/postgres) | Read-only mirror of the official PostgreSQL source repository, not accepting pull requests. | postgres | 23k |
+| [postgres](https://github.com/postgres/postgres) | Read-only mirror of the official PostgreSQL source repository, not accepting pull requests. | postgres | 23.1k |
 | [airbyte](https://github.com/airbytehq/airbyte) | Open source data integration platform for moving data from APIs, databases, and files to warehouses and lakes. | airbytehq | 22.5k |
 | [dgraph](https://github.com/dgraph-io/dgraph) | Distributed, high-performance graph database written in Go for real-time applications. | dgraph-io | 21.9k |
 | [vitess](https://github.com/vitessio/vitess) | Database clustering system that provides horizontal sharding for MySQL on Kubernetes. | vitessio | 21.4k |
@@ -74,9 +74,9 @@
 | [bokeh](https://github.com/bokeh/bokeh) | Interactive data visualization library that renders plots in browsers, usable from Python. | bokeh | 20.5k |
 | [knex](https://github.com/knex/knex) | SQL query builder for PostgreSQL, MySQL, SQLite3, Oracle, and other databases in JavaScript. | knex | 20.3k |
 | [gun](https://github.com/amark/gun) | Open source protocol for syncing decentralized graph data across peers. | amark | 19.2k |
-| [migrate](https://github.com/golang-migrate/migrate) | Database migration CLI and Go library for applying schema changes from files or S3 buckets. | golang-migrate | 19.1k |
+| [migrate](https://github.com/golang-migrate/migrate) | Database migration CLI and Go library for applying schema changes from files or S3 buckets. | golang-migrate | 19.2k |
 | [plotly.py](https://github.com/plotly/plotly.py) | Interactive graphing library for Python, used to create declarative charts and dashboards. | plotly | 19k |
-| [sqlmodel](https://github.com/fastapi/sqlmodel) | Python library for SQL databases that combines SQLAlchemy and Pydantic for FastAPI applications. | fastapi | 18.7k |
+| [sqlmodel](https://github.com/fastapi/sqlmodel) | Python library for SQL databases that combines SQLAlchemy and Pydantic for FastAPI applications. | fastapi | 18.8k |
 | [sqlc](https://github.com/sqlc-dev/sqlc) 🆕 | Generates type-safe Go and Kotlin code from SQL queries for MySQL and PostgreSQL databases. | sqlc-dev | 18.6k |
 | [rqlite](https://github.com/rqlite/rqlite) | Lightweight, fault-tolerant distributed database built on SQLite with high availability. | rqlite | 18k |
 | [zincsearch](https://github.com/zincsearch/zincsearch) 🗄️ | Lightweight, low-resource search engine written in Go as an alternative to Elasticsearch. | zincsearch | 17.9k |
@@ -86,7 +86,7 @@
 | [questdb](https://github.com/questdb/questdb) | High-performance open-source time-series database for real-time analytics and market data. | questdb | 17.6k |
 | [turbovec](https://github.com/RyanCodrai/turbovec) | Rust vector index built on TurboQuant with Python bindings for approximate nearest-neighbor search. | RyanCodrai | 17.5k |
 | [libsql](https://github.com/tursodatabase/libsql) | Open-contribution fork of SQLite as an embeddable database library. | tursodatabase | 17.4k |
-| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | Open source MCP server that lets AI agents work with databases such as BigQuery and ClickHouse. | googleapis | 17k |
+| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | Open source MCP server that lets AI agents work with databases such as BigQuery and ClickHouse. | googleapis | 17.1k |
 | [weaviate](https://github.com/weaviate/weaviate) | Open-source vector database that combines vector search with structured filtering. | weaviate | 17k |
 | [tikv](https://github.com/tikv/tikv) | Distributed transactional key-value database built on the Raft consensus protocol, originally for TiDB. | tikv | 17k |
 | [dagster](https://github.com/dagster-io/dagster) | Orchestration platform for developing, running, and observing data assets and pipelines. | dagster-io | 16.5k |
@@ -161,7 +161,7 @@
 | [sqlchat](https://github.com/sqlchat/sqlchat) | Chat-based SQL client and editor that uses AI to write and run queries across databases. | sqlchat | 5.9k |
 | [elasticsearch-js](https://github.com/elastic/elasticsearch-js) | Official Node.js client for sending requests and indexing data to Elasticsearch clusters. | elastic | 5.3k |
 | [tinybase](https://github.com/tinyplex/tinybase) | Reactive data store and sync engine for local-first apps, with CRDT support and React bindings. | tinyplex | 5.2k |
-| [jitsu](https://github.com/jitsucom/jitsu) | Open-source, scriptable data ingestion engine for building real-time data pipelines into warehouses. | jitsucom | 5.1k |
+| [jitsu](https://github.com/jitsucom/jitsu) | Open-source, scriptable data ingestion engine for building real-time data pipelines into warehouses. | jitsucom | 5.2k |
 | [danfojs](https://github.com/javascriptdata/danfojs) | JavaScript library providing dataframes and tools for manipulating and analyzing structured data. | javascriptdata | 5.1k |
 | [slonik](https://github.com/gajus/slonik) | Node.js PostgreSQL client with runtime and build-time type safety and composable SQL queries. | gajus | 4.9k |
 | [infinity](https://github.com/infiniflow/infinity) | AI-native database for LLM apps with fast hybrid search over dense, sparse, and full-text data. | infiniflow | 4.8k |
@@ -183,14 +183,15 @@
 | [mono](https://github.com/rocicorp/mono) | Monorepo for Rocicorp projects, including the Zero sync engine for fast client-side data queries. | rocicorp | 3.5k |
 | [pg_graphql](https://github.com/supabase/pg_graphql) | PostgreSQL extension that adds GraphQL support, exposing a GraphQL API over database schemas. | supabase | 3.4k |
 | [sqlite-jdbc](https://github.com/xerial/sqlite-jdbc) | JDBC driver for accessing SQLite databases from Java. | xerial | 3.3k |
-| [pgtyped](https://github.com/adelsz/pgtyped) | Generates TypeScript types from raw SQL queries against PostgreSQL for type-safe database access. | adelsz | 3.3k |
 | [barman](https://github.com/EnterpriseDB/barman) | Backup and recovery manager for PostgreSQL servers, supporting disaster recovery. | EnterpriseDB | 3.3k |
+| [pgtyped](https://github.com/adelsz/pgtyped) | Generates TypeScript types from raw SQL queries against PostgreSQL for type-safe database access. | adelsz | 3.3k |
 | [idb-keyval](https://github.com/jakearchibald/idb-keyval) | Small promise-based key-value store built on IndexedDB. | jakearchibald | 3.3k |
 | [openmaptiles](https://github.com/openmaptiles/openmaptiles) | PostgreSQL implementation of the OpenMapTiles vector tile schema for generating map tiles. | openmaptiles | 3.3k |
 | [photon](https://github.com/komoot/photon) | Open source OpenStreetMap geocoder built on Elasticsearch for search and autocomplete. | komoot | 3.2k |
 | [keyv](https://github.com/jaredwray/keyv) | Key-value storage library with a unified API over backends such as etcd, Memcache and MongoDB. | jaredwray | 3.2k |
 | [lxml](https://github.com/lxml/lxml) | Python binding for libxml2 and libxslt, providing fast XML and HTML parsing. | lxml | 3.1k |
 | [zenstack](https://github.com/zenstackhq/zenstack) | TypeScript data layer with a type-safe ORM, built-in access control, and automatic query services. | zenstackhq | 3k |
+| [hyperformula](https://github.com/handsontable/hyperformula) | Headless spreadsheet calculation engine for web apps, with over 400 Excel-compatible formulas. | handsontable | 2.8k |
 | [pikepdf](https://github.com/pikepdf/pikepdf) | Python library for reading and writing PDF files, built on the QPDF library. | pikepdf | 2.8k |
 | [elasticvue](https://github.com/cars10/elasticvue) | Elasticsearch GUI available as a desktop app, browser extension, Docker image, or self-hosted. | cars10 | 2.8k |
 | [supabase-py](https://github.com/supabase/supabase-py) | Python client for Supabase, providing database queries, auth, storage, and realtime features. | supabase | 2.6k |
@@ -229,7 +230,7 @@
 | [prismaliser](https://github.com/Ovyerus/prismaliser) | Tool that visualizes a Prisma schema as an interactive graph. | Ovyerus | 993 |
 | [meilisearch-js](https://github.com/meilisearch/meilisearch-js) | Official JavaScript and TypeScript client library for the Meilisearch search engine API. | meilisearch | 872 |
 | [node-influx](https://github.com/node-influx/node-influx) | Client library for using InfluxDB from Node.js and browser JavaScript applications. | node-influx | 863 |
-| [defeatbeta-api](https://github.com/defeat-beta/defeatbeta-api) | Open-source market data API for financial data, including earnings call transcripts. | defeat-beta | 813 |
+| [defeatbeta-api](https://github.com/defeat-beta/defeatbeta-api) | Open-source market data API for financial data, including earnings call transcripts. | defeat-beta | 815 |
 | [npm-pdfreader](https://github.com/adrienjoly/npm-pdfreader) | JavaScript library that parses text and tables from PDF files. | adrienjoly | 703 |
 | [couchdb-nano](https://github.com/apache/couchdb-nano) | Official Apache CouchDB library for Node.js applications. | apache | 693 |
 | [duck-ui](https://github.com/caioricciuti/duck-ui) | Browser-based DuckDB workbench with a SQL editor, notebooks, charts, and an AI assistant. | caioricciuti | 662 |
@@ -240,15 +241,15 @@
 | [mariadb-connector-nodejs](https://github.com/mariadb-corporation/mariadb-connector-nodejs) | Node.js connector for MariaDB and MySQL databases, licensed under the LGPL. | mariadb-corporation | 412 |
 | [dgraph-js](https://github.com/dgraph-io/dgraph-js) | Official JavaScript client library for connecting to Dgraph graph databases. | dgraph-io | 334 |
 | [clickhouse-js](https://github.com/ClickHouse/clickhouse-js) | Official JavaScript client for the ClickHouse database over HTTP with streaming support. | ClickHouse | 332 |
+| [read-excel-file](https://github.com/catamphetamine/read-excel-file) | Browser and Node.js library that parses .xlsx spreadsheet files into JSON using a strict schema. | catamphetamine | 331 |
 | [kinto.js](https://github.com/Kinto/kinto.js) | JavaScript client for Kinto that supports offline-first storage, caching and synchronisation over HTTP. | Kinto | 331 |
-| [read-excel-file](https://github.com/catamphetamine/read-excel-file) | Browser and Node.js library that parses .xlsx spreadsheet files into JSON using a strict schema. | catamphetamine | 330 |
 | [prisma-json-schema-generator](https://github.com/valentinpalkovic/prisma-json-schema-generator) | Generator for Prisma that produces a valid JSON Schema (v7) from a Prisma schema. | valentinpalkovic | 328 |
 | [winston-mongodb](https://github.com/winstonjs/winston-mongodb) | Winston transport that writes log entries to a MongoDB database collection. | winstonjs | 296 |
 | [pg_ai_query](https://github.com/benodiwal/pg_ai_query) | PostgreSQL extension that converts natural language questions into SQL queries. | benodiwal | 250 |
 | [pysqlite3](https://github.com/coleifer/pysqlite3) | SQLite3 DB-API 2.0 driver from Python 3, packaged separately with added improvements. | coleifer | 246 |
 | [KurrentDB-Client-NodeJS](https://github.com/kurrent-io/KurrentDB-Client-NodeJS) | Node.js client for KurrentDB, used for event sourcing and CQRS applications over gRPC. | kurrent-io | 178 |
 | [node-sonic-channel](https://github.com/valeriansaliou/node-sonic-channel) | Node.js client for the Sonic search backend's channel protocol, for indexing and querying. | valeriansaliou | 151 |
-| [pynsee](https://github.com/InseeFrLab/pynsee) | Python package for searching and downloading French open data from INSEE and IGN APIs. | InseeFrLab | 91 |
+| [pynsee](https://github.com/InseeFrLab/pynsee) | Python package for searching and downloading French open data from INSEE and IGN APIs. | InseeFrLab | 92 |
 | [mcp-metabase-server](https://github.com/easecloudio/mcp-metabase-server) | MCP server with over 70 tools for interacting with Metabase. | easecloudio | 83 |
 | [prisma-graphql-type-decimal](https://github.com/unlight/prisma-graphql-type-decimal) | GraphQL scalar type for Prisma's Decimal, wrapping decimal.js. | unlight | 19 |
 

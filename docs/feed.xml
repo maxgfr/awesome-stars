@@ -3,8 +3,63 @@
   <title>maxgfr's latest GitHub stars</title>
   <link href="https://maxgfr.github.io/awesome-stars/"/>
   <id>https://maxgfr.github.io/awesome-stars/</id>
-  <updated>2026-12-02T14:29:12Z</updated>
+  <updated>2026-12-03T19:48:51Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>Notifuse/notifuse</title>
+    <link href="https://github.com/Notifuse/notifuse"/>
+    <id>https://github.com/Notifuse/notifuse</id>
+    <updated>2026-12-03T19:48:51Z</updated>
+    <author><name>Notifuse</name></author>
+    <summary>Self-hosted platform for newsletters and transactional email, with a visual MJML editor. · Go · amazon-ses, bulk-email, campaign-management, email-api, email-automation</summary>
+    <category term="amazon-ses"/>
+    <category term="bulk-email"/>
+    <category term="campaign-management"/>
+    <category term="email-api"/>
+    <category term="email-automation"/>
+  </entry>
+  <entry>
+    <title>SocialGouv/cdtn-admin</title>
+    <link href="https://github.com/SocialGouv/cdtn-admin"/>
+    <id>https://github.com/SocialGouv/cdtn-admin</id>
+    <updated>2026-12-03T14:18:47Z</updated>
+    <author><name>SocialGouv</name></author>
+    <summary>Content monitoring and admin site for the French Digital Labour Code; read-only mirror. · TypeScript</summary>
+  </entry>
+  <entry>
+    <title>SocialGouv/code-du-travail-numerique</title>
+    <link href="https://github.com/SocialGouv/code-du-travail-numerique"/>
+    <id>https://github.com/SocialGouv/code-du-travail-numerique</id>
+    <updated>2026-12-03T14:18:45Z</updated>
+    <author><name>SocialGouv</name></author>
+    <summary>Website source for the French Digital Labour Code; read-only mirror of the GitLab repository. · TypeScript</summary>
+  </entry>
+  <entry>
+    <title>n8n-io/nod</title>
+    <link href="https://github.com/n8n-io/nod"/>
+    <id>https://github.com/n8n-io/nod</id>
+    <updated>2026-12-03T13:05:10Z</updated>
+    <author><name>n8n-io</name></author>
+    <summary>Open-source personal agent on your own machine that performs web tasks and asks before acting. · TypeScript · agents, ai-agent, ai-assistant, anthropic, automation</summary>
+    <category term="agents"/>
+    <category term="ai-agent"/>
+    <category term="ai-assistant"/>
+    <category term="anthropic"/>
+    <category term="automation"/>
+  </entry>
+  <entry>
+    <title>LibPDF-js/core</title>
+    <link href="https://github.com/LibPDF-js/core"/>
+    <id>https://github.com/LibPDF-js/core</id>
+    <updated>2026-12-03T11:09:40Z</updated>
+    <author><name>LibPDF-js</name></author>
+    <summary>TypeScript library to parse, modify and generate PDFs, including PAdES digital signatures. · TypeScript · digital-signature, document, esign, generator, pades</summary>
+    <category term="digital-signature"/>
+    <category term="document"/>
+    <category term="esign"/>
+    <category term="generator"/>
+    <category term="pades"/>
+  </entry>
   <entry>
     <title>bevyengine/bevy</title>
     <link href="https://github.com/bevyengine/bevy"/>
@@ -527,63 +582,5 @@
     <category term="kotlin"/>
     <category term="mysql"/>
     <category term="orm"/>
-  </entry>
-  <entry>
-    <title>HyNetworks/hysteria</title>
-    <link href="https://github.com/HyNetworks/hysteria"/>
-    <id>https://github.com/HyNetworks/hysteria</id>
-    <updated>2026-11-16T17:43:49Z</updated>
-    <author><name>HyNetworks</name></author>
-    <summary>Open-source proxy software that is fast and censorship-resistant, built on the QUIC protocol. · Go · censorship-circumvention, golang, http-proxy, hysteria, proxy</summary>
-    <category term="censorship-circumvention"/>
-    <category term="golang"/>
-    <category term="http-proxy"/>
-    <category term="hysteria"/>
-    <category term="proxy"/>
-  </entry>
-  <entry>
-    <title>mullvad/mullvadvpn-app</title>
-    <link href="https://github.com/mullvad/mullvadvpn-app"/>
-    <id>https://github.com/mullvad/mullvadvpn-app</id>
-    <updated>2026-11-16T14:13:10Z</updated>
-    <author><name>mullvad</name></author>
-    <summary>Desktop and mobile client app for the Mullvad VPN service, built with Electron and Rust. · Rust · android, electron, gotatun, ios, nodejs</summary>
-    <category term="android"/>
-    <category term="electron"/>
-    <category term="gotatun"/>
-    <category term="ios"/>
-    <category term="nodejs"/>
-  </entry>
-  <entry>
-    <title>valhalla/valhalla</title>
-    <link href="https://github.com/valhalla/valhalla"/>
-    <id>https://github.com/valhalla/valhalla</id>
-    <updated>2026-11-15T16:53:00Z</updated>
-    <author><name>valhalla</name></author>
-    <summary>Routing engine for OpenStreetMap providing directions, isochrones and multi-modal routing. · C++ · astar, dijkstra, directions, isochrones, multi-modal</summary>
-    <category term="astar"/>
-    <category term="dijkstra"/>
-    <category term="directions"/>
-    <category term="isochrones"/>
-    <category term="multi-modal"/>
-  </entry>
-  <entry>
-    <title>public-transport/transitous</title>
-    <link href="https://github.com/public-transport/transitous"/>
-    <id>https://github.com/public-transport/transitous</id>
-    <updated>2026-11-15T16:52:14Z</updated>
-    <author><name>public-transport</name></author>
-    <summary>Free public transport routing service built on GTFS transit data. · Lua · gtfs, public-transport, transit</summary>
-    <category term="gtfs"/>
-    <category term="public-transport"/>
-    <category term="transit"/>
-  </entry>
-  <entry>
-    <title>VirusTotal/yara</title>
-    <link href="https://github.com/VirusTotal/yara"/>
-    <id>https://github.com/VirusTotal/yara</id>
-    <updated>2026-11-12T22:01:13Z</updated>
-    <author><name>VirusTotal</name></author>
-    <summary>Pattern matching engine for classifying malware using rules over text or binary data. · C</summary>
   </entry>
 </feed>

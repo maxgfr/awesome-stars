@@ -1,9 +1,9 @@
 {
-  "contentHash": "1a36f5a7d784",
+  "contentHash": "2498a8b947b8",
   "digest": {
     "language": "en",
-    "text": "This week's stars lean heavily on **AI agents and their tooling**, from Claude Code skill bundles like gamedev-skills/awesome-gamedev-agent-skills to MCP servers such as mcp-gsc and qgis-mcp. **Local inference** is another thread, with mlx-serve running LLMs natively on Apple Silicon and mflux bringing image and video models to MLX.\n\nA second cluster centers on **self-hosting and privacy**, including Endurain, zen-desktop, and the censorship-resistant proxy hysteria. Rust keeps growing too, seen in bevy, rig, and feroxbuster, while **PC gaming on Android** surfaces in winlator and GameNative.",
-    "upTo": "2026-12-02T14:29:12Z"
+    "text": "Agents dominate this month's stars. **Coding-agent tooling** leads, from engram's persistent memory to floorplan's codebase maps and Claude-BugHunter's skill bundles, while **agent-made video** follows closely with onetake, hypit and video-use. Many projects also favor **self-hosted, local-first control**, seen in Notifuse for email, mlx-serve for Apple Silicon inference and zen-desktop for system-wide ad blocking.\n\nSecurity and networking tools round out the list. feroxbuster and ARTEX cover offensive testing, while yip and hysteria target censorship resistance.",
+    "upTo": "2026-12-03T19:48:51Z"
   },
   "files": [
     "README.md",
@@ -35,7 +35,7 @@
     "stars/systems-programming-in-go-and-rust.md",
     "stars/testing-and-automation.md"
   ],
-  "newest": "2026-12-02T14:29:12Z",
+  "newest": "2026-12-03T19:48:51Z",
   "repos": {
     "MDEwOlJlcG9zaXRvcnk0MDA1MzYwMg==": {
       "category": "JavaScript and TypeScript Tooling",
@@ -8805,9 +8805,9 @@
     },
     "MDEwOlJlcG9zaXRvcnkxMzExMjU2ODI=": {
       "category": "Other",
-      "ch": "05dc80d79aa4",
-      "description": "Source code for Code du Travail Numérique, a public website on French labour law.",
-      "dh": "be343c68b138"
+      "ch": "f2e8846f1b60",
+      "description": "Website source for the French Digital Labour Code; read-only mirror of the GitLab repository.",
+      "dh": "d7481ee72013"
     },
     "MDEwOlJlcG9zaXRvcnkxMzExMjk3OTI=": {
       "category": "Security and Penetration Testing",
@@ -9135,7 +9135,7 @@
     },
     "MDEwOlJlcG9zaXRvcnkxMzYyMDI2OTU=": {
       "category": "AI and Machine Learning",
-      "ch": "93c7a20601a7",
+      "ch": "15833915b501",
       "description": "Open source platform for debugging, evaluating, and monitoring AI agents, LLMs, and ML models.",
       "dh": "b0792c447c4c"
     },
@@ -10137,9 +10137,9 @@
     },
     "MDEwOlJlcG9zaXRvcnkxNTI2MzExODI=": {
       "category": "Awesome Lists and Learning Resources",
-      "ch": "4dd4d9168d34",
-      "description": "Python and modern C++ solutions to all LeetCode problems, updated weekly for interview practice.",
-      "dh": "309ff2441787"
+      "ch": "0ccac6a0ce91",
+      "description": "Python and modern C++ solutions to all LeetCode problems, for algorithm and interview practice.",
+      "dh": "5feda9f0305d"
     },
     "MDEwOlJlcG9zaXRvcnkxNTI2NzQwOQ==": {
       "category": "JavaScript and TypeScript Tooling",
@@ -12372,10 +12372,10 @@
       "dh": "33f07b740370"
     },
     "MDEwOlJlcG9zaXRvcnkxOTA3Mjk5MDY=": {
-      "category": "LLM Agents and AI Assistants",
-      "ch": "9470d0debd7d",
-      "description": "Low-code platform for building apps, automations, and AI agents for internal operations.",
-      "dh": "c581dc1c1172"
+      "category": "Other",
+      "ch": "5313dbad175d",
+      "description": "Low-code platform for building internal apps, automations and AI agents for business operations.",
+      "dh": "a797d235ecf9"
     },
     "MDEwOlJlcG9zaXRvcnkxOTA4MjMxNjM=": {
       "category": "Security and Penetration Testing",
@@ -12585,9 +12585,9 @@
     },
     "MDEwOlJlcG9zaXRvcnkxOTMxNTY0Nzk=": {
       "category": "JavaScript and TypeScript Tooling",
-      "ch": "e4c4740fcd26",
-      "description": "Fast TypeScript runtime validator for parsing and checking data using TypeScript-style types.",
-      "dh": "ff9fa38eba40"
+      "ch": "94fc8db31702",
+      "description": "TypeScript validator that compiles types ahead of time for fast runtime validation and JSON Schema.",
+      "dh": "cc2f0aca7f28"
     },
     "MDEwOlJlcG9zaXRvcnkxOTMxNjA2Nzk=": {
       "category": "Databases and Data Tools",
@@ -13382,10 +13382,10 @@
       "dh": "e714c19c49c5"
     },
     "MDEwOlJlcG9zaXRvcnkyMDc0OTk2NDQ=": {
-      "category": "Other",
-      "ch": "9810784833ef",
-      "description": "Headless spreadsheet engine for business web apps, with 400+ formulas and CRUD operations.",
-      "dh": "406dce314dde"
+      "category": "Databases and Data Tools",
+      "ch": "befd9512ae59",
+      "description": "Headless spreadsheet calculation engine for web apps, with over 400 Excel-compatible formulas.",
+      "dh": "2c48a8c9a1ae"
     },
     "MDEwOlJlcG9zaXRvcnkyMDc1NDk3Mjk=": {
       "category": "JavaScript and TypeScript Tooling",
@@ -14247,9 +14247,9 @@
     },
     "MDEwOlJlcG9zaXRvcnkyMjIyNDA2ODg=": {
       "category": "Security and Penetration Testing",
-      "ch": "c9b68a80fa50",
-      "description": "Secure browser infrastructure for regulated enterprises, with support for AI agents and cobrowsing.",
-      "dh": "45039f0ecac2"
+      "ch": "11b935cb8637",
+      "description": "Remote browser isolation tool for secure web access and AI agents, with embeddable cobrowsing.",
+      "dh": "0d874a8fc891"
     },
     "MDEwOlJlcG9zaXRvcnkyMjIzNDQ1NQ==": {
       "category": "Frontend UI Libraries",
@@ -16032,10 +16032,10 @@
       "dh": "daa941b24c5f"
     },
     "MDEwOlJlcG9zaXRvcnkyNjQ5NDcxNjU=": {
-      "category": "Documentation and Knowledge Tools",
-      "ch": "e86bb07bc347",
-      "description": "Tool for curating and administering content for the French digital labour code website.",
-      "dh": "7b9d88e05844"
+      "category": "Other",
+      "ch": "849dc4105b78",
+      "description": "Content monitoring and admin site for the French Digital Labour Code; read-only mirror.",
+      "dh": "73f1eeb12c62"
     },
     "MDEwOlJlcG9zaXRvcnkyNjQxMjQyNTU=": {
       "category": "JavaScript and TypeScript Tooling",
@@ -18716,10 +18716,10 @@
       "dh": "3f281e63ecfa"
     },
     "MDEwOlJlcG9zaXRvcnkzMzk3ODY5NTA=": {
-      "category": "Cloud and Kubernetes",
-      "ch": "00127bda7fc8",
-      "description": "Platform for AI agents and developers to build, validate and deploy backends to AWS or GCP accounts.",
-      "dh": "ace80625f50f"
+      "category": "Backend Frameworks and Servers",
+      "ch": "2667f04e7629",
+      "description": "Backend framework for building and deploying cloud-native services to your own cloud, including AWS.",
+      "dh": "10fc46e7df6d"
     },
     "MDEwOlJlcG9zaXRvcnkzMzk5MjAyODc=": {
       "category": "Image and Graphics Processing",
@@ -20562,10 +20562,10 @@
       "dh": "9af3e9ec8bb3"
     },
     "R_kgDOGWHiTQ": {
-      "category": "Frontend UI Libraries",
-      "ch": "a8e65160b7ae",
-      "description": "High-performance graphics library for React Native that renders with the Skia graphics engine.",
-      "dh": "b26065790978"
+      "category": "Image and Graphics Processing",
+      "ch": "ce1fe90439ca",
+      "description": "2D graphics library for React Native with WebGPU-powered rendering via Skia.",
+      "dh": "4f5c416fb1f0"
     },
     "R_kgDOGWPM8A": {
       "category": "Frontend UI Libraries",
@@ -22399,9 +22399,9 @@
     },
     "R_kgDOJKSTjA": {
       "category": "LLM Agents and AI Assistants",
-      "ch": "3b0786a5f8d6",
-      "description": "Platform for building and running autonomous AI agents that complete tasks with little human input.",
-      "dh": "fe7f2640a53c"
+      "ch": "f28980819804",
+      "description": "Platform for AI agents that handle research, content, sales and operations tasks, self-hostable.",
+      "dh": "2cc137a1384b"
     },
     "R_kgDOJKcikA": {
       "category": "Documentation and Knowledge Tools",
@@ -23347,9 +23347,9 @@
     },
     "R_kgDOKu5pIg": {
       "category": "Developer Tools and Editors",
-      "ch": "95e58e33002b",
-      "description": "Command-line tool for managing dotenv configuration files with end-to-end encryption of secrets.",
-      "dh": "9825c2e79502"
+      "ch": "9c559b004ef3",
+      "description": "CLI for loading and encrypting dotenv configuration files, with end-to-end encryption of secrets.",
+      "dh": "1d51e604cb8b"
     },
     "R_kgDOKvAm7A": {
       "category": "Security and Penetration Testing",
@@ -24608,8 +24608,8 @@
       "dh": "0d70d1e9fc9d"
     },
     "R_kgDONtA4cw": {
-      "category": "Cloud and Kubernetes",
-      "ch": "ee18928a4e4f",
+      "category": "LLM Agents and AI Assistants",
+      "ch": "91d7db749a78",
       "description": "AI-powered assistant for Kubernetes operations, usable from the command line.",
       "dh": "66b6df07e0b7"
     },
@@ -24830,6 +24830,12 @@
       "ch": "75c834b26473",
       "description": "Python tool for testing WPA/WPA2 Wi-Fi security on macOS through password cracking analysis.",
       "dh": "0a003729c946"
+    },
+    "R_kgDOOJB8kQ": {
+      "category": "Other",
+      "ch": "f94e754cfc3f",
+      "description": "Self-hosted platform for newsletters and transactional email, with a visual MJML editor.",
+      "dh": "536f56918ee2"
     },
     "R_kgDOOJbXPg": {
       "category": "Networking and Wireless",
@@ -25559,6 +25565,12 @@
       "description": "Customizable open source design system built to be used by AI agents.",
       "dh": "53aba23a8707"
     },
+    "R_kgDOQ39VAQ": {
+      "category": "Other",
+      "ch": "54ef830d2a6d",
+      "description": "TypeScript library to parse, modify and generate PDFs, including PAdES digital signatures.",
+      "dh": "b74bf2f9b573"
+    },
     "R_kgDOQ3j5Tg": {
       "category": "LLM Agents and AI Assistants",
       "ch": "8176cedc5f99",
@@ -25939,9 +25951,9 @@
     },
     "R_kgDOQ__jdA": {
       "category": "LLM Agents and AI Assistants",
-      "ch": "c98427b68c8a",
-      "description": "Agent skill that researches topics across Reddit, X, YouTube, HN, and the web and summarizes them.",
-      "dh": "8f8828c2c1c5"
+      "ch": "ea5a5cdad7d5",
+      "description": "Agent skill that searches social platforms like Reddit, X, YouTube and TikTok for a given topic.",
+      "dh": "8912634ae42b"
     },
     "R_kgDOQ_dWmw": {
       "category": "LLM Agents and AI Assistants",
@@ -26667,7 +26679,7 @@
     },
     "R_kgDORkmdKA": {
       "category": "LLM Agents and AI Assistants",
-      "ch": "f66ee505fbef",
+      "ch": "2ab0bc709244",
       "description": "Autonomous experiment loop extension for the pi coding agent.",
       "dh": "74cb4f1f7a52"
     },
@@ -26792,12 +26804,6 @@
       "ch": "f4a4577b469b",
       "description": "Runtime for hosting and orchestrating coding agents from the command line.",
       "dh": "98f53a931cf8"
-    },
-    "R_kgDORz9IfA": {
-      "category": "LLM Agents and AI Assistants",
-      "ch": "ec0c6d771441",
-      "description": "Connects Claude Code to TradingView Desktop for AI-assisted chart analysis and workflow automation.",
-      "dh": "3c6daa515244"
     },
     "R_kgDORzSp2Q": {
       "category": "Networking and Wireless",
@@ -27191,12 +27197,6 @@
       "description": "CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities with Codex.",
       "dh": "b2c3fb8f97ff"
     },
-    "R_kgDOTYoztg": {
-      "category": "LLM Agents and AI Assistants",
-      "ch": "815b5639abac",
-      "description": "Coding agent harness and terminal user interface with fullscreen and mouse interaction.",
-      "dh": "4d82d9ffca96"
-    },
     "R_kgDOTZW35A": {
       "category": "Developer Tools and Editors",
       "ch": "82ee20a48dcc",
@@ -27423,6 +27423,12 @@
       "description": "Adds the SteamOS experience to Android devices.",
       "dh": "030d1b691d32"
     },
+    "R_kgDOUrTiCw": {
+      "category": "LLM Agents and AI Assistants",
+      "ch": "4883b65e35e1",
+      "description": "Open-source personal agent on your own machine that performs web tasks and asks before acting.",
+      "dh": "20a52c6e1a4a"
+    },
     "R_kgDOUsRGWA": {
       "category": "Audio and Video Processing",
       "ch": "9548ec063a3b",
@@ -27577,6 +27583,6 @@
     ],
     "source": "ai"
   },
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "version": 1
 }
