@@ -6,60 +6,60 @@
 |---|---|---|---:|
 | [linux](https://github.com/torvalds/linux) | Source tree of the Linux kernel, an open-source operating system kernel. | torvalds | 257k |
 | [godot](https://github.com/godotengine/godot) | Open-source multi-platform engine for building 2D and 3D games. | godotengine | 121k |
-| [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | Web application for editing, converting and processing PDF files, self-hosted via Docker. | Stirling-Tools | 98k |
+| [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | Web application for editing, converting and processing PDF files, self-hosted via Docker. | Stirling-Tools | 98.1k |
 | [core](https://github.com/home-assistant/core) | Open source home automation platform focused on local control and privacy for IoT devices. | home-assistant | 92.7k |
 | [realworld](https://github.com/realworld-apps/realworld) | Fullstack demo application implementing the same Medium.com-style blog across many frontend and backend stacks. | realworld-apps | 84.4k |
-| [Ventoy](https://github.com/ventoy/Ventoy) | Tool for creating bootable USB drives by copying ISO, WIM and other image files to them. | ventoy | 81.4k |
-| [gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | Browser-based 3D globe that displays live open-source flight tracking and geospatial data. | bilawalsidhu | 68k |
+| [Ventoy](https://github.com/ventoy/Ventoy) | Tool for creating bootable USB drives by copying ISO, WIM and other image files to them. | ventoy | 81.5k |
+| [gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | Browser-based 3D globe that displays live open-source flight tracking and geospatial data. | bilawalsidhu | 68.1k |
 | [scrapy](https://github.com/scrapy/scrapy) | Fast high-level Python framework for web crawling and scraping. | scrapy | 65.8k |
-| [Win11Debloat](https://github.com/Raphire/Win11Debloat) | PowerShell script that removes preinstalled apps, disables telemetry and applies other Windows customizations. | Raphire | 64.3k |
+| [Win11Debloat](https://github.com/Raphire/Win11Debloat) | PowerShell script that removes preinstalled apps, disables telemetry and applies other Windows customizations. | Raphire | 64.4k |
 | [plane](https://github.com/makeplane/plane) | Self-hostable project management platform for issues, sprints, docs, and roadmaps as an alternative to Jira. | makeplane | 63.7k |
-| [jellyfin](https://github.com/jellyfin/jellyfin) | Free software media system server backend and API for organizing and streaming media libraries. | jellyfin | 60k |
+| [jellyfin](https://github.com/jellyfin/jellyfin) | Free software media system server backend and API for organizing and streaming media libraries. | jellyfin | 60.1k |
 | [odoo](https://github.com/odoo/odoo) | Open source suite of business applications including ERP, CRM, and accounting modules. | odoo | 56.3k |
 | [Ghost](https://github.com/TryGhost/Ghost) | Open-source publishing platform for blogs, memberships, subscriptions and newsletters. | TryGhost | 56k |
 | [trackerslist](https://github.com/ngosang/trackerslist) | Regularly updated list of public BitTorrent tracker URLs. | ngosang | 55.9k |
 | [pdf.js](https://github.com/mozilla/pdf.js) | Portable PDF rendering engine written in JavaScript for displaying PDFs in browsers. | mozilla | 54.2k |
-| [hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards) | Curated list of companies that hire developers without whiteboard interviews. | poteto | 53.8k |
+| [hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards) | Curated list of companies that hire developers without whiteboard interviews. | poteto | 53.9k |
 | [cal.diy](https://github.com/calcom/cal.diy) | Open-source scheduling tool for booking meetings, built with Next.js, Prisma and PostgreSQL. | calcom | 50.6k |
 | [bevy](https://github.com/bevyengine/bevy) 🆕 | Data-driven game engine written in Rust for building games with a simple, direct design. | bevyengine | 50.2k |
+| [craft-anything](https://github.com/storytold/craft-anything) | Learning resource for understanding how software works and building your own. | storytold | 48.6k |
 | [discourse](https://github.com/discourse/discourse) | Open-source platform for community discussion forums, built with Ruby on Rails and Ember.js. | discourse | 48.2k |
-| [omarchy](https://github.com/omacom/omarchy) | Opinionated, modern Linux desktop setup with a polished default configuration. | omacom | 48k |
-| [craft-anything](https://github.com/storytold/craft-anything) 🆕 | Learning resource for understanding how software works and building your own. | storytold | 48k |
+| [omarchy](https://github.com/omacom/omarchy) | Opinionated, modern Linux desktop setup with a polished default configuration. | omacom | 48.1k |
 | [RSSHub](https://github.com/DIYgod/RSSHub) | Open-source RSS feed generator that turns websites and services into RSS feeds. | DIYgod | 47.5k |
 | [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | Open-source messaging platform for chat, voice, video, and governed AI, built for government. | RocketChat | 46.6k |
-| [reactive-resume](https://github.com/reactive-resume/reactive-resume) | Open-source resume builder focused on privacy, with customizable templates and AI features. | reactive-resume | 46.3k |
+| [reactive-resume](https://github.com/reactive-resume/reactive-resume) | Open-source resume builder focused on privacy, with customizable templates and AI features. | reactive-resume | 46.4k |
 | [hyperswitch](https://github.com/juspay/hyperswitch) | Open source payments platform connecting to multiple payment, payout, fraud, and vault providers. | juspay | 46k |
 | [retrofit](https://github.com/lysine-dev/retrofit) | Type-safe HTTP client for Android and the JVM. | lysine-dev | 43.9k |
-| [erpnext](https://github.com/frappe/erpnext) | Open source ERP system for accounting, CRM, distribution, and asset management. | frappe | 41.8k |
+| [erpnext](https://github.com/frappe/erpnext) | Open source ERP system for accounting, CRM, distribution, and asset management. | frappe | 41.9k |
 | [financial-services](https://github.com/anthropics/financial-services) |  | anthropics | 41.7k |
-| [posthog](https://github.com/PostHog/posthog) | Open-source platform for analytics, session replay, feature flags, experiments, and errors. | PostHog | 41.3k |
+| [posthog](https://github.com/PostHog/posthog) | Open-source platform for analytics, session replay, feature flags, experiments, and errors. | PostHog | 41.4k |
 | [chatwoot](https://github.com/chatwoot/chatwoot) | Open-source customer support platform with live chat, email, and omnichannel inboxes. | chatwoot | 41k |
-| [phaser](https://github.com/phaserjs/phaser) | Free, fast 2D game framework for building HTML5 games for desktop and mobile browsers. | phaserjs | 40.9k |
-| [searxng](https://github.com/searxng/searxng) | Self-hostable metasearch engine that aggregates search results without tracking users. | searxng | 40.1k |
+| [phaser](https://github.com/phaserjs/phaser) | Free, fast 2D game framework for building HTML5 games for desktop and mobile browsers. | phaserjs | 41k |
+| [searxng](https://github.com/searxng/searxng) | Self-hostable metasearch engine that aggregates search results without tracking users. | searxng | 40.2k |
 | [mattermost](https://github.com/mattermost/mattermost) | Open-source platform for secure team collaboration and messaging across software development. | mattermost | 39.8k |
 | [buzz](https://github.com/block/buzz) | Communication platform described as a hive mind. | block | 37.9k |
 | [server](https://github.com/nextcloud/server) | Self-hosted file sync and collaboration platform for storing and sharing data on your own servers. | nextcloud | 37.7k |
 | [FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | Finance application for market analytics, investment research and economic data exploration. | Fincept-Corporation | 34.5k |
-| [shadPS4](https://github.com/shadps4-emu/shadPS4) | PlayStation 4 emulator written in C++ for Windows, Linux, macOS, and FreeBSD. | shadps4-emu | 34.4k |
+| [shadPS4](https://github.com/shadps4-emu/shadPS4) | PlayStation 4 emulator written in C++ for Windows, Linux, macOS, and FreeBSD. | shadps4-emu | 34.5k |
 | [numpy](https://github.com/numpy/numpy) | Fundamental Python package for numerical arrays and scientific computing. | numpy | 33.6k |
 | [jsPDF](https://github.com/parallax/jsPDF) | Client-side JavaScript library for generating PDF documents in the browser. | parallax | 31.3k |
 | [wttr.in](https://github.com/chubin/wttr.in) | Command-line weather service that displays forecasts as ASCII art in the terminal via curl. | chubin | 30.9k |
-| [actual](https://github.com/actualbudget/actual) | Local-first personal finance app for budgeting and tracking money. | actualbudget | 30.6k |
+| [actual](https://github.com/actualbudget/actual) | Local-first personal finance app for budgeting and tracking money. | actualbudget | 30.7k |
 | [pydantic](https://github.com/pydantic/pydantic) | Data validation library for Python using type hints, with JSON Schema generation. | pydantic | 29.8k |
-| [open-seo](https://github.com/every-app/open-seo) 🆕 | Open-source alternative to Semrush and Ahrefs for keyword research and backlink analysis. | every-app | 29.5k |
-| [gopeed](https://github.com/GopeedLab/gopeed) | Cross-platform download manager for HTTP, BitTorrent, magnet, HLS, FTP and ed2k downloads. | GopeedLab | 28.7k |
+| [open-seo](https://github.com/every-app/open-seo) 🆕 | Open-source alternative to Semrush and Ahrefs for keyword research and backlink analysis. | every-app | 29.7k |
+| [gopeed](https://github.com/GopeedLab/gopeed) | Cross-platform download manager for HTTP, BitTorrent, magnet, HLS, FTP and ed2k downloads. | GopeedLab | 28.8k |
 | [budibase](https://github.com/Budibase/budibase) | Low-code platform for building internal apps, automations and AI agents for business operations. | Budibase | 28.5k |
 | [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) | Chromium build with Google web service integration removed, for privacy and control over browser behavior. | ungoogled-software | 28.4k |
-| [nanoid](https://github.com/ai/nanoid) | Tiny, secure, URL-friendly unique string ID generator for JavaScript. | ai | 27.2k |
+| [nanoid](https://github.com/ai/nanoid) | Tiny, secure, URL-friendly unique string ID generator for JavaScript. | ai | 27.1k |
 | [zulip](https://github.com/zulip/zulip) | Open-source team chat server and web application for focused, productive team communication. | zulip | 26.4k |
 | [invidious](https://github.com/iv-org/invidious) | Open-source alternative front-end for YouTube that serves videos without tracking. | iv-org | 26.3k |
 | [homebridge](https://github.com/homebridge/homebridge) | Server that exposes non-HomeKit devices to Apple HomeKit through a HAP bridge. | homebridge | 25.6k |
 | [chromium](https://github.com/chromium/chromium) | Read-only mirror of the Chromium browser source code. | chromium | 25.5k |
 | [firefly-iii](https://github.com/firefly-iii/firefly-iii) | Self-hosted personal finance manager for tracking accounts, budgets, and cash flow. | firefly-iii | 25.4k |
-| [navidrome](https://github.com/navidrome/navidrome) | Self-hosted music server and streaming service for personal use, compatible with Subsonic clients. | navidrome | 25.1k |
+| [navidrome](https://github.com/navidrome/navidrome) | Self-hosted music server and streaming service for personal use, compatible with Subsonic clients. | navidrome | 25.2k |
 | [p5.js](https://github.com/processing/p5.js) | JavaScript library for creative coding and graphics in the browser, aimed at artists and learners. | processing | 24.5k |
 | [v86](https://github.com/copy/v86) | x86 PC emulator and x86-to-WebAssembly JIT compiler that runs in the browser. | copy | 23.8k |
-| [SpotX](https://github.com/SpotX-Official/SpotX) | PowerShell patcher that modifies the Windows desktop Spotify client to block advertisements. | SpotX-Official | 23.6k |
+| [SpotX](https://github.com/SpotX-Official/SpotX) | PowerShell patcher that modifies the Windows desktop Spotify client to block advertisements. | SpotX-Official | 23.7k |
 | [whatsapp-web.js](https://github.com/wwebjs/whatsapp-web.js) | NodeJS client library that automates WhatsApp Web through a browser session. | wwebjs | 23k |
 | [Anime-Girls-Holding-Programming-Books](https://github.com/cat-milk/Anime-Girls-Holding-Programming-Books) | Collection of anime-style illustrations of girls holding programming books. | cat-milk | 22.8k |
 | [Atlas](https://github.com/Atlas-OS/Atlas) | Lightweight, open modification of Windows that aims to improve performance, privacy and usability. | Atlas-OS | 22.4k |
@@ -74,14 +74,15 @@
 | [browsh](https://github.com/browsh-org/browsh) | Text-based web browser that renders pages to a terminal TTY or browser, for low-bandwidth use. | browsh-org | 19.1k |
 | [lila](https://github.com/lichess-org/lila) | Source code for lichess.org, a free, ad-free, open source chess server. | lichess-org | 19.1k |
 | [ruffle](https://github.com/ruffle-rs/ruffle) | Flash Player emulator written in Rust for running SWF content in web browsers and desktop. | ruffle-rs | 19k |
-| [wordcraft](https://github.com/storytold/wordcraft) | Open-source clean-room word processor written in pure Rust. | storytold | 18.9k |
+| [wordcraft](https://github.com/storytold/wordcraft) | Open-source clean-room word processor written in pure Rust. | storytold | 19k |
 | [InstaPy](https://github.com/InstaPy/InstaPy) | Automation bot for performing Instagram interactions such as liking and following. | InstaPy | 18.5k |
 | [libphonenumber](https://github.com/google/libphonenumber) | Library for parsing, formatting, and validating international phone numbers in Java, C++, and JavaScript. | google | 18.4k |
 | [openproject](https://github.com/opf/openproject) | Open source project management software for agile planning, issue tracking, and roadmaps. | opf | 18k |
 | [Sonarr](https://github.com/Sonarr/Sonarr) | Smart PVR for newsgroup and BitTorrent users that monitors and downloads TV series. | Sonarr | 17.9k |
 | [apprise](https://github.com/caronc/apprise) | Library for sending push notifications to many platforms through one unified interface. | caronc | 17.9k |
-| [arduino-esp32](https://github.com/espressif/arduino-esp32) | Arduino core for the ESP32 family of SoCs. | espressif | 17.8k |
+| [arduino-esp32](https://github.com/espressif/arduino-esp32) | Arduino core for the ESP32 family of SoCs. | espressif | 17.9k |
 | [Stockfish](https://github.com/official-stockfish/Stockfish) | Free, open-source UCI chess engine written in C++. | official-stockfish | 17.6k |
+| [webvm](https://github.com/leaningtech/webvm) | Virtual machine for running Linux in the web browser, built with CheerpX and Svelte. | leaningtech | 17.5k |
 | [Carbon](https://github.com/briannesbitt/Carbon) | PHP extension of the DateTime class with a simple API for working with dates and times. | briannesbitt | 16.6k |
 | [BillionMail](https://github.com/Billionmail/BillionMail) | Self-hosted open-source mail server with newsletter and email marketing tools and no monthly fees. | Billionmail | 16.5k |
 | [Jackett](https://github.com/Jackett/Jackett) | API proxy that exposes torrent tracker indexers to applications such as Sonarr and Radarr. | Jackett | 16.5k |
@@ -96,13 +97,13 @@
 | [NodeBB](https://github.com/NodeBB/NodeBB) | Forum software built on Node.js and MongoDB for online community discussions. | NodeBB | 15.3k |
 | [mathjs](https://github.com/josdejong/mathjs) | Math library for JavaScript and Node.js covering expression evaluation, matrices, complex numbers. | josdejong | 15.1k |
 | [ppsspp](https://github.com/hrydgard/ppsspp) | PSP emulator for Android, Windows, macOS, Linux, and iOS, written in C++. | hrydgard | 15k |
-| [Radarr](https://github.com/Radarr/Radarr) | Movie manager for Usenet and torrent users that organizes and automates movie downloads. | Radarr | 14.9k |
 | [QGIS](https://github.com/qgis/QGIS) | Free, open-source cross-platform geographic information system for Linux, Windows, and macOS. | qgis | 14.9k |
+| [Radarr](https://github.com/Radarr/Radarr) | Movie manager for Usenet and torrent users that organizes and automates movie downloads. | Radarr | 14.9k |
 | [gs-quant](https://github.com/goldmansachs/gs-quant) | Python toolkit for quantitative finance, including derivatives, risk, and trading strategy tools. | goldmansachs | 14.6k |
 | [instaloader](https://github.com/instaloader/instaloader) | Tool to download Instagram pictures or videos with captions and metadata. | instaloader | 14.1k |
 | [borg](https://github.com/borgbackup/borg) | Deduplicating backup tool with compression and authenticated encryption for storing archives. | borgbackup | 14k |
 | [Github-Ranking](https://github.com/EvanLi/Github-Ranking) | Daily-updated rankings of GitHub repositories by stars and forks, with per-language top lists. | EvanLi | 13.3k |
-| [z3](https://github.com/Z3Prover/z3) | High-performance SMT solver and theorem prover for checking satisfiability and logical constraints. | Z3Prover | 13k |
+| [z3](https://github.com/Z3Prover/z3) | High-performance SMT solver and theorem prover for checking satisfiability and logical constraints. | Z3Prover | 13.1k |
 | [lz4](https://github.com/lz4/lz4) | Lossless compression algorithm focused on very fast compression and decompression speed. | lz4 | 13k |
 | [ta-lib-python](https://github.com/TA-Lib/ta-lib-python) | Python wrapper for the TA-Lib technical analysis library, providing indicators and pattern recognition. | TA-Lib | 12.5k |
 | [YOURLS](https://github.com/YOURLS/YOURLS) | Self-hosted, customizable URL shortener written in PHP. | YOURLS | 12.3k |
@@ -111,8 +112,8 @@
 | [shiori](https://github.com/go-shiori/shiori) | Simple command-line and web-based bookmark manager written in Go. | go-shiori | 11.9k |
 | [whoogle-search](https://github.com/benbusby/whoogle-search) 🗄️ | Self-hosted, ad-free, privacy-respecting metasearch engine. | benbusby | 11.6k |
 | [mautic](https://github.com/mautic/mautic) | Open source marketing automation platform for email campaigns and digital experiences. | mautic | 11.2k |
-| [skills](https://github.com/android/skills) | Agent skills for Android development. | android | 10.8k |
-| [invoiceninja](https://github.com/invoiceninja/invoiceninja) | Source-available app for invoices, quotes, projects and time tracking, built with Laravel. | invoiceninja | 10.6k |
+| [skills](https://github.com/android/skills) | Agent skills for Android development. | android | 10.9k |
+| [invoiceninja](https://github.com/invoiceninja/invoiceninja) | Source-available app for invoices, quotes, projects and time tracking, built with Laravel. | invoiceninja | 10.7k |
 | [WebKit](https://github.com/WebKit/WebKit) | Browser engine used by Safari and other Apple applications on macOS, iOS, and Linux. | WebKit | 10.4k |
 | [akaunting](https://github.com/akaunting/akaunting) | Open-source online accounting software for billing, bookkeeping, budgeting and balance tracking. | akaunting | 10.4k |
 | [Cemu](https://github.com/cemu-project/Cemu) | Emulator for running Wii U games and applications on PC. | cemu-project | 10.3k |
@@ -122,10 +123,10 @@
 | [xenia](https://github.com/xenia-project/xenia) | Research emulator for the Xbox 360 written in C++. | xenia-project | 9.9k |
 | [star-history](https://github.com/star-history/star-history) | Tool that generates a graph of a GitHub repository's star history over time. | star-history | 9.8k |
 | [atproto](https://github.com/bluesky-social/atproto) | Reference implementation of the AT Protocol for decentralized social networking, developed by Bluesky. | bluesky-social | 9.8k |
-| [grocy](https://github.com/grocy/grocy) | Self-hosted web application for managing groceries, household stock, recipes and meal plans. | grocy | 9.7k |
 | [drawio](https://github.com/jgraph/drawio) | Client-side JavaScript editor for general diagramming and whiteboard-style drawing. | jgraph | 9.7k |
+| [grocy](https://github.com/grocy/grocy) | Self-hosted web application for managing groceries, household stock, recipes and meal plans. | grocy | 9.7k |
 | [PrusaSlicer](https://github.com/prusa3d/PrusaSlicer) | Slicer that generates G-code for 3D printers including RepRap, MakerBot, and Ultimaker models. | prusa3d | 9.5k |
-| [backtesting.py](https://github.com/kernc/backtesting.py) | Python library for backtesting trading strategies. | kernc | 9.3k |
+| [backtesting.py](https://github.com/kernc/backtesting.py) | Python library for backtesting trading strategies. | kernc | 9.4k |
 | [node-telegram-bot-api](https://github.com/yagop/node-telegram-bot-api) | Node.js client library for the Telegram Bot API, used to build Telegram bots. | yagop | 9.2k |
 | [hrms](https://github.com/frappe/hrms) | Open source HR and payroll software for managing employees, attendance and exits, built on Frappe. | frappe | 9.2k |
 | [Instatic](https://github.com/CoreBunch/Instatic) | Self-hosted visual CMS and page builder that outputs static websites, with users and plugins. | CoreBunch | 9.2k |
@@ -134,11 +135,11 @@
 | [idurar-erp-crm](https://github.com/idurar/idurar-erp-crm) | Free open source ERP and CRM software for accounting, invoicing, and customer management, built with Node.js and React. | idurar | 9k |
 | [ever-gauzy](https://github.com/ever-co/ever-gauzy) | Open-source business management platform covering ERP, CRM, HRM, ATS and project management. | ever-co | 8.9k |
 | [googleapis](https://github.com/googleapis/googleapis) | Public protocol buffer interface definitions for Google APIs. | googleapis | 8.9k |
-| [tdl](https://github.com/iyear/tdl) | Command-line Telegram toolkit written in Go for downloading files and other Telegram tasks. | iyear | 8.3k |
+| [tdl](https://github.com/iyear/tdl) | Command-line Telegram toolkit written in Go for downloading files and other Telegram tasks. | iyear | 8.4k |
 | [osrm-backend](https://github.com/Project-OSRM/osrm-backend) | C++ routing backend for computing routes, isochrones, and map matching on OpenStreetMap data. | Project-OSRM | 8.3k |
 | [fathom](https://github.com/usefathom/fathom) | Lightweight, privacy-focused website analytics server with a dashboard, built in Go. | usefathom | 8k |
-| [InvenTree](https://github.com/inventree/InvenTree) | Open-source inventory management system for tracking parts, stock and orders, built on Django. | inventree | 8k |
 | [gridcraft](https://github.com/storytold/gridcraft) | Open-source clean-room spreadsheet application written in pure Rust. | storytold | 8k |
+| [InvenTree](https://github.com/inventree/InvenTree) | Open-source inventory management system for tracking parts, stock and orders, built on Django. | inventree | 8k |
 | [quantstats](https://github.com/ranaroussi/quantstats) | Python library for portfolio analytics, performance metrics and plots for quantitative traders. | ranaroussi | 7.9k |
 | [dolibarr](https://github.com/Dolibarr/dolibarr) | Web-based ERP and CRM software for managing contacts, invoices, orders, stock and accounting. | Dolibarr | 7.9k |
 | [auto-cpufreq](https://github.com/AdnanHodzic/auto-cpufreq) | Linux daemon and CLI that automatically optimizes CPU speed and power usage for battery life. | AdnanHodzic | 7.9k |
@@ -165,18 +166,18 @@
 | [TikTok-Api](https://github.com/davidteather/TikTok-Api) | Unofficial Python wrapper for the TikTok API, used to fetch and download TikTok data. | davidteather | 6.8k |
 | [LibreCAD](https://github.com/LibreCAD/LibreCAD) | Cross-platform 2D CAD program that reads and writes DXF and DWG files. | LibreCAD | 6.7k |
 | [typehero](https://github.com/typehero/typehero) | Community platform for TypeScript developers to connect, collaborate, and learn. | typehero | 6.6k |
-| [photoview](https://github.com/photoview/photoview) | Self-hosted photo gallery for personal servers with EXIF support and Docker deployment. | photoview | 6.6k |
 | [openfreemap](https://github.com/hyperknot/openfreemap) | Free, open-source map hosting service providing custom map styles built on OpenStreetMap data. | hyperknot | 6.6k |
+| [photoview](https://github.com/photoview/photoview) | Self-hosted photo gallery for personal servers with EXIF support and Docker deployment. | photoview | 6.6k |
 | [melonJS](https://github.com/melonjs/melonJS) | HTML5 game engine for building 2D and 3D games in JavaScript and TypeScript with WebGL rendering. | melonjs | 6.5k |
 | [DietPi](https://github.com/MichaIng/DietPi) | Lightweight Debian-based operating system distribution for single-board computers. | MichaIng | 6.5k |
 | [jsnes](https://github.com/bfirsh/jsnes) | NES emulator written in JavaScript for running games in the browser. | bfirsh | 6.4k |
 | [invoify](https://github.com/al1abb/invoify) | Invoice generator web app built with Next.js, TypeScript, and shadcn/ui. | al1abb | 6.4k |
 | [thelounge](https://github.com/thelounge/thelounge) | Self-hosted, responsive web IRC client supporting IRCv3 on desktop and mobile. | thelounge | 6.4k |
+| [unkernel](https://github.com/pithings/unkernel) 🆕 | Runs a real Linux kernel compiled to WebAssembly, booting to a shell in under a second. | pithings | 6.3k |
 | [vikunja](https://github.com/go-vikunja/vikunja) | Self-hosted task and project manager with an API, for organizing todo lists and projects. | go-vikunja | 6.3k |
 | [libusb](https://github.com/libusb/libusb) | Cross-platform C library for accessing and controlling USB devices from user-space applications. | libusb | 6.2k |
 | [weblate](https://github.com/WeblateOrg/weblate) | Web-based localization tool with version control integration for translating software projects. | WeblateOrg | 6.2k |
 | [zammad](https://github.com/zammad/zammad) | Web-based open-source helpdesk and customer support system. | zammad | 6.2k |
-| [unkernel](https://github.com/pithings/unkernel) 🆕 | Runs a real Linux kernel compiled to WebAssembly, booting to a shell in under a second. | pithings | 6.1k |
 | [ferret](https://github.com/MontFerret/ferret) | Declarative language and Go runtime for structured data extraction and browser automation. | MontFerret | 6k |
 | [workadventure](https://github.com/workadventure/workadventure) | Collaborative virtual office web app presented as a 16-bit RPG game, for remote teams to meet. | workadventure | 6k |
 | [Lidarr](https://github.com/Lidarr/Lidarr) | Music-focused companion to Sonarr for automating music downloads via Usenet and torrents. | Lidarr | 5.9k |
@@ -190,7 +191,7 @@
 | [vouch](https://github.com/mitchellh/vouch) | Community trust management system where participation requires explicit vouches from existing members. | mitchellh | 5.2k |
 | [GenP](https://github.com/TheMythologist/GenP) | Automatically builds GenP patcher executables for Adobe Creative Cloud from source. | TheMythologist | 5.1k |
 | [anonaddy](https://github.com/anonaddy/anonaddy) | Anonymous email forwarding service with PGP support and privacy features. | anonaddy | 5k |
-| [JobSpy](https://github.com/speedyapply/JobSpy) | Python library for scraping job listings from LinkedIn, Indeed, Glassdoor and other job boards. | speedyapply | 4.9k |
+| [JobSpy](https://github.com/speedyapply/JobSpy) | Python library for scraping job listings from LinkedIn, Indeed, Glassdoor and other job boards. | speedyapply | 5k |
 | [linkedin_scraper](https://github.com/joeyism/linkedin_scraper) | Python library that scrapes LinkedIn profiles and company pages for user data using a browser driver. | joeyism | 4.7k |
 | [Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib) | Python library for portfolio optimization with convex, CVaR, drawdown and duration models. | dcajasn | 4.6k |
 | [stripe-node](https://github.com/stripe/stripe-node) | Node.js library for accessing the Stripe API. | stripe | 4.6k |
@@ -212,8 +213,8 @@
 | [LimeSurvey](https://github.com/LimeSurvey/LimeSurvey) | Open-source web platform for creating and running online surveys and forms. | LimeSurvey | 3.8k |
 | [desmume](https://github.com/TASEmulators/desmume) | Nintendo DS emulator written in C++. | TASEmulators | 3.7k |
 | [ServiceWorker](https://github.com/w3c/ServiceWorker) | Specification for Service Workers, which are scripts that intercept and handle network requests in the background. | w3c | 3.6k |
-| [simple-statistics](https://github.com/simple-statistics/simple-statistics) | JavaScript library of statistical functions and regression methods for Node.js and browsers. | simple-statistics | 3.5k |
 | [helpdesk](https://github.com/frappe/helpdesk) | Open source customer service and helpdesk software built on the Frappe framework. | frappe | 3.5k |
+| [simple-statistics](https://github.com/simple-statistics/simple-statistics) | JavaScript library of statistical functions and regression methods for Node.js and browsers. | simple-statistics | 3.5k |
 | [lms](https://github.com/frappe/lms) | Open source learning management system built on the Frappe framework for running online courses. | frappe | 3.5k |
 | [AIOStreams](https://github.com/Viren070/AIOStreams) | Combines Stremio add-ons, debrid services, and Usenet into one filtered, sorted stream list. | Viren070 | 3.4k |
 | [Discord-MusicBot](https://github.com/ItzSudhan/Discord-MusicBot) 🗄️ | Discord bot that plays music from Spotify, SoundCloud and YouTube, with a web dashboard. | ItzSudhan | 3.3k |
@@ -258,8 +259,8 @@
 | [imap-backup](https://github.com/joeyates/imap-backup) | Ruby tool that backs up and migrates IMAP email accounts. | joeyates | 1.7k |
 | [fredy](https://github.com/orangecoding/fredy) | Crawler that finds new property listings on European sites such as ImmoScout24 and Immowelt. | orangecoding | 1.7k |
 | [twilio-node](https://github.com/twilio/twilio-node) | Node.js helper library for using the Twilio API and generating TwiML. | twilio | 1.5k |
-| [disposable](https://github.com/disposable/disposable) | List of disposable and temporary email address domains for use in email filtering. | disposable | 1.5k |
 | [python-seo-analyzer](https://github.com/sethblack/python-seo-analyzer) | SEO analyzer that crawls a site, counts body words, and reports technical SEO issues. | sethblack | 1.5k |
+| [disposable](https://github.com/disposable/disposable) | List of disposable and temporary email address domains for use in email filtering. | disposable | 1.5k |
 | [deck](https://github.com/nextcloud/deck) | Kanban-style project and personal management app for Nextcloud, similar to Trello. | nextcloud | 1.4k |
 | [freedoom](https://github.com/freedoom/freedoom) | Entirely free software game based on the Doom engine. | freedoom | 1.4k |
 | [torrentio-scraper](https://github.com/TheBeastLT/torrentio-scraper) |  | TheBeastLT | 1.4k |
@@ -276,15 +277,15 @@
 | [technical](https://github.com/freqtrade/technical) | Technical analysis indicators for dataframes used with the Freqtrade trading bot. | freqtrade | 1k |
 | [trading-signals](https://github.com/bennycode/trading-signals) | Technical analysis indicators for JavaScript and TypeScript trading applications. | bennycode | 1k |
 | [MediaFusion](https://github.com/mhdzumair/MediaFusion) | Open-source streaming platform providing Stremio add-ons for movies and series via debrid services. | mhdzumair | 986 |
-| [node-talib](https://github.com/oransel/node-talib) | Technical analysis library for Node.js with indicators implemented in C. | oransel | 978 |
+| [node-talib](https://github.com/oransel/node-talib) | Technical analysis library for Node.js with indicators implemented in C. | oransel | 977 |
 | [openboxes](https://github.com/openboxes/openboxes) | Warehouse management system for tracking inventory and stock movements in healthcare facilities. | openboxes | 939 |
 | [ibeam](https://github.com/Voyz/ibeam) | Tool that automates login and maintenance of the Interactive Brokers Client Portal Web API Gateway. | Voyz | 867 |
 | [alltheplaces](https://github.com/alltheplaces/alltheplaces) | Scrapy spiders that extract location data from public websites and output it as GeoJSON. | alltheplaces | 854 |
 | [yahoo-finance2](https://github.com/gadicc/yahoo-finance2) | Unofficial Yahoo Finance API client with a CLI, MCP server, and agent skill. | gadicc | 821 |
 | [masto.js](https://github.com/neet/masto.js) | Universal Mastodon API client library for JavaScript. | neet | 782 |
-| [bygga](https://github.com/Nutlope/bygga) | Generates animated, step-by-step 3D assembly guides for IKEA furniture from scanned paper manuals. | Nutlope | 754 |
+| [bygga](https://github.com/Nutlope/bygga) | Generates animated, step-by-step 3D assembly guides for IKEA furniture from scanned paper manuals. | Nutlope | 756 |
 | [twurple](https://github.com/twurple/twurple) | TypeScript library for Twitch API access, chat bots, and PubSub and EventSub event subscriptions. | twurple | 753 |
-| [worldcup](https://github.com/openfootball/worldcup) | Open public domain football datasets in Football.TXT format for World Cup tournaments and qualifiers. | openfootball | 710 |
+| [worldcup](https://github.com/openfootball/worldcup) | Open public domain football datasets in Football.TXT format for World Cup tournaments and qualifiers. | openfootball | 711 |
 | [signal](https://github.com/mautrix/signal) | Matrix bridge that puppets a Signal account, relaying messages between Matrix and Signal. | mautrix | 684 |
 | [go](https://github.com/mautrix/go) | Golang framework for building Matrix clients, bots and appservices. | mautrix | 677 |
 | [playlistor](https://github.com/akornor/playlistor) | Converter between Apple Music and Spotify playlists, built with Django and Celery. | akornor | 676 |
@@ -296,7 +297,7 @@
 | [candlestick](https://github.com/cm45t3r/candlestick) | Library for detecting candlestick chart patterns in market data, used for algorithmic trading and backtesting. | cm45t3r | 548 |
 | [analytics](https://github.com/vercel/analytics) | Privacy-friendly library for collecting real-time web traffic insights. | vercel | 521 |
 | [worldcup.json](https://github.com/openfootball/worldcup.json) | Open public domain World Cup and club football data in JSON, with no API key required. | openfootball | 485 |
-| [discord-backup](https://github.com/Androz2091/discord-backup) | Framework for backing up and restoring Discord server structure and content using discord.js v13. | Androz2091 | 482 |
+| [discord-backup](https://github.com/Androz2091/discord-backup) | Framework for backing up and restoring Discord server structure and content using discord.js v13. | Androz2091 | 483 |
 | [RatioMaster.NET](https://github.com/NikolayIT/RatioMaster.NET) | Standalone app that fakes the upload and download statistics reported to BitTorrent trackers without transferring data. | NikolayIT | 431 |
 | [spicetify-dynamic-theme](https://github.com/JulienMaille/spicetify-dynamic-theme) | Spicetify theme with light and dark modes that derives colors from album art. | JulienMaille | 373 |
 | [PCSC](https://github.com/LudovicRousseau/PCSC) | pcsc-lite, an implementation of the PC/SC API for communicating with smart cards. | LudovicRousseau | 363 |
@@ -306,15 +307,15 @@
 | [mon-entreprise](https://github.com/betagouv/mon-entreprise) | Official French assistant for entrepreneurs that simulates business charges and related obligations. | betagouv | 338 |
 | [aliexpress-product-scraper](https://github.com/sudheer-ranga/aliexpress-product-scraper) | Scraper that returns AliExpress product details as JSON, including reviews, variants, shipping and images. | sudheer-ranga | 335 |
 | [free-email-domains](https://github.com/microlinkhq/free-email-domains) | Single list of over 30,000 free and disposable email domains, checked against DNS daily, for blocklists. | microlinkhq | 299 |
-| [cartes](https://github.com/cartesapp/cartes) 🗄️ | Former web app for a public map of climate-friendly cycling and public transport; moved to Codeberg. | cartesapp | 291 |
+| [cartes](https://github.com/cartesapp/cartes) 🗄️ | Former web app for a public map of climate-friendly cycling and public transport; moved to Codeberg. | cartesapp | 290 |
 | [stremio-account-bootstrapper](https://github.com/DryKillLogic/stremio-account-bootstrapper) | Tool for setting up Stremio and Nuvio accounts with a few clicks. | DryKillLogic | 284 |
 | [matrix-bot-sdk](https://github.com/turt2live/matrix-bot-sdk) | TypeScript and JavaScript SDK for building Matrix bots. | turt2live | 278 |
 | [beta.gouv.fr](https://github.com/betagouv/beta.gouv.fr) | Source code for the public website of the beta.gouv.fr government programme. | betagouv | 268 |
 | [cookie-es](https://github.com/unjs/cookie-es) | Universal JavaScript parser and serializer for Cookie and Set-Cookie headers. | unjs | 255 |
 | [refref](https://github.com/amicalhq/refref) | Platform for running referral and affiliate marketing programs with loyalty features. | amicalhq | 253 |
-| [mattermost-plugin-jitsi](https://github.com/mattermost-community/mattermost-plugin-jitsi) | Plugin that adds Jitsi video calls to Mattermost for starting meetings within channels. | mattermost-community | 240 |
+| [mattermost-plugin-jitsi](https://github.com/mattermost-community/mattermost-plugin-jitsi) | Plugin that adds Jitsi video calls to Mattermost for starting meetings within channels. | mattermost-community | 239 |
 | [academia-hugo](https://github.com/gethugothemes/academia-hugo) | Hugo theme for academic resumes, publications, talks, and documentation sites. | gethugothemes | 231 |
-| [messages](https://github.com/suitenumerique/messages) | Collaborative inbox application written in Python for shared message handling. | suitenumerique | 216 |
+| [messages](https://github.com/suitenumerique/messages) | Collaborative inbox application written in Python for shared message handling. | suitenumerique | 217 |
 | [nodejs-order-book](https://github.com/fasenderos/nodejs-order-book) | Low-latency limit order book and matching engine for Node.js and TypeScript trading systems. | fasenderos | 212 |
 | [unipdf-cli](https://github.com/unidoc/unipdf-cli) | Command-line tool for processing PDF files using the UniPDF Go library. | unidoc | 176 |
 | [adresse.data.gouv.fr](https://github.com/BaseAdresseNationale/adresse.data.gouv.fr) | Official website of the French national address base, offering address data and open datasets. | BaseAdresseNationale | 171 |
@@ -334,7 +335,7 @@
 | [adyen-node-online-payments](https://github.com/adyen-examples/adyen-node-online-payments) | Example Node.js/Express site accepting cards, wallets, and local payment methods through Adyen. | adyen-examples | 71 |
 | [pylegifrance](https://github.com/pylegifrance/pylegifrance) | Python library that simplifies querying legal content from the Légifrance database. | pylegifrance | 62 |
 | [onesignal-node-api](https://github.com/OneSignal/onesignal-node-api) | Node.js client for the OneSignal REST API to send notifications and in-app messages. | OneSignal | 53 |
-| [torrent-search-mcp](https://github.com/philogicae/torrent-search-mcp) | MCP server, API and web UI for searching torrents programmatically. | philogicae | 51 |
+| [torrent-search-mcp](https://github.com/philogicae/torrent-search-mcp) | MCP server, API and web UI for searching torrents programmatically. | philogicae | 52 |
 | [TooGoodToGo-CLI](https://github.com/peterschwps/TooGoodToGo-CLI) | Command-line client for Too Good To Go that automates the full checkout process. | peterschwps | 33 |
 | [noupload](https://github.com/shockz09/noupload) | Browser-based PDF, image, audio and QR tools that process files locally without uploading them. | shockz09 | 25 |
 | [prajwalsouza.github.io](https://github.com/prajwalsouza/prajwalsouza.github.io) |  | prajwalsouza | 21 |

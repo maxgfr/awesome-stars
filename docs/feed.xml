@@ -3,8 +3,156 @@
   <title>maxgfr's latest GitHub stars</title>
   <link href="https://maxgfr.github.io/awesome-stars/"/>
   <id>https://maxgfr.github.io/awesome-stars/</id>
-  <updated>2026-12-03T19:48:51Z</updated>
+  <updated>2026-12-04T11:18:38Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>laravel/rust</title>
+    <link href="https://github.com/laravel/rust"/>
+    <id>https://github.com/laravel/rust</id>
+    <updated>2026-12-04T11:18:38Z</updated>
+    <author><name>laravel</name></author>
+    <summary>Full-stack web framework written in Rust for building ambitious web applications. · Rust</summary>
+  </entry>
+  <entry>
+    <title>serversideup/docker-php</title>
+    <link href="https://github.com/serversideup/docker-php"/>
+    <id>https://github.com/serversideup/docker-php</id>
+    <updated>2026-12-04T11:17:24Z</updated>
+    <author><name>serversideup</name></author>
+    <summary>Production-ready Docker images for PHP, optimized for Laravel, WordPress, and other PHP applications. · Shell · docker, docker-image, laravel, nginx, php</summary>
+    <category term="docker"/>
+    <category term="docker-image"/>
+    <category term="laravel"/>
+    <category term="nginx"/>
+    <category term="php"/>
+  </entry>
+  <entry>
+    <title>focus-trap/focus-trap-react</title>
+    <link href="https://github.com/focus-trap/focus-trap-react"/>
+    <id>https://github.com/focus-trap/focus-trap-react</id>
+    <updated>2026-12-04T11:17:07Z</updated>
+    <author><name>focus-trap</name></author>
+    <summary>A React component that traps focus within an element, for accessible modals and dialogs. · JavaScript · dependabot, focus-trap, react-a11y, tappable</summary>
+    <category term="dependabot"/>
+    <category term="focus-trap"/>
+    <category term="react-a11y"/>
+    <category term="tappable"/>
+  </entry>
+  <entry>
+    <title>celabshq/libcrux</title>
+    <link href="https://github.com/celabshq/libcrux"/>
+    <id>https://github.com/celabshq/libcrux</id>
+    <updated>2026-12-04T07:58:45Z</updated>
+    <author><name>celabshq</name></author>
+    <summary>Formally verified cryptography library providing verified implementations of cryptographic primitives and signatures. · C · cryptography, encryption, formal-verification, signatures</summary>
+    <category term="cryptography"/>
+    <category term="encryption"/>
+    <category term="formal-verification"/>
+    <category term="signatures"/>
+  </entry>
+  <entry>
+    <title>RustCrypto/KEMs</title>
+    <link href="https://github.com/RustCrypto/KEMs"/>
+    <id>https://github.com/RustCrypto/KEMs</id>
+    <updated>2026-12-04T07:58:41Z</updated>
+    <author><name>RustCrypto</name></author>
+    <summary>Collection of pure Rust implementations of key encapsulation mechanisms. · Rust</summary>
+  </entry>
+  <entry>
+    <title>RustCrypto/signatures</title>
+    <link href="https://github.com/RustCrypto/signatures"/>
+    <id>https://github.com/RustCrypto/signatures</id>
+    <updated>2026-12-04T07:58:36Z</updated>
+    <author><name>RustCrypto</name></author>
+    <summary>Pure Rust implementations of digital signature algorithms, including DSA, ECDSA, and Ed25519. · Rust · dsa, ecdsa, ed25519, rust, signatures</summary>
+    <category term="dsa"/>
+    <category term="ecdsa"/>
+    <category term="ed25519"/>
+    <category term="rust"/>
+    <category term="signatures"/>
+  </entry>
+  <entry>
+    <title>RustCrypto/elliptic-curves</title>
+    <link href="https://github.com/RustCrypto/elliptic-curves"/>
+    <id>https://github.com/RustCrypto/elliptic-curves</id>
+    <updated>2026-12-04T07:58:34Z</updated>
+    <author><name>RustCrypto</name></author>
+    <summary>Pure Rust implementations of elliptic curves, including NIST P-curves, secp256k1, and SM2. · Rust · ecdsa, nist, rust, schnorr, taproot</summary>
+    <category term="ecdsa"/>
+    <category term="nist"/>
+    <category term="rust"/>
+    <category term="schnorr"/>
+    <category term="taproot"/>
+  </entry>
+  <entry>
+    <title>dalek-cryptography/curve25519-dalek</title>
+    <link href="https://github.com/dalek-cryptography/curve25519-dalek"/>
+    <id>https://github.com/dalek-cryptography/curve25519-dalek</id>
+    <updated>2026-12-04T07:58:33Z</updated>
+    <author><name>dalek-cryptography</name></author>
+    <summary>Pure Rust implementation of group operations on Ristretto and Curve25519 for elliptic curve cryptography. · Lean · cryptography, curve25519, edwards-curve, elliptic-curves, montgomery</summary>
+    <category term="cryptography"/>
+    <category term="curve25519"/>
+    <category term="edwards-curve"/>
+    <category term="elliptic-curves"/>
+    <category term="montgomery"/>
+  </entry>
+  <entry>
+    <title>dtolnay/thiserror</title>
+    <link href="https://github.com/dtolnay/thiserror"/>
+    <id>https://github.com/dtolnay/thiserror</id>
+    <updated>2026-12-04T07:58:30Z</updated>
+    <author><name>dtolnay</name></author>
+    <summary>Rust derive macro for implementing the Error trait on struct and enum error types. · Rust</summary>
+  </entry>
+  <entry>
+    <title>rust-random/getrandom</title>
+    <link href="https://github.com/rust-random/getrandom"/>
+    <id>https://github.com/rust-random/getrandom</id>
+    <updated>2026-12-04T07:58:26Z</updated>
+    <author><name>rust-random</name></author>
+    <summary>Small cross-platform Rust library for retrieving random data from the operating system source. · Rust</summary>
+  </entry>
+  <entry>
+    <title>RustCrypto/KDFs</title>
+    <link href="https://github.com/RustCrypto/KDFs"/>
+    <id>https://github.com/RustCrypto/KDFs</id>
+    <updated>2026-12-04T07:58:21Z</updated>
+    <author><name>RustCrypto</name></author>
+    <summary>Collection of pure Rust key derivation functions. · Rust</summary>
+  </entry>
+  <entry>
+    <title>RustCrypto/AEADs</title>
+    <link href="https://github.com/RustCrypto/AEADs"/>
+    <id>https://github.com/RustCrypto/AEADs</id>
+    <updated>2026-12-04T07:58:20Z</updated>
+    <author><name>RustCrypto</name></author>
+    <summary>Collection of pure Rust authenticated encryption with associated data ciphers. · Rust</summary>
+  </entry>
+  <entry>
+    <title>RustCrypto/utils</title>
+    <link href="https://github.com/RustCrypto/utils"/>
+    <id>https://github.com/RustCrypto/utils</id>
+    <updated>2026-12-04T07:58:13Z</updated>
+    <author><name>RustCrypto</name></author>
+    <summary>Utility crates shared across RustCrypto projects. · Rust</summary>
+  </entry>
+  <entry>
+    <title>BLAKE3-team/BLAKE3</title>
+    <link href="https://github.com/BLAKE3-team/BLAKE3"/>
+    <id>https://github.com/BLAKE3-team/BLAKE3</id>
+    <updated>2026-12-04T07:57:58Z</updated>
+    <author><name>BLAKE3-team</name></author>
+    <summary>Official Rust and C implementations of the BLAKE3 cryptographic hash function. · Assembly</summary>
+  </entry>
+  <entry>
+    <title>bugsink/bugsink</title>
+    <link href="https://github.com/bugsink/bugsink"/>
+    <id>https://github.com/bugsink/bugsink</id>
+    <updated>2026-12-03T19:56:09Z</updated>
+    <author><name>bugsink</name></author>
+    <summary>Error tracking system designed to be simple to set up and use. · Python</summary>
+  </entry>
   <entry>
     <title>Notifuse/notifuse</title>
     <link href="https://github.com/Notifuse/notifuse"/>
@@ -408,179 +556,5 @@
     <updated>2026-11-21T14:30:22Z</updated>
     <author><name>Droid-Deck</name></author>
     <summary>Adds the SteamOS experience to Android devices. · Kotlin</summary>
-  </entry>
-  <entry>
-    <title>brunodev85/winlator</title>
-    <link href="https://github.com/brunodev85/winlator"/>
-    <id>https://github.com/brunodev85/winlator</id>
-    <updated>2026-11-21T14:29:39Z</updated>
-    <author><name>brunodev85</name></author>
-    <summary>Runs Windows applications on Android using Wine with Box86 and Box64 emulation. · C</summary>
-  </entry>
-  <entry>
-    <title>utkarshdalal/GameNative</title>
-    <link href="https://github.com/utkarshdalal/GameNative"/>
-    <id>https://github.com/utkarshdalal/GameNative</id>
-    <updated>2026-11-21T13:28:23Z</updated>
-    <author><name>utkarshdalal</name></author>
-    <summary>Android app for playing PC games with Steam, Epic, GOG and Amazon library integrations. · Kotlin · gaming, mobile-gaming, pc-gaming, steam</summary>
-    <category term="gaming"/>
-    <category term="mobile-gaming"/>
-    <category term="pc-gaming"/>
-    <category term="steam"/>
-  </entry>
-  <entry>
-    <title>zml/zml</title>
-    <link href="https://github.com/zml/zml"/>
-    <id>https://github.com/zml/zml</id>
-    <updated>2026-11-21T12:38:45Z</updated>
-    <author><name>zml</name></author>
-    <summary>Machine learning inference framework in Zig, targeting any model and hardware via XLA and MLIR. · Zig · ai, bazel, hpc, inference, xla</summary>
-    <category term="ai"/>
-    <category term="bazel"/>
-    <category term="hpc"/>
-    <category term="inference"/>
-    <category term="xla"/>
-  </entry>
-  <entry>
-    <title>teamchong/pxpipe</title>
-    <link href="https://github.com/teamchong/pxpipe"/>
-    <id>https://github.com/teamchong/pxpipe</id>
-    <updated>2026-11-21T10:27:13Z</updated>
-    <author><name>teamchong</name></author>
-    <summary>Reduces Claude Code token usage by rendering text context as images. · TypeScript</summary>
-  </entry>
-  <entry>
-    <title>elementalsouls/Claude-BugHunter</title>
-    <link href="https://github.com/elementalsouls/Claude-BugHunter"/>
-    <id>https://github.com/elementalsouls/Claude-BugHunter</id>
-    <updated>2026-11-18T19:33:20Z</updated>
-    <author><name>elementalsouls</name></author>
-    <summary>Claude Code skill bundle for bug hunting and red-team work across 24 core vulnerability classes. · Python · ai-security, anthropic, application-security, bug-bounty, bugbounty</summary>
-    <category term="ai-security"/>
-    <category term="anthropic"/>
-    <category term="application-security"/>
-    <category term="bug-bounty"/>
-    <category term="bugbounty"/>
-  </entry>
-  <entry>
-    <title>endurain-project/endurain</title>
-    <link href="https://github.com/endurain-project/endurain"/>
-    <id>https://github.com/endurain-project/endurain</id>
-    <updated>2026-11-18T19:32:40Z</updated>
-    <author><name>endurain-project</name></author>
-    <summary>Self-hosted fitness tracking service that gives users full control over their data and hosting. · Python</summary>
-  </entry>
-  <entry>
-    <title>irbis-sh/zen-desktop</title>
-    <link href="https://github.com/irbis-sh/zen-desktop"/>
-    <id>https://github.com/irbis-sh/zen-desktop</id>
-    <updated>2026-11-18T15:35:52Z</updated>
-    <author><name>irbis-sh</name></author>
-    <summary>System-wide ad blocker and privacy guard for Windows, macOS, and Linux. · Go · ad-block, ad-blocker, ad-blocking, adblock, adblocker</summary>
-    <category term="ad-block"/>
-    <category term="ad-blocker"/>
-    <category term="ad-blocking"/>
-    <category term="adblock"/>
-    <category term="adblocker"/>
-  </entry>
-  <entry>
-    <title>0xPlaygrounds/rig</title>
-    <link href="https://github.com/0xPlaygrounds/rig"/>
-    <id>https://github.com/0xPlaygrounds/rig</id>
-    <updated>2026-11-18T14:46:45Z</updated>
-    <author><name>0xPlaygrounds</name></author>
-    <summary>Rust framework for building modular, scalable LLM applications and AI agents. · Rust · agent, ai, artificial-intelligence, automation, generative-ai</summary>
-    <category term="agent"/>
-    <category term="ai"/>
-    <category term="artificial-intelligence"/>
-    <category term="automation"/>
-    <category term="generative-ai"/>
-  </entry>
-  <entry>
-    <title>developer0hye/office2pdf</title>
-    <link href="https://github.com/developer0hye/office2pdf"/>
-    <id>https://github.com/developer0hye/office2pdf</id>
-    <updated>2026-11-18T10:45:37Z</updated>
-    <author><name>developer0hye</name></author>
-    <summary>Rust library and CLI converting DOCX, XLSX, and PPTX files to PDF without LibreOffice or Chromium. · Rust · docx, msoffice, office2pdf, pptx, xlsx</summary>
-    <category term="docx"/>
-    <category term="msoffice"/>
-    <category term="office2pdf"/>
-    <category term="pptx"/>
-    <category term="xlsx"/>
-  </entry>
-  <entry>
-    <title>cloud-ru-tech/mcp-server-mattermost</title>
-    <link href="https://github.com/cloud-ru-tech/mcp-server-mattermost"/>
-    <id>https://github.com/cloud-ru-tech/mcp-server-mattermost</id>
-    <updated>2026-11-17T16:30:57Z</updated>
-    <author><name>cloud-ru-tech</name></author>
-    <summary>MCP server that gives AI assistants access to Mattermost channels, messages, and files. · Python · ai, claude, cursor, fastmcp, llm</summary>
-    <category term="ai"/>
-    <category term="claude"/>
-    <category term="cursor"/>
-    <category term="fastmcp"/>
-    <category term="llm"/>
-  </entry>
-  <entry>
-    <title>ankitpokhrel/jira-cli</title>
-    <link href="https://github.com/ankitpokhrel/jira-cli"/>
-    <id>https://github.com/ankitpokhrel/jira-cli</id>
-    <updated>2026-11-17T11:22:26Z</updated>
-    <author><name>ankitpokhrel</name></author>
-    <summary>Interactive command-line client for Jira issues. · Go · atlassian, cli, cli-app, command-line, command-line-tool</summary>
-    <category term="atlassian"/>
-    <category term="cli"/>
-    <category term="cli-app"/>
-    <category term="command-line"/>
-    <category term="command-line-tool"/>
-  </entry>
-  <entry>
-    <title>nkarasiak/qgis-mcp</title>
-    <link href="https://github.com/nkarasiak/qgis-mcp"/>
-    <id>https://github.com/nkarasiak/qgis-mcp</id>
-    <updated>2026-11-17T10:31:37Z</updated>
-    <author><name>nkarasiak</name></author>
-    <summary>Connects QGIS to AI agents through the Model Context Protocol (MCP). · Python</summary>
-  </entry>
-  <entry>
-    <title>vercel-labs/ui</title>
-    <link href="https://github.com/vercel-labs/ui"/>
-    <id>https://github.com/vercel-labs/ui</id>
-    <updated>2026-11-17T10:23:03Z</updated>
-    <author><name>vercel-labs</name></author>
-    <summary>Library of behaviors that lets agents build and drive user interfaces, with accessibility support. · TypeScript · accessibility, agent, agents, ai, angular</summary>
-    <category term="accessibility"/>
-    <category term="agent"/>
-    <category term="agents"/>
-    <category term="ai"/>
-    <category term="angular"/>
-  </entry>
-  <entry>
-    <title>nightly-labs/openbot</title>
-    <link href="https://github.com/nightly-labs/openbot"/>
-    <id>https://github.com/nightly-labs/openbot</id>
-    <updated>2026-11-17T10:22:34Z</updated>
-    <author><name>nightly-labs</name></author>
-    <summary>Local-first desktop app that runs persistent AI agents like Codex and Claude in separate workspaces. · TypeScript · ai-agents, bun, codex, electron, local-first</summary>
-    <category term="ai-agents"/>
-    <category term="bun"/>
-    <category term="codex"/>
-    <category term="electron"/>
-    <category term="local-first"/>
-  </entry>
-  <entry>
-    <title>sqlc-dev/sqlc</title>
-    <link href="https://github.com/sqlc-dev/sqlc"/>
-    <id>https://github.com/sqlc-dev/sqlc</id>
-    <updated>2026-11-16T17:44:55Z</updated>
-    <author><name>sqlc-dev</name></author>
-    <summary>Generates type-safe Go and Kotlin code from SQL queries for MySQL and PostgreSQL databases. · Go · code-generator, go, kotlin, mysql, orm</summary>
-    <category term="code-generator"/>
-    <category term="go"/>
-    <category term="kotlin"/>
-    <category term="mysql"/>
-    <category term="orm"/>
   </entry>
 </feed>

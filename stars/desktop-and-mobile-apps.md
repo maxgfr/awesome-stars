@@ -5,81 +5,81 @@
 | Name | Description | Author | Stars |
 |---|---|---|---:|
 | [flutter](https://github.com/flutter/flutter) | Open-source UI framework for building natively compiled mobile, web, and desktop apps from Dart. | flutter | 182k |
-| [scrcpy](https://github.com/Genymobile/scrcpy) | Displays and controls Android devices from a computer, with camera mirroring via FFmpeg and libav. | Genymobile | 156k |
+| [scrcpy](https://github.com/Genymobile/scrcpy) | Displays and controls Android devices from a computer, with camera mirroring via FFmpeg and libav. | Genymobile | 157k |
 | [PowerToys](https://github.com/microsoft/PowerToys) | Windows utilities that boost productivity and customisation, including FancyZones and Color Picker. | microsoft | 142k |
 | [rustdesk](https://github.com/rustdesk/rustdesk) | Open-source remote desktop application for self-hosting, as an alternative to TeamViewer. | rustdesk | 133k |
 | [react-native](https://github.com/react/react-native) | Framework for building native mobile applications for iOS and Android using React. | react | 127k |
 | [electron](https://github.com/electron/electron) | Framework for building cross-platform desktop applications using JavaScript, HTML, and CSS. | electron | 124k |
-| [tauri](https://github.com/tauri-apps/tauri) | Framework for building small, fast, secure desktop and mobile apps with a web frontend. | tauri-apps | 113k |
+| [tauri](https://github.com/tauri-apps/tauri) | Framework for building small, fast, secure desktop and mobile apps with a web frontend. | tauri-apps | 114k |
 | [localsend](https://github.com/localsend/localsend) | Open-source, cross-platform file sharing app that serves as an alternative to AirDrop. | localsend | 102k |
-| [ladybird](https://github.com/LadybirdBrowser/ladybird) | Independent web browser and browser engine project aiming to be fully independent of other engines. | LadybirdBrowser | 70.3k |
+| [ladybird](https://github.com/LadybirdBrowser/ladybird) | Independent web browser and browser engine project aiming to be fully independent of other engines. | LadybirdBrowser | 70.4k |
 | [termux-app](https://github.com/termux/termux-app) | Terminal emulator application for Android with extensible packages for a Linux-style environment. | termux | 66.3k |
 | [Magisk](https://github.com/topjohnwu/Magisk) | Systemless root solution for Android devices, patching the boot image to manage root access. | topjohnwu | 64.5k |
 | [drawio-desktop](https://github.com/jgraph/drawio-desktop) | Electron-based desktop build of the draw.io diagram editor. | jgraph | 64.3k |
 | [Pake](https://github.com/tw93/Pake) | Command-line tool that packages any website as a lightweight desktop app for macOS, Windows, and Linux. | tw93 | 64.2k |
-| [cleanyourtv](https://github.com/Gathin23/cleanyourtv) | Removes bloatware from Android and Google TV devices over Wi-Fi and adds a cleaner home screen. | Gathin23 | 62.8k |
+| [cleanyourtv](https://github.com/Gathin23/cleanyourtv) | Removes bloatware from Android and Google TV devices over Wi-Fi and adds a cleaner home screen. | Gathin23 | 63.1k |
 | [expo](https://github.com/expo/expo) | Open-source framework for building universal native apps with React for Android, iOS and web. | expo | 54k |
-| [spotube](https://github.com/team-spotube/spotube) | Open-source music streaming client for desktop and mobile, built with Flutter. | team-spotube | 51.1k |
+| [spotube](https://github.com/team-spotube/spotube) | Open-source music streaming client for desktop and mobile, built with Flutter. | team-spotube | 51.2k |
 | [Files](https://github.com/files-community/Files) | A modern file manager for organizing files and folders. | files-community | 47k |
-| [desktop](https://github.com/zen-browser/desktop) | Firefox-based web browser focused on a calmer browsing experience. | zen-browser | 46.1k |
+| [desktop](https://github.com/zen-browser/desktop) | Firefox-based web browser focused on a calmer browsing experience. | zen-browser | 46.2k |
 | [architecture-samples](https://github.com/android/architecture-samples) | Sample Android app collection showing architecture tools and patterns for Android apps. | android | 45.9k |
 | [Alamofire](https://github.com/Alamofire/Alamofire) | Swift networking library for HTTP requests, with support for certificate pinning. | Alamofire | 42.4k |
-| [ShareX](https://github.com/ShareX/ShareX) | Free open-source tool for capturing screen areas and sharing images, text, and files. | ShareX | 41.6k |
-| [Handy](https://github.com/cjpais/Handy) | Open source desktop application that performs speech-to-text transcription completely offline. | cjpais | 41.3k |
+| [ShareX](https://github.com/ShareX/ShareX) | Free open-source tool for capturing screen areas and sharing images, text, and files. | ShareX | 41.7k |
+| [Handy](https://github.com/cjpais/Handy) | Open source desktop application that performs speech-to-text transcription completely offline. | cjpais | 41.4k |
 | [nw.js](https://github.com/nwjs/nw.js) | Runtime for building desktop apps with web technologies that can call Node.js modules directly. | nwjs | 41.1k |
 | [NewPipe](https://github.com/TeamNewPipe/NewPipe) | Lightweight free Android front-end for streaming and downloading media from video services. | TeamNewPipe | 41.1k |
 | [Hyprland](https://github.com/hyprwm/Hyprland) | Dynamic tiling Wayland compositor with a strong focus on customizable appearance. | hyprwm | 40.9k |
 | [spacedrive](https://github.com/spacedriveapp/spacedrive) | Cross-platform open source file explorer built on a distributed virtual filesystem in Rust. | spacedriveapp | 39.7k |
 | [Folo](https://github.com/RSSNext/Folo) | AI-powered RSS reader for following feeds, built on RSSHub. | RSSNext | 39.4k |
 | [rufus](https://github.com/pbatard/rufus) | Utility for formatting and creating bootable USB drives from ISO images, with BIOS and UEFI support. | pbatard | 38.6k |
-| [bitchat](https://github.com/permissionlesstech/bitchat) | Decentralized Bluetooth mesh chat app with end-to-end encryption for iOS and macOS. | permissionlesstech | 37.2k |
+| [bitchat](https://github.com/permissionlesstech/bitchat) | Decentralized Bluetooth mesh chat app with end-to-end encryption for iOS and macOS. | permissionlesstech | 37.3k |
 | [UTM](https://github.com/utmapp/UTM) | Virtual machine app for running virtual machines on iOS and macOS, built on QEMU. | utmapp | 37.2k |
 | [SmartTube](https://github.com/yuliskov/SmartTube) | Android TV app for browsing media content according to user-defined rules. | yuliskov | 36.9k |
 | [etcher](https://github.com/balena-io/etcher) | Desktop tool for safely flashing OS images to SD cards and USB drives. | balena-io | 34.8k |
 | [pear-desktop](https://github.com/pear-devs/pear-desktop) | Desktop app built with Electron that extends a music player with extra features and plugins. | pear-devs | 34.2k |
 | [tdesktop](https://github.com/telegramdesktop/tdesktop) | Desktop messaging app for Telegram on multiple platforms. | telegramdesktop | 33.8k |
-| [deskflow](https://github.com/deskflow/deskflow) | Software for sharing one keyboard and mouse across multiple computers over a network. | deskflow | 32.1k |
+| [deskflow](https://github.com/deskflow/deskflow) | Software for sharing one keyboard and mouse across multiple computers over a network. | deskflow | 32.2k |
 | [flameshot](https://github.com/flameshot-org/flameshot) | Screenshot application with simple capture tools and cross-platform support for desktop systems. | flameshot-org | 31.8k |
-| [koreader](https://github.com/koreader/koreader) | Ebook reader application for e-ink and mobile devices supporting PDF, DjVu, EPUB, and other formats. | koreader | 31.5k |
+| [koreader](https://github.com/koreader/koreader) | Ebook reader application for e-ink and mobile devices supporting PDF, DjVu, EPUB, and other formats. | koreader | 31.6k |
 | [calculator](https://github.com/microsoft/calculator) | Source code for the Windows Calculator app, which ships with Windows. | microsoft | 31.1k |
 | [librepods](https://github.com/librepods-org/librepods) | Open-source Android app that frees AirPods from Apple's ecosystem, with battery and ear detection. | librepods-org | 31.1k |
 | [Signal-Android](https://github.com/signalapp/Signal-Android) | Signal private messaging application for Android. | signalapp | 29.7k |
 | [SwitchHosts](https://github.com/oldj/SwitchHosts) | Desktop app for quickly switching between multiple hosts file configurations. | oldj | 27.5k |
 | [readest](https://github.com/readest/readest) | Cross-platform ebook reader with Calibre integration for reading and managing books. | readest | 27k |
 | [calibre](https://github.com/kovidgoyal/calibre) | Source code for calibre, a desktop ebook manager for organizing, converting, and reading ebooks. | kovidgoyal | 26.6k |
-| [Cap](https://github.com/CapSoftware/Cap) | Open source screen recorder for creating shareable recordings, as an alternative to Loom. | CapSoftware | 25.9k |
+| [Cap](https://github.com/CapSoftware/Cap) | Open source screen recorder for creating shareable recordings, as an alternative to Loom. | CapSoftware | 26k |
 | [react-navigation](https://github.com/react-navigation/react-navigation) | Routing and navigation library for React Native and web apps. | react-navigation | 24.5k |
 | [brave-browser](https://github.com/brave/brave-browser) | Source code for the Brave web browser on Android, iOS, Linux, macOS, and Windows. | brave | 24.4k |
-| [super-productivity](https://github.com/super-productivity/super-productivity) | Offline-first, open source to-do list, time tracker and daily planner for focused personal work. | super-productivity | 24.3k |
+| [super-productivity](https://github.com/super-productivity/super-productivity) | Offline-first, open source to-do list, time tracker and daily planner for focused personal work. | super-productivity | 24.4k |
 | [electron-react-boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate) | Boilerplate for cross-platform desktop apps built with Electron, React, and ESLint. | electron-react-boilerplate | 24.2k |
-| [DroidDeck](https://github.com/Droid-Deck/DroidDeck) 🆕 | Adds the SteamOS experience to Android devices. | Droid-Deck | 23.3k |
-| [helium](https://github.com/imputnet/helium) | Privacy-focused Chromium-based web browser. | imputnet | 23.3k |
+| [DroidDeck](https://github.com/Droid-Deck/DroidDeck) 🆕 | Adds the SteamOS experience to Android devices. | Droid-Deck | 23.5k |
+| [helium](https://github.com/imputnet/helium) | Privacy-focused Chromium-based web browser. | imputnet | 23.4k |
 | [Bulk-Crap-Uninstaller](https://github.com/BCUninstaller/Bulk-Crap-Uninstaller) | Windows utility for removing many unwanted applications at once, including leftover cleanup. | BCUninstaller | 23k |
 | [SwiftyJSON](https://github.com/SwiftyJSON/SwiftyJSON) | Swift library for parsing and handling JSON data with a simpler, safer API. | SwiftyJSON | 22.9k |
 | [pdfcraft](https://github.com/storytold/pdfcraft) | Open-source PDF reader and editor written from scratch in pure Rust. | storytold | 22.5k |
-| [Obtainium](https://github.com/ImranR98/Obtainium) | Android app that gets app updates directly from their source, such as APK releases. | ImranR98 | 22.2k |
+| [Obtainium](https://github.com/ImranR98/Obtainium) | Android app that gets app updates directly from their source, such as APK releases. | ImranR98 | 22.3k |
 | [desktop](https://github.com/desktop/desktop) | A GUI application for working with Git and GitHub, built on Electron. | desktop | 22.2k |
-| [gpui-kit](https://github.com/longbridge/gpui-kit) | Rust GUI component library for building cross-platform desktop applications with GPUI. | longbridge | 21.9k |
+| [gpui-kit](https://github.com/longbridge/gpui-kit) | Rust GUI component library for building cross-platform desktop applications with GPUI. | longbridge | 22k |
 | [deskreen](https://github.com/pavlobu/deskreen) | Turns any device with a web browser into a secondary screen for your computer. | pavlobu | 21.9k |
 | [xbmc](https://github.com/xbmc/xbmc) | Open-source media center software for playing digital media on home theater devices. | xbmc | 21.6k |
 | [ish](https://github.com/ish-app/ish) | Linux shell environment for iOS, running an emulated x86 Linux userspace. | ish-app | 20.8k |
-| [winlator](https://github.com/brunodev85/winlator) 🆕 | Runs Windows applications on Android using Wine with Box86 and Box64 emulation. | brunodev85 | 20.3k |
+| [winlator](https://github.com/brunodev85/winlator) 🆕 | Runs Windows applications on Android using Wine with Box86 and Box64 emulation. | brunodev85 | 20.4k |
 | [ignite](https://github.com/infinitered/ignite) | Boilerplate project, CLI and generators for building React Native apps. | infinitered | 20k |
-| [activitywatch](https://github.com/ActivityWatch/activitywatch) | Open-source, privacy-focused automated time tracker that records computer activity. | ActivityWatch | 19.9k |
+| [activitywatch](https://github.com/ActivityWatch/activitywatch) | Open-source, privacy-focused automated time tracker that records computer activity. | ActivityWatch | 20k |
 | [simplex-chat](https://github.com/simplex-chat/simplex-chat) | Privacy-focused messaging platform with no user identifiers, end-to-end encryption, and apps for mobile and desktop. | simplex-chat | 19.8k |
 | [samples](https://github.com/flutter/samples) | Collection of example and demo apps showing how to use Flutter. | flutter | 19.3k |
 | [WSABuilds](https://github.com/MustardChef/WSABuilds) | Scripts and prebuilt binaries for running Windows Subsystem for Android on Windows 10 and 11. | MustardChef | 19.3k |
 | [social-app](https://github.com/bluesky-social/social-app) | Client application for the Bluesky social network, targeting web, iOS, and Android. | bluesky-social | 18.4k |
 | [sumatrapdf](https://github.com/sumatrapdfreader/sumatrapdf) | Lightweight PDF reader for Windows, written in C and C++ using the Win32 API. | sumatrapdfreader | 18.1k |
 | [Mailspring](https://github.com/Foundry376/Mailspring) | Open-source desktop email client for Mac, Windows, and Linux, built with Electron. | Foundry376 | 18.1k |
-| [hydra](https://github.com/hydralauncher/hydra) | Open-source game launcher and gaming platform for managing games from a single tool. | hydralauncher | 17.9k |
+| [hydra](https://github.com/hydralauncher/hydra) | Open-source game launcher and gaming platform for managing games from a single tool. | hydralauncher | 18k |
 | [capacitor](https://github.com/ionic-team/capacitor) | Runtime for building cross-platform native apps for iOS, Android, and the web from web code. | ionic-team | 17.2k |
 | [Signal-Desktop](https://github.com/signalapp/Signal-Desktop) | Signal private messaging application for Windows, macOS, and Linux. | signalapp | 16.8k |
 | [organicmaps](https://github.com/organicmaps/organicmaps) | Offline maps app for Android and iOS built on crowd-sourced OpenStreetMap data. | organicmaps | 16.2k |
 | [xournalpp](https://github.com/xournalpp/xournalpp) | Handwriting notetaking application with PDF annotation support, written in C++ with GTK3. | xournalpp | 15.8k |
 | [GmsCore](https://github.com/microg/GmsCore) | Free open-source replacement for Google Play Services on Android devices. | microg | 15.6k |
 | [AltStore](https://github.com/altstoreio/AltStore) | Alternative app store for installing apps on non-jailbroken iOS devices. | altstoreio | 15.2k |
-| [LiveContainer](https://github.com/LiveContainer/LiveContainer) | Runs iOS apps without installing them on the device. | LiveContainer | 15k |
+| [LiveContainer](https://github.com/LiveContainer/LiveContainer) | Runs iOS apps without installing them on the device. | LiveContainer | 15.1k |
 | [RetroArch](https://github.com/libretro/RetroArch) | Cross-platform frontend for the libretro API for running emulators and game engines. | libretro | 14.8k |
 | [electron-builder](https://github.com/electron-userland/electron-builder) | Packages and builds distributable Electron apps with built-in auto-update support. | electron-userland | 14.7k |
 | [Playnite](https://github.com/JosefNemec/Playnite) | Video game library manager that unifies games from many third-party launchers and emulators. | JosefNemec | 14.7k |
@@ -122,7 +122,7 @@
 | [Cura](https://github.com/Ultimaker/Cura) | Graphical slicing application for preparing 3D models to print on 3D printers. | Ultimaker | 7.1k |
 | [Shell](https://github.com/moudey/Shell) | Context menu manager for Windows File Explorer that customizes right-click menus via a shell extension. | moudey | 7k |
 | [react-native-device-info](https://github.com/react-native-device-info/react-native-device-info) | Library exposing device information such as model and system version in React Native on iOS and Android. | react-native-device-info | 6.7k |
-| [ludusavi](https://github.com/mtkennerly/ludusavi) | Cross-platform backup tool for PC game saves with both CLI and GUI interfaces. | mtkennerly | 6.6k |
+| [ludusavi](https://github.com/mtkennerly/ludusavi) | Cross-platform backup tool for PC game saves with both CLI and GUI interfaces. | mtkennerly | 6.7k |
 | [ipfs-desktop](https://github.com/ipfs/ipfs-desktop) | Desktop application for managing IPFS on Windows, macOS, and Linux. No maintainer. | ipfs | 6.6k |
 | [facebook-android-sdk](https://github.com/meta/facebook-android-sdk) | Android SDK for integrating apps with the Facebook Platform. | meta | 6.5k |
 | [flat](https://github.com/netless-io/flat) | Web, Windows and macOS client for Agora Flat, an open source online classroom application. | netless-io | 6.4k |
@@ -133,8 +133,8 @@
 | [android](https://github.com/nextcloud/android) | Official Android app for accessing and synchronizing files on a Nextcloud server. | nextcloud | 5.8k |
 | [react-native-boilerplate](https://github.com/thecodingmachine/react-native-boilerplate) | A React Native template for building applications, offering a choice of JavaScript or TypeScript as the language. | thecodingmachine | 5.6k |
 | [rallly](https://github.com/lukevella/rallly) | Open-source scheduling tool for organizing meetings and events with group polls. | lukevella | 5.4k |
-| [feather](https://github.com/claration/feather) | Free on-device app manager for iOS and iPadOS that installs apps using Apple Developer certificates. | claration | 5.3k |
 | [sill](https://github.com/Saffsanity/sill) | Streams any Mac window live to iPhone or iPad with touch, Pencil, trackpad and keyboard input. | Saffsanity | 5.3k |
+| [feather](https://github.com/claration/feather) | Free on-device app manager for iOS and iPadOS that installs apps using Apple Developer certificates. | claration | 5.3k |
 | [wry](https://github.com/tauri-apps/wry) | Cross-platform WebView library in Rust, used by Tauri to render web content in native windows. | tauri-apps | 5.1k |
 | [react-native-webrtc](https://github.com/react-native-webrtc/react-native-webrtc) | WebRTC module for React Native, enabling real-time audio and video communication in apps. | react-native-webrtc | 5k |
 | [NuvioMobile](https://github.com/NuvioMedia/NuvioMobile) | Official mobile app repository for Nuvio, written in Kotlin. | NuvioMedia | 5k |
@@ -150,7 +150,7 @@
 | [react-native-macos](https://github.com/microsoft/react-native-macos) | Framework for building native macOS applications using React and React Native. | microsoft | 4.4k |
 | [react-native-permissions](https://github.com/zoontek/react-native-permissions) | Unified API for requesting and checking app permissions in React Native on iOS, Android and Windows. | zoontek | 4.4k |
 | [android](https://github.com/owncloud/android) | Official ownCloud client app for Android to sync and access files on an ownCloud server. | owncloud | 4.2k |
-| [impactor](https://github.com/claration/impactor) | Cross-platform iOS, iPadOS, and tvOS sideloading app, formerly known as PlumeImpactor. | claration | 4.1k |
+| [impactor](https://github.com/claration/impactor) 🗄️ | Cross-platform iOS, iPadOS, and tvOS sideloading app, formerly known as PlumeImpactor. | claration | 4.1k |
 | [cinny](https://github.com/cinnyapp/cinny) | Web-based Matrix client for chatting over the decentralized Matrix communication protocol. | cinnyapp | 4k |
 | [react-native-share](https://github.com/react-native-share/react-native-share) | Social sharing library for React Native that sends text, files and data to other apps. | react-native-share | 3.9k |
 | [yattee](https://github.com/yattee/yattee) | Privacy-focused video player for iOS, tvOS, and macOS that works with Invidious and Piped. | yattee | 3.9k |
@@ -162,7 +162,7 @@
 | [react-native-keychain](https://github.com/oblador/react-native-keychain) | Keychain access library for React Native to securely store credentials on iOS and Android. | oblador | 3.5k |
 | [iTorrent](https://github.com/XITRIX/iTorrent) | BitTorrent client for iOS 16 and later, built on libtorrent. | XITRIX | 3.4k |
 | [fdroidclient](https://github.com/f-droid/fdroidclient) | Android client for browsing and installing free and open-source apps from F-Droid repositories. | f-droid | 3.4k |
-| [hatchzip](https://github.com/xevrion/hatchzip) | Cross-platform archive extractor for ZIP, 7z, RAR, tar and split archives that extracts in place. | xevrion | 3.3k |
+| [hatchzip](https://github.com/xevrion/hatchzip) | Cross-platform archive extractor for ZIP, 7z, RAR, tar and split archives that extracts in place. | xevrion | 3.4k |
 | [react-native-notifications](https://github.com/wix/react-native-notifications) | Library for handling local and remote push notifications in React Native apps. | wix | 3.3k |
 | [AppAuth-Android](https://github.com/openid/AppAuth-Android) | Android client SDK for authenticating with OAuth 2.0 and OpenID Connect providers. | openid | 3.2k |
 | [sonora](https://github.com/sonorahq/sonora) | Native music streaming client for Apple Music, Deezer, and Navidrome, built with GPUI. | sonorahq | 3.2k |
@@ -199,7 +199,7 @@
 | [FakeTraveler](https://github.com/mcastillof/FakeTraveler) | Android app that mocks the device location, for testing location-based applications. | mcastillof | 1.6k |
 | [okular](https://github.com/KDE/okular) | Document viewer from KDE for reading PDF and other document formats. | KDE | 1.6k |
 | [react-native-onesignal](https://github.com/OneSignal/react-native-onesignal) | React Native plugin for integrating OneSignal push notifications, in-app messages, SMS and email. | OneSignal | 1.6k |
-| [PDF4QT](https://github.com/JakubMelka/PDF4QT) | Open-source C++/Qt PDF toolkit with desktop apps, command-line tools, and a PDF engine. | JakubMelka | 1.5k |
+| [PDF4QT](https://github.com/JakubMelka/PDF4QT) | Open-source C++/Qt PDF toolkit with desktop apps, command-line tools, and a PDF engine. | JakubMelka | 1.6k |
 | [smooth-app](https://github.com/openfoodfacts/smooth-app) | Mobile app for Android and iOS to browse and contribute to the Open Food Facts database, built with Flutter. | openfoodfacts | 1.5k |
 | [react-native-inappbrowser](https://github.com/proyecto26/react-native-inappbrowser) | React Native library for opening web pages in in-app browser tabs on Android and iOS. | proyecto26 | 1.4k |
 | [look](https://github.com/kunkka19xx/look) | Cross-platform, open-source application launcher for macOS, Linux, and Windows, built with GPUI. | kunkka19xx | 1.4k |
@@ -215,7 +215,7 @@
 | [react-native-avoid-softinput](https://github.com/mateusz1913/react-native-avoid-softinput) | Native module that keeps focused inputs from being covered by the soft keyboard in React Native. | mateusz1913 | 804 |
 | [react-native-orientation-locker](https://github.com/wonday/react-native-orientation-locker) | React Native module to detect device orientation changes and lock the screen to an orientation. | wonday | 804 |
 | [freeotp-ios](https://github.com/freeotp/freeotp-ios) |  | freeotp | 773 |
-| [ibis-office](https://github.com/ibisjp/ibis-office) | Office suite in Rust with GPU rendering for editing DOCX, XLSX and PPTX files. | ibisjp | 640 |
+| [ibis-office](https://github.com/ibisjp/ibis-office) | Office suite in Rust with GPU rendering for editing DOCX, XLSX and PPTX files. | ibisjp | 646 |
 | [react-native-incall-manager](https://github.com/react-native-webrtc/react-native-incall-manager) | Manages audio routes, sensors and events during audio and video calls in React Native apps. | react-native-webrtc | 602 |
 | [react-native-fast-squircle](https://github.com/fbeccaceci/react-native-fast-squircle) | Performant React Native component for rendering squircle shapes. | fbeccaceci | 527 |
 | [qBitControl](https://github.com/Michael-128/qBitControl) | Remote client for controlling qBittorrent from iOS devices. | Michael-128 | 433 |
@@ -227,7 +227,7 @@
 | [olvid-android](https://github.com/olvid-io/olvid-android) | Source code of the Olvid client application for Android. | olvid-io | 247 |
 | [SignTools-CI](https://github.com/SignTools/SignTools-CI) | Python tool that signs iOS apps on demand in CI as part of the SignTools platform. | SignTools | 242 |
 | [react-native-svg-app-icon](https://github.com/aeirola/react-native-svg-app-icon) | Generates app icons for React Native apps from a single SVG file. | aeirola | 179 |
-| [tauri-react-example](https://github.com/lukethacoder/tauri-react-example) | Example project combining Tauri, React, and Vite for building desktop apps. | lukethacoder | 146 |
+| [tauri-react-example](https://github.com/lukethacoder/tauri-react-example) | Example project combining Tauri, React, and Vite for building desktop apps. | lukethacoder | 145 |
 | [iTransmission](https://github.com/alexsvitlov/iTransmission) | Lightweight BitTorrent client for iOS. | alexsvitlov | 144 |
 | [react-native-blob-courier](https://github.com/edeckers/react-native-blob-courier) | React Native library for efficient upload and download of blobs and files. | edeckers | 135 |
 | [native-base-react-navigation-stack-navigator](https://github.com/GeekyAnts/native-base-react-navigation-stack-navigator) |  | GeekyAnts | 126 |
@@ -237,4 +237,4 @@
 | [Batch-React-Native-Plugin](https://github.com/BatchLabs/Batch-React-Native-Plugin) | React Native plugin for the Batch mobile SDK. | BatchLabs | 10 |
 | [quotadeck](https://github.com/devthefuture-org/quotadeck) 🆕 | Local-first desktop dashboard that tracks Claude, Codex, and Z.ai quota windows on Linux. | devthefuture-org | 2 |
 
-**Legend:** 🆕 starred in the last 30 days
+**Legend:** 🗄️ archived · 🆕 starred in the last 30 days

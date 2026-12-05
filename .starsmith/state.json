@@ -1,9 +1,9 @@
 {
-  "contentHash": "2498a8b947b8",
+  "contentHash": "f643835c38c0",
   "digest": {
     "language": "en",
-    "text": "Agents dominate this month's stars. **Coding-agent tooling** leads, from engram's persistent memory to floorplan's codebase maps and Claude-BugHunter's skill bundles, while **agent-made video** follows closely with onetake, hypit and video-use. Many projects also favor **self-hosted, local-first control**, seen in Notifuse for email, mlx-serve for Apple Silicon inference and zen-desktop for system-wide ad blocking.\n\nSecurity and networking tools round out the list. feroxbuster and ARTEX cover offensive testing, while yip and hysteria target censorship resistance.",
-    "upTo": "2026-12-03T19:48:51Z"
+    "text": "Rust dominates this batch, with **pure-Rust cryptography** leading the way: RustCrypto's signature, KEM and AEAD collections sit alongside the formally verified libcrux and curve25519-dalek. Equally strong is a wave of **agent-driven tooling**, from Claude Code skill bundles like Claude-BugHunter to floorplan, which maps codebases, and video-use, which edits footage with agents.\n\nA third thread is **AI video creation**, with onetake and hypit turning agents into motion designers. Meanwhile **self-hosted and privacy-first software** keeps appearing, including Bugsink, Endurain and zen-desktop, alongside Android gaming projects like Winlator and GameNative.",
+    "upTo": "2026-12-04T11:18:38Z"
   },
   "files": [
     "README.md",
@@ -35,7 +35,7 @@
     "stars/systems-programming-in-go-and-rust.md",
     "stars/testing-and-automation.md"
   ],
-  "newest": "2026-12-03T19:48:51Z",
+  "newest": "2026-12-04T11:18:38Z",
   "repos": {
     "MDEwOlJlcG9zaXRvcnk0MDA1MzYwMg==": {
       "category": "JavaScript and TypeScript Tooling",
@@ -186,6 +186,12 @@
       "ch": "bd2b27af5f37",
       "description": "TypeScript-first Node.js web framework for building web apps and API servers with testing support.",
       "dh": "c89360e68b1e"
+    },
+    "MDEwOlJlcG9zaXRvcnk0MDc3ODc1Mw==": {
+      "category": "Frontend UI Libraries",
+      "ch": "d1017f43769e",
+      "description": "A React component that traps focus within an element, for accessible modals and dialogs.",
+      "dh": "d288ebd4040e"
     },
     "MDEwOlJlcG9zaXRvcnk0MDcwNTM0MQ==": {
       "category": "Frontend UI Libraries",
@@ -2841,7 +2847,7 @@
     },
     "MDEwOlJlcG9zaXRvcnk2MDQzNDkxNQ==": {
       "category": "Browser Extensions and Scripts",
-      "ch": "6d12c6a1d73c",
+      "ch": "eab238c14da1",
       "description": "Browser extension for syncing bookmarks privately across browsers and devices.",
       "dh": "dd049b162b18"
     },
@@ -4395,6 +4401,12 @@
       "description": "Collection of modular, reusable compiler and toolchain technologies.",
       "dh": "c68b848a5ded"
     },
+    "MDEwOlJlcG9zaXRvcnk3NTkyNDk4Nw==": {
+      "category": "Cryptography and Blockchain",
+      "ch": "530a98d10d4f",
+      "description": "Pure Rust implementation of group operations on Ristretto and Curve25519 for elliptic curve cryptography.",
+      "dh": "46a6a4ab1b9f"
+    },
     "MDEwOlJlcG9zaXRvcnk3NjA2NDgyNw==": {
       "category": "DevOps and Infrastructure",
       "ch": "2ff71164a41a",
@@ -4544,6 +4556,12 @@
       "ch": "7593c0bf2c9f",
       "description": "Redis session store middleware for the Connect framework in Node.js applications.",
       "dh": "04abc501b1dc"
+    },
+    "MDEwOlJlcG9zaXRvcnk3NzMwNzQ0Mg==": {
+      "category": "Cryptography and Blockchain",
+      "ch": "0ab97b9989af",
+      "description": "Utility crates shared across RustCrypto projects.",
+      "dh": "e98ab0eb84a6"
     },
     "MDEwOlJlcG9zaXRvcnk3NzMyMzIyMA==": {
       "category": "Other",
@@ -10303,6 +10321,12 @@
       "description": "Free admin dashboard template built on Bootstrap 5 for building admin panels.",
       "dh": "5aaa71f6cd25"
     },
+    "MDEwOlJlcG9zaXRvcnkxNTU0Njk4NzQ=": {
+      "category": "Cryptography and Blockchain",
+      "ch": "a0a95facfeae",
+      "description": "Pure Rust implementations of digital signature algorithms, including DSA, ECDSA, and Ed25519.",
+      "dh": "b0266d9b33d1"
+    },
     "MDEwOlJlcG9zaXRvcnkxNTU3MTk1Nw==": {
       "category": "Backend Frameworks and Servers",
       "ch": "925e9e5fa04b",
@@ -11017,6 +11041,12 @@
       "description": "HTTP request logger middleware for Node.js and Express applications.",
       "dh": "66921f6e1baa"
     },
+    "MDEwOlJlcG9zaXRvcnkxNjY1NDU5Njk=": {
+      "category": "Systems Programming in Go and Rust",
+      "ch": "e0dc1ebed3e5",
+      "description": "Small cross-platform Rust library for retrieving random data from the operating system source.",
+      "dh": "4b047fbc74dc"
+    },
     "MDEwOlJlcG9zaXRvcnkxNjY3ODA5MjM=": {
       "category": "Frontend UI Libraries",
       "ch": "4301fb5b8780",
@@ -11499,9 +11529,9 @@
     },
     "MDEwOlJlcG9zaXRvcnkxNzQyMDYxNA==": {
       "category": "Testing and Automation",
-      "ch": "1fe33f339e1a",
-      "description": "Python APIs for web automation, testing and bot-detection bypass, using CDP and ChromeDriver.",
-      "dh": "bd8ef445dc6e"
+      "ch": "78424ad36d16",
+      "description": "Python framework for browser automation, end-to-end testing, and bot-detection bypass with pytest reporting.",
+      "dh": "19c8f34afa39"
     },
     "MDEwOlJlcG9zaXRvcnkxNzQyMDkxMw==": {
       "category": "Systems Programming in Go and Rust",
@@ -13109,6 +13139,12 @@
       "description": "Go server for ownCloud Infinite Scale, a file sync and sharing platform.",
       "dh": "887834f82e93"
     },
+    "MDEwOlJlcG9zaXRvcnkyMDI3ODcyNDE=": {
+      "category": "Cryptography and Blockchain",
+      "ch": "67758e72a11f",
+      "description": "Collection of pure Rust authenticated encryption with associated data ciphers.",
+      "dh": "6fab7e46e043"
+    },
     "MDEwOlJlcG9zaXRvcnkyMDI4MDE4MjI=": {
       "category": "DevOps and Infrastructure",
       "ch": "9fa1933e35a6",
@@ -13705,6 +13741,12 @@
       "description": "Scraper that returns AliExpress product details as JSON, including reviews, variants, shipping and images.",
       "dh": "12be4843b187"
     },
+    "MDEwOlJlcG9zaXRvcnkyMTM4MzY3Njg=": {
+      "category": "Systems Programming in Go and Rust",
+      "ch": "b66a7749b898",
+      "description": "Rust derive macro for implementing the Error trait on struct and enum error types.",
+      "dh": "0afbd2f02bb5"
+    },
     "MDEwOlJlcG9zaXRvcnkyMTM5MTY4OTY=": {
       "category": "Image and Graphics Processing",
       "ch": "1594853b611e",
@@ -14101,6 +14143,12 @@
       "description": "JavaScript library to zip and unzip files in browsers and Deno, with streams, zip64, and encryption.",
       "dh": "ce1b7e5ebf31"
     },
+    "MDEwOlJlcG9zaXRvcnkyMjA3Nzg4NzQ=": {
+      "category": "Cryptography and Blockchain",
+      "ch": "45ea0703c42b",
+      "description": "Official Rust and C implementations of the BLAKE3 cryptographic hash function.",
+      "dh": "a90307808327"
+    },
     "MDEwOlJlcG9zaXRvcnkyMjA4MDkzOTM=": {
       "category": "Developer Tools and Editors",
       "ch": "3ab4b1841ddc",
@@ -14247,9 +14295,9 @@
     },
     "MDEwOlJlcG9zaXRvcnkyMjIyNDA2ODg=": {
       "category": "Security and Penetration Testing",
-      "ch": "11b935cb8637",
-      "description": "Remote browser isolation tool for secure web access and AI agents, with embeddable cobrowsing.",
-      "dh": "0d874a8fc891"
+      "ch": "def4daf807f6",
+      "description": "Self-hosted remote browser isolation that runs Chromium on servers and streams sessions to web browsers.",
+      "dh": "6c9e94cf02cd"
     },
     "MDEwOlJlcG9zaXRvcnkyMjIzNDQ1NQ==": {
       "category": "Frontend UI Libraries",
@@ -14626,6 +14674,12 @@
       "ch": "0c539c462b91",
       "description": "Searchable, community-maintained curated list of free public APIs with a free JSON API.",
       "dh": "98ec7bcfb507"
+    },
+    "MDEwOlJlcG9zaXRvcnkyMzE5OTg2MDk=": {
+      "category": "Cryptography and Blockchain",
+      "ch": "f4e196a0720d",
+      "description": "Pure Rust implementations of elliptic curves, including NIST P-curves, secp256k1, and SM2.",
+      "dh": "4d761c89def7"
     },
     "MDEwOlJlcG9zaXRvcnkyMzEwMDQwNQ==": {
       "category": "JavaScript and TypeScript Tooling",
@@ -16965,6 +17019,12 @@
       "description": "Tiny debugging utility for JavaScript that works in Node.js and web browsers.",
       "dh": "d35cda48cf87"
     },
+    "MDEwOlJlcG9zaXRvcnkyODczMDExMQ==": {
+      "category": "Cryptography and Blockchain",
+      "ch": "085dc9ec706c",
+      "description": "Collection of pure Rust key derivation functions.",
+      "dh": "932147cce0d9"
+    },
     "MDEwOlJlcG9zaXRvcnkyODczMzYyNzU=": {
       "category": "Cloud and Kubernetes",
       "ch": "a64bb86c0f48",
@@ -18924,6 +18984,12 @@
       "ch": "08c2f7b71021",
       "description": ".NET library that converts cron expressions into human-readable descriptions.",
       "dh": "446eb49d5887"
+    },
+    "MDEwOlJlcG9zaXRvcnkzNDU3OTQ3MDk=": {
+      "category": "DevOps and Infrastructure",
+      "ch": "f848aa950a04",
+      "description": "Production-ready Docker images for PHP, optimized for Laravel, WordPress, and other PHP applications.",
+      "dh": "d46ca41a8efb"
     },
     "MDEwOlJlcG9zaXRvcnkzNDU5MjIyODI=": {
       "category": "Documentation and Knowledge Tools",
@@ -20910,8 +20976,8 @@
       "dh": "9771402b898f"
     },
     "R_kgDOGxH_mg": {
-      "category": "Frontend UI Libraries",
-      "ch": "69be1ff1d896",
+      "category": "Other",
+      "ch": "06ab94fcc204",
       "description": "Virtual machine for running Linux in the web browser, built with CheerpX and Svelte.",
       "dh": "f0b06bef84dc"
     },
@@ -21886,6 +21952,12 @@
       "ch": "ff0be2bb8ef6",
       "description": "Library for rendering interactive vector tile maps with MapLibre Native in React Native and Expo apps.",
       "dh": "bc6158fb21cf"
+    },
+    "R_kgDOIXWwbw": {
+      "category": "Cryptography and Blockchain",
+      "ch": "f141af343b88",
+      "description": "Formally verified cryptography library providing verified implementations of cryptographic primitives and signatures.",
+      "dh": "84d55b4424aa"
     },
     "R_kgDOIY4bEA": {
       "category": "Developer Tools and Editors",
@@ -23023,7 +23095,7 @@
     },
     "R_kgDOKGi-nA": {
       "category": "AI and Machine Learning",
-      "ch": "85d8ce888814",
+      "ch": "f50b5f8bf435",
       "description": "Pure C/C++ inference for diffusion models such as SD, Flux and Wan, built on ggml.",
       "dh": "b261d3aa51a3"
     },
@@ -23032,6 +23104,12 @@
       "ch": "2ebc6ac45928",
       "description": "Tool that exposes a local HTTP or HTTPS server to the internet via Cloudflare Quick Tunnels.",
       "dh": "8ac9a2137740"
+    },
+    "R_kgDOKH02HA": {
+      "category": "Cryptography and Blockchain",
+      "ch": "f6ad2d0807d1",
+      "description": "Collection of pure Rust implementations of key encapsulation mechanisms.",
+      "dh": "cfdf61ca89f6"
     },
     "R_kgDOKH8k2g": {
       "category": "DevOps and Infrastructure",
@@ -23347,9 +23425,9 @@
     },
     "R_kgDOKu5pIg": {
       "category": "Developer Tools and Editors",
-      "ch": "9c559b004ef3",
-      "description": "CLI for loading and encrypting dotenv configuration files, with end-to-end encryption of secrets.",
-      "dh": "1d51e604cb8b"
+      "ch": "52f8264680cd",
+      "description": "Encrypted dotenv tool for managing environment variables securely, from the creator of dotenv.",
+      "dh": "5ece90f2657c"
     },
     "R_kgDOKvAm7A": {
       "category": "Security and Penetration Testing",
@@ -23395,9 +23473,9 @@
     },
     "R_kgDOKznBOA": {
       "category": "AI and Machine Learning",
-      "ch": "a92ceb7ac9e2",
-      "description": "Local web UI for running and training LLMs and diffusion models, supporting GGUF and MLX formats.",
-      "dh": "43ca891f72a2"
+      "ch": "837cd867b485",
+      "description": "Local web UI for running and fine-tuning large language and diffusion models, including GGUF and MLX formats.",
+      "dh": "8629319045e6"
     },
     "R_kgDOL0nxgA": {
       "category": "Awesome Lists and Learning Resources",
@@ -23825,7 +23903,7 @@
     },
     "R_kgDOLwTdQQ": {
       "category": "DevOps and Infrastructure",
-      "ch": "4b5836142f5e",
+      "ch": "a31544793214",
       "description": "Self-hostable deployment platform and open source alternative to Vercel, Netlify, and Heroku.",
       "dh": "fad08aefe09d"
     },
@@ -24116,6 +24194,12 @@
       "ch": "018a3dcfd985",
       "description": "Front-end library of UI components, effects, design tools and blocks for building web interfaces.",
       "dh": "14de5db51fa4"
+    },
+    "R_kgDOMmN6qA": {
+      "category": "Developer Tools and Editors",
+      "ch": "d69ca315bc06",
+      "description": "Error tracking system designed to be simple to set up and use.",
+      "dh": "dbc0320e7378"
     },
     "R_kgDOMn-6Tg": {
       "category": "AI and Machine Learning",
@@ -24989,9 +25073,9 @@
     },
     "R_kgDOOYrAVA": {
       "category": "LLM Agents and AI Assistants",
-      "ch": "5457fae741d7",
+      "ch": "a0aa58d0ac35",
       "description": "MCP server that gives AI agents access to LinkedIn profiles, companies, jobs, and messages.",
-      "dh": "96fe50e035e8"
+      "dh": "75fa53365607"
     },
     "R_kgDOOYsS4Q": {
       "category": "LLM Agents and AI Assistants",
@@ -26303,9 +26387,9 @@
     },
     "R_kgDOREUIYg": {
       "category": "Mac Utilities",
-      "ch": "ed93e7db5d88",
-      "description": "Open-source menu bar manager for macOS.",
-      "dh": "3aa8c4c94217"
+      "ch": "812bb686bd87",
+      "description": "Open source menu bar manager for macOS, used to hide and organize menu bar items.",
+      "dh": "b3213a37a40d"
     },
     "R_kgDOREXBkQ": {
       "category": "JavaScript and TypeScript Tooling",
@@ -26879,9 +26963,9 @@
     },
     "R_kgDOSB6hVQ": {
       "category": "Security and Penetration Testing",
-      "ch": "780afb55dcb1",
-      "description": "Agent-based tool for reverse engineering applications, from app behavior down to native binaries.",
-      "dh": "796b1321b4e3"
+      "ch": "e79e2c65911d",
+      "description": "Toolkit for reverse engineering apps and native binaries with AI agents, from app behavior to binaries.",
+      "dh": "6b4250e88588"
     },
     "R_kgDOSBUdsQ": {
       "category": "Browser Extensions and Scripts",
@@ -27341,6 +27425,12 @@
       "description": "Office suite in Rust with GPU rendering for editing DOCX, XLSX and PPTX files.",
       "dh": "476472baedd3"
     },
+    "R_kgDOU8oNzQ": {
+      "category": "Backend Frameworks and Servers",
+      "ch": "e4e28a27ebc9",
+      "description": "Full-stack web framework written in Rust for building ambitious web applications.",
+      "dh": "8c5c92ad1263"
+    },
     "R_kgDOUAuvsA": {
       "category": "LLM Agents and AI Assistants",
       "ch": "8cef27e00bd8",
@@ -27583,6 +27673,6 @@
     ],
     "source": "ai"
   },
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-05",
   "version": 1
 }

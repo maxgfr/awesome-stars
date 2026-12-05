@@ -7,14 +7,14 @@
 | [croc](https://github.com/schollz/croc) | Command-line tool for securely sending files and folders between computers with peer-to-peer transfer. | schollz | 41.1k |
 | [tokio](https://github.com/tokio-rs/tokio) | Asynchronous runtime for Rust, providing I/O, networking, scheduling, and timers. | tokio-rs | 33.9k |
 | [iced](https://github.com/iced-rs/iced) | Cross-platform, renderer-agnostic GUI library for Rust, inspired by Elm. | iced-rs | 32.2k |
-| [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | Rust-native algorithmic trading engine with a deterministic event-driven architecture for production use. | nautechsystems | 32k |
+| [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | Rust-native algorithmic trading engine with a deterministic event-driven architecture for production use. | nautechsystems | 32.1k |
 | [zstd](https://github.com/meta/zstd) | Fast real-time lossless compression algorithm and reference library. | meta | 28.5k |
 | [Rust](https://github.com/TheAlgorithms/Rust) | Collection of algorithms and data structures implemented in Rust for learning purposes. | TheAlgorithms | 26.2k |
 | [coreutils](https://github.com/uutils/coreutils) | Cross-platform rewrite of GNU coreutils utilities in Rust. | uutils | 24.5k |
 | [ratatui](https://github.com/ratatui/ratatui) | Rust library for building terminal user interfaces (TUIs). | ratatui | 23.5k |
 | [wasmtime](https://github.com/bytecodealliance/wasmtime) | Lightweight, fast, and secure WebAssembly runtime that follows standards. | bytecodealliance | 18.9k |
 | [cargo](https://github.com/rust-lang/cargo) | Package manager for the Rust language that handles dependencies, builds, and tests Rust crates. | rust-lang | 15.9k |
-| [bottom](https://github.com/ClementTsang/bottom) | Cross-platform terminal system monitor showing CPU, memory, network, disk, and process usage. | ClementTsang | 14.4k |
+| [bottom](https://github.com/ClementTsang/bottom) | Cross-platform terminal system monitor showing CPU, memory, network, disk, and process usage. | ClementTsang | 14.5k |
 | [rayon](https://github.com/rayon-rs/rayon) | Data parallelism library for Rust that runs computations across multiple threads. | rayon-rs | 13.6k |
 | [windows-rs](https://github.com/microsoft/windows-rs) | Rust bindings and tools for calling Windows APIs from Rust code. | microsoft | 13k |
 | [gitoxide](https://github.com/GitoxideLabs/gitoxide) | Pure Rust implementation of Git, focused on speed, safety, and a lean codebase. | GitoxideLabs | 12.2k |
@@ -29,7 +29,8 @@
 | [anyhow](https://github.com/dtolnay/anyhow) | Rust crate providing a flexible concrete error type built on std::error::Error. | dtolnay | 6.8k |
 | [procs](https://github.com/dalance/procs) | Modern replacement for ps that lists and inspects running processes with more detail. | dalance | 6.3k |
 | [rust-web-framework-comparison](https://github.com/flosse/rust-web-framework-comparison) | Comparison of web frameworks and libraries written in Rust. | flosse | 5.8k |
-| [json](https://github.com/serde-rs/json) | Strongly typed JSON library for Rust, built on the serde serialization framework. | serde-rs | 5.7k |
+| [json](https://github.com/serde-rs/json) | Strongly typed JSON library for Rust, built on the serde serialization framework. | serde-rs | 5.8k |
+| [thiserror](https://github.com/dtolnay/thiserror) 🆕 | Rust derive macro for implementing the Error trait on struct and enum error types. | dtolnay | 5.7k |
 | [nalgebra](https://github.com/dimforge/nalgebra) | Linear algebra library for Rust providing vectors, matrices, and related numerical operations. | dimforge | 4.8k |
 | [regex](https://github.com/rust-lang/regex) | Rust regex library using finite automata, guaranteeing linear-time matching on all inputs. | rust-lang | 4.1k |
 | [parking_lot](https://github.com/Amanieu/parking_lot) | Compact, efficient synchronization primitives for Rust, plus an API for building custom ones. | Amanieu | 3.5k |
@@ -41,9 +42,10 @@
 | [rand](https://github.com/rust-random/rand) 🆕 | Rust library for random number generation. | rust-random | 2.2k |
 | [rust-toolchain](https://github.com/dtolnay/rust-toolchain) | GitHub Action for installing a Rust toolchain. | dtolnay | 1.6k |
 | [slotmap](https://github.com/orlp/slotmap) | Rust slot map data structure that provides stable keys for inserting and removing items. | orlp | 1.4k |
-| [self_update](https://github.com/jaemk/self_update) | Rust library that lets executables update themselves to newer releases. | jaemk | 972 |
-| [envsubst](https://github.com/a8m/envsubst) | Go library and command for substituting environment variables in text, following envsubst syntax. | a8m | 914 |
+| [self_update](https://github.com/jaemk/self_update) | Rust library that lets executables update themselves to newer releases. | jaemk | 973 |
+| [envsubst](https://github.com/a8m/envsubst) | Go library and command for substituting environment variables in text, following envsubst syntax. | a8m | 915 |
 | [rust-ctrlc](https://github.com/Detegr/rust-ctrlc) | Rust library that provides a simple handler for Ctrl-C signals. | Detegr | 673 |
 | [num_cpus](https://github.com/seanmonstar/num_cpus) | Rust crate that returns the number of CPUs available on the system. | seanmonstar | 625 |
+| [getrandom](https://github.com/rust-random/getrandom) 🆕 | Small cross-platform Rust library for retrieving random data from the operating system source. | rust-random | 603 |
 
 **Legend:** 🆕 starred in the last 30 days
