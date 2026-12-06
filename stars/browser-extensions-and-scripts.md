@@ -5,7 +5,7 @@
 | Name | Description | Author | Stars |
 |---|---|---|---:|
 | [uBlock](https://github.com/gorhill/uBlock) | Browser extension that blocks ads and trackers in Chromium and Firefox, with low resource use. | gorhill | 70k |
-| [obscura](https://github.com/h4ckf0r0day/obscura) | Headless browser built for AI agents and web scraping, with anti-detection features. | h4ckf0r0day | 38.9k |
+| [obscura](https://github.com/h4ckf0r0day/obscura) | Headless browser built for AI agents and web scraping, with anti-detection features. | h4ckf0r0day | 39k |
 | [refined-github](https://github.com/refined-github/refined-github) | Browser extension that simplifies the GitHub interface and adds useful extra features. | refined-github | 32.6k |
 | [vimium](https://github.com/philc/vimium) | Browser extension providing Vim-style keyboard navigation and control for web pages. | philc | 27.2k |
 | [nextai-translator](https://github.com/nextai-translator/nextai-translator) | Browser extension and desktop app for selection-based translation using the ChatGPT API. | nextai-translator | 25.1k |
@@ -14,7 +14,7 @@
 | [automa](https://github.com/AutomaApp/automa) | Browser extension for automating browser tasks by connecting blocks into visual workflows. | AutomaApp | 21.7k |
 | [daily](https://github.com/dailydotdev/daily) | A personalized developer news feed and community for browser new tabs and mobile. | dailydotdev | 20.2k |
 | [screenity](https://github.com/alyssaxuu/screenity) | Free, privacy-friendly browser extension for screen recording with annotation tools. | alyssaxuu | 19k |
-| [SponsorBlock](https://github.com/ajayyy/SponsorBlock) | Browser extension that skips sponsored segments in YouTube videos. | ajayyy | 14.2k |
+| [SponsorBlock](https://github.com/ajayyy/SponsorBlock) | Browser extension that skips sponsored segments in YouTube videos. | ajayyy | 14.3k |
 | [return-youtube-dislike](https://github.com/Anarios/return-youtube-dislike) | Chrome and Firefox extension that restores YouTube dislike counts on videos. | Anarios | 13.9k |
 | [plasmo](https://github.com/PlasmoHQ/plasmo) | Framework for building browser extensions with bundling and a modern development workflow. | PlasmoHQ | 13.3k |
 | [GitHub-Dark](https://github.com/StylishThemes/GitHub-Dark) | Dark GitHub style with custom syntax themes for code, editors, and notebooks. | StylishThemes | 10k |
@@ -29,7 +29,7 @@
 | [AdguardBrowserExtension](https://github.com/AdguardTeam/AdguardBrowserExtension) | Ad blocking browser extension for Chrome and Firefox, developed as open-source software. | AdguardTeam | 4.6k |
 | [videospeed](https://github.com/igrigorik/videospeed) | Browser extension for Chrome that adds speed control to HTML5 video players. | igrigorik | 4.5k |
 | [webextensions-examples](https://github.com/mdn/webextensions-examples) | Example Firefox add-ons built with the WebExtensions API for learning extension development. | mdn | 4.5k |
-| [chrome-extension-tools](https://github.com/crxjs/chrome-extension-tools) 🆕 | Build tooling for browser extensions with native hot module replacement and zero-config setup. | crxjs | 4.2k |
+| [chrome-extension-tools](https://github.com/crxjs/chrome-extension-tools) | Build tooling for browser extensions with native hot module replacement and zero-config setup. | crxjs | 4.2k |
 | [uBOL-home](https://github.com/uBlockOrigin/uBOL-home) | Home page for the Manifest V3 version of uBlock Origin, a content-blocking browser extension. | uBlockOrigin | 4.1k |
 | [privacybadger](https://github.com/EFForg/privacybadger) | Browser extension by EFF that blocks trackers and stops companies from spying on users online. | EFForg | 3.9k |
 | [hush](https://github.com/oblador/hush) | Content blocker for Safari on iOS and macOS that hides distracting page elements. | oblador | 3.7k |
@@ -64,7 +64,7 @@
 | [spicetify-hide-podcasts](https://github.com/theRealPadster/spicetify-hide-podcasts) | Spicetify extension that hides podcast content from the Spotify interface. | theRealPadster | 257 |
 | [stream-bypass](https://github.com/bytedream/stream-bypass) | Browser extension that redirects streaming provider pages directly to the source video file. | bytedream | 236 |
 | [clear-browsing-data](https://github.com/dessant/clear-browsing-data) | Browser extension for clearing browsing data in Chrome, Edge, and Firefox. | dessant | 233 |
-| [geld](https://github.com/brandonmcconnell/geld) 🆕 | Browser extension that hides test files when reviewing pull requests on GitHub. | brandonmcconnell | 125 |
+| [geld](https://github.com/brandonmcconnell/geld) | Browser extension that hides test files when reviewing pull requests on GitHub. | brandonmcconnell | 125 |
 | [HTTP-Header-Spy](https://github.com/Tuurlijk/HTTP-Header-Spy) | Browser extension that displays request and response headers and cookies right after page load. | Tuurlijk | 20 |
 
-**Legend:** 🗄️ archived · 🆕 starred in the last 30 days
+**Legend:** 🗄️ archived

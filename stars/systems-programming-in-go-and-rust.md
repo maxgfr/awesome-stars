@@ -18,22 +18,22 @@
 | [rayon](https://github.com/rayon-rs/rayon) | Data parallelism library for Rust that runs computations across multiple threads. | rayon-rs | 13.6k |
 | [windows-rs](https://github.com/microsoft/windows-rs) | Rust bindings and tools for calling Windows APIs from Rust code. | microsoft | 13k |
 | [gitoxide](https://github.com/GitoxideLabs/gitoxide) | Pure Rust implementation of Git, focused on speed, safety, and a lean codebase. | GitoxideLabs | 12.2k |
-| [reqwest](https://github.com/seanmonstar/reqwest) | Easy-to-use asynchronous and blocking HTTP client library for Rust. | seanmonstar | 12k |
+| [reqwest](https://github.com/seanmonstar/reqwest) | Easy-to-use asynchronous and blocking HTTP client library for Rust. | seanmonstar | 12.1k |
 | [serde](https://github.com/serde-rs/serde) | Serialization framework for Rust with derive macros and support for no-std environments. | serde-rs | 11.1k |
 | [spotifyd](https://github.com/Spotifyd/spotifyd) | Headless Spotify Connect client that runs as a background daemon. | Spotifyd | 10.9k |
 | [raft](https://github.com/hashicorp/raft) | Go implementation of the Raft consensus protocol for replicated state machines. | hashicorp | 9.2k |
 | [ebpf](https://github.com/cilium/ebpf) | Pure Go library for loading, modifying, and attaching eBPF programs to Linux kernel hooks. | cilium | 8.1k |
-| [Windows-driver-samples](https://github.com/microsoft/Windows-driver-samples) | Sample Windows driver projects for Visual Studio and the WDK, covering Universal and desktop-only drivers. | microsoft | 7.9k |
+| [Windows-driver-samples](https://github.com/microsoft/Windows-driver-samples) | Sample Windows driver projects for Visual Studio and the WDK, covering Universal and desktop-only drivers. | microsoft | 8k |
 | [wasm-pack](https://github.com/wasm-bindgen/wasm-pack) | Tool that builds, tests, and publishes Rust-generated WebAssembly packages to npm. | wasm-bindgen | 7.3k |
 | [ristretto](https://github.com/dgraph-io/ristretto) | High-performance, memory-bound cache library for Go. | dgraph-io | 7k |
 | [anyhow](https://github.com/dtolnay/anyhow) | Rust crate providing a flexible concrete error type built on std::error::Error. | dtolnay | 6.8k |
 | [procs](https://github.com/dalance/procs) | Modern replacement for ps that lists and inspects running processes with more detail. | dalance | 6.3k |
-| [rust-web-framework-comparison](https://github.com/flosse/rust-web-framework-comparison) | Comparison of web frameworks and libraries written in Rust. | flosse | 5.8k |
 | [json](https://github.com/serde-rs/json) | Strongly typed JSON library for Rust, built on the serde serialization framework. | serde-rs | 5.8k |
+| [rust-web-framework-comparison](https://github.com/flosse/rust-web-framework-comparison) | Comparison of web frameworks and libraries written in Rust. | flosse | 5.8k |
 | [thiserror](https://github.com/dtolnay/thiserror) 🆕 | Rust derive macro for implementing the Error trait on struct and enum error types. | dtolnay | 5.7k |
 | [nalgebra](https://github.com/dimforge/nalgebra) | Linear algebra library for Rust providing vectors, matrices, and related numerical operations. | dimforge | 4.8k |
 | [regex](https://github.com/rust-lang/regex) | Rust regex library using finite automata, guaranteeing linear-time matching on all inputs. | rust-lang | 4.1k |
-| [parking_lot](https://github.com/Amanieu/parking_lot) | Compact, efficient synchronization primitives for Rust, plus an API for building custom ones. | Amanieu | 3.5k |
+| [parking_lot](https://github.com/Amanieu/parking_lot) | Compact, efficient synchronization primitives for Rust, plus an API for building custom ones. | Amanieu | 3.6k |
 | [libc](https://github.com/rust-lang/libc) | Raw Rust bindings to platform C library APIs. | rust-lang | 2.7k |
 | [matrix-rust-sdk](https://github.com/matrix-org/matrix-rust-sdk) | Rust SDK for building Matrix client-server applications. | matrix-org | 2.4k |
 | [lopdf](https://github.com/J-F-Liu/lopdf) | Rust library for manipulating PDF documents. | J-F-Liu | 2.3k |

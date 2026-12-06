@@ -3,15 +3,77 @@
   <title>maxgfr's latest GitHub stars</title>
   <link href="https://maxgfr.github.io/awesome-stars/"/>
   <id>https://maxgfr.github.io/awesome-stars/</id>
-  <updated>2026-12-04T11:18:38Z</updated>
+  <updated>2026-12-05T22:27:48Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>wrong-nebula/forma</title>
+    <link href="https://github.com/wrong-nebula/forma"/>
+    <id>https://github.com/wrong-nebula/forma</id>
+    <updated>2026-12-05T22:27:48Z</updated>
+    <author><name>wrong-nebula</name></author>
+    <summary>Headless Blender alternative in pure Rust for AI agents, with B-rep modeling, CLI, and MCP server. · Rust · 3d, 3mf, ai-agents, cad, gltf</summary>
+    <category term="3d"/>
+    <category term="3mf"/>
+    <category term="ai-agents"/>
+    <category term="cad"/>
+    <category term="gltf"/>
+  </entry>
+  <entry>
+    <title>detekt/detekt</title>
+    <link href="https://github.com/detekt/detekt"/>
+    <id>https://github.com/detekt/detekt</id>
+    <updated>2026-12-05T22:22:37Z</updated>
+    <author><name>detekt</name></author>
+    <summary>Static code analysis for Kotlin that detects code smells and enforces quality rules via a Gradle plugin. · Kotlin · analysis, code-quality, codesmells, gradle-plugin, hacktoberfest</summary>
+    <category term="analysis"/>
+    <category term="code-quality"/>
+    <category term="codesmells"/>
+    <category term="gradle-plugin"/>
+    <category term="hacktoberfest"/>
+  </entry>
+  <entry>
+    <title>terraform-linters/tflint</title>
+    <link href="https://github.com/terraform-linters/tflint"/>
+    <id>https://github.com/terraform-linters/tflint</id>
+    <updated>2026-12-05T22:22:30Z</updated>
+    <author><name>terraform-linters</name></author>
+    <summary>Pluggable linter for Terraform code that checks for errors and best-practice violations. · Go · terraform, tflint</summary>
+    <category term="terraform"/>
+    <category term="tflint"/>
+  </entry>
+  <entry>
+    <title>golangci/golangci-lint</title>
+    <link href="https://github.com/golangci/golangci-lint"/>
+    <id>https://github.com/golangci/golangci-lint</id>
+    <updated>2026-12-05T22:21:18Z</updated>
+    <author><name>golangci</name></author>
+    <summary>Fast runner that executes many Go linters in parallel, for use in local development and CI. · Go · ci, go, golang, golangci-lint, linter</summary>
+    <category term="ci"/>
+    <category term="go"/>
+    <category term="golang"/>
+    <category term="golangci-lint"/>
+    <category term="linter"/>
+  </entry>
+  <entry>
+    <title>realm/SwiftLint</title>
+    <link href="https://github.com/realm/SwiftLint"/>
+    <id>https://github.com/realm/SwiftLint</id>
+    <updated>2026-12-05T22:21:02Z</updated>
+    <author><name>realm</name></author>
+    <summary>Linter that enforces Swift style and conventions across Swift source code. · Swift · code-quality, hacktoberfest, linter, linting, static-analysis</summary>
+    <category term="code-quality"/>
+    <category term="hacktoberfest"/>
+    <category term="linter"/>
+    <category term="linting"/>
+    <category term="static-analysis"/>
+  </entry>
   <entry>
     <title>laravel/rust</title>
     <link href="https://github.com/laravel/rust"/>
     <id>https://github.com/laravel/rust</id>
     <updated>2026-12-04T11:18:38Z</updated>
     <author><name>laravel</name></author>
-    <summary>Full-stack web framework written in Rust for building ambitious web applications. · Rust</summary>
+    <summary>Full-stack web framework written in Rust for building ambitious web applications. · TypeScript</summary>
   </entry>
   <entry>
     <title>serversideup/docker-php</title>
@@ -511,50 +573,5 @@
     <category term="gr-gsm"/>
     <category term="gsm"/>
     <category term="hackrf"/>
-  </entry>
-  <entry>
-    <title>ptrkrysik/gr-gsm</title>
-    <link href="https://github.com/ptrkrysik/gr-gsm"/>
-    <id>https://github.com/ptrkrysik/gr-gsm</id>
-    <updated>2026-11-22T18:23:40Z</updated>
-    <author><name>ptrkrysik</name></author>
-    <summary>Gnuradio blocks and tools for receiving GSM transmissions. · C++</summary>
-  </entry>
-  <entry>
-    <title>BaaRai/ARTEX</title>
-    <link href="https://github.com/BaaRai/ARTEX"/>
-    <id>https://github.com/BaaRai/ARTEX</id>
-    <updated>2026-11-22T10:59:28Z</updated>
-    <author><name>BaaRai</name></author>
-    <summary>Model-agnostic autonomous penetration testing system that reports evidence-backed findings. · Go · ai, ai-agents, artex, autonomous-agents, bug-bounty</summary>
-    <category term="ai"/>
-    <category term="ai-agents"/>
-    <category term="artex"/>
-    <category term="autonomous-agents"/>
-    <category term="bug-bounty"/>
-  </entry>
-  <entry>
-    <title>triton-lang/triton</title>
-    <link href="https://github.com/triton-lang/triton"/>
-    <id>https://github.com/triton-lang/triton</id>
-    <updated>2026-11-22T10:55:15Z</updated>
-    <author><name>triton-lang</name></author>
-    <summary>Development repository for the Triton language and compiler. · MLIR</summary>
-  </entry>
-  <entry>
-    <title>rileytestut/Delta</title>
-    <link href="https://github.com/rileytestut/Delta"/>
-    <id>https://github.com/rileytestut/Delta</id>
-    <updated>2026-11-22T10:46:14Z</updated>
-    <author><name>rileytestut</name></author>
-    <summary>All-in-one classic video game emulator for non-jailbroken iOS devices. · Swift</summary>
-  </entry>
-  <entry>
-    <title>Droid-Deck/DroidDeck</title>
-    <link href="https://github.com/Droid-Deck/DroidDeck"/>
-    <id>https://github.com/Droid-Deck/DroidDeck</id>
-    <updated>2026-11-21T14:30:22Z</updated>
-    <author><name>Droid-Deck</name></author>
-    <summary>Adds the SteamOS experience to Android devices. · Kotlin</summary>
   </entry>
 </feed>
