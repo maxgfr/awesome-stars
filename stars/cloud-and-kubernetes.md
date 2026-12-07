@@ -15,15 +15,15 @@
 | [minikube](https://github.com/kubernetes/minikube) | Tool for running a single-node Kubernetes cluster locally for development and testing. | kubernetes | 32.3k |
 | [helm](https://github.com/helm/helm) | Package manager for Kubernetes that uses charts to define, install, and upgrade applications. | helm | 30.6k |
 | [harbor](https://github.com/goharbor/harbor) | CNCF container registry for managing images and OCI artifacts with access control and scanning. | goharbor | 29.9k |
-| [envoy](https://github.com/envoyproxy/envoy) | High-performance C++ edge, middle, and service proxy designed for cloud-native applications. | envoyproxy | 29.3k |
+| [envoy](https://github.com/envoyproxy/envoy) | High-performance C++ edge, middle, and service proxy designed for cloud-native applications. | envoyproxy | 29.4k |
 | [faas](https://github.com/openfaas/faas) | Framework for deploying serverless functions and microservices to Docker and Kubernetes. | openfaas | 26.3k |
 | [dapr](https://github.com/dapr/dapr) | A portable runtime for building distributed applications with event-driven and workflow patterns. | dapr | 26.2k |
 | [rancher](https://github.com/rancher/rancher) | Container management platform for running and orchestrating Kubernetes clusters. | rancher | 26.1k |
 | [cilium](https://github.com/cilium/cilium) | eBPF-based networking, security and observability for Kubernetes and other container workloads. | cilium | 26k |
 | [argo-cd](https://github.com/argoproj/argo-cd) | Declarative continuous delivery tool for deploying applications to Kubernetes. | argoproj | 24.8k |
 | [lima](https://github.com/lima-vm/lima) | Runs Linux virtual machines, focused on running containers, on macOS and other hosts. | lima-vm | 22.6k |
-| [gvisor](https://github.com/gvisor/gvisor) | Application kernel that provides a sandboxed, Linux-compatible kernel for containers. | gvisor | 20.2k |
 | [kubectx](https://github.com/ahmetb/kubectx) | A tool for quickly switching between Kubernetes clusters and namespaces in kubectl. | ahmetb | 20.2k |
+| [gvisor](https://github.com/gvisor/gvisor) | Application kernel that provides a sandboxed, Linux-compatible kernel for containers. | gvisor | 20.2k |
 | [kubespray](https://github.com/kubernetes-sigs/kubespray) | Ansible playbooks for deploying production-ready Kubernetes clusters on various infrastructure. | kubernetes-sigs | 18.9k |
 | [apisix](https://github.com/apache/apisix) | Cloud-native API gateway and AI gateway for managing API traffic. | apache | 17.4k |
 | [aws-cli](https://github.com/aws/aws-cli) | Universal command line interface for managing Amazon Web Services from the terminal. | aws | 17.4k |
@@ -77,13 +77,13 @@
 | [actions-runner-controller](https://github.com/actions/actions-runner-controller) | Kubernetes operator that manages self-hosted GitHub Actions runners. | actions | 6.7k |
 | [k3d](https://github.com/k3d-io/k3d) | Command-line tool that runs lightweight k3s Kubernetes clusters inside Docker. | k3d-io | 6.6k |
 | [k0s](https://github.com/k0sproject/k0s) | Single-binary Kubernetes distribution with no external dependencies for building and running clusters. | k0sproject | 6.6k |
-| [kube-state-metrics](https://github.com/kubernetes/kube-state-metrics) | Add-on agent that generates and exposes cluster-level Kubernetes metrics. | kubernetes | 6.2k |
+| [kube-state-metrics](https://github.com/kubernetes/kube-state-metrics) | Add-on agent that generates and exposes cluster-level Kubernetes metrics. | kubernetes | 6.3k |
 | [cni](https://github.com/containernetworking/cni) | Specification and libraries for plugins that configure network interfaces in Linux containers. | containernetworking | 6.2k |
 | [openstack](https://github.com/openstack/openstack) | Repository tracking all OpenStack projects as submodules; mirror of code on opendev.org. | openstack | 6.1k |
 | [mountpoint-s3](https://github.com/awslabs/mountpoint-s3) | Client for mounting an Amazon S3 bucket as a local file system with high throughput. | awslabs | 5.8k |
 | [nuclio](https://github.com/nuclio/nuclio) | High-performance serverless platform for event and data processing. | nuclio | 5.8k |
 | [cri-o](https://github.com/cri-o/cri-o) | Lightweight OCI-based implementation of the Kubernetes Container Runtime Interface. | cri-o | 5.7k |
-| [devtron](https://github.com/devtron-labs/devtron) | Kubernetes dashboard and delivery platform for managing deployments and application operations. | devtron-labs | 5.7k |
+| [devtron](https://github.com/devtron-labs/devtron) | Kubernetes dashboard and delivery platform for managing deployments and application operations. | devtron-labs | 5.6k |
 | [lxc](https://github.com/lxc/lxc) | User-space tools and libraries for creating and managing Linux system containers. | lxc | 5.3k |
 | [postgres-operator](https://github.com/zalando/postgres-operator) | Operator that creates and manages PostgreSQL clusters on Kubernetes. | zalando | 5.3k |
 | [docs](https://github.com/knative/docs) | User documentation for Knative, a Kubernetes-based platform for serverless workloads. | knative | 5.1k |
@@ -138,12 +138,12 @@
 | [scaleway-cli](https://github.com/scaleway/scaleway-cli) | Command-line interface for managing Scaleway cloud resources. | scaleway | 1k |
 | [onyxia](https://github.com/InseeFrLab/onyxia) | Data science environment for Kubernetes that provides datalab tools deployed via Helm. | InseeFrLab | 914 |
 | [vscode-kubernetes-tools](https://github.com/vscode-kubernetes-tools/vscode-kubernetes-tools) | A Visual Studio Code extension for working with Kubernetes clusters. | vscode-kubernetes-tools | 777 |
-| [kube-image-keeper](https://github.com/enix/kube-image-keeper) | Kubernetes system for routing, mirroring, and caching container images and replicating them across registries. | enix | 756 |
+| [kube-image-keeper](https://github.com/enix/kube-image-keeper) | Kubernetes system for routing, mirroring, and caching container images and replicating them across registries. | enix | 757 |
 | [helm-charts](https://github.com/codecentric/helm-charts) | Curated collection of Helm charts for deploying applications such as Jenkins, Keycloak and MailHog on Kubernetes. | codecentric | 749 |
-| [k8s](https://github.com/nats-io/k8s) | Helm charts and tooling for deploying NATS on Kubernetes. | nats-io | 670 |
+| [k8s](https://github.com/nats-io/k8s) | Helm charts and tooling for deploying NATS on Kubernetes. | nats-io | 669 |
 | [storage](https://github.com/vercel/storage) | Blob storage and Edge Config libraries for Vercel serverless and edge applications. | vercel | 600 |
 | [k0sctl](https://github.com/k0sproject/k0sctl) | Command-line tool for bootstrapping and managing k0s Kubernetes clusters. | k0sproject | 593 |
-| [login](https://github.com/Azure/login) | GitHub Action for signing in to Azure from workflows, supporting OpenID Connect authentication. | Azure | 574 |
+| [login](https://github.com/Azure/login) | GitHub Action for signing in to Azure from workflows, supporting OpenID Connect authentication. | Azure | 575 |
 | [lightship](https://github.com/gajus/lightship) | Readiness, liveness, and startup checks with graceful shutdown for Node.js services in Kubernetes. | gajus | 533 |
 | [actions-workflow-samples](https://github.com/Azure/actions-workflow-samples) 🗄️ | Sample GitHub Actions workflows for deploying applications to Azure. | Azure | 511 |
 | [drive](https://github.com/suitenumerique/drive) | Collaborative file sharing and document management platform built with Django and React. | suitenumerique | 496 |

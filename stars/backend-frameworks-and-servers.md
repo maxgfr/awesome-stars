@@ -11,15 +11,15 @@
 | [caddy](https://github.com/caddyserver/caddy) | Extensible HTTP/1, HTTP/2 and HTTP/3 web server written in Go with automatic HTTPS. | caddyserver | 80k |
 | [nest](https://github.com/nestjs/nest) | TypeScript framework for building scalable server-side applications on Node.js. | nestjs | 77.3k |
 | [json-server](https://github.com/typicode/json-server) | Tool that creates a fake REST API from a JSON file, for use in frontend development and mocking. | typicode | 75.7k |
-| [flask](https://github.com/pallets/flask) | Lightweight Python web framework built on Werkzeug and Jinja for building web applications. | pallets | 74.7k |
+| [flask](https://github.com/pallets/flask) | Lightweight Python web framework built on Werkzeug and Jinja for building web applications. | pallets | 74.8k |
 | [strapi](https://github.com/strapi/strapi) | Open-source headless CMS built with JavaScript and TypeScript for creating customizable content APIs. | strapi | 73.7k |
-| [express](https://github.com/expressjs/express) | Minimal, unopinionated web framework for Node.js for building servers and APIs. | expressjs | 69.8k |
+| [express](https://github.com/expressjs/express) | Minimal, unopinionated web framework for Node.js for building servers and APIs. | expressjs | 69.9k |
 | [socket.io](https://github.com/socketio/socket.io) | Library for bidirectional, low-latency real-time communication between clients and servers across platforms. | socketio | 63.3k |
 | [pocketbase](https://github.com/pocketbase/pocketbase) 🗄️ | Open-source realtime backend delivered as a single file, providing a database, authentication, and APIs. | pocketbase | 61.6k |
 | [appwrite](https://github.com/appwrite/appwrite) | Self-hostable backend platform providing auth, databases, storage, functions, messaging, and realtime APIs. | appwrite | 58.9k |
 | [requests](https://github.com/psf/requests) | Python HTTP library for sending requests with a simple, human-friendly API. | psf | 54.9k |
 | [mastodon](https://github.com/mastodon/mastodon) | Self-hosted, federated microblogging server that interoperates with the fediverse via ActivityPub. | mastodon | 50.7k |
-| [payload](https://github.com/payloadcms/payload) | Open-source Next.js framework with a TypeScript backend and admin panel, usable as a headless CMS. | payloadcms | 46.1k |
+| [payload](https://github.com/payloadcms/payload) | Open-source Next.js framework with a TypeScript backend and admin panel, usable as a headless CMS. | payloadcms | 46.2k |
 | [grpc](https://github.com/grpc/grpc) | C++ implementation of gRPC, a high-performance remote procedure call framework with multi-language bindings. | grpc | 45.5k |
 | [kong](https://github.com/Kong/kong) | An API and AI gateway for managing, securing, and routing API and AI traffic. | Kong | 44.5k |
 | [trpc](https://github.com/trpc/trpc) | End-to-end typesafe API library for TypeScript, commonly used with Next.js and React. | trpc | 41k |
@@ -34,12 +34,12 @@
 | [hackathon-starter](https://github.com/sahat/hackathon-starter) | Boilerplate for Node.js web applications, aimed at hackathons, with OAuth2 and other starter features. | sahat | 35.3k |
 | [nginx](https://github.com/nginx/nginx) | Official NGINX Open Source repository, a web server, reverse proxy, and load balancer. | nginx | 34.4k |
 | [remix](https://github.com/remix-run/remix) | Full-stack web framework built on standard web APIs. | remix-run | 33.6k |
-| [hono](https://github.com/honojs/hono) | Web framework built on Web Standards for running on Cloudflare Workers, Deno, Bun, and AWS Lambda. | honojs | 33.3k |
+| [hono](https://github.com/honojs/hono) | Web framework built on Web Standards for running on Cloudflare Workers, Deno, Bun, and AWS Lambda. | honojs | 33.4k |
 | [symfony](https://github.com/symfony/symfony) | Full-stack PHP framework and set of reusable components for building web applications and APIs. | symfony | 31.5k |
 | [better-auth](https://github.com/better-auth/better-auth) | Comprehensive authentication framework for TypeScript with OAuth, OIDC, and SSO support. | better-auth | 31k |
 | [celery](https://github.com/celery/celery) | Distributed Python task queue for running asynchronous and scheduled jobs across worker processes. | celery | 29.3k |
 | [next-auth](https://github.com/nextauthjs/next-auth) | Authentication library for Next.js and the web, supporting sessions, JWT, and CSRF protection. | nextauthjs | 28.4k |
-| [pingora](https://github.com/cloudflare/pingora) | Rust library for building fast, reliable, and evolvable network services. | cloudflare | 28.3k |
+| [pingora](https://github.com/cloudflare/pingora) | Rust library for building fast, reliable, and evolvable network services. | cloudflare | 28.4k |
 | [axum](https://github.com/tokio-rs/axum) | Ergonomic and modular HTTP routing and request-handling library for Rust. | tokio-rs | 28.2k |
 | [Rocket](https://github.com/rwf2/Rocket) | Web framework for Rust that emphasizes type safety, ease of use, and performance. | rwf2 | 25.8k |
 | [dub.link](https://github.com/dubinc/dub.link) | Open source link attribution platform for tracking and analyzing short link clicks. | dubinc | 25.3k |
@@ -54,7 +54,7 @@
 | [tornado](https://github.com/tornadoweb/tornado) | Python web framework and asynchronous networking library for building scalable web services. | tornadoweb | 22.2k |
 | [WordPress](https://github.com/WordPress/WordPress) | Git mirror of the WordPress Subversion repository, used for reading the WordPress core source. | WordPress | 21.6k |
 | [parse-server](https://github.com/parse-community/parse-server) | Node.js and Express backend server implementing the Parse API, with file storage and GraphQL. | parse-community | 21.4k |
-| [nats-server](https://github.com/nats-io/nats-server) | High-performance server for the NATS messaging system, built for cloud and edge deployments. | nats-io | 21.3k |
+| [nats-server](https://github.com/nats-io/nats-server) | High-performance server for the NATS messaging system, built for cloud and edge deployments. | nats-io | 21.4k |
 | [server](https://github.com/bitwarden/server) | Backend for Bitwarden, including the API, database, and Docker deployment configuration. | bitwarden | 20.8k |
 | [graphql-js](https://github.com/graphql/graphql-js) | Reference JavaScript implementation of the GraphQL query language and execution engine. | graphql | 20.4k |
 | [elysia](https://github.com/elysiajs/elysia) | Ergonomic TypeScript web framework for building HTTP servers, primarily on the Bun runtime. | elysiajs | 19.5k |
@@ -85,10 +85,10 @@
 | [sftpgo](https://github.com/drakkan/sftpgo) | Configurable SFTP, HTTP, FTP and WebDAV server with S3, Google Cloud and Azure Blob backends. | drakkan | 12.9k |
 | [encore](https://github.com/encoredev/encore) | Backend framework for building and deploying cloud-native services to your own cloud, including AWS. | encoredev | 12.8k |
 | [multer](https://github.com/expressjs/multer) | Node.js middleware for handling multipart/form-data requests, such as file uploads. | expressjs | 12.1k |
-| [nitro](https://github.com/nitrojs/nitro) | Server toolkit for building web servers and deploying them to many hosting platforms. | nitrojs | 11.5k |
+| [nitro](https://github.com/nitrojs/nitro) | Server toolkit for building web servers and deploying them to many hosting platforms. | nitrojs | 11.6k |
 | [jwt-auth](https://github.com/tymondesigns/jwt-auth) | JSON Web Token authentication package for Laravel and Lumen applications. | tymondesigns | 11.5k |
 | [misskey](https://github.com/misskey-dev/misskey) | Free, federated microblogging platform that supports the ActivityPub protocol. | misskey-dev | 11.4k |
-| [uvicorn](https://github.com/Kludex/uvicorn) | ASGI web server for Python used to run asynchronous web applications over HTTP. | Kludex | 11.2k |
+| [uvicorn](https://github.com/Kludex/uvicorn) | ASGI web server for Python used to run asynchronous web applications over HTTP. | Kludex | 11.3k |
 | [http-proxy-middleware](https://github.com/chimurai/http-proxy-middleware) | Node.js middleware that proxies HTTP requests for Express, Connect, Next.js, and other frameworks. | chimurai | 11.1k |
 | [centrifugo](https://github.com/centrifugal/centrifugo) | Self-hosted, language-agnostic real-time messaging server, an alternative to Pusher and Ably. | centrifugal | 11.1k |
 | [tyk](https://github.com/TykTechnologies/tyk) | Open source API and AI gateway supporting REST, GraphQL, TCP, gRPC, and MCP. | TykTechnologies | 10.9k |
@@ -96,9 +96,8 @@
 | [keystone](https://github.com/keystonejs/keystone) | Headless CMS framework for Node.js that builds GraphQL APIs and an admin UI from a schema. | keystonejs | 10k |
 | [serve](https://github.com/vercel/serve) | Command-line tool for serving static files and directory listings over HTTP. | vercel | 9.9k |
 | [agenda](https://github.com/agenda/agenda) | Lightweight Node.js job scheduler that persists jobs in MongoDB and runs them on a defined schedule. | agenda | 9.7k |
-| [bullmq](https://github.com/taskforcesh/bullmq) | Message queue and batch processing system for several languages, backed by Redis or PostgreSQL. | taskforcesh | 9.7k |
+| [workerd](https://github.com/cloudflare/workerd) | JavaScript and Wasm runtime that powers Cloudflare Workers. | cloudflare | 9.7k |
 | [probot](https://github.com/probot/probot) | A framework for building GitHub Apps that automate and improve development workflows. | probot | 9.7k |
-| [workerd](https://github.com/cloudflare/workerd) | JavaScript and Wasm runtime that powers Cloudflare Workers. | cloudflare | 9.6k |
 | [nhost](https://github.com/nhost/nhost) | Open-source backend-as-a-service with GraphQL, authentication, storage and PostgreSQL. | nhost | 9.4k |
 | [node-schedule](https://github.com/node-schedule/node-schedule) | Flexible job scheduler for Node.js supporting cron-style and date-based scheduling. | node-schedule | 9.2k |
 | [llrt](https://github.com/awslabs/llrt) | Experimental lightweight JavaScript runtime aimed at low-latency serverless applications. | awslabs | 8.9k |
@@ -126,8 +125,8 @@
 | [twisted](https://github.com/twisted/twisted) | Event-driven networking engine in Python for building asynchronous network protocols and applications. | twisted | 6k |
 | [orpc](https://github.com/middleapi/orpc) | Type-safe, contract-first API library for TypeScript, with support for Bun, Deno, and Cloudflare. | middleapi | 5.8k |
 | [partykit](https://github.com/partykit/partykit) | Toolkit for building multiplayer apps with real-time collaboration on edge backends using Durable Objects. | partykit | 5.8k |
+| [h3](https://github.com/h3js/h3) | Minimal, portable HTTP framework for building high-performance web servers in TypeScript. | h3js | 5.7k |
 | [Haraka](https://github.com/haraka/Haraka) | Fast, extensible, event-driven SMTP server written in Node.js. | haraka | 5.7k |
-| [h3](https://github.com/h3js/h3) | Minimal, portable HTTP framework for building high-performance web servers in TypeScript. | h3js | 5.6k |
 | [epic-stack](https://github.com/epicweb-dev/epic-stack) | Full-stack Remix starter app with foundational tooling and configuration preset for new projects. | epicweb-dev | 5.5k |
 | [body-parser](https://github.com/expressjs/body-parser) | Node.js middleware for parsing request bodies, such as JSON and URL-encoded data, in Express applications. | expressjs | 5.5k |
 | [oak](https://github.com/oakserver/oak) 🗄️ | Unmaintained middleware framework for handling HTTP on Deno, Node, Bun, and Cloudflare Workers. | oakserver | 5.4k |
@@ -157,10 +156,10 @@
 | [awesome-nest-boilerplate](https://github.com/NarHakobyan/awesome-nest-boilerplate) | Boilerplate for building NestJS applications with TypeScript, PostgreSQL, and TypeORM. | NarHakobyan | 2.8k |
 | [connect-redis](https://github.com/tj/connect-redis) | Redis session store middleware for the Connect framework in Node.js applications. | tj | 2.8k |
 | [compression](https://github.com/expressjs/compression) | Node.js middleware that compresses HTTP response bodies with gzip and deflate for Express. | expressjs | 2.8k |
+| [rust](https://github.com/laravel/rust) 🆕 | Full-stack web framework written in Rust for building ambitious web applications. | laravel | 2.7k |
 | [tus-js-client](https://github.com/tus/tus-js-client) | Pure JavaScript client for the tus resumable file upload protocol, for browsers, Cordova, and React Native. | tus | 2.6k |
 | [pothos](https://github.com/hayes/pothos) | Code-first library for building strongly typed GraphQL schemas in TypeScript. | hayes | 2.6k |
 | [middleware](https://github.com/truenas/middleware) | Middleware for TrueNAS CORE, Enterprise and SCALE, managing storage services such as NFS and SMB. | truenas | 2.6k |
-| [rust](https://github.com/laravel/rust) 🆕 | Full-stack web framework written in Rust for building ambitious web applications. | laravel | 2.6k |
 | [workflow](https://github.com/vercel/workflow) | TypeScript SDK for building durable, observable apps and AI agents with workflow orchestration. | vercel | 2.6k |
 | [django-react-boilerplate](https://github.com/vintasoftware/django-react-boilerplate) | Project boilerplate combining Django 5, React, Tailwind 4, Webpack, and Celery for web applications. | vintasoftware | 2.3k |
 | [emailengine](https://github.com/postalsys/emailengine) | Headless email client that exposes email accounts through an API. | postalsys | 2.3k |

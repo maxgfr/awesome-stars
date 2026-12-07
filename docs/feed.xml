@@ -3,8 +3,32 @@
   <title>maxgfr's latest GitHub stars</title>
   <link href="https://maxgfr.github.io/awesome-stars/"/>
   <id>https://maxgfr.github.io/awesome-stars/</id>
-  <updated>2026-12-05T22:27:48Z</updated>
+  <updated>2026-12-06T19:32:56Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>crmne/spotifast</title>
+    <link href="https://github.com/crmne/spotifast"/>
+    <id>https://github.com/crmne/spotifast</id>
+    <updated>2026-12-06T19:32:56Z</updated>
+    <author><name>crmne</name></author>
+    <summary>Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows. · Rust · audio, cross-platform, desktop-app, egui, gui</summary>
+    <category term="audio"/>
+    <category term="cross-platform"/>
+    <category term="desktop-app"/>
+    <category term="egui"/>
+    <category term="gui"/>
+  </entry>
+  <entry>
+    <title>google/osv-scanner-action</title>
+    <link href="https://github.com/google/osv-scanner-action"/>
+    <id>https://github.com/google/osv-scanner-action</id>
+    <updated>2026-12-06T14:27:59Z</updated>
+    <author><name>google</name></author>
+    <summary>Python · github-actions, osv, vulnerability-scanners</summary>
+    <category term="github-actions"/>
+    <category term="osv"/>
+    <category term="vulnerability-scanners"/>
+  </entry>
   <entry>
     <title>wrong-nebula/forma</title>
     <link href="https://github.com/wrong-nebula/forma"/>
@@ -302,7 +326,7 @@
     <id>https://github.com/coollabsio/orbit</id>
     <updated>2026-12-01T11:07:14Z</updated>
     <author><name>coollabsio</name></author>
-    <summary>Self-hosted workspace for chat, issues, and docs; an alternative to Slack, Linear, and Notion. · Rust · alternative, linear, mail, notion, self-hosted</summary>
+    <summary>Self-hosted workspace for chat, issues, and docs; an alternative to Slack, Linear, and Notion. · TypeScript · alternative, linear, mail, notion, self-hosted</summary>
     <category term="alternative"/>
     <category term="linear"/>
     <category term="mail"/>
@@ -547,31 +571,5 @@
     <category term="find"/>
     <category term="glob"/>
     <category term="glob-pattern"/>
-  </entry>
-  <entry>
-    <title>femboyisp/yip</title>
-    <link href="https://github.com/femboyisp/yip"/>
-    <id>https://github.com/femboyisp/yip</id>
-    <updated>2026-11-23T14:18:48Z</updated>
-    <author><name>femboyisp</name></author>
-    <summary>Low-latency Rust mesh VPN with Reed-Solomon FEC, post-quantum crypto, and anti-DPI obfuscation. · Rust · af-xdp, censorship-resistance, dpi-evasion, ebpf, fec</summary>
-    <category term="af-xdp"/>
-    <category term="censorship-resistance"/>
-    <category term="dpi-evasion"/>
-    <category term="ebpf"/>
-    <category term="fec"/>
-  </entry>
-  <entry>
-    <title>Oros42/IMSI-catcher</title>
-    <link href="https://github.com/Oros42/IMSI-catcher"/>
-    <id>https://github.com/Oros42/IMSI-catcher</id>
-    <updated>2026-11-22T18:23:48Z</updated>
-    <author><name>Oros42</name></author>
-    <summary>Displays IMSI numbers of nearby cellphones, using gr-gsm and HackRF hardware. · Python · cellphones, frequency, gr-gsm, gsm, hackrf</summary>
-    <category term="cellphones"/>
-    <category term="frequency"/>
-    <category term="gr-gsm"/>
-    <category term="gsm"/>
-    <category term="hackrf"/>
   </entry>
 </feed>
