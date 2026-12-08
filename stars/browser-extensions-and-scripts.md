@@ -5,7 +5,7 @@
 | Name | Description | Author | Stars |
 |---|---|---|---:|
 | [uBlock](https://github.com/gorhill/uBlock) | Browser extension that blocks ads and trackers in Chromium and Firefox, with low resource use. | gorhill | 70k |
-| [obscura](https://github.com/h4ckf0r0day/obscura) | Headless browser built for AI agents and web scraping, with anti-detection features. | h4ckf0r0day | 39.1k |
+| [obscura](https://github.com/h4ckf0r0day/obscura) | Headless browser built for AI agents and web scraping, with anti-detection features. | h4ckf0r0day | 39.3k |
 | [refined-github](https://github.com/refined-github/refined-github) | Browser extension that simplifies the GitHub interface and adds useful extra features. | refined-github | 32.6k |
 | [vimium](https://github.com/philc/vimium) | Browser extension providing Vim-style keyboard navigation and control for web pages. | philc | 27.2k |
 | [nextai-translator](https://github.com/nextai-translator/nextai-translator) | Browser extension and desktop app for selection-based translation using the ChatGPT API. | nextai-translator | 25.1k |
@@ -44,8 +44,8 @@
 | [OldTweetDeck](https://github.com/dimdenGD/OldTweetDeck) | Restores the old TweetDeck interface. | dimdenGD | 2.5k |
 | [web-extension-starter](https://github.com/abhijithvijayan/web-extension-starter) | Starter boilerplate for building web extensions that run across major browsers. | abhijithvijayan | 2.2k |
 | [ttv-lol-pro](https://github.com/younesaassila/ttv-lol-pro) | Browser extension that removes most livestream ads from Twitch. | younesaassila | 1.9k |
-| [AugmentedSteam](https://github.com/IsThereAnyDeal/AugmentedSteam) | Browser extension that adds extra features and information to the Steam website. | IsThereAnyDeal | 1.8k |
 | [adsbypasser](https://github.com/adsbypasser/adsbypasser) | Userscript that attempts to bypass ad counters on websites. | adsbypasser | 1.8k |
+| [AugmentedSteam](https://github.com/IsThereAnyDeal/AugmentedSteam) | Browser extension that adds extra features and information to the Steam website. | IsThereAnyDeal | 1.8k |
 | [ghostery-extension](https://github.com/ghostery/ghostery-extension) | Browser extension for Firefox, Chrome, Opera, Edge and Safari that blocks trackers and ads. | ghostery | 1.8k |
 | [marketplace](https://github.com/spicetify/marketplace) | Spicetify tool for browsing and installing extensions, themes, and custom apps for Spotify. | spicetify | 1.6k |
 | [news-feed-eradicator](https://github.com/jordwest/news-feed-eradicator) | Browser extension that removes the news feed from social sites and replaces it with a quote. | jordwest | 1.5k |
@@ -56,15 +56,15 @@
 | [adblocker](https://github.com/ghostery/adblocker) | Efficient embeddable adblocker library for filtering content using EasyList-style rules. | ghostery | 1k |
 | [random-user-agent](https://github.com/tarampampam/random-user-agent) | Browser extension that replaces the User-Agent header with a randomly selected one. | tarampampam | 764 |
 | [spicetify-apps](https://github.com/harbassan/spicetify-apps) | Collection of custom Spicetify apps that extend the Spotify desktop client. | harbassan | 682 |
-| [Neat-URL](https://github.com/Smile4ever/Neat-URL) | Tool that cleans URLs by removing tracking parameters such as Google Analytics utm parameters. | Smile4ever | 669 |
+| [Neat-URL](https://github.com/Smile4ever/Neat-URL) | Tool that cleans URLs by removing tracking parameters such as Google Analytics utm parameters. | Smile4ever | 670 |
 | [lightning-browser-extension](https://github.com/getAlby/lightning-browser-extension) | Browser extension wallet for connecting to Lightning nodes and signing Nostr events and transactions. | getAlby | 584 |
-| [chrome-webstore-upload-cli](https://github.com/fregante/chrome-webstore-upload-cli) | Command-line tool for uploading Chrome extensions to the Chrome Web Store. | fregante | 513 |
-| [chrome-webstore-upload](https://github.com/fregante/chrome-webstore-upload) | Command-line and Node.js tool to upload Chrome extensions to the Chrome Web Store. | fregante | 412 |
-| [Spicetify-stuff](https://github.com/daksh2k/Spicetify-stuff) | Collection of Spicetify extensions for customizing the Spotify desktop client. | daksh2k | 278 |
+| [chrome-webstore-upload-cli](https://github.com/fregante/chrome-webstore-upload-cli) | Command-line tool for uploading Chrome extensions to the Chrome Web Store. | fregante | 514 |
+| [chrome-webstore-upload](https://github.com/fregante/chrome-webstore-upload) | Command-line and Node.js tool to upload Chrome extensions to the Chrome Web Store. | fregante | 413 |
+| [Spicetify-stuff](https://github.com/daksh2k/Spicetify-stuff) | Collection of Spicetify extensions for customizing the Spotify desktop client. | daksh2k | 277 |
 | [spicetify-hide-podcasts](https://github.com/theRealPadster/spicetify-hide-podcasts) | Spicetify extension that hides podcast content from the Spotify interface. | theRealPadster | 257 |
 | [stream-bypass](https://github.com/bytedream/stream-bypass) | Browser extension that redirects streaming provider pages directly to the source video file. | bytedream | 236 |
 | [clear-browsing-data](https://github.com/dessant/clear-browsing-data) | Browser extension for clearing browsing data in Chrome, Edge, and Firefox. | dessant | 234 |
-| [geld](https://github.com/brandonmcconnell/geld) | Browser extension that hides test files when reviewing pull requests on GitHub. | brandonmcconnell | 125 |
+| [geld](https://github.com/brandonmcconnell/geld) | Browser extension that hides test files when reviewing pull requests on GitHub. | brandonmcconnell | 126 |
 | [HTTP-Header-Spy](https://github.com/Tuurlijk/HTTP-Header-Spy) | Browser extension that displays request and response headers and cookies right after page load. | Tuurlijk | 20 |
 
 **Legend:** 🗄️ archived

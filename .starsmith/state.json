@@ -1,5 +1,5 @@
 {
-  "contentHash": "76a7968a2859",
+  "contentHash": "aa6b1280c27f",
   "digest": {
     "language": "en",
     "text": "The stars lean heavily toward **AI agent tooling**, from the headless modeling server forma to agent skill bundles like awesome-gamedev-agent-skills and the video editor video-use. A second cluster is **Rust cryptography and systems**, with RustCrypto's signature, KEM, and AEAD crates alongside libcrux and BLAKE3, reflecting a focus on formally verified, pure-Rust primitives.\n\nRounding out the list are **developer quality tools** like detekt, tflint, and golangci-lint, plus **security and pentesting** projects such as feroxbuster and ARTEX, and a playful streak of Android gaming emulation via Winlator and Delta.",
@@ -35,7 +35,7 @@
     "stars/systems-programming-in-go-and-rust.md",
     "stars/testing-and-automation.md"
   ],
-  "newest": "2026-12-06T19:32:56Z",
+  "newest": "2026-12-07T10:32:12Z",
   "repos": {
     "MDEwOlJlcG9zaXRvcnk0MDA1MzYwMg==": {
       "category": "JavaScript and TypeScript Tooling",
@@ -27697,6 +27697,6 @@
     ],
     "source": "ai"
   },
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "version": 1
 }

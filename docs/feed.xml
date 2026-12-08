@@ -3,8 +3,29 @@
   <title>maxgfr's latest GitHub stars</title>
   <link href="https://maxgfr.github.io/awesome-stars/"/>
   <id>https://maxgfr.github.io/awesome-stars/</id>
-  <updated>2026-12-06T19:32:56Z</updated>
+  <updated>2026-12-07T10:32:12Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>Niko1221/Strata</title>
+    <link href="https://github.com/Niko1221/Strata"/>
+    <id>https://github.com/Niko1221/Strata</id>
+    <updated>2026-12-07T10:32:12Z</updated>
+    <author><name>Niko1221</name></author>
+    <summary>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. · C++</summary>
+  </entry>
+  <entry>
+    <title>sitespeedio/sitespeed.io</title>
+    <link href="https://github.com/sitespeedio/sitespeed.io"/>
+    <id>https://github.com/sitespeedio/sitespeed.io</id>
+    <updated>2026-12-07T10:23:15Z</updated>
+    <author><name>sitespeedio</name></author>
+    <summary>sitespeed.io is an open-source tool for comprehensive web performance analysis, enabling you to test, monitor, and optimize your website’s speed using real browsers in various environments. · JavaScript · metrics, monitoring, perfmatters, performance-analysis, performance-dashboard</summary>
+    <category term="metrics"/>
+    <category term="monitoring"/>
+    <category term="perfmatters"/>
+    <category term="performance-analysis"/>
+    <category term="performance-dashboard"/>
+  </entry>
   <entry>
     <title>crmne/spotifast</title>
     <link href="https://github.com/crmne/spotifast"/>
@@ -30,9 +51,9 @@
     <category term="vulnerability-scanners"/>
   </entry>
   <entry>
-    <title>wrong-nebula/forma</title>
-    <link href="https://github.com/wrong-nebula/forma"/>
-    <id>https://github.com/wrong-nebula/forma</id>
+    <title>wrong-nebula/sculta</title>
+    <link href="https://github.com/wrong-nebula/sculta"/>
+    <id>https://github.com/wrong-nebula/sculta</id>
     <updated>2026-12-05T22:27:48Z</updated>
     <author><name>wrong-nebula</name></author>
     <summary>Headless Blender alternative in pure Rust for AI agents, with B-rep modeling, CLI, and MCP server. · Rust · 3d, 3mf, ai-agents, cad, gltf</summary>
@@ -545,31 +566,5 @@
     <category term="codex"/>
     <category term="linux"/>
     <category term="quota-dashboard"/>
-  </entry>
-  <entry>
-    <title>kaelzhang/node-ignore</title>
-    <link href="https://github.com/kaelzhang/node-ignore"/>
-    <id>https://github.com/kaelzhang/node-ignore</id>
-    <updated>2026-11-23T14:48:02Z</updated>
-    <author><name>kaelzhang</name></author>
-    <summary>Manager and filter for .gitignore rules, used by ESLint, Prettier and other JavaScript tools. · JavaScript · gitignore, ignore-files, ignore-patterns, ignore-rules, javascript</summary>
-    <category term="gitignore"/>
-    <category term="ignore-files"/>
-    <category term="ignore-patterns"/>
-    <category term="ignore-rules"/>
-    <category term="javascript"/>
-  </entry>
-  <entry>
-    <title>micromatch/picomatch</title>
-    <link href="https://github.com/micromatch/picomatch"/>
-    <id>https://github.com/micromatch/picomatch</id>
-    <updated>2026-11-23T14:45:44Z</updated>
-    <author><name>micromatch</name></author>
-    <summary>Dependency-free JavaScript glob matcher with Bash-style braces, extglobs, and POSIX brackets. · JavaScript · fast-glob, fdir, find, glob, glob-pattern</summary>
-    <category term="fast-glob"/>
-    <category term="fdir"/>
-    <category term="find"/>
-    <category term="glob"/>
-    <category term="glob-pattern"/>
   </entry>
 </feed>
