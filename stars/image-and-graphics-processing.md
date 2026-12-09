@@ -7,7 +7,7 @@
 | [immich](https://github.com/immich-app/immich) | Self-hosted photo and video management solution with mobile apps and automatic backup. | immich-app | 121k |
 | [three.js](https://github.com/mrdoob/three.js) | JavaScript library for creating and rendering 3D graphics in web browsers. | mrdoob | 121k |
 | [opencv](https://github.com/opencv/opencv) | Open source computer vision library with algorithms for image processing and deep learning. | opencv | 91.9k |
-| [photocraft](https://github.com/storytold/photocraft) | Open-source photo editor written from scratch in pure Rust. | storytold | 83.6k |
+| [photocraft](https://github.com/storytold/photocraft) | Open-source photo editor written from scratch in pure Rust. | storytold | 83.8k |
 | [FiraCode](https://github.com/tonsky/FiraCode) | Free monospaced font for programming with ligatures for common code operators. | tonsky | 82.2k |
 | [nerd-fonts](https://github.com/ryanoasis/nerd-fonts) | Collection of programming fonts patched with icons from popular icon sets, for terminals and editors. | ryanoasis | 65.4k |
 | [penpot](https://github.com/penpot/penpot) | Open-source design and prototyping platform for product teams, built with ClojureScript. | penpot | 63.3k |
@@ -19,20 +19,20 @@
 | [glide](https://github.com/bumptech/glide) | Android image loading and caching library focused on smooth scrolling performance. | bumptech | 35k |
 | [zxing](https://github.com/zxing/zxing) | Java library for scanning and decoding barcodes such as QR codes and Data Matrix on desktop and Android. | zxing | 34.4k |
 | [sharp](https://github.com/lovell/sharp) | Fast Node.js module for resizing and converting JPEG, PNG, WebP, AVIF and TIFF images using libvips. | lovell | 32.9k |
-| [watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | Privacy-first app that removes AI watermarks from content you own. | guillaumemeyer | 29.9k |
+| [watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | Privacy-first app that removes AI watermarks from content you own. | guillaumemeyer | 30k |
 | [Graphite](https://github.com/GraphiteEditor/Graphite) | Node-based 2D graphics editor for graphic design, digital art, and real-time motion graphics. | GraphiteEditor | 28.2k |
 | [Babylon.js](https://github.com/BabylonJS/Babylon.js) | JavaScript framework and engine for building 3D games and rendering in web browsers. | BabylonJS | 26.6k |
-| [rembg](https://github.com/danielgatis/rembg) | Python tool that removes the background from images using deep learning models. | danielgatis | 26k |
+| [rembg](https://github.com/danielgatis/rembg) | Python tool that removes the background from images using deep learning models. | danielgatis | 26.1k |
 | [Iosevka](https://github.com/be5invis/Iosevka) | Open source monospaced typeface for coding, generated from code with configurable options. | be5invis | 23.5k |
-| [blender](https://github.com/blender/blender) | Official mirror of Blender, a 3D creation suite for modeling, animation and rendering. | blender | 23.2k |
+| [blender](https://github.com/blender/blender) | Official mirror of Blender, a 3D creation suite for modeling, animation and rendering. | blender | 23.3k |
 | [svgo](https://github.com/svg/svgo) | Node.js library and CLI that optimizes SVG files by minifying and cleaning markup. | svg | 22.9k |
 | [ImageMagick](https://github.com/ImageMagick/ImageMagick) | Open-source suite for creating, editing, converting, and displaying images from the command line. | ImageMagick | 18k |
-| [engine](https://github.com/playcanvas/engine) | Open-source web graphics engine built on WebGPU and WebGL2, with Gaussian splatting support. | playcanvas | 17.4k |
+| [engine](https://github.com/playcanvas/engine) | Open-source web graphics engine built on WebGPU and WebGL2, with Gaussian splatting support. | playcanvas | 17.5k |
 | [Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) | GUI tool for upscaling images, videos and GIFs and interpolating video frames with AI models. | AaronFeng753 | 17.3k |
 | [lightcraft](https://github.com/storytold/lightcraft) | Open-source non-destructive photo editor for raw images, written from scratch in pure Rust. | storytold | 16.8k |
 | [ddddocr](https://github.com/sml2h3/ddddocr) | Python OCR library for recognizing captcha images. | sml2h3 | 15k |
 | [image](https://github.com/Intervention/image) | PHP library for image processing with GD and Imagick drivers. | Intervention | 14.4k |
-| [Pillow](https://github.com/python-pillow/Pillow) | Python Imaging Library fork for opening, manipulating, and saving many image file formats. | python-pillow | 14k |
+| [Pillow](https://github.com/python-pillow/Pillow) | Python Imaging Library fork for opening, manipulating, and saving many image file formats. | python-pillow | 14.1k |
 | [vectorcraft](https://github.com/storytold/vectorcraft) | Open-source vector art editor written from scratch in pure Rust, with SVG support. | storytold | 12.4k |
 | [maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js) | Library for rendering interactive vector tile maps in web browsers using WebGL. | maplibre | 12.3k |
 | [krita](https://github.com/KDE/krita) | Free open source cross-platform application for creating digital art, built on KDE and Qt. | KDE | 10.9k |
@@ -40,7 +40,7 @@
 | [node-canvas](https://github.com/Automattic/node-canvas) | Cairo-backed implementation of the HTML Canvas API for Node.js. | Automattic | 10.7k |
 | [thumbor](https://github.com/thumbor/thumbor) | Open-source service that generates image thumbnails and processes images on demand. | thumbor | 10.5k |
 | [dicebear](https://github.com/dicebear/dicebear) | Avatar library for generating customizable avatars for designers and developers. | dicebear | 10.2k |
-| [effectcraft](https://github.com/storytold/effectcraft) | Open-source motion graphics and compositing tool written from scratch in pure Rust. | storytold | 9.6k |
+| [effectcraft](https://github.com/storytold/effectcraft) | Open-source motion graphics and compositing tool written from scratch in pure Rust. | storytold | 9.7k |
 | [react-native-skia](https://github.com/wcandillon/react-native-skia) | 2D graphics library for React Native with WebGPU-powered rendering via Skia. | wcandillon | 8.8k |
 | [Gifski](https://github.com/sindresorhus/Gifski) | macOS app that converts videos into high-quality animated GIFs. | sindresorhus | 8.6k |
 | [jspaint](https://github.com/1j01/jspaint) | Browser-based recreation of classic MS Paint with additional features for drawing and image editing. | 1j01 | 7.9k |
@@ -48,8 +48,8 @@
 | [Final2x](https://github.com/EutropicAI/Final2x) | Cross-platform desktop tool for image super-resolution using low-level vision models. | EutropicAI | 7.4k |
 | [html-to-image](https://github.com/bubkoo/html-to-image) | Library that generates images from DOM nodes using canvas and SVG, returning data URLs. | bubkoo | 7.3k |
 | [pixelmatch](https://github.com/mapbox/pixelmatch) | Small, fast JavaScript library for pixel-level comparison of images. | mapbox | 7k |
-| [gimp](https://github.com/GNOME/gimp) | Read-only mirror of the GIMP image editor source repository hosted on GNOME GitLab. | GNOME | 6.6k |
-| [kcc](https://github.com/ciromattia/kcc) 🆕 | Converter that turns comic and manga archives into ebook formats for Kindle and other e-readers. | ciromattia | 6.1k |
+| [gimp](https://github.com/GNOME/gimp) | Read-only mirror of the GIMP image editor source repository hosted on GNOME GitLab. | GNOME | 6.7k |
+| [kcc](https://github.com/ciromattia/kcc) 🆕 | Converter that turns comic and manga archives into ebook formats for Kindle and other e-readers. | ciromattia | 6.2k |
 | [image](https://github.com/image-rs/image) | Rust library for encoding and decoding image files in multiple formats. | image-rs | 5.9k |
 | [perfect-freehand](https://github.com/steveruizok/perfect-freehand) | Library for drawing smooth, pressure-sensitive freehand strokes on HTML canvas. | steveruizok | 5.9k |
 | [designcraft](https://github.com/storytold/designcraft) | Open-source page and layout design editor written from scratch in pure Rust. | storytold | 5.5k |
@@ -62,7 +62,7 @@
 | [TypeGPU](https://github.com/software-mansion/TypeGPU) | TypeScript toolkit for WebGPU that offers typed GPU programming and writing shaders in TypeScript. | software-mansion | 3.4k |
 | [odiff](https://github.com/dmtrKovalenko/odiff) | SIMD-optimized image comparison library with a Node.js API for pixel-perfect diffs. | dmtrKovalenko | 3.3k |
 | [takumi](https://github.com/kane50613/takumi) | Renders JSX, HTML and CSS to images, SVG, PDF or paint trees without a headless browser. | kane50613 | 3.3k |
-| [library](https://github.com/zxing-js/library) | Multi-format 1D and 2D barcode decoding and encoding library for the JavaScript ecosystem. | zxing-js | 2.9k |
+| [library](https://github.com/zxing-js/library) | Multi-format 1D and 2D barcode decoding and encoding library for the JavaScript ecosystem. | zxing-js | 3k |
 | [tileserver-gl](https://github.com/maptiler/tileserver-gl) | Server-side map tile renderer for GL styles, serving MapLibre, Leaflet and OpenLayers clients. | maptiler | 2.9k |
 | [rasterizeHTML.js](https://github.com/cburgmer/rasterizeHTML.js) | Library that renders HTML into a browser canvas element. | cburgmer | 2.6k |
 | [libheif](https://github.com/strukturag/libheif) | C++ library for decoding and encoding HEIF and AVIF image files. | strukturag | 2.4k |
@@ -73,7 +73,7 @@
 | [jpegoptim](https://github.com/tjko/jpegoptim) | Command-line utility for optimizing and compressing JPEG files. | tjko | 1.8k |
 | [barcode](https://github.com/milon/barcode) | PHP package for generating barcodes, with Laravel integration. | milon | 1.5k |
 | [withoutbg-python](https://github.com/withoutbg/withoutbg-python) | Python SDK for local and cloud background removal from images. | withoutbg | 1.3k |
-| [hayro](https://github.com/LaurenzV/hayro) | Set of Rust crates for parsing, interpreting, and rendering PDF files. | LaurenzV | 908 |
+| [hayro](https://github.com/LaurenzV/hayro) | Set of Rust crates for parsing, interpreting, and rendering PDF files. | LaurenzV | 912 |
 | [uqr](https://github.com/unjs/uqr) | Universal QR code generator for any JavaScript runtime, with ANSI, Unicode, and SVG output. | unjs | 803 |
 | [dom-to-image-more](https://github.com/IDisposable/dom-to-image-more) | Library that generates PNG and JPEG images from DOM nodes using HTML5 canvas. | IDisposable | 683 |
 | [logo-soup](https://github.com/sanity-labs/logo-soup) | Tool that normalizes and harmonizes logo visuals for consistent display. | sanity-labs | 434 |

@@ -3,8 +3,47 @@
   <title>maxgfr's latest GitHub stars</title>
   <link href="https://maxgfr.github.io/awesome-stars/"/>
   <id>https://maxgfr.github.io/awesome-stars/</id>
-  <updated>2026-12-07T10:32:12Z</updated>
+  <updated>2026-12-08T12:51:05Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>microsoft/FreeHand</title>
+    <link href="https://github.com/microsoft/FreeHand"/>
+    <id>https://github.com/microsoft/FreeHand</id>
+    <updated>2026-12-08T12:51:05Z</updated>
+    <author><name>microsoft</name></author>
+    <summary>An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses. · Python · agent-harness, agentopt, ai-agents, cli, coding-agent</summary>
+    <category term="agent-harness"/>
+    <category term="agentopt"/>
+    <category term="ai-agents"/>
+    <category term="cli"/>
+    <category term="coding-agent"/>
+  </entry>
+  <entry>
+    <title>hyper-elements/hyper-elements</title>
+    <link href="https://github.com/hyper-elements/hyper-elements"/>
+    <id>https://github.com/hyper-elements/hyper-elements</id>
+    <updated>2026-12-08T12:38:16Z</updated>
+    <author><name>hyper-elements</name></author>
+    <summary>React components for emails, web pages, PDFs and images, plus a local JavaScript library and CLI to check existing HTML emails and preview Outlook, Gmail and Apple Mail. No React required for HTML email testing. · TypeScript · component-library, developer-tools, email-client-testing, email-preview, email-templates</summary>
+    <category term="component-library"/>
+    <category term="developer-tools"/>
+    <category term="email-client-testing"/>
+    <category term="email-preview"/>
+    <category term="email-templates"/>
+  </entry>
+  <entry>
+    <title>fxgl/steamac</title>
+    <link href="https://github.com/fxgl/steamac"/>
+    <id>https://github.com/fxgl/steamac</id>
+    <updated>2026-12-08T08:09:07Z</updated>
+    <author><name>fxgl</name></author>
+    <summary>Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound · Swift · apple-silicon, libkrun, macos, moltenvk, proton</summary>
+    <category term="apple-silicon"/>
+    <category term="libkrun"/>
+    <category term="macos"/>
+    <category term="moltenvk"/>
+    <category term="proton"/>
+  </entry>
   <entry>
     <title>Niko1221/Strata</title>
     <link href="https://github.com/Niko1221/Strata"/>
@@ -56,7 +95,7 @@
     <id>https://github.com/wrong-nebula/sculta</id>
     <updated>2026-12-05T22:27:48Z</updated>
     <author><name>wrong-nebula</name></author>
-    <summary>Headless Blender alternative in pure Rust for AI agents, with B-rep modeling, CLI, and MCP server. · Rust · 3d, 3mf, ai-agents, cad, gltf</summary>
+    <summary>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · Rust · 3d, 3mf, ai-agents, cad, gltf</summary>
     <category term="3d"/>
     <category term="3mf"/>
     <category term="ai-agents"/>
@@ -532,39 +571,5 @@
     <updated>2026-11-24T18:47:13Z</updated>
     <author><name>browser-use</name></author>
     <summary>Tool for editing videos with coding agents. · Python</summary>
-  </entry>
-  <entry>
-    <title>NLnetLabs/unbound</title>
-    <link href="https://github.com/NLnetLabs/unbound"/>
-    <id>https://github.com/NLnetLabs/unbound</id>
-    <updated>2026-11-24T16:00:20Z</updated>
-    <author><name>NLnetLabs</name></author>
-    <summary>Validating, recursive, and caching DNS resolver with DNSSEC and DNS privacy support. · C · dns, dns-privacy, dnssec, recursor, resolver</summary>
-    <category term="dns"/>
-    <category term="dns-privacy"/>
-    <category term="dnssec"/>
-    <category term="recursor"/>
-    <category term="resolver"/>
-  </entry>
-  <entry>
-    <title>rust-random/rand</title>
-    <link href="https://github.com/rust-random/rand"/>
-    <id>https://github.com/rust-random/rand</id>
-    <updated>2026-11-24T09:49:28Z</updated>
-    <author><name>rust-random</name></author>
-    <summary>Rust library for random number generation. · Rust</summary>
-  </entry>
-  <entry>
-    <title>devthefuture-org/quotadeck</title>
-    <link href="https://github.com/devthefuture-org/quotadeck"/>
-    <id>https://github.com/devthefuture-org/quotadeck</id>
-    <updated>2026-11-23T16:59:24Z</updated>
-    <author><name>devthefuture-org</name></author>
-    <summary>Local-first desktop dashboard that tracks Claude, Codex, and Z.ai quota windows on Linux. · Go · cinnamon, claude, codex, linux, quota-dashboard</summary>
-    <category term="cinnamon"/>
-    <category term="claude"/>
-    <category term="codex"/>
-    <category term="linux"/>
-    <category term="quota-dashboard"/>
   </entry>
 </feed>
