@@ -7,18 +7,18 @@
 | [node](https://github.com/nodejs/node) | JavaScript runtime built on V8 for running server-side and command-line JavaScript applications. | nodejs | 124k |
 | [fastapi](https://github.com/fastapi/fastapi) | Python web framework for building high-performance APIs with automatic JSON Schema validation. | fastapi | 105k |
 | [gin](https://github.com/gin-gonic/gin) | High-performance HTTP web framework for Go, with a Martini-like API and router middleware. | gin-gonic | 89.8k |
-| [laravel](https://github.com/laravel/laravel) | PHP web application framework with expressive syntax for building modern web applications. | laravel | 85.6k |
-| [caddy](https://github.com/caddyserver/caddy) | Extensible HTTP/1, HTTP/2 and HTTP/3 web server written in Go with automatic HTTPS. | caddyserver | 80.1k |
+| [laravel](https://github.com/laravel/laravel) | PHP web application framework with expressive syntax for building modern web applications. | laravel | 85.5k |
+| [caddy](https://github.com/caddyserver/caddy) | Extensible HTTP/1, HTTP/2 and HTTP/3 web server written in Go with automatic HTTPS. | caddyserver | 80.2k |
 | [nest](https://github.com/nestjs/nest) | TypeScript framework for building scalable server-side applications on Node.js. | nestjs | 77.3k |
 | [json-server](https://github.com/typicode/json-server) | Tool that creates a fake REST API from a JSON file, for use in frontend development and mocking. | typicode | 75.7k |
-| [flask](https://github.com/pallets/flask) | Lightweight Python web framework built on Werkzeug and Jinja for building web applications. | pallets | 74.8k |
+| [flask](https://github.com/pallets/flask) | Lightweight Python web framework built on Werkzeug and Jinja for building web applications. | pallets | 74.7k |
 | [strapi](https://github.com/strapi/strapi) | Open-source headless CMS built with JavaScript and TypeScript for creating customizable content APIs. | strapi | 73.7k |
-| [express](https://github.com/expressjs/express) | Minimal, unopinionated web framework for Node.js for building servers and APIs. | expressjs | 69.9k |
+| [express](https://github.com/expressjs/express) | Minimal, unopinionated web framework for Node.js for building servers and APIs. | expressjs | 69.8k |
 | [socket.io](https://github.com/socketio/socket.io) | Library for bidirectional, low-latency real-time communication between clients and servers across platforms. | socketio | 63.3k |
 | [pocketbase](https://github.com/pocketbase/pocketbase) 🗄️ | Open-source realtime backend delivered as a single file, providing a database, authentication, and APIs. | pocketbase | 61.6k |
-| [appwrite](https://github.com/appwrite/appwrite) | Self-hostable backend platform providing auth, databases, storage, functions, messaging, and realtime APIs. | appwrite | 59k |
+| [appwrite](https://github.com/appwrite/appwrite) | Self-hostable backend platform providing auth, databases, storage, functions, messaging, and realtime APIs. | appwrite | 58.9k |
 | [requests](https://github.com/psf/requests) | Python HTTP library for sending requests with a simple, human-friendly API. | psf | 54.9k |
-| [mastodon](https://github.com/mastodon/mastodon) | Self-hosted, federated microblogging server that interoperates with the fediverse via ActivityPub. | mastodon | 50.7k |
+| [mastodon](https://github.com/mastodon/mastodon) | Self-hosted, federated microblogging server that interoperates with the fediverse via ActivityPub. | mastodon | 50.6k |
 | [payload](https://github.com/payloadcms/payload) | Open-source Next.js framework with a TypeScript backend and admin panel, usable as a headless CMS. | payloadcms | 46.2k |
 | [grpc](https://github.com/grpc/grpc) | C++ implementation of gRPC, a high-performance remote procedure call framework with multi-language bindings. | grpc | 45.5k |
 | [kong](https://github.com/Kong/kong) | An API and AI gateway for managing, securing, and routing API and AI traffic. | Kong | 44.5k |
@@ -32,11 +32,11 @@
 | [koa](https://github.com/koajs/koa) | Expressive middleware framework for Node.js built on ES2017 async functions. | koajs | 35.7k |
 | [framework](https://github.com/laravel/framework) | PHP web framework with an expressive, elegant syntax for building web applications. | laravel | 35.4k |
 | [hackathon-starter](https://github.com/sahat/hackathon-starter) | Boilerplate for Node.js web applications, aimed at hackathons, with OAuth2 and other starter features. | sahat | 35.3k |
-| [nginx](https://github.com/nginx/nginx) | Official NGINX Open Source repository, a web server, reverse proxy, and load balancer. | nginx | 34.4k |
+| [nginx](https://github.com/nginx/nginx) | Official NGINX Open Source repository, a web server, reverse proxy, and load balancer. | nginx | 34.5k |
 | [remix](https://github.com/remix-run/remix) | Full-stack web framework built on standard web APIs. | remix-run | 33.6k |
 | [hono](https://github.com/honojs/hono) | Web framework built on Web Standards for running on Cloudflare Workers, Deno, Bun, and AWS Lambda. | honojs | 33.5k |
 | [symfony](https://github.com/symfony/symfony) | Full-stack PHP framework and set of reusable components for building web applications and APIs. | symfony | 31.5k |
-| [better-auth](https://github.com/better-auth/better-auth) | Comprehensive authentication framework for TypeScript with OAuth, OIDC, and SSO support. | better-auth | 31k |
+| [better-auth](https://github.com/better-auth/better-auth) | Comprehensive authentication framework for TypeScript with OAuth, OIDC, and SSO support. | better-auth | 31.1k |
 | [celery](https://github.com/celery/celery) | Distributed Python task queue for running asynchronous and scheduled jobs across worker processes. | celery | 29.3k |
 | [pingora](https://github.com/cloudflare/pingora) | Rust library for building fast, reliable, and evolvable network services. | cloudflare | 28.4k |
 | [next-auth](https://github.com/nextauthjs/next-auth) | Authentication library for Next.js and the web, supporting sessions, JWT, and CSRF protection. | nextauthjs | 28.4k |
@@ -52,8 +52,8 @@
 | [generator-jhipster](https://github.com/jhipster/generator-jhipster) | Platform that generates full-stack Spring Boot web apps and microservice architectures. | jhipster | 22.5k |
 | [tornado](https://github.com/tornadoweb/tornado) | Python web framework and asynchronous networking library for building scalable web services. | tornadoweb | 22.2k |
 | [WordPress](https://github.com/WordPress/WordPress) | Git mirror of the WordPress Subversion repository, used for reading the WordPress core source. | WordPress | 21.6k |
-| [parse-server](https://github.com/parse-community/parse-server) | Node.js and Express backend server implementing the Parse API, with file storage and GraphQL. | parse-community | 21.4k |
 | [nats-server](https://github.com/nats-io/nats-server) | High-performance server for the NATS messaging system, built for cloud and edge deployments. | nats-io | 21.4k |
+| [parse-server](https://github.com/parse-community/parse-server) | Node.js and Express backend server implementing the Parse API, with file storage and GraphQL. | parse-community | 21.4k |
 | [server](https://github.com/bitwarden/server) | Backend for Bitwarden, including the API, database, and Docker deployment configuration. | bitwarden | 20.8k |
 | [graphql-js](https://github.com/graphql/graphql-js) | Reference JavaScript implementation of the GraphQL query language and execution engine. | graphql | 20.4k |
 | [elysia](https://github.com/elysiajs/elysia) | Ergonomic TypeScript web framework for building HTTP servers, primarily on the Bun runtime. | elysiajs | 19.5k |
@@ -67,9 +67,9 @@
 | [bull](https://github.com/OptimalBits/bull) | Queue package for NodeJS that handles distributed jobs and messages with priorities. | OptimalBits | 16.3k |
 | [httpx](https://github.com/encode/httpx) | Next-generation HTTP client for Python with sync and async APIs, supporting asyncio and Trio. | encode | 16.1k |
 | [oauth2-proxy](https://github.com/oauth2-proxy/oauth2-proxy) | Reverse proxy that adds authentication with Google, Azure, OIDC, and other identity providers. | oauth2-proxy | 15.4k |
-| [supertokens-core](https://github.com/supertokens/supertokens-core) | Open source authentication server, an alternative to Auth0, Firebase Auth, and AWS Cognito. | supertokens | 15.3k |
+| [supertokens-core](https://github.com/supertokens/supertokens-core) | Open source authentication server, an alternative to Auth0, Firebase Auth, and AWS Cognito. | supertokens | 15.4k |
 | [feathers](https://github.com/feathersjs/feathers) | Framework for building APIs and real-time applications in JavaScript and TypeScript. | feathersjs | 15.3k |
-| [logto](https://github.com/logto-io/logto) | Identity platform for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy and SSO. | logto-io | 15k |
+| [logto](https://github.com/logto-io/logto) | Identity platform for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy and SSO. | logto-io | 15.1k |
 | [filestash](https://github.com/mickael-kerjean/filestash) | File management platform for people and agents, with connectors for FTP, Dropbox, and Azure. | mickael-kerjean | 15k |
 | [hapi](https://github.com/hapijs/hapi) | Node.js web framework for building HTTP services and applications with plugins and validation. | hapijs | 14.8k |
 | [lemmy](https://github.com/LemmyNet/lemmy) | Federated link aggregator and discussion platform for communities, built on ActivityPub. | LemmyNet | 14.7k |
@@ -82,7 +82,6 @@
 | [laravel-permission](https://github.com/spatie/laravel-permission) | Laravel package for assigning roles and permissions to users and controlling access. | spatie | 13k |
 | [crystal](https://github.com/graphile/crystal) | Monorepo containing Grafast, PostGraphile, pg-introspection, pg-sql2 and other Graphile packages. | graphile | 12.9k |
 | [sftpgo](https://github.com/drakkan/sftpgo) | Configurable SFTP, HTTP, FTP and WebDAV server with S3, Google Cloud and Azure Blob backends. | drakkan | 12.9k |
-| [encore](https://github.com/encoredev/encore) | Backend framework for building and deploying cloud-native services to your own cloud, including AWS. | encoredev | 12.8k |
 | [multer](https://github.com/expressjs/multer) | Node.js middleware for handling multipart/form-data requests, such as file uploads. | expressjs | 12.1k |
 | [nitro](https://github.com/nitrojs/nitro) | Server toolkit for building web servers and deploying them to many hosting platforms. | nitrojs | 11.6k |
 | [jwt-auth](https://github.com/tymondesigns/jwt-auth) | JSON Web Token authentication package for Laravel and Lumen applications. | tymondesigns | 11.5k |
@@ -94,8 +93,8 @@
 | [gunicorn](https://github.com/benoitc/gunicorn) | WSGI HTTP server for UNIX that serves Python web applications. | benoitc | 10.7k |
 | [keystone](https://github.com/keystonejs/keystone) | Headless CMS framework for Node.js that builds GraphQL APIs and an admin UI from a schema. | keystonejs | 10k |
 | [serve](https://github.com/vercel/serve) | Command-line tool for serving static files and directory listings over HTTP. | vercel | 9.9k |
-| [agenda](https://github.com/agenda/agenda) | Lightweight Node.js job scheduler that persists jobs in MongoDB and runs them on a defined schedule. | agenda | 9.7k |
 | [workerd](https://github.com/cloudflare/workerd) | JavaScript and Wasm runtime that powers Cloudflare Workers. | cloudflare | 9.7k |
+| [agenda](https://github.com/agenda/agenda) | Lightweight Node.js job scheduler that persists jobs in MongoDB and runs them on a defined schedule. | agenda | 9.7k |
 | [probot](https://github.com/probot/probot) | A framework for building GitHub Apps that automate and improve development workflows. | probot | 9.7k |
 | [nhost](https://github.com/nhost/nhost) | Open-source backend-as-a-service with GraphQL, authentication, storage and PostgreSQL. | nhost | 9.4k |
 | [node-schedule](https://github.com/node-schedule/node-schedule) | Flexible job scheduler for Node.js supporting cron-style and date-based scheduling. | node-schedule | 9.2k |
@@ -125,7 +124,7 @@
 | [orpc](https://github.com/middleapi/orpc) | Type-safe, contract-first API library for TypeScript, with support for Bun, Deno, and Cloudflare. | middleapi | 5.8k |
 | [partykit](https://github.com/partykit/partykit) | Toolkit for building multiplayer apps with real-time collaboration on edge backends using Durable Objects. | partykit | 5.8k |
 | [h3](https://github.com/h3js/h3) | Minimal, portable HTTP framework for building high-performance web servers in TypeScript. | h3js | 5.7k |
-| [Haraka](https://github.com/haraka/Haraka) | Fast, extensible, event-driven SMTP server written in Node.js. | haraka | 5.6k |
+| [Haraka](https://github.com/haraka/Haraka) | Fast, extensible, event-driven SMTP server written in Node.js. | haraka | 5.7k |
 | [epic-stack](https://github.com/epicweb-dev/epic-stack) | Full-stack Remix starter app with foundational tooling and configuration preset for new projects. | epicweb-dev | 5.5k |
 | [body-parser](https://github.com/expressjs/body-parser) | Node.js middleware for parsing request bodies, such as JSON and URL-encoded data, in Express applications. | expressjs | 5.5k |
 | [oak](https://github.com/oakserver/oak) 🗄️ | Unmaintained middleware framework for handling HTTP on Deno, Node, Bun, and Cloudflare Workers. | oakserver | 5.4k |
@@ -149,9 +148,9 @@
 | [bree](https://github.com/breejs/bree) | Node.js job scheduler that runs jobs in worker threads, supporting cron, date and human-readable schedules. | breejs | 3.3k |
 | [node-cron](https://github.com/node-cron/node-cron) | Zero-dependency Node.js job scheduler with cron syntax, overlap prevention and distributed coordination. | node-cron | 3.3k |
 | [tsed](https://github.com/tsedio/tsed) | Node.js framework built on Express for writing server applications with TypeScript or ES6. | tsedio | 3.1k |
+| [rust](https://github.com/laravel/rust) 🆕 | Full-stack web framework written in Rust for building ambitious web applications. | laravel | 3k |
 | [node-soap](https://github.com/vpulim/node-soap) | SOAP client and server library for Node.js, with support for sending and receiving SOAP headers. | vpulim | 3k |
 | [bolt-js](https://github.com/slackapi/bolt-js) | Framework for building Slack apps in JavaScript or TypeScript, with HTTP and Socket Mode support. | slackapi | 3k |
-| [rust](https://github.com/laravel/rust) 🆕 | Full-stack web framework written in Rust for building ambitious web applications. | laravel | 3k |
 | [trystero](https://github.com/dmotz/trystero) | Serverless library for instant peer-to-peer multiplayer connections in web browsers. | dmotz | 2.9k |
 | [awesome-nest-boilerplate](https://github.com/NarHakobyan/awesome-nest-boilerplate) | Boilerplate for building NestJS applications with TypeScript, PostgreSQL, and TypeORM. | NarHakobyan | 2.8k |
 | [connect-redis](https://github.com/tj/connect-redis) | Redis session store middleware for the Connect framework in Node.js applications. | tj | 2.8k |
@@ -189,7 +188,7 @@
 | [nestjs-i18n](https://github.com/toonvanstrijp/nestjs-i18n) | Internationalization (i18n) module for NestJS applications. | toonvanstrijp | 722 |
 | [pino-http](https://github.com/pinojs/pino-http) | High-speed HTTP request logger for Node.js built on the Pino logging library. | pinojs | 707 |
 | [nestjs-prometheus](https://github.com/willsoto/nestjs-prometheus) | NestJS module that exposes Prometheus metrics from NestJS applications. | willsoto | 682 |
-| [limits](https://github.com/alisaifee/limits) | Python rate limiting library with multiple strategies and storage backends such as Redis and Memcached. | alisaifee | 659 |
+| [limits](https://github.com/alisaifee/limits) | Python rate limiting library with multiple strategies and storage backends such as Redis and Memcached. | alisaifee | 660 |
 | [method-override](https://github.com/expressjs/method-override) | Express middleware that overrides HTTP verbs, such as using PUT or DELETE from clients that cannot send them. | expressjs | 627 |
 | [inversify-express-utils](https://github.com/inversify/inversify-express-utils) | Utilities for building Express applications with InversifyJS dependency injection. | inversify | 603 |
 | [bunqueue](https://github.com/egeominotti/bunqueue) | Job queue for Bun with SQLite by default, PostgreSQL scaling, dead letter queues, cron, and MCP support. | egeominotti | 602 |
@@ -202,7 +201,7 @@
 | [passport](https://github.com/nestjs/passport) | Passport authentication module for adding authentication strategies to NestJS applications. | nestjs | 563 |
 | [necord](https://github.com/necordjs/necord) | Module for building Discord bots with NestJS on top of discord.js. | necordjs | 501 |
 | [nanoexpress](https://github.com/nanoexpress/nanoexpress) | Node.js backend framework with an Express-like API, implemented in C++ for speed and low memory use. | nanoexpress | 496 |
-| [mapped-types](https://github.com/nestjs/mapped-types) | NestJS utilities for deriving DTO types by inheriting, picking, omitting, or partially mapping. | nestjs | 444 |
+| [mapped-types](https://github.com/nestjs/mapped-types) | NestJS utilities for deriving DTO types by inheriting, picking, omitting, or partially mapping. | nestjs | 445 |
 | [FormSG](https://github.com/opengovsg/FormSG) | Form builder for Singapore government agencies to create and manage online forms. | opengovsg | 375 |
 | [slash-create](https://github.com/Snazzah/slash-create) | Library for creating and handling Discord slash commands and message components. | Snazzah | 364 |
 | [serve](https://github.com/syntaqx/serve) | Static HTTP file server that can be run from any directory with a single command. | syntaqx | 357 |

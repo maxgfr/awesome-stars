@@ -9,7 +9,7 @@
 | [grafana](https://github.com/grafana/grafana) | Open source platform for visualizing metrics, logs, and traces from many data sources. | grafana | 78.6k |
 | [act](https://github.com/nektos/act) | Command-line tool for running GitHub Actions workflows locally using Docker. | nektos | 72.9k |
 | [ansible](https://github.com/ansible/ansible) | IT automation platform for deploying, configuring, and maintaining applications, systems, and networks. | ansible | 71.8k |
-| [prometheus](https://github.com/prometheus/prometheus) | Monitoring system and time series database that collects metrics and evaluates alerting rules. | prometheus | 68.4k |
+| [prometheus](https://github.com/prometheus/prometheus) | Monitoring system and time series database that collects metrics and evaluates alerting rules. | prometheus | 68.5k |
 | [coolify](https://github.com/coollabsio/coolify) | Self-hostable open-source platform for deploying static sites, databases, and applications on your own servers. | coollabsio | 68.1k |
 | [traefik](https://github.com/traefik/traefik) | A cloud native application proxy and load balancer that integrates with container platforms. | traefik | 66.1k |
 | [windows](https://github.com/dockur/windows) | Docker container that runs Windows in a virtual machine. | dockur | 54.5k |
@@ -17,14 +17,14 @@
 | [terraform](https://github.com/hashicorp/terraform) | Infrastructure-as-code tool for building and changing infrastructure from declarative config files. | hashicorp | 50.5k |
 | [sentry](https://github.com/getsentry/sentry) | Developer-first error tracking and performance monitoring platform. | getsentry | 46k |
 | [pm2](https://github.com/Unitech/pm2) | Process manager for Node.js, Bun, and TypeScript applications, with load balancing and monitoring. | Unitech | 43.3k |
-| [diagrams](https://github.com/mingrammer/diagrams) | Python library for drawing cloud system architecture diagrams as code using Graphviz. | mingrammer | 42.8k |
+| [diagrams](https://github.com/mingrammer/diagrams) | Python library for drawing cloud system architecture diagrams as code using Graphviz. | mingrammer | 42.9k |
 | [fastlane](https://github.com/fastlane/fastlane) | Tool that automates building, testing, and releasing iOS and Android apps. | fastlane | 42.6k |
-| [compose](https://github.com/docker/compose) | Tool for defining and running multi-container Docker applications from a YAML file. | docker | 39.3k |
+| [compose](https://github.com/docker/compose) | Tool for defining and running multi-container Docker applications from a YAML file. | docker | 39.2k |
 | [harness](https://github.com/harness/harness) | Platform for source control, CI/CD pipelines, hosted dev environments, and artifact registries. | harness | 39.1k |
-| [portainer](https://github.com/portainer/portainer) | Management UI for deploying and operating Docker and Kubernetes environments. | portainer | 39k |
 | [dokploy](https://github.com/Dokploy/dokploy) | Self-hostable deployment platform and open source alternative to Vercel, Netlify, and Heroku. | Dokploy | 39k |
+| [portainer](https://github.com/portainer/portainer) | Management UI for deploying and operating Docker and Kubernetes environments. | portainer | 39k |
+| [restic](https://github.com/restic/restic) | Fast, secure and efficient backup program with deduplication and encrypted repositories. | restic | 37.9k |
 | [CasaOS](https://github.com/IceWhaleTech/CasaOS) | Open-source personal cloud system with a simple web interface for managing home server apps. | IceWhaleTech | 37.8k |
-| [restic](https://github.com/restic/restic) | Fast, secure and efficient backup program with deduplication and encrypted repositories. | restic | 37.8k |
 | [nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | Docker container with a web interface for managing Nginx proxy hosts and SSL certificates. | NginxProxyManager | 35k |
 | [glances](https://github.com/nicolargo/glances) | Cross-platform system monitoring tool for Linux, BSD, macOS, and Windows with a REST API. | nicolargo | 34.1k |
 | [podman](https://github.com/podman-container-tools/podman) | Daemonless tool for developing, managing, and running OCI containers and pods on Linux. | podman-container-tools | 33.5k |
@@ -46,8 +46,8 @@
 | [gitlabhq](https://github.com/gitlabhq/gitlabhq) | Mirror of GitLab Community Edition, a Ruby on Rails platform for source control and CI/CD. | gitlabhq | 24.6k |
 | [sops](https://github.com/getsops/sops) | Tool for managing encrypted secrets in files, with support for AWS, Azure, GCP, and PGP keys. | getsops | 24k |
 | [jaeger](https://github.com/jaegertracing/jaeger) | Distributed tracing platform for monitoring and troubleshooting microservice-based architectures. | jaegertracing | 23.5k |
-| [renovate](https://github.com/renovatebot/renovate) | Cross-platform tool that automatically updates dependencies and opens pull requests for them. | renovatebot | 23.4k |
-| [distroless](https://github.com/GoogleContainerTools/distroless) | Minimal Docker base images for language runtimes, containing no operating system packages, built with Bazel. | GoogleContainerTools | 23.3k |
+| [renovate](https://github.com/renovatebot/renovate) | Cross-platform tool that automatically updates dependencies and opens pull requests for them. | renovatebot | 23.5k |
+| [distroless](https://github.com/GoogleContainerTools/distroless) | Minimal Docker base images for language runtimes, containing no operating system packages, built with Bazel. | GoogleContainerTools | 23.4k |
 | [vector](https://github.com/vectordotdev/vector) | High-performance observability data pipeline for collecting, transforming and routing logs and metrics. | vectordotdev | 23.1k |
 | [macos](https://github.com/dockur/macos) | Docker container that runs macOS in a virtual machine. | dockur | 22k |
 | [containerd](https://github.com/containerd/containerd) | Open-source container runtime that manages container lifecycle, images, and storage on a host. | containerd | 21.6k |
@@ -82,7 +82,7 @@
 | [node_exporter](https://github.com/prometheus/node_exporter) | Prometheus exporter that collects hardware and operating system metrics from Unix-like machines. | prometheus | 14k |
 | [mailcow-dockerized](https://github.com/mailcow/mailcow-dockerized) | Dockerized mail server suite with webmail, groupware, and spam and virus filtering. | mailcow | 13.9k |
 | [distributions](https://github.com/nodesource/distributions) | Binary distributions of Node.js packages for Linux from NodeSource. | nodesource | 13.9k |
-| [runner-images](https://github.com/actions/runner-images) | Virtual machine images for GitHub Actions hosted runners, listing preinstalled software. | actions | 13.6k |
+| [runner-images](https://github.com/actions/runner-images) | Virtual machine images for GitHub Actions hosted runners, listing preinstalled software. | actions | 13.7k |
 | [fluentd](https://github.com/fluent/fluentd) | Open source data collector that unifies log collection and forwarding across systems, under CNCF. | fluent | 13.6k |
 | [gatus](https://github.com/TwiN/gatus) | Automated developer status page with alerting and incident support for monitoring services. | TwiN | 13.1k |
 | [capistrano](https://github.com/capistrano/capistrano) | Deployment automation tool built on Ruby, Rake, and SSH for running tasks on remote servers. | capistrano | 13k |
@@ -99,7 +99,7 @@
 | [skopeo](https://github.com/podman-container-tools/skopeo) | Command-line tool for inspecting, copying, and signing container images across registries. | podman-container-tools | 11.5k |
 | [terraform-provider-aws](https://github.com/hashicorp/terraform-provider-aws) | Terraform provider for managing AWS resources. | hashicorp | 11.2k |
 | [Checkmate](https://github.com/bluewave-labs/Checkmate) | Self-hosted tool for monitoring server hardware, uptime, response times, and incidents. | bluewave-labs | 11.2k |
-| [all-in-one](https://github.com/nextcloud/all-in-one) | Official Docker-based installation method for Nextcloud with built-in backup and restore. | nextcloud | 10.9k |
+| [all-in-one](https://github.com/nextcloud/all-in-one) | Official Docker-based installation method for Nextcloud with built-in backup and restore. | nextcloud | 11k |
 | [cdnjs](https://github.com/cdnjs/cdnjs) | Free open source CDN that serves popular public web libraries and assets to developers. | cdnjs | 10.7k |
 | [distribution](https://github.com/distribution/distribution) | Implementation of the OCI Distribution specification, a toolkit for storing and delivering container content. | distribution | 10.7k |
 | [buildkit](https://github.com/moby/buildkit) | Concurrent, cache-efficient container image builder toolkit that works without Dockerfiles. | moby | 10.5k |
@@ -118,8 +118,8 @@
 | [tart](https://github.com/openai/tart) | Tool for running macOS and Linux virtual machines on Apple Silicon for CI and automation. | openai | 8.2k |
 | [boilerplates](https://github.com/ChristianLempa/boilerplates) | Collection of reusable templates for configurable homelab and self-hosted infrastructure workloads. | ChristianLempa | 8k |
 | [oneuptime](https://github.com/OneUptime/oneuptime) | Open-source platform for monitoring, observability, incident management and on-call. | OneUptime | 7.9k |
-| [opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) | Vendor-agnostic service for receiving, processing, and exporting telemetry data such as metrics and traces. | open-telemetry | 7.9k |
 | [release-please](https://github.com/googleapis/release-please) | Tool that generates release pull requests and changelogs from conventional commits. | googleapis | 7.9k |
+| [opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) | Vendor-agnostic service for receiving, processing, and exporting telemetry data such as metrics and traces. | open-telemetry | 7.9k |
 | [acme-companion](https://github.com/nginx-proxy/acme-companion) | Automated ACME SSL certificate generation companion for nginx-proxy in Docker. | nginx-proxy | 7.7k |
 | [Mailu](https://github.com/Mailu/Mailu) | Mail server distribution packaged as Docker images, with 2FA, DKIM, and DMARC support. | Mailu | 7.7k |
 | [github-changelog-generator](https://github.com/github-changelog-generator/github-changelog-generator) | Generates changelogs from GitHub tags, issues, labels, and pull requests. | github-changelog-generator | 7.5k |
@@ -140,7 +140,7 @@
 | [tempo](https://github.com/grafana/tempo) | Distributed tracing backend designed for high trace volume with minimal dependencies. | grafana | 5.6k |
 | [build-push-action](https://github.com/docker/build-push-action) | GitHub Action that builds and pushes Docker images using Buildx. | docker | 5.4k |
 | [actions-gh-pages](https://github.com/peaceiris/actions-gh-pages) | GitHub Actions for deploying static site files to GitHub Pages, compatible with common site generators. | peaceiris | 5.4k |
-| [varlock](https://github.com/dmno-dev/varlock) | Schema-driven .env file tool that lets AI agents use configuration while keeping secrets protected. | dmno-dev | 5.3k |
+| [varlock](https://github.com/dmno-dev/varlock) | Schema-driven .env file tool that lets AI agents use configuration while keeping secrets protected. | dmno-dev | 5.4k |
 | [dockerize](https://github.com/jwilder/dockerize) | Utility that simplifies running applications in Docker containers, such as waiting for services. | jwilder | 5.2k |
 | [opentelemetry-collector-contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib) | Community-maintained receivers, exporters, and processors that extend the OpenTelemetry Collector. | open-telemetry | 5.1k |
 | [github-script](https://github.com/actions/github-script) | GitHub Action that runs JavaScript scripts against the GitHub API within workflows. | actions | 5.1k |
@@ -162,7 +162,7 @@
 | [docker-jitsi-meet](https://github.com/jitsi/docker-jitsi-meet) | Docker setup for running Jitsi Meet, a self-hosted video conferencing platform. | jitsi | 3.6k |
 | [action-tmate](https://github.com/mxschmitt/action-tmate) | GitHub Action that opens an SSH session via tmate to debug workflow runs on the runner. | mxschmitt | 3.6k |
 | [github-stats](https://github.com/jstrieb/github-stats) | Generates GitHub statistics images for profile READMEs, including stats from private repositories. | jstrieb | 3.6k |
-| [opentelemetry-js](https://github.com/open-telemetry/opentelemetry-js) | JavaScript client for OpenTelemetry, providing APIs and SDKs for tracing, metrics, and telemetry. | open-telemetry | 3.5k |
+| [opentelemetry-js](https://github.com/open-telemetry/opentelemetry-js) | JavaScript client for OpenTelemetry, providing APIs and SDKs for tracing, metrics, and telemetry. | open-telemetry | 3.6k |
 | [docker-nginx](https://github.com/nginx/docker-nginx) | Official Dockerfiles for building NGINX container images. | nginx | 3.5k |
 | [client_js](https://github.com/prometheus/client_js) | Prometheus client library for Node.js for defining and exposing application metrics. | prometheus | 3.5k |
 | [paths-filter](https://github.com/dorny/paths-filter) | GitHub Action that runs jobs conditionally based on files changed in a pull request or commits. | dorny | 3.4k |
@@ -211,7 +211,7 @@
 | [cancel-workflow-action](https://github.com/styfle/cancel-workflow-action) | GitHub Action that cancels previously running workflows when new commits are pushed. | styfle | 986 |
 | [opentelemetry-js-contrib](https://github.com/open-telemetry/opentelemetry-js-contrib) | OpenTelemetry instrumentation libraries for JavaScript modules to collect traces and metrics. | open-telemetry | 950 |
 | [create-or-update-comment](https://github.com/peter-evans/create-or-update-comment) | GitHub Action that creates or updates a comment on an issue or pull request. | peter-evans | 939 |
-| [action-download-artifact](https://github.com/dawidd6/action-download-artifact) | GitHub Action that downloads workflow artifacts matching given criteria such as commit or workflow. | dawidd6 | 835 |
+| [action-download-artifact](https://github.com/dawidd6/action-download-artifact) | GitHub Action that downloads workflow artifacts matching given criteria such as commit or workflow. | dawidd6 | 834 |
 | [update-electron-app](https://github.com/electron/update-electron-app) | Drop-in module that adds auto-update capability to Electron apps. | electron | 829 |
 | [semantic-release-action](https://github.com/cycjimmy/semantic-release-action) | GitHub Action that runs semantic-release to automate versioning and package publishing. | cycjimmy | 707 |
 | [update.electronjs.org](https://github.com/electron/update.electronjs.org) | Free service that provides update checks and hosting for open-source Electron apps. | electron | 705 |
@@ -220,7 +220,7 @@
 | [sticky-pull-request-comment](https://github.com/marocchino/sticky-pull-request-comment) | GitHub Action that creates a pull request comment, or updates the existing one if present. | marocchino | 665 |
 | [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) | Fork of standard-version that automates semver versioning, changelog generation, and git tagging. | absolute-version | 663 |
 | [docker-debug](https://github.com/zeromake/docker-debug) | Tool that attaches a new container to an already running container for debugging. | zeromake | 638 |
-| [mcp-for-argocd](https://github.com/argoproj-labs/mcp-for-argocd) | MCP server implementation that lets AI tools interact with Argo CD. | argoproj-labs | 617 |
+| [mcp-for-argocd](https://github.com/argoproj-labs/mcp-for-argocd) | MCP server implementation that lets AI tools interact with Argo CD. | argoproj-labs | 618 |
 | [setup-qemu-action](https://github.com/docker/setup-qemu-action) | GitHub Action that installs QEMU static binaries to enable multi-platform builds in workflows. | docker | 605 |
 | [asdf-direnv](https://github.com/asdf-community/asdf-direnv) | asdf plugin that installs and manages direnv versions for per-directory environment variables. | asdf-community | 573 |
 | [install-action](https://github.com/taiki-e/install-action) | GitHub Action that installs development tools, mainly from GitHub Releases. | taiki-e | 564 |
@@ -229,7 +229,7 @@
 | [action-discord](https://github.com/Ilshidur/action-discord) | GitHub Action that sends messages to a Discord channel through a webhook. | Ilshidur | 463 |
 | [request-action](https://github.com/octokit/request-action) | GitHub Action for sending arbitrary requests to the GitHub REST API. | octokit | 453 |
 | [commit-analyzer](https://github.com/semantic-release/commit-analyzer) | semantic-release plugin that determines the next release type from conventional commits. | semantic-release | 448 |
-| [mise-action](https://github.com/jdx/mise-action) |  | jdx | 413 |
+| [mise-action](https://github.com/jdx/mise-action) |  | jdx | 414 |
 | [wait-on-check-action](https://github.com/lewagon/wait-on-check-action) | GitHub Action that waits until a job in another workflow completes successfully. | lewagon | 399 |
 | [ghaction-import-gpg](https://github.com/crazy-max/ghaction-import-gpg) | GitHub Action that imports a GPG key into the runner for signing commits. | crazy-max | 384 |
 | [release-notes-generator](https://github.com/semantic-release/release-notes-generator) | semantic-release plugin that generates release notes from conventional commits. | semantic-release | 368 |

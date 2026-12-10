@@ -11,7 +11,7 @@
     <id>https://github.com/microsoft/FreeHand</id>
     <updated>2026-12-08T12:51:05Z</updated>
     <author><name>microsoft</name></author>
-    <summary>An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses. · Python · agent-harness, agentopt, ai-agents, cli, coding-agent</summary>
+    <summary>The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model. · Python · agent-harness, agentopt, ai-agents, cli, coding-agent</summary>
     <category term="agent-harness"/>
     <category term="agentopt"/>
     <category term="ai-agents"/>
@@ -313,22 +313,6 @@
     <category term="email-automation"/>
   </entry>
   <entry>
-    <title>SocialGouv/cdtn-admin</title>
-    <link href="https://github.com/SocialGouv/cdtn-admin"/>
-    <id>https://github.com/SocialGouv/cdtn-admin</id>
-    <updated>2026-12-03T14:18:47Z</updated>
-    <author><name>SocialGouv</name></author>
-    <summary>Content monitoring and admin site for the French Digital Labour Code; read-only mirror. · TypeScript</summary>
-  </entry>
-  <entry>
-    <title>SocialGouv/code-du-travail-numerique</title>
-    <link href="https://github.com/SocialGouv/code-du-travail-numerique"/>
-    <id>https://github.com/SocialGouv/code-du-travail-numerique</id>
-    <updated>2026-12-03T14:18:45Z</updated>
-    <author><name>SocialGouv</name></author>
-    <summary>Website source for the French Digital Labour Code; read-only mirror of the GitLab repository. · TypeScript</summary>
-  </entry>
-  <entry>
     <title>n8n-io/nod</title>
     <link href="https://github.com/n8n-io/nod"/>
     <id>https://github.com/n8n-io/nod</id>
@@ -571,5 +555,26 @@
     <updated>2026-11-24T18:47:13Z</updated>
     <author><name>browser-use</name></author>
     <summary>Tool for editing videos with coding agents. · Python</summary>
+  </entry>
+  <entry>
+    <title>NLnetLabs/unbound</title>
+    <link href="https://github.com/NLnetLabs/unbound"/>
+    <id>https://github.com/NLnetLabs/unbound</id>
+    <updated>2026-11-24T16:00:20Z</updated>
+    <author><name>NLnetLabs</name></author>
+    <summary>Validating, recursive, and caching DNS resolver with DNSSEC and DNS privacy support. · C · dns, dns-privacy, dnssec, recursor, resolver</summary>
+    <category term="dns"/>
+    <category term="dns-privacy"/>
+    <category term="dnssec"/>
+    <category term="recursor"/>
+    <category term="resolver"/>
+  </entry>
+  <entry>
+    <title>rust-random/rand</title>
+    <link href="https://github.com/rust-random/rand"/>
+    <id>https://github.com/rust-random/rand</id>
+    <updated>2026-11-24T09:49:28Z</updated>
+    <author><name>rust-random</name></author>
+    <summary>Rust library for random number generation. · Rust</summary>
   </entry>
 </feed>

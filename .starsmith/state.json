@@ -1,5 +1,5 @@
 {
-  "contentHash": "dd594b9dd856",
+  "contentHash": "ef02ea457479",
   "digest": {
     "language": "en",
     "text": "The stars lean heavily toward **AI agent tooling**, from the headless modeling server forma to agent skill bundles like awesome-gamedev-agent-skills and the video editor video-use. A second cluster is **Rust cryptography and systems**, with RustCrypto's signature, KEM, and AEAD crates alongside libcrux and BLAKE3, reflecting a focus on formally verified, pure-Rust primitives.\n\nRounding out the list are **developer quality tools** like detekt, tflint, and golangci-lint, plus **security and pentesting** projects such as feroxbuster and ARTEX, and a playful streak of Android gaming emulation via Winlator and Delta.",
@@ -480,12 +480,6 @@
       "ch": "271de35f3e03",
       "description": "Scalable real-time graphing web application that renders time series metrics from Graphite.",
       "dh": "a31d50d27508"
-    },
-    "MDEwOlJlcG9zaXRvcnk0MjU3NDMzOQ==": {
-      "category": "Desktop and Mobile Apps",
-      "ch": "22cf6e8a9de0",
-      "description": "Desktop app for Facebook Messenger built with Electron.",
-      "dh": "747c2cb03cf0"
     },
     "MDEwOlJlcG9zaXRvcnk0MjU5MDk4NQ==": {
       "category": "Desktop and Mobile Apps",
@@ -7629,12 +7623,6 @@
       "description": "Desktop Markdown editor and publication workbench for exporting documents to formats like DOCX and HTML.",
       "dh": "1feab22bb3ae"
     },
-    "MDEwOlJlcG9zaXRvcnkxMTU0Nzg4MjA=": {
-      "category": "Awesome Lists and Learning Resources",
-      "ch": "55235397a9a1",
-      "description": "Curated list of patterns for building scalable, reliable, and performant large-scale systems.",
-      "dh": "ecbb073d76f1"
-    },
     "MDEwOlJlcG9zaXRvcnkxMTU1MTUzOA==": {
       "category": "Backend Frameworks and Servers",
       "ch": "3e5e5393dde3",
@@ -8832,12 +8820,6 @@
       "ch": "1bef104d1a9e",
       "description": "Python implementation of Markdown focused on speed and completeness.",
       "dh": "bbec930ee87e"
-    },
-    "MDEwOlJlcG9zaXRvcnkxMzExMjU2ODI=": {
-      "category": "Other",
-      "ch": "f2e8846f1b60",
-      "description": "Website source for the French Digital Labour Code; read-only mirror of the GitLab repository.",
-      "dh": "d7481ee72013"
     },
     "MDEwOlJlcG9zaXRvcnkxMzExMjk3OTI=": {
       "category": "Security and Penetration Testing",
@@ -10801,12 +10783,6 @@
       "description": "JavaScript library for reading and editing Windows PE resource data.",
       "dh": "8dafe1361361"
     },
-    "MDEwOlJlcG9zaXRvcnkxNjEwNTcwNzk=": {
-      "category": "Security and Penetration Testing",
-      "ch": "e67ecbbbc7da",
-      "description": "Python tool for attacking wireless networks using built-in Kali Linux utilities, supporting WEP, WPA, and WPA2.",
-      "dh": "e869a0d62194"
-    },
     "MDEwOlJlcG9zaXRvcnkxNjEyMzMyOTU=": {
       "category": "Cryptography and Blockchain",
       "ch": "64e43dbb4f1a",
@@ -10968,12 +10944,6 @@
       "ch": "c5ba33851744",
       "description": "A modern file manager for organizing files and folders.",
       "dh": "5cd6a4ab7527"
-    },
-    "MDEwOlJlcG9zaXRvcnkxNjQzMzEzODc=": {
-      "category": "Cryptography and Blockchain",
-      "ch": "da490992b77a",
-      "description": "Specifications for LNURL, a protocol for Lightning Network interactions.",
-      "dh": "18102ebc3f71"
     },
     "MDEwOlJlcG9zaXRvcnkxNjU0ODc0MzY=": {
       "category": "Networking and Wireless",
@@ -11932,12 +11902,6 @@
       "ch": "c6f5f015acc9",
       "description": "Small state management library for React with hooks-based stores and minimal boilerplate.",
       "dh": "dd58a8cf2647"
-    },
-    "MDEwOlJlcG9zaXRvcnkxODAzNDM5ODQ=": {
-      "category": "Other",
-      "ch": "1a063900092b",
-      "description": "Tool that calculates the gender equality index for French companies.",
-      "dh": "a8c8ef7a8b65"
     },
     "MDEwOlJlcG9zaXRvcnkxODE2MTc3Mjg=": {
       "category": "DevOps and Infrastructure",
@@ -12973,10 +12937,6 @@
       "description": "Docker image for a Minecraft Java Edition server that auto-installs versions and modpacks.",
       "dh": "86fc58fb07cb"
     },
-    "MDEwOlJlcG9zaXRvcnkxOTg5ODIxNjg=": {
-      "category": "Other",
-      "ch": "16b5177b38b2"
-    },
     "MDEwOlJlcG9zaXRvcnkxOTgyNzMxMjg=": {
       "category": "Cloud and Kubernetes",
       "ch": "4574333ce802",
@@ -13263,12 +13223,6 @@
       "description": "JavaScript library for generating PDF documents in Node.js and the browser.",
       "dh": "a83a202576ea"
     },
-    "MDEwOlJlcG9zaXRvcnkyMDMyMDQ2NzI=": {
-      "category": "Other",
-      "ch": "7e401992d2c1",
-      "description": "JavaScript project for Legi data, a dataset of French legislation maintained by SocialGouv.",
-      "dh": "834f068102fc"
-    },
     "MDEwOlJlcG9zaXRvcnkyMDQwMDgzMTA=": {
       "category": "Frontend UI Libraries",
       "ch": "39d0bcc7a7ec",
@@ -13304,12 +13258,6 @@
       "ch": "68ee3e869b28",
       "description": "GitHub Action for creating GitHub Releases and uploading assets from workflows.",
       "dh": "fe133f49c057"
-    },
-    "MDEwOlJlcG9zaXRvcnkyMDQzODQ0ODI=": {
-      "category": "Awesome Lists and Learning Resources",
-      "ch": "b86609f85599",
-      "description": "Curated list of resources and tools related to LNURL on the Lightning Network.",
-      "dh": "d88bc4c12acc"
     },
     "MDEwOlJlcG9zaXRvcnkyMDU1OTY1": {
       "category": "Documentation and Knowledge Tools",
@@ -13656,12 +13604,6 @@
       "ch": "ae65b4b11802",
       "description": "Deprecated JavaScript client for Stream Feeds v2, superseded by Feeds v3 for new projects.",
       "dh": "19cc62066bfd"
-    },
-    "MDEwOlJlcG9zaXRvcnkyMTAzNjMxNDI=": {
-      "category": "Other",
-      "ch": "314dbf3742be",
-      "description": "JSON collection of French rights and administrative procedure sheets.",
-      "dh": "e9afe93e5a78"
     },
     "MDEwOlJlcG9zaXRvcnkyMTExMjQ2OTc=": {
       "category": "Audio and Video Processing",
@@ -15685,12 +15627,6 @@
       "description": "Node.js module for sending push notifications through GCM, APNS, MPNS, and Amazon services.",
       "dh": "8cc4dedcfacf"
     },
-    "MDEwOlJlcG9zaXRvcnkyNTU5NDIxMDY=": {
-      "category": "Other",
-      "ch": "8905fcff1eac",
-      "description": "JSON data extracted from pages of the French travail-emploi website.",
-      "dh": "94c8692cb19b"
-    },
     "MDEwOlJlcG9zaXRvcnkyNTU5ODY2NTk=": {
       "category": "DevOps and Infrastructure",
       "ch": "206f9fa62a49",
@@ -16102,18 +16038,6 @@
       "ch": "f8b37851c3bf",
       "description": "Multi-model database for documents, graphs and key-value data, queried with an SQL-like language.",
       "dh": "daa941b24c5f"
-    },
-    "MDEwOlJlcG9zaXRvcnkyNjQ5NDcxNjU=": {
-      "category": "Other",
-      "ch": "849dc4105b78",
-      "description": "Content monitoring and admin site for the French Digital Labour Code; read-only mirror.",
-      "dh": "73f1eeb12c62"
-    },
-    "MDEwOlJlcG9zaXRvcnkyNjQxMjQyNTU=": {
-      "category": "JavaScript and TypeScript Tooling",
-      "ch": "50559ded01ee",
-      "description": "Matomo analytics integration for Next.js applications using both app and pages routers.",
-      "dh": "fd9083ded147"
     },
     "MDEwOlJlcG9zaXRvcnkyNjQxMzYzNjc=": {
       "category": "Other",
@@ -21305,12 +21229,6 @@
       "description": "Tool that exports iMessage data and runs iMessage diagnostics.",
       "dh": "686244159ca3"
     },
-    "R_kgDOHSTnWQ": {
-      "category": "Cloud and Kubernetes",
-      "ch": "83176eacd0f3",
-      "description": "GitOps-based continuous delivery tool for deploying applications to Kubernetes.",
-      "dh": "ba0e79c4650a"
-    },
     "R_kgDOHSoQkQ": {
       "category": "Testing and Automation",
       "ch": "f361a1263d1a",
@@ -24465,12 +24383,6 @@
       "description": "Collection of 100+ GPU-run animations built with Exact, Rust and WebGPU.",
       "dh": "28f058c82130"
     },
-    "R_kgDONK2vCg": {
-      "category": "LLM Agents and AI Assistants",
-      "ch": "d38c437b4f88",
-      "description": "Virtual assistant for labor law information services, in French.",
-      "dh": "3b1977ca3256"
-    },
     "R_kgDONNvwUQ": {
       "category": "Frontend UI Libraries",
       "ch": "830dae92e363",
@@ -24690,12 +24602,6 @@
       "ch": "193c6b658e48",
       "description": "Open source deep research agent for multi-step information seeking and web research.",
       "dh": "d71d0ccf39e9"
-    },
-    "R_kgDONnnGwA": {
-      "category": "Developer Tools and Editors",
-      "ch": "d989f05770c2",
-      "description": "Tool for automated pull request reviews.",
-      "dh": "c1782836abb7"
     },
     "R_kgDONo-S8g": {
       "category": "Security and Penetration Testing",
@@ -26093,10 +25999,6 @@
       "description": "Planning-first AI engineering system for Claude Code focused on context and code quality.",
       "dh": "d085c3c409eb"
     },
-    "R_kgDOQdXQ9w": {
-      "category": "Security and Penetration Testing",
-      "ch": "9f8fdeea0363"
-    },
     "R_kgDOQdx4hQ": {
       "category": "LLM Agents and AI Assistants",
       "ch": "141e7d4bafa2",
@@ -26581,12 +26483,6 @@
       "description": "Persistent memory for AI coding agents, offering SQLite FTS5 search via MCP, HTTP API, CLI and TUI.",
       "dh": "c5c6eeb71590"
     },
-    "R_kgDORTmcrA": {
-      "category": "LLM Agents and AI Assistants",
-      "ch": "c0d1d2ae9066",
-      "description": "MCP server exposing French government design system (DSFR) documentation and examples.",
-      "dh": "9b3eeab93795"
-    },
     "R_kgDORUIU8w": {
       "category": "LLM Agents and AI Assistants",
       "ch": "bfa50c5bc87f",
@@ -26721,10 +26617,6 @@
       "description": "Command-line client for Twitter/X to read the feed, bookmarks, and user timelines.",
       "dh": "a870b276cea5"
     },
-    "R_kgDOReX0gA": {
-      "category": "Other",
-      "ch": "d40fe193e01d"
-    },
     "R_kgDORfd_4g": {
       "category": "DevOps and Infrastructure",
       "ch": "2f90cae384a0",
@@ -26791,10 +26683,6 @@
       "description": "Review, QA, a destructive-command guard and self-documenting PRs for agent-written code.",
       "dh": "a8000422af1b"
     },
-    "R_kgDORlCbiQ": {
-      "category": "Other",
-      "ch": "bd944514c36d"
-    },
     "R_kgDORlpVZA": {
       "category": "Audio and Video Processing",
       "ch": "ee4d2623f43e",
@@ -26858,12 +26746,6 @@
       "ch": "3269f5de79d4",
       "description": "Claude Code framework for job search that evaluates postings and tailors CVs and cover letters.",
       "dh": "09ed8e80951e"
-    },
-    "R_kgDORsIvtg": {
-      "category": "LLM Agents and AI Assistants",
-      "ch": "b74893d5bc34",
-      "description": "Go tool for building, running, and orchestrating agentic AI workflows.",
-      "dh": "3665fa31c7d0"
     },
     "R_kgDORtxNZA": {
       "category": "JavaScript and TypeScript Tooling",
@@ -26949,12 +26831,6 @@
       "description": "Framework for building AI agents, with markdown support and sandboxed execution.",
       "dh": "336e6867f768"
     },
-    "R_kgDOS8nEtQ": {
-      "category": "Testing and Automation",
-      "ch": "64366076235a",
-      "description": "Accessibility audit tool for RGAA 4.1.2 producing dated reports, a 106-criterion grid and backlog.",
-      "dh": "46947ccea77e"
-    },
     "R_kgDOS8p5sw": {
       "category": "Audio and Video Processing",
       "ch": "39d436d749bd",
@@ -27003,10 +26879,6 @@
       "description": "Agent Skill that turns ideas, plans, or codebases into interactive diagrams and one-page answers.",
       "dh": "d87f0ea88e9f"
     },
-    "R_kgDOSDMmzA": {
-      "category": "LLM Agents and AI Assistants",
-      "ch": "7e82a185d78e"
-    },
     "R_kgDOSEljpA": {
       "category": "Documentation and Knowledge Tools",
       "ch": "ed1a05987a24",
@@ -27036,10 +26908,6 @@
       "ch": "843fabc0eedb",
       "description": "Lets Claude watch videos by downloading them, extracting frames, and transcribing audio.",
       "dh": "0fb7a40fe0d5"
-    },
-    "R_kgDOSLe0jw": {
-      "category": "Developer Tools and Editors",
-      "ch": "9e9e75448b88"
     },
     "R_kgDOSM7BHA": {
       "category": "LLM Agents and AI Assistants",
@@ -27697,6 +27565,6 @@
     ],
     "source": "ai"
   },
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "version": 1
 }
