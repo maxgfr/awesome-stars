@@ -3,8 +3,21 @@
   <title>maxgfr's latest GitHub stars</title>
   <link href="https://maxgfr.github.io/awesome-stars/"/>
   <id>https://maxgfr.github.io/awesome-stars/</id>
-  <updated>2026-12-08T12:51:05Z</updated>
+  <updated>2026-12-11T09:20:51Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>builtbybel/Flyoobe</title>
+    <link href="https://github.com/builtbybel/Flyoobe"/>
+    <id>https://github.com/builtbybel/Flyoobe</id>
+    <updated>2026-12-11T09:20:51Z</updated>
+    <author><name>builtbybel</name></author>
+    <summary>Flyoobe is the Control Panel for setting up Windows · C# · belim, fly-oo-bee, flyby11, flyoobe, flyoobe-fly-oobe-fly-oobe-flyoobe</summary>
+    <category term="belim"/>
+    <category term="fly-oo-bee"/>
+    <category term="flyby11"/>
+    <category term="flyoobe"/>
+    <category term="flyoobe-fly-oobe-fly-oobe-flyoobe"/>
+  </entry>
   <entry>
     <title>microsoft/FreeHand</title>
     <link href="https://github.com/microsoft/FreeHand"/>
@@ -568,13 +581,5 @@
     <category term="dnssec"/>
     <category term="recursor"/>
     <category term="resolver"/>
-  </entry>
-  <entry>
-    <title>rust-random/rand</title>
-    <link href="https://github.com/rust-random/rand"/>
-    <id>https://github.com/rust-random/rand</id>
-    <updated>2026-11-24T09:49:28Z</updated>
-    <author><name>rust-random</name></author>
-    <summary>Rust library for random number generation. · Rust</summary>
   </entry>
 </feed>
