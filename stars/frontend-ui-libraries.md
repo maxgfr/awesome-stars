@@ -13,25 +13,25 @@
 | [angular](https://github.com/angular/angular) | Platform and framework for building single-page web applications with TypeScript. | angular | 102k |
 | [ant-design](https://github.com/ant-design/ant-design) | Enterprise UI design language and React component library for building web applications. | ant-design | 101k |
 | [material-ui](https://github.com/mui/material-ui) | React component library implementing Google's Material Design, with a design system for UIs. | mui | 99.5k |
-| [tailwindcss](https://github.com/tailwindlabs/tailwindcss) | Utility-first CSS framework for building custom user interfaces quickly with prebuilt classes. | tailwindlabs | 99.2k |
-| [storybook](https://github.com/storybookjs/storybook) | Tool for building, documenting, and testing UI components in isolation. | storybookjs | 92k |
-| [svelte](https://github.com/sveltejs/svelte) | Compiler that turns component templates into optimized JavaScript for building user interfaces. | sveltejs | 90.3k |
-| [imgui](https://github.com/ocornut/imgui) | Bloat-free immediate-mode graphical user interface library for C++ with minimal dependencies. | ocornut | 77.5k |
+| [tailwindcss](https://github.com/tailwindlabs/tailwindcss) | Utility-first CSS framework for building custom user interfaces quickly with prebuilt classes. | tailwindlabs | 99.1k |
+| [storybook](https://github.com/storybookjs/storybook) | Tool for building, documenting, and testing UI components in isolation. | storybookjs | 91.9k |
+| [svelte](https://github.com/sveltejs/svelte) | Compiler that turns component templates into optimized JavaScript for building user interfaces. | sveltejs | 90.2k |
+| [imgui](https://github.com/ocornut/imgui) | Bloat-free immediate-mode graphical user interface library for C++ with minimal dependencies. | ocornut | 77.4k |
 | [Font-Awesome](https://github.com/FortAwesome/Font-Awesome) | Icon toolkit providing SVG, font and CSS icons for websites and applications. | FortAwesome | 77.1k |
-| [anime](https://github.com/juliangarnier/anime) | JavaScript library for animating CSS properties, SVG, DOM attributes and JavaScript objects. | juliangarnier | 75.6k |
+| [anime](https://github.com/juliangarnier/anime) | JavaScript library for animating CSS properties, SVG, DOM attributes and JavaScript objects. | juliangarnier | 75.7k |
 | [reveal.js](https://github.com/hakimel/reveal.js) | HTML framework for creating presentations and slideshows in the browser. | hakimel | 72.7k |
 | [echarts](https://github.com/apache/echarts) | Interactive charting and data visualization library for browsers, using canvas and SVG rendering. | apache | 67.9k |
 | [Chart.js](https://github.com/chartjs/Chart.js) | JavaScript library for drawing simple, responsive HTML5 charts on the canvas element. | chartjs | 67.9k |
-| [astro](https://github.com/withastro/astro) | Web framework for building content-driven websites with islands architecture and components. | withastro | 64.7k |
-| [nuxt](https://github.com/nuxt/nuxt) | Full-stack framework for building Vue applications with server-side or static rendering. | nuxt | 61.2k |
-| [zustand](https://github.com/pmndrs/zustand) | Small state management library for React with hooks-based stores and minimal boilerplate. | pmndrs | 59.3k |
+| [astro](https://github.com/withastro/astro) | Web framework for building content-driven websites with islands architecture and components. | withastro | 64.6k |
+| [nuxt](https://github.com/nuxt/nuxt) | Full-stack framework for building Vue applications with server-side or static rendering. | nuxt | 61.1k |
+| [zustand](https://github.com/pmndrs/zustand) | Small state management library for React with hooks-based stores and minimal boilerplate. | pmndrs | 59.2k |
 | [react-router](https://github.com/remix-run/react-router) | Declarative routing library for React applications. | remix-run | 56.7k |
 | [gatsby](https://github.com/gatsbyjs/gatsby) | Framework for building fast, secure React websites and apps using GraphQL data sources. | gatsbyjs | 55.9k |
 | [core](https://github.com/vuejs/core) | Core runtime and compiler of Vue.js for building user interfaces on the web. | vuejs | 55.2k |
 | [ionic-framework](https://github.com/ionic-team/ionic-framework) | Cross-platform UI toolkit for building iOS, Android and progressive web apps with web technologies. | ionic-team | 52.8k |
 | [tldraw](https://github.com/tldraw/tldraw) | SDK for building infinite canvas applications with collaborative drawing and diagramming in React. | tldraw | 51.8k |
 | [pretext](https://github.com/chenglou/pretext) | Library for fast, accurate text measurement and layout, including line breaking and occlusion. | chenglou | 51.2k |
-| [query](https://github.com/TanStack/query) | Asynchronous state management and data fetching library for TypeScript, JavaScript, and popular frameworks. | TanStack | 50.9k |
+| [query](https://github.com/TanStack/query) | Asynchronous state management and data fetching library for TypeScript, JavaScript, and popular frameworks. | TanStack | 50.8k |
 | [bulma](https://github.com/jgthms/bulma) | Flexbox-based CSS framework for building responsive, modern web layouts. | jgthms | 50k |
 | [htmx](https://github.com/bigskysoftware/htmx) | JavaScript library that extends HTML with attributes for AJAX, transitions, and hypermedia-driven interactions. | bigskysoftware | 49.7k |
 | [Leaflet](https://github.com/Leaflet/Leaflet) | JavaScript library for building interactive maps in the browser. | Leaflet | 46.1k |
@@ -50,14 +50,14 @@
 | [motion](https://github.com/motiondivision/motion) | Animation library for React and JavaScript supporting spring and other motion effects. | motiondivision | 36.3k |
 | [refine](https://github.com/refinedev/refine) | React framework for building internal tools, admin panels, dashboards, and B2B applications. | refinedev | 36.1k |
 | [bulletproof-react](https://github.com/alan2207/bulletproof-react) | Guidelines and architecture for structuring scalable, production-ready React applications. | alan2207 | 36.1k |
-| [astryx](https://github.com/meta/astryx) | Customizable open source design system built to be used by AI agents. | meta | 35.9k |
+| [astryx](https://github.com/meta/astryx) | Customizable open source design system built to be used by AI agents. | meta | 36k |
 | [fullPage.js](https://github.com/alvarotrigo/fullPage.js) | JavaScript plugin for creating full-screen, section-based scrolling pages with mouse wheel and touch navigation. | alvarotrigo | 35.3k |
 | [react-three-fiber](https://github.com/pmndrs/react-three-fiber) | React renderer for Three.js that lets 3D scenes be built with React components. | pmndrs | 34.3k |
 | [floating-ui](https://github.com/floating-ui/floating-ui) | JavaScript library for positioning floating elements such as tooltips, dropdowns, and popovers. | floating-ui | 32.9k |
 | [yew](https://github.com/yewstack/yew) | Rust framework compiled to WebAssembly for building reliable, efficient web applications. | yewstack | 32.9k |
 | [egui](https://github.com/emilk/egui) | Immediate mode GUI library for Rust that runs on both native platforms and the web. | emilk | 32.8k |
 | [swr](https://github.com/vercel/swr) | React Hooks library for remote data fetching with caching, revalidation, and related features. | vercel | 32.5k |
-| [GSAP](https://github.com/greensock/GSAP) | JavaScript library for high-performance animation of DOM, SVG, canvas and other JavaScript objects. | greensock | 32.1k |
+| [GSAP](https://github.com/greensock/GSAP) | JavaScript library for high-performance animation of DOM, SVG, canvas and other JavaScript objects. | greensock | 32.2k |
 | [mantine](https://github.com/mantinedev/mantine) | A fully featured React components library with hooks and dark theme support. | mantinedev | 32.1k |
 | [alpine](https://github.com/alpinejs/alpine) | Minimal JavaScript framework for adding interactive behaviour to HTML markup. | alpinejs | 32.1k |
 | [editor.js](https://github.com/codex-team/editor.js) | A block-style rich text editor that outputs clean JSON. | codex-team | 32k |
@@ -85,8 +85,8 @@
 | [heroicons](https://github.com/tailwindlabs/heroicons) | Free MIT-licensed SVG icon set for user interface development. | tailwindlabs | 23.9k |
 | [intro.js](https://github.com/usablica/intro.js) | Lightweight JavaScript library for building user-friendly onboarding tours and guides in web pages. | usablica | 23.5k |
 | [tabler-icons](https://github.com/tabler/tabler-icons) | Over 6500 free MIT-licensed SVG icons for use in web projects. | tabler | 23k |
+| [openui](https://github.com/thesysdev/openui) | Open standard for generative UI, enabling AI agents to render user interfaces. | thesysdev | 22.9k |
 | [react-bootstrap](https://github.com/react-bootstrap/react-bootstrap) | Bootstrap components rebuilt as React components for building responsive web interfaces. | react-bootstrap | 22.6k |
-| [openui](https://github.com/thesysdev/openui) | Open standard for generative UI, enabling AI agents to render user interfaces. | thesysdev | 22.6k |
 | [react-grid-layout](https://github.com/react-grid-layout/react-grid-layout) | React component for draggable, resizable grid layouts with responsive breakpoints. | react-grid-layout | 22.5k |
 | [blueprint](https://github.com/palantir/blueprint) | React-based UI toolkit for building web applications, with components and design resources. | palantir | 22.3k |
 | [handsontable](https://github.com/handsontable/handsontable) | Spreadsheet-like JavaScript data grid component with editing and CRUD support for React, Angular, and Vue. | handsontable | 22.1k |
@@ -195,11 +195,11 @@
 | [react-native-swiper](https://github.com/leecade/react-native-swiper) | Swiper component for React Native that supports swipeable carousel views. | leecade | 10.5k |
 | [vanilla-extract](https://github.com/vanilla-extract-css/vanilla-extract) | Zero-runtime stylesheet system for writing CSS in TypeScript. | vanilla-extract-css | 10.5k |
 | [BlockNote](https://github.com/TypeCellOS/BlockNote) | Block-based rich text editor for React in the style of Notion, built on ProseMirror and Tiptap. | TypeCellOS | 10.4k |
+| [rune](https://github.com/anomalyco/rune) | Native user interface framework written in Rust. | anomalyco | 10.4k |
 | [react-native-calendars](https://github.com/wix/react-native-calendars) | Calendar components for React Native apps on iOS and Android. | wix | 10.3k |
 | [critical](https://github.com/addyosmani/critical) | Extracts critical-path CSS from HTML pages and inlines it to speed up rendering. | addyosmani | 10.3k |
-| [rune](https://github.com/anomalyco/rune) | Native user interface framework written in Rust. | anomalyco | 10.3k |
-| [valtio](https://github.com/pmndrs/valtio) | Proxy-based state management library for React and vanilla JavaScript. | pmndrs | 10.3k |
 | [drei](https://github.com/pmndrs/drei) | Collection of useful helper components and hooks for react-three-fiber. | pmndrs | 10.3k |
+| [valtio](https://github.com/pmndrs/valtio) | Proxy-based state management library for React and vanilla JavaScript. | pmndrs | 10.3k |
 | [react-i18next](https://github.com/i18next/react-i18next) | Internationalization library for React and React Native, built on the i18next ecosystem. | i18next | 10.1k |
 | [fast](https://github.com/microsoft/fast) | Adaptive interface system with component libraries, color tools, and animation for web UIs. | microsoft | 9.7k |
 | [carbon](https://github.com/carbon-design-system/carbon) | IBM's design system providing React components and styles for building consistent web interfaces. | carbon-design-system | 9.7k |
@@ -221,12 +221,12 @@
 | [i18next](https://github.com/i18next/i18next) | Internationalization framework for translating JavaScript applications into multiple languages. | i18next | 8.7k |
 | [flowgram.ai](https://github.com/bytedance/flowgram.ai) | Extensible framework with canvas, form and variable tools for building AI workflow platforms. | bytedance | 8.6k |
 | [embla-carousel](https://github.com/davidjerleke/embla-carousel) | Lightweight, dependency-free carousel library with fluid motion and precise swipe handling. | davidjerleke | 8.6k |
-| [next-seo](https://github.com/garmeeh/next-seo) | Plugin for managing SEO meta tags and JSON-LD structured data in Next.js projects. | garmeeh | 8.6k |
+| [next-seo](https://github.com/garmeeh/next-seo) | Plugin for managing SEO meta tags and JSON-LD structured data in Next.js projects. | garmeeh | 8.5k |
 | [react-map-gl](https://github.com/visgl/react-map-gl) | React wrapper around Mapbox GL JS providing a declarative API for interactive map components. | visgl | 8.5k |
 | [model-viewer](https://github.com/google/model-viewer) | Web component for displaying interactive 3D models and augmented reality views of glTF and GLB files. | google | 8.4k |
 | [react-datepicker](https://github.com/Hacker0x01/react-datepicker) | Reusable date picker component for React applications. | Hacker0x01 | 8.4k |
 | [icons](https://github.com/pqoqubbw/icons) | Collection of animated icons, implemented in TypeScript. | pqoqubbw | 8.4k |
-| [grommet](https://github.com/grommet/grommet) | React framework with accessible, responsive, themeable components for building user interfaces. | grommet | 8.4k |
+| [grommet](https://github.com/grommet/grommet) | React framework with accessible, responsive, themeable components for building user interfaces. | grommet | 8.3k |
 | [beautiful-react-hooks](https://github.com/antonioru/beautiful-react-hooks) | Collection of React hooks for speeding up component and hook development. | antonioru | 8.3k |
 | [nativewind](https://github.com/nativewind/nativewind) | Utility-first styling library that brings Tailwind CSS to React Native and React Native Web apps. | nativewind | 8.1k |
 | [twin.macro](https://github.com/ben-rogerson/twin.macro) | Build-time Babel macro that converts Tailwind CSS classes into styles for CSS-in-JS libraries. | ben-rogerson | 8k |
@@ -271,8 +271,8 @@
 | [spicetify-themes](https://github.com/spicetify/spicetify-themes) | Community-maintained collection of themes for customizing the Spotify client via Spicetify. | spicetify | 6.2k |
 | [next-i18next](https://github.com/i18next/next-i18next) | Internationalization plugin for Next.js that simplifies translating applications with i18next. | i18next | 6.2k |
 | [solid-start](https://github.com/solidjs/solid-start) | Meta-framework for building web applications with Solid.js, including file-system routing. | solidjs | 5.9k |
-| [mui-x](https://github.com/mui/mui-x) | Advanced React components including a data grid, date and time pickers, and charts. | mui | 5.9k |
 | [canvas-ui](https://github.com/DavidHDev/canvas-ui) | Component library of canvas-based creative UI elements with WebGL effects for React, Vue, and Svelte. | DavidHDev | 5.9k |
+| [mui-x](https://github.com/mui/mui-x) | Advanced React components including a data grid, date and time pickers, and charts. | mui | 5.9k |
 | [frontend](https://github.com/home-assistant/frontend) | Web user interface for the Home Assistant home automation platform, built with Lit. | home-assistant | 5.9k |
 | [streamdown](https://github.com/vercel/streamdown) | Drop-in replacement for react-markdown, designed for rendering streaming AI-generated markdown. | vercel | 5.8k |
 | [tailwind-merge](https://github.com/dcastil/tailwind-merge) | Utility for merging Tailwind CSS classes while resolving conflicting styles. | dcastil | 5.7k |
@@ -318,7 +318,7 @@
 | [twind](https://github.com/tw-in-js/twind) | Compact, fast Tailwind CSS engine that runs directly in JavaScript. | tw-in-js | 3.9k |
 | [react-image-gallery](https://github.com/xiaolin/react-image-gallery) | React image gallery component with thumbnail support and carousel-style slide navigation. | xiaolin | 3.9k |
 | [uilayouts](https://github.com/ui-layouts/uilayouts) | Front-end library of UI components, effects, design tools and blocks for building web interfaces. | ui-layouts | 3.9k |
-| [React95](https://github.com/React95/React95) | React component library that implements a Windows 95 style user interface. | React95 | 3.8k |
+| [React95](https://github.com/React95/React95) | React component library that implements a Windows 95 style user interface. | React95 | 3.9k |
 | [react-tooltip](https://github.com/ReactTooltip/react-tooltip) | React component for displaying tooltips on elements. | ReactTooltip | 3.8k |
 | [arrow-js](https://github.com/standardagents/arrow-js) | Small reactive UI framework for web interfaces, with WASM sandboxes for running untrusted code. | standardagents | 3.8k |
 | [react-native-keyboard-controller](https://github.com/kirillzyusko/react-native-keyboard-controller) | React Native keyboard manager that behaves identically on iOS and Android. | kirillzyusko | 3.8k |
@@ -438,15 +438,15 @@
 | [tailwindcss-aspect-ratio](https://github.com/tailwindlabs/tailwindcss-aspect-ratio) |  | tailwindlabs | 1k |
 | [angular-split](https://github.com/angular-split/angular-split) | Angular UI library for splitting views into resizable areas using CSS grid layout. | angular-split | 934 |
 | [unlazy](https://github.com/johannschopplich/unlazy) | Lazy-loads images with BlurHash or ThumbHash placeholders in JS, Vue, React, Svelte and Nuxt. | johannschopplich | 891 |
-| [virtual-list](https://github.com/react-component/virtual-list) | Virtual scrolling list component for React that renders only visible items. | react-component | 815 |
+| [virtual-list](https://github.com/react-component/virtual-list) | Virtual scrolling list component for React that renders only visible items. | react-component | 814 |
 | [react-native-hyperlink](https://github.com/obipawan/react-native-hyperlink) | React Native component that turns URLs, emails, and fuzzy text patterns into clickable links. | obipawan | 811 |
-| [react-pdf-js](https://github.com/mikecousins/react-pdf-js) | React component that wraps PDF.js to render PDF documents in React applications. | mikecousins | 807 |
+| [react-pdf-js](https://github.com/mikecousins/react-pdf-js) | React component that wraps PDF.js to render PDF documents in React applications. | mikecousins | 806 |
 | [rive-react-native](https://github.com/rive-app/rive-react-native) | Legacy React Native runtime for the Rive 2D and 3D animation engine, superseded by a Nitro runtime. | rive-app | 788 |
 | [focus-trap-react](https://github.com/focus-trap/focus-trap-react) 🆕 | A React component that traps focus within an element, for accessible modals and dialogs. | focus-trap | 787 |
 | [jquery-smartwizard](https://github.com/techlab/jquery-smartwizard) | jQuery plugin for building accessible step-by-step wizard interfaces with Bootstrap support. | techlab | 787 |
 | [vector-icons](https://github.com/expo/vector-icons) | Icon packs for use in Expo and React Native apps. | expo | 744 |
 | [tss-react](https://github.com/garronej/tss-react) | Library for dynamic CSS-in-TypeScript styling built on Emotion, for use with React and Next.js. | garronej | 724 |
-| [next-drupal](https://github.com/chapter-three/next-drupal) | Toolkit for building headless Next.js front ends for Drupal sites with SSG, SSR, and ISR. | chapter-three | 709 |
+| [next-drupal](https://github.com/chapter-three/next-drupal) | Toolkit for building headless Next.js front ends for Drupal sites with SSG, SSR, and ISR. | chapter-three | 710 |
 | [react-native-image-modal](https://github.com/dev-yakuza/react-native-image-modal) | Simple image modal component for React Native apps to display images in a full-screen view. | dev-yakuza | 702 |
 | [react-native-youtube-iframe](https://github.com/LonelyCpp/react-native-youtube-iframe) | React Native component wrapping the YouTube iframe API for embedding videos. | LonelyCpp | 701 |
 | [maplibre-react-native](https://github.com/maplibre/maplibre-react-native) | Library for rendering interactive vector tile maps with MapLibre Native in React Native and Expo apps. | maplibre | 679 |
@@ -462,7 +462,7 @@
 | [react-color](https://github.com/uiwjs/react-color) | Small color picker component for React apps with several selectable color picker styles. | uiwjs | 578 |
 | [react-textarea-code-editor](https://github.com/uiwjs/react-textarea-code-editor) | Lightweight React component providing a code editor with syntax highlighting in a textarea. | uiwjs | 578 |
 | [react-photoswipe-gallery](https://github.com/dromru/react-photoswipe-gallery) | React component wrapper around the PhotoSwipe lightbox gallery library. | dromru | 577 |
-| [web](https://github.com/owncloud/web) 🗄️ | Next-generation web frontend for ownCloud Infinite Scale file sync and sharing. | owncloud | 567 |
+| [web](https://github.com/owncloud/web) 🗄️ | Next-generation web frontend for ownCloud Infinite Scale file sync and sharing. | owncloud | 566 |
 | [meilisearch-js-plugins](https://github.com/meilisearch/meilisearch-js-plugins) | Search client that connects Meilisearch to InstantSearch for JavaScript front ends. | meilisearch | 536 |
 | [tw-classed](https://github.com/sannajammeh/tw-classed) | Library for Tailwind CSS class handling in React and TypeScript components. | sannajammeh | 527 |
 | [react-schemaorg](https://github.com/google/react-schemaorg) | Type-checked Schema.org JSON-LD generation for React components. | google | 526 |
@@ -483,7 +483,7 @@
 | [react-lite-youtube-embed](https://github.com/ibrahimcesar/react-lite-youtube-embed) | Lightweight React component for embedding YouTube videos privately, with faster loading. | ibrahimcesar | 383 |
 | [is-hotkey](https://github.com/ianstormtaylor/is-hotkey) | Checks whether a browser keyboard event matches a hotkey definition. | ianstormtaylor | 376 |
 | [react-native-checkbox](https://github.com/react-native-checkbox/react-native-checkbox) | Checkbox component for React Native apps with a consistent cross-platform appearance. | react-native-checkbox | 376 |
-| [keycloakify-starter](https://github.com/keycloakify/keycloakify-starter) | Starter template for creating Keycloak login and account themes with Keycloakify. | keycloakify | 364 |
+| [keycloakify-starter](https://github.com/keycloakify/keycloakify-starter) | Starter template for creating Keycloak login and account themes with Keycloakify. | keycloakify | 363 |
 | [supertokens-auth-react](https://github.com/supertokens/supertokens-auth-react) | React authentication module for the SuperTokens open source auth system. | supertokens | 306 |
 | [shadcn-cookie-consent](https://github.com/r2hu1/shadcn-cookie-consent) | Customizable cookie consent banner components for web apps, built on shadcn/ui and Tailwind CSS. | r2hu1 | 294 |
 | [shadcn-ui-big-calendar](https://github.com/list-jonas/shadcn-ui-big-calendar) | React Big Calendar styled with shadcn CSS variables for light and dark themes, usable in Next.js. | list-jonas | 275 |

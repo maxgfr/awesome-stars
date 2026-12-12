@@ -4,7 +4,7 @@
 
 | Name | Description | Author | Stars |
 |---|---|---|---:|
-| [croc](https://github.com/schollz/croc) | Command-line tool for securely sending files and folders between computers with peer-to-peer transfer. | schollz | 41.1k |
+| [croc](https://github.com/schollz/croc) | Command-line tool for securely sending files and folders between computers with peer-to-peer transfer. | schollz | 41.2k |
 | [tokio](https://github.com/tokio-rs/tokio) | Asynchronous runtime for Rust, providing I/O, networking, scheduling, and timers. | tokio-rs | 34k |
 | [iced](https://github.com/iced-rs/iced) | Cross-platform, renderer-agnostic GUI library for Rust, inspired by Elm. | iced-rs | 32.3k |
 | [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | Rust-native algorithmic trading engine with a deterministic event-driven architecture for production use. | nautechsystems | 32.2k |
@@ -29,8 +29,8 @@
 | [anyhow](https://github.com/dtolnay/anyhow) | Rust crate providing a flexible concrete error type built on std::error::Error. | dtolnay | 6.9k |
 | [procs](https://github.com/dalance/procs) | Modern replacement for ps that lists and inspects running processes with more detail. | dalance | 6.4k |
 | [json](https://github.com/serde-rs/json) | Strongly typed JSON library for Rust, built on the serde serialization framework. | serde-rs | 5.8k |
-| [thiserror](https://github.com/dtolnay/thiserror) 🆕 | Rust derive macro for implementing the Error trait on struct and enum error types. | dtolnay | 5.8k |
 | [rust-web-framework-comparison](https://github.com/flosse/rust-web-framework-comparison) | Comparison of web frameworks and libraries written in Rust. | flosse | 5.8k |
+| [thiserror](https://github.com/dtolnay/thiserror) 🆕 | Rust derive macro for implementing the Error trait on struct and enum error types. | dtolnay | 5.8k |
 | [nalgebra](https://github.com/dimforge/nalgebra) | Linear algebra library for Rust providing vectors, matrices, and related numerical operations. | dimforge | 4.8k |
 | [regex](https://github.com/rust-lang/regex) | Rust regex library using finite automata, guaranteeing linear-time matching on all inputs. | rust-lang | 4.1k |
 | [parking_lot](https://github.com/Amanieu/parking_lot) | Compact, efficient synchronization primitives for Rust, plus an API for building custom ones. | Amanieu | 3.6k |
