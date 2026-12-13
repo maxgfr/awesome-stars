@@ -5,11 +5,11 @@
 | Name | Description | Author | Stars |
 |---|---|---|---:|
 | [uBlock](https://github.com/gorhill/uBlock) | Browser extension that blocks ads and trackers in Chromium and Firefox, with low resource use. | gorhill | 70.2k |
-| [obscura](https://github.com/h4ckf0r0day/obscura) | Headless browser built for AI agents and web scraping, with anti-detection features. | h4ckf0r0day | 40.4k |
+| [obscura](https://github.com/h4ckf0r0day/obscura) | Headless browser built for AI agents and web scraping, with anti-detection features. | h4ckf0r0day | 40.9k |
 | [refined-github](https://github.com/refined-github/refined-github) | Browser extension that simplifies the GitHub interface and adds useful extra features. | refined-github | 32.6k |
 | [vimium](https://github.com/philc/vimium) | Browser extension providing Vim-style keyboard navigation and control for web pages. | philc | 27.2k |
 | [nextai-translator](https://github.com/nextai-translator/nextai-translator) | Browser extension and desktop app for selection-based translation using the ChatGPT API. | nextai-translator | 25.1k |
-| [SingleFile](https://github.com/gildas-lormeau/SingleFile) | Browser extension that saves a complete web page as a single HTML file, with annotations and auto-save. | gildas-lormeau | 23.1k |
+| [SingleFile](https://github.com/gildas-lormeau/SingleFile) | Browser extension that saves a complete web page as a single HTML file, with annotations and auto-save. | gildas-lormeau | 23.2k |
 | [darkreader](https://github.com/darkreader/darkreader) | Browser extension that applies a dark theme to web pages in Chrome and Firefox. | darkreader | 22.7k |
 | [automa](https://github.com/AutomaApp/automa) | Browser extension for automating browser tasks by connecting blocks into visual workflows. | AutomaApp | 21.7k |
 | [daily](https://github.com/dailydotdev/daily) | A personalized developer news feed and community for browser new tabs and mobile. | dailydotdev | 20.2k |
@@ -30,7 +30,7 @@
 | [videospeed](https://github.com/igrigorik/videospeed) | Browser extension for Chrome that adds speed control to HTML5 video players. | igrigorik | 4.5k |
 | [webextensions-examples](https://github.com/mdn/webextensions-examples) | Example Firefox add-ons built with the WebExtensions API for learning extension development. | mdn | 4.5k |
 | [chrome-extension-tools](https://github.com/crxjs/chrome-extension-tools) | Build tooling for browser extensions with native hot module replacement and zero-config setup. | crxjs | 4.2k |
-| [uBOL-home](https://github.com/uBlockOrigin/uBOL-home) | Home page for the Manifest V3 version of uBlock Origin, a content-blocking browser extension. | uBlockOrigin | 4.1k |
+| [uBOL-home](https://github.com/uBlockOrigin/uBOL-home) | Home page for the Manifest V3 version of uBlock Origin, a content-blocking browser extension. | uBlockOrigin | 4.2k |
 | [privacybadger](https://github.com/EFForg/privacybadger) | Browser extension by EFF that blocks trackers and stops companies from spying on users online. | EFForg | 3.9k |
 | [hush](https://github.com/oblador/hush) | Content blocker for Safari on iOS and macOS that hides distracting page elements. | oblador | 3.7k |
 | [awesome-userscripts](https://github.com/awesome-scripts/awesome-userscripts) | Curated list of userscripts for customizing websites, such as ad blocking and ChatGPT tools. | awesome-scripts | 3.6k |
@@ -44,8 +44,8 @@
 | [OldTweetDeck](https://github.com/dimdenGD/OldTweetDeck) | Restores the old TweetDeck interface. | dimdenGD | 2.5k |
 | [web-extension-starter](https://github.com/abhijithvijayan/web-extension-starter) | Starter boilerplate for building web extensions that run across major browsers. | abhijithvijayan | 2.2k |
 | [ttv-lol-pro](https://github.com/younesaassila/ttv-lol-pro) | Browser extension that removes most livestream ads from Twitch. | younesaassila | 1.9k |
-| [adsbypasser](https://github.com/adsbypasser/adsbypasser) | Userscript that attempts to bypass ad counters on websites. | adsbypasser | 1.8k |
 | [AugmentedSteam](https://github.com/IsThereAnyDeal/AugmentedSteam) | Browser extension that adds extra features and information to the Steam website. | IsThereAnyDeal | 1.8k |
+| [adsbypasser](https://github.com/adsbypasser/adsbypasser) | Userscript that attempts to bypass ad counters on websites. | adsbypasser | 1.8k |
 | [ghostery-extension](https://github.com/ghostery/ghostery-extension) | Browser extension for Firefox, Chrome, Opera, Edge and Safari that blocks trackers and ads. | ghostery | 1.8k |
 | [marketplace](https://github.com/spicetify/marketplace) | Spicetify tool for browsing and installing extensions, themes, and custom apps for Spotify. | spicetify | 1.6k |
 | [news-feed-eradicator](https://github.com/jordwest/news-feed-eradicator) | Browser extension that removes the news feed from social sites and replaces it with a quote. | jordwest | 1.5k |
@@ -60,7 +60,7 @@
 | [lightning-browser-extension](https://github.com/getAlby/lightning-browser-extension) | Browser extension wallet for connecting to Lightning nodes and signing Nostr events and transactions. | getAlby | 585 |
 | [chrome-webstore-upload-cli](https://github.com/fregante/chrome-webstore-upload-cli) | Command-line tool for uploading Chrome extensions to the Chrome Web Store. | fregante | 515 |
 | [chrome-webstore-upload](https://github.com/fregante/chrome-webstore-upload) | Command-line and Node.js tool to upload Chrome extensions to the Chrome Web Store. | fregante | 413 |
-| [Spicetify-stuff](https://github.com/daksh2k/Spicetify-stuff) | Collection of Spicetify extensions for customizing the Spotify desktop client. | daksh2k | 277 |
+| [Spicetify-stuff](https://github.com/daksh2k/Spicetify-stuff) | Collection of Spicetify extensions for customizing the Spotify desktop client. | daksh2k | 276 |
 | [spicetify-hide-podcasts](https://github.com/theRealPadster/spicetify-hide-podcasts) | Spicetify extension that hides podcast content from the Spotify interface. | theRealPadster | 257 |
 | [stream-bypass](https://github.com/bytedream/stream-bypass) | Browser extension that redirects streaming provider pages directly to the source video file. | bytedream | 236 |
 | [clear-browsing-data](https://github.com/dessant/clear-browsing-data) | Browser extension for clearing browsing data in Chrome, Edge, and Firefox. | dessant | 234 |

@@ -119,15 +119,15 @@
 | [password-hashes](https://github.com/RustCrypto/password-hashes) | Pure Rust implementations of password hashing functions and key derivation functions. | RustCrypto | 928 |
 | [eth-crypto](https://github.com/pubkey/eth-crypto) | JavaScript cryptographic functions for Ethereum, such as encryption and signing. | pubkey | 922 |
 | [cello](https://github.com/hyperledger-cello/cello) | Tool for deploying and managing enterprise blockchain networks on Hyperledger infrastructure. | hyperledger-cello | 919 |
-| [elliptic-curves](https://github.com/RustCrypto/elliptic-curves) 🆕 | Pure Rust implementations of elliptic curves, including NIST P-curves, secp256k1, and SM2. | RustCrypto | 888 |
+| [elliptic-curves](https://github.com/RustCrypto/elliptic-curves) 🆕 | Pure Rust implementations of elliptic curves, including NIST P-curves, secp256k1, and SM2. | RustCrypto | 889 |
 | [unlock](https://github.com/unlock-protocol/unlock) | Blockchain-based protocol for creating and managing memberships and subscriptions. | unlock-protocol | 883 |
 | [polar](https://github.com/jamaljsr/polar) | Desktop app for launching local Bitcoin Lightning networks with one click for development and testing. | jamaljsr | 862 |
 | [Smart-Contract-Security-Audits](https://github.com/softstack/Smart-Contract-Security-Audits) | Collection of published security audit reports for smart contracts on many blockchains. | softstack | 799 |
 | [block-ciphers](https://github.com/RustCrypto/block-ciphers) | Pure Rust implementations of block cipher algorithms. | RustCrypto | 790 |
-| [traits](https://github.com/RustCrypto/traits) | Rust crate collection of common traits for cryptographic algorithms. | RustCrypto | 765 |
+| [traits](https://github.com/RustCrypto/traits) | Rust crate collection of common traits for cryptographic algorithms. | RustCrypto | 766 |
 | [binance-api-node](https://github.com/ccxt/binance-api-node) | Tested Node.js wrapper with TypeScript typings for the Binance REST and WebSocket APIs. | ccxt | 711 |
-| [utils](https://github.com/RustCrypto/utils) 🆕 | Utility crates shared across RustCrypto projects. | RustCrypto | 700 |
-| [signatures](https://github.com/RustCrypto/signatures) 🆕 | Pure Rust implementations of digital signature algorithms, including DSA, ECDSA, and Ed25519. | RustCrypto | 691 |
+| [utils](https://github.com/RustCrypto/utils) 🆕 | Utility crates shared across RustCrypto projects. | RustCrypto | 701 |
+| [signatures](https://github.com/RustCrypto/signatures) 🆕 | Pure Rust implementations of digital signature algorithms, including DSA, ECDSA, and Ed25519. | RustCrypto | 693 |
 | [solidity-by-example.github.io](https://github.com/Cyfrin/solidity-by-example.github.io) | Interactive tutorial and examples for learning the Solidity smart contract programming language. | Cyfrin | 682 |
 | [rs-clob-client](https://github.com/Polymarket/rs-clob-client) 🗄️ | Rust client for the Polymarket CLOB API. | Polymarket | 677 |
 | [openzeppelin-upgrades](https://github.com/OpenZeppelin/openzeppelin-upgrades) | Plugins for Hardhat and Foundry that deploy and manage upgradeable smart contracts on Ethereum. | OpenZeppelin | 663 |
@@ -151,7 +151,7 @@
 | [detect-provider](https://github.com/MetaMask/detect-provider) | Utility for detecting the MetaMask Ethereum provider or any EIP-1193 compliant provider. | MetaMask | 239 |
 | [keypal](https://github.com/izadoesdev/keypal) | TypeScript library for API key management with hashing, expiration, scopes, and pluggable storage. | izadoesdev | 210 |
 | [pbkdf2](https://github.com/browserify/pbkdf2) | Node.js implementation of PBKDF2 key derivation supporting any hash algorithm available in Node. | browserify | 203 |
-| [KEMs](https://github.com/RustCrypto/KEMs) 🆕 | Collection of pure Rust implementations of key encapsulation mechanisms. | RustCrypto | 135 |
+| [KEMs](https://github.com/RustCrypto/KEMs) 🆕 | Collection of pure Rust implementations of key encapsulation mechanisms. | RustCrypto | 136 |
 | [komodo-daemon](https://github.com/GLEECBTC/komodo-daemon) | Daemon for running a Komodo blockchain node. | GLEECBTC | 125 |
 | [KDFs](https://github.com/RustCrypto/KDFs) 🆕 | Collection of pure Rust key derivation functions. | RustCrypto | 113 |
 | [nestjs-ethers](https://github.com/blockcoders/nestjs-ethers) | Ethereum utilities for NestJS built on Ethers.js. | blockcoders | 94 |

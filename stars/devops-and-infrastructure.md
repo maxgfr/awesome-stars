@@ -33,7 +33,7 @@
 | [colima](https://github.com/abiosoft/colima) | Tool for running container runtimes such as Docker and containerd on macOS and Linux. | abiosoft | 32k |
 | [opentofu](https://github.com/opentofu/opentofu) | Open-source tool for declaratively managing cloud infrastructure as code. | opentofu | 31.2k |
 | [kestra](https://github.com/kestra-io/kestra) | Open source control plane for YAML-defined workflows across data, infrastructure, and AI agents. | kestra-io | 30.5k |
-| [consul](https://github.com/hashicorp/consul) | Service mesh and service discovery tool for connecting and configuring distributed applications. | hashicorp | 30.1k |
+| [consul](https://github.com/hashicorp/consul) | Service mesh and service discovery tool for connecting and configuring distributed applications. | hashicorp | 30.2k |
 | [loki](https://github.com/grafana/loki) | Log aggregation system inspired by Prometheus, designed to index logs by labels. | grafana | 29.6k |
 | [beszel](https://github.com/henrygd/beszel) | Lightweight server monitoring with historical data, Docker stats, and alerts. | henrygd | 28.1k |
 | [shields](https://github.com/badges/shields) | Generator of concise SVG and raster badges for displaying status and metadata. | badges | 27.5k |
@@ -48,7 +48,7 @@
 | [jaeger](https://github.com/jaegertracing/jaeger) | Distributed tracing platform for monitoring and troubleshooting microservice-based architectures. | jaegertracing | 23.5k |
 | [renovate](https://github.com/renovatebot/renovate) | Cross-platform tool that automatically updates dependencies and opens pull requests for them. | renovatebot | 23.5k |
 | [distroless](https://github.com/GoogleContainerTools/distroless) | Minimal Docker base images for language runtimes, containing no operating system packages, built with Bazel. | GoogleContainerTools | 23.4k |
-| [vector](https://github.com/vectordotdev/vector) | High-performance observability data pipeline for collecting, transforming and routing logs and metrics. | vectordotdev | 23.1k |
+| [vector](https://github.com/vectordotdev/vector) | High-performance observability data pipeline for collecting, transforming and routing logs and metrics. | vectordotdev | 23.2k |
 | [macos](https://github.com/dockur/macos) | Docker container that runs macOS in a virtual machine. | dockur | 22.1k |
 | [containerd](https://github.com/containerd/containerd) | Open-source container runtime that manages container lifecycle, images, and storage on a host. | containerd | 21.6k |
 | [goaccess](https://github.com/allinurl/goaccess) | Real-time web log analyzer and interactive viewer, usable in a terminal or through a browser. | allinurl | 21.2k |
@@ -65,7 +65,7 @@
 | [docker-android](https://github.com/budtmo/docker-android) | Docker-based Android emulator environment with noVNC access, video recording, and an MCP server for AI agents. | budtmo | 16.3k |
 | [Termix](https://github.com/Termix-SSH/Termix) | Self-hosted, plugin-based server management platform with SSH, RDP, and remote desktop access. | Termix-SSH | 16.2k |
 | [goreleaser](https://github.com/goreleaser/goreleaser) | Tool that automates building, packaging, and publishing software releases from Go projects. | goreleaser | 16.2k |
-| [openship](https://github.com/oblien/openship) | Self-hosted deployment platform for deploying applications, with AI agent support. | oblien | 15.5k |
+| [openship](https://github.com/oblien/openship) | Self-hosted deployment platform for deploying applications, with AI agent support. | oblien | 15.6k |
 | [mailinabox](https://github.com/mail-in-a-box/mailinabox) | Mail server setup that deploys a complete SMTP and email stack on a single box. | mail-in-a-box | 15.5k |
 | [duf](https://github.com/muesli/duf) | Disk usage and free space utility that shows mounted filesystems in a table, as an alternative to df. | muesli | 15.4k |
 | [pulsar](https://github.com/apache/pulsar) | Distributed publish-subscribe messaging and event streaming system. | apache | 15.4k |
@@ -91,7 +91,7 @@
 | [beats](https://github.com/elastic/beats) | Lightweight data shippers that send logs, metrics, and network data to Elasticsearch or Logstash. | elastic | 12.7k |
 | [hadolint](https://github.com/hadolint/hadolint) | Linter that checks Dockerfiles for best practices and validates inline shell in RUN instructions. | hadolint | 12.6k |
 | [git-cliff](https://github.com/orhun/git-cliff) | Customizable changelog generator that follows the Conventional Commits specification. | orhun | 12.5k |
-| [starter-workflows](https://github.com/actions/starter-workflows) | Starter templates for creating new GitHub Actions workflows. | actions | 12.3k |
+| [starter-workflows](https://github.com/actions/starter-workflows) | Starter templates for creating new GitHub Actions workflows. | actions | 12.4k |
 | [webhook](https://github.com/adnanh/webhook) | Lightweight server that receives incoming webhooks and runs configured shell commands. | adnanh | 12.3k |
 | [register](https://github.com/is-a-dev/register) | Repository for registering free subdomains under the is-a.dev domain for developers. | is-a-dev | 12.1k |
 | [earthly](https://github.com/earthly/earthly) | Build tool with repeatable containerized builds and a syntax similar to Dockerfile and Makefile. | earthly | 12.1k |
@@ -211,7 +211,7 @@
 | [cancel-workflow-action](https://github.com/styfle/cancel-workflow-action) | GitHub Action that cancels previously running workflows when new commits are pushed. | styfle | 986 |
 | [opentelemetry-js-contrib](https://github.com/open-telemetry/opentelemetry-js-contrib) | OpenTelemetry instrumentation libraries for JavaScript modules to collect traces and metrics. | open-telemetry | 949 |
 | [create-or-update-comment](https://github.com/peter-evans/create-or-update-comment) | GitHub Action that creates or updates a comment on an issue or pull request. | peter-evans | 939 |
-| [action-download-artifact](https://github.com/dawidd6/action-download-artifact) | GitHub Action that downloads workflow artifacts matching given criteria such as commit or workflow. | dawidd6 | 835 |
+| [action-download-artifact](https://github.com/dawidd6/action-download-artifact) | GitHub Action that downloads workflow artifacts matching given criteria such as commit or workflow. | dawidd6 | 834 |
 | [update-electron-app](https://github.com/electron/update-electron-app) | Drop-in module that adds auto-update capability to Electron apps. | electron | 829 |
 | [semantic-release-action](https://github.com/cycjimmy/semantic-release-action) | GitHub Action that runs semantic-release to automate versioning and package publishing. | cycjimmy | 707 |
 | [update.electronjs.org](https://github.com/electron/update.electronjs.org) | Free service that provides update checks and hosting for open-source Electron apps. | electron | 706 |
@@ -229,7 +229,7 @@
 | [action-discord](https://github.com/Ilshidur/action-discord) | GitHub Action that sends messages to a Discord channel through a webhook. | Ilshidur | 463 |
 | [request-action](https://github.com/octokit/request-action) | GitHub Action for sending arbitrary requests to the GitHub REST API. | octokit | 453 |
 | [commit-analyzer](https://github.com/semantic-release/commit-analyzer) | semantic-release plugin that determines the next release type from conventional commits. | semantic-release | 448 |
-| [mise-action](https://github.com/jdx/mise-action) |  | jdx | 415 |
+| [mise-action](https://github.com/jdx/mise-action) |  | jdx | 414 |
 | [wait-on-check-action](https://github.com/lewagon/wait-on-check-action) | GitHub Action that waits until a job in another workflow completes successfully. | lewagon | 399 |
 | [ghaction-import-gpg](https://github.com/crazy-max/ghaction-import-gpg) | GitHub Action that imports a GPG key into the runner for signing commits. | crazy-max | 384 |
 | [release-notes-generator](https://github.com/semantic-release/release-notes-generator) | semantic-release plugin that generates release notes from conventional commits. | semantic-release | 368 |
@@ -240,14 +240,14 @@
 | [wait-for-secrets](https://github.com/step-security/wait-for-secrets) | GitHub Action for publishing from workflows with multi-factor authentication. | step-security | 299 |
 | [import-codesign-certs](https://github.com/Apple-Actions/import-codesign-certs) | GitHub Action that imports code-signing certificates into a macOS keychain. | Apple-Actions | 292 |
 | [vhs-action](https://github.com/charmbracelet/vhs-action) | GitHub Action that regenerates terminal GIFs with VHS in CI so recordings stay up to date. | charmbracelet | 278 |
-| [actions](https://github.com/GitTools/actions) | GitHub Action that installs GitVersion and GitReleaseManager for use in workflows. | GitTools | 276 |
+| [actions](https://github.com/GitTools/actions) | GitHub Action that installs GitVersion and GitReleaseManager for use in workflows. | GitTools | 275 |
 | [hadolint-action](https://github.com/hadolint/hadolint-action) | GitHub Action that runs Hadolint to lint Dockerfiles. | hadolint | 273 |
 | [upload-testflight-build](https://github.com/Apple-Actions/upload-testflight-build) | GitHub Action that uploads an iOS build to Apple TestFlight. | Apple-Actions | 267 |
 | [action](https://github.com/autofix-ci/action) | GitHub Action that automatically commits fixes from formatters and linters to pull requests. | autofix-ci | 243 |
 | [multi-semantic-release](https://github.com/dhoulb/multi-semantic-release) | Proof-of-concept wrapper that runs semantic-release across packages in a monorepo. | dhoulb | 222 |
 | [Github-Release-Action](https://github.com/elgohr/Github-Release-Action) | GitHub Action that publishes GitHub releases from within a workflow. | elgohr | 215 |
-| [gh-find-current-pr](https://github.com/jwalton/gh-find-current-pr) | GitHub Action that finds the pull request associated with the current commit SHA. | jwalton | 192 |
-| [buildah-build](https://github.com/redhat-actions/buildah-build) | GitHub Action that builds container images using Buildah. | redhat-actions | 192 |
+| [buildah-build](https://github.com/redhat-actions/buildah-build) | GitHub Action that builds container images using Buildah. | redhat-actions | 193 |
+| [gh-find-current-pr](https://github.com/jwalton/gh-find-current-pr) | GitHub Action that finds the pull request associated with the current commit SHA. | jwalton | 191 |
 | [notify-slack-action](https://github.com/ravsamhq/notify-slack-action) | GitHub Action that sends Slack notifications for workflow failures, warnings, or successes. | ravsamhq | 185 |
 | [winston-logstash](https://github.com/jaakkos/winston-logstash) | Winston transport that sends log entries over TCP to a Logstash server. | jaakkos | 128 |
 | [push-to-registry](https://github.com/redhat-actions/push-to-registry) | GitHub Action that pushes container images to a container image registry. | redhat-actions | 123 |

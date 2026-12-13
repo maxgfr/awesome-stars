@@ -28,17 +28,17 @@
 | [directus](https://github.com/directus/directus) | Open-source backend that turns a database into a headless CMS with instant REST and GraphQL APIs. | directus | 39k |
 | [medusa](https://github.com/medusajs/medusa) | Commerce platform for developers and AI agents, built as a flexible framework. | medusajs | 37.7k |
 | [fastify](https://github.com/fastify/fastify) | Fast, low-overhead web framework for Node.js for building HTTP APIs and servers. | fastify | 37.5k |
-| [ntfy](https://github.com/binwiederhier/ntfy) | Service for sending push notifications to phones or desktops via simple HTTP PUT or POST requests. | binwiederhier | 36k |
+| [ntfy](https://github.com/binwiederhier/ntfy) | Service for sending push notifications to phones or desktops via simple HTTP PUT or POST requests. | binwiederhier | 36.1k |
 | [koa](https://github.com/koajs/koa) | Expressive middleware framework for Node.js built on ES2017 async functions. | koajs | 35.7k |
 | [framework](https://github.com/laravel/framework) | PHP web framework with an expressive, elegant syntax for building web applications. | laravel | 35.4k |
 | [hackathon-starter](https://github.com/sahat/hackathon-starter) | Boilerplate for Node.js web applications, aimed at hackathons, with OAuth2 and other starter features. | sahat | 35.3k |
 | [nginx](https://github.com/nginx/nginx) | Official NGINX Open Source repository, a web server, reverse proxy, and load balancer. | nginx | 34.5k |
 | [remix](https://github.com/remix-run/remix) | Full-stack web framework built on standard web APIs. | remix-run | 33.5k |
-| [hono](https://github.com/honojs/hono) | Web framework built on Web Standards for running on Cloudflare Workers, Deno, Bun, and AWS Lambda. | honojs | 33.4k |
+| [hono](https://github.com/honojs/hono) | Web framework built on Web Standards for running on Cloudflare Workers, Deno, Bun, and AWS Lambda. | honojs | 33.5k |
 | [symfony](https://github.com/symfony/symfony) | Full-stack PHP framework and set of reusable components for building web applications and APIs. | symfony | 31.5k |
 | [better-auth](https://github.com/better-auth/better-auth) | Comprehensive authentication framework for TypeScript with OAuth, OIDC, and SSO support. | better-auth | 31.1k |
 | [celery](https://github.com/celery/celery) | Distributed Python task queue for running asynchronous and scheduled jobs across worker processes. | celery | 29.4k |
-| [pingora](https://github.com/cloudflare/pingora) | Rust library for building fast, reliable, and evolvable network services. | cloudflare | 28.4k |
+| [pingora](https://github.com/cloudflare/pingora) | Rust library for building fast, reliable, and evolvable network services. | cloudflare | 28.5k |
 | [next-auth](https://github.com/nextauthjs/next-auth) | Authentication library for Next.js and the web, supporting sessions, JWT, and CSRF protection. | nextauthjs | 28.4k |
 | [axum](https://github.com/tokio-rs/axum) | Ergonomic and modular HTTP routing and request-handling library for Rust. | tokio-rs | 28.3k |
 | [Rocket](https://github.com/rwf2/Rocket) | Web framework for Rust that emphasizes type safety, ease of use, and performance. | rwf2 | 25.8k |
@@ -144,10 +144,10 @@
 | [graphql-mesh](https://github.com/ardatan/graphql-mesh) | Framework that builds a unified GraphQL gateway over REST, OpenAPI, SOAP, gRPC and other APIs. | ardatan | 3.5k |
 | [passport](https://github.com/laravel/passport) | OAuth2 server implementation for Laravel applications. | laravel | 3.4k |
 | [CRUD](https://github.com/Laravel-Backpack/CRUD) | Framework for quickly building custom admin panels on Laravel. | Laravel-Backpack | 3.4k |
+| [rust](https://github.com/laravel/rust) 🆕 | Full-stack web framework written in Rust for building ambitious web applications. | laravel | 3.3k |
 | [express-rate-limit](https://github.com/express-rate-limit/express-rate-limit) | Basic rate-limiting middleware for Express to limit repeated requests to web servers. | express-rate-limit | 3.3k |
 | [bree](https://github.com/breejs/bree) | Node.js job scheduler that runs jobs in worker threads, supporting cron, date and human-readable schedules. | breejs | 3.3k |
 | [node-cron](https://github.com/node-cron/node-cron) | Zero-dependency Node.js job scheduler with cron syntax, overlap prevention and distributed coordination. | node-cron | 3.3k |
-| [rust](https://github.com/laravel/rust) 🆕 | Full-stack web framework written in Rust for building ambitious web applications. | laravel | 3.2k |
 | [tsed](https://github.com/tsedio/tsed) | Node.js framework built on Express for writing server applications with TypeScript or ES6. | tsedio | 3.1k |
 | [node-soap](https://github.com/vpulim/node-soap) | SOAP client and server library for Node.js, with support for sending and receiving SOAP headers. | vpulim | 3k |
 | [bolt-js](https://github.com/slackapi/bolt-js) | Framework for building Slack apps in JavaScript or TypeScript, with HTTP and Socket Mode support. | slackapi | 3k |
@@ -179,7 +179,7 @@
 | [tus-node-server](https://github.com/tus/tus-node-server) | Node.js server implementing the tus resumable upload protocol, with disk, S3, Azure, and Google Cloud stores. | tus | 1.1k |
 | [souin](https://github.com/darkweak/souin) | RFC-compliant HTTP cache system that works with Caddy, Traefik, and several Go frameworks. | darkweak | 1k |
 | [express-openapi-validator](https://github.com/cdimascio/express-openapi-validator) | Express middleware validating requests, responses, and security against OpenAPI 3 specifications. | cdimascio | 1k |
-| [cqrs](https://github.com/nestjs/cqrs) | Lightweight CQRS module for the NestJS framework to handle commands, queries, and events. | nestjs | 949 |
+| [cqrs](https://github.com/nestjs/cqrs) | Lightweight CQRS module for the NestJS framework to handle commands, queries, and events. | nestjs | 950 |
 | [passport-saml](https://github.com/node-saml/passport-saml) | Passport authentication strategy for SAML 2.0 single sign-on in Node.js applications. | node-saml | 880 |
 | [vhost](https://github.com/expressjs/vhost) | Express middleware for hosting multiple virtual domains on one server. | expressjs | 766 |
 | [graphql-query-complexity](https://github.com/slicknode/graphql-query-complexity) | Library that calculates and validates GraphQL query complexity to prevent denial-of-service attacks. | slicknode | 748 |
