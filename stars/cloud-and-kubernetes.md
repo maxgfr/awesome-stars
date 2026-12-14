@@ -6,7 +6,7 @@
 |---|---|---|---:|
 | [kubernetes](https://github.com/kubernetes/kubernetes) | Container orchestration system for automating deployment, scaling, and management of containers. | kubernetes | 129k |
 | [moby](https://github.com/moby/moby) | Open framework for assembling container-based systems, underlying the Docker container platform. | moby | 72.4k |
-| [rclone](https://github.com/rclone/rclone) | Command-line tool for syncing and managing files across many cloud storage providers, like rsync. | rclone | 61.7k |
+| [rclone](https://github.com/rclone/rclone) | Command-line tool for syncing and managing files across many cloud storage providers, like rsync. | rclone | 61.8k |
 | [serverless](https://github.com/serverless/serverless) | Framework for building auto-scaling serverless applications on AWS Lambda and other cloud services. | serverless | 46.9k |
 | [istio](https://github.com/istio/istio) | Service mesh for connecting, securing, controlling, and observing microservices. | istio | 38.6k |
 | [firecracker](https://github.com/firecracker-microvm/firecracker) | Virtual machine monitor that runs secure, lightweight microVMs for serverless and container workloads. | firecracker-microvm | 38.5k |
@@ -21,7 +21,7 @@
 | [dapr](https://github.com/dapr/dapr) | A portable runtime for building distributed applications with event-driven and workflow patterns. | dapr | 26.2k |
 | [cilium](https://github.com/cilium/cilium) | eBPF-based networking, security and observability for Kubernetes and other container workloads. | cilium | 26k |
 | [argo-cd](https://github.com/argoproj/argo-cd) | Declarative continuous delivery tool for deploying applications to Kubernetes. | argoproj | 24.8k |
-| [lima](https://github.com/lima-vm/lima) | Runs Linux virtual machines, focused on running containers, on macOS and other hosts. | lima-vm | 22.6k |
+| [lima](https://github.com/lima-vm/lima) | Runs Linux virtual machines, focused on running containers, on macOS and other hosts. | lima-vm | 22.7k |
 | [gvisor](https://github.com/gvisor/gvisor) | Application kernel that provides a sandboxed, Linux-compatible kernel for containers. | gvisor | 20.3k |
 | [kubectx](https://github.com/ahmetb/kubectx) | A tool for quickly switching between Kubernetes clusters and namespaces in kubectl. | ahmetb | 20.3k |
 | [kubespray](https://github.com/kubernetes-sigs/kubespray) | Ansible playbooks for deploying production-ready Kubernetes clusters on various infrastructure. | kubernetes-sigs | 18.9k |
@@ -119,8 +119,8 @@
 | [firebase-android-sdk](https://github.com/firebase/firebase-android-sdk) | Android SDK for Firebase services, including the Realtime Database and other Firebase products. | firebase | 2.6k |
 | [rke2](https://github.com/rancher/rke2) |  | rancher | 2.4k |
 | [kubernetes-plugin](https://github.com/jenkinsci/kubernetes-plugin) | Jenkins plugin that runs build agents as dynamically provisioned pods in Kubernetes or Docker. | jenkinsci | 2.3k |
-| [Azurite](https://github.com/Azure/Azurite) | Lightweight local emulator of Azure Storage, simulating most commands with minimal dependencies. | Azure | 2.3k |
 | [kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) | Model Context Protocol server for Kubernetes and OpenShift clusters. | containers | 2.3k |
+| [Azurite](https://github.com/Azure/Azurite) | Lightweight local emulator of Azure Storage, simulating most commands with minimal dependencies. | Azure | 2.3k |
 | [azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | Development repository for the Azure SDK for JavaScript, covering Node.js and browser support. | Azure | 2.3k |
 | [javascript](https://github.com/kubernetes-client/javascript) | JavaScript and TypeScript client library for the Kubernetes API. | kubernetes-client | 2.3k |
 | [ocis](https://github.com/owncloud/ocis) | Go server for ownCloud Infinite Scale, a file sync and sharing platform. | owncloud | 2.2k |
@@ -149,7 +149,7 @@
 | [drive](https://github.com/suitenumerique/drive) | Collaborative file sharing and document management platform built with Django and React. | suitenumerique | 500 |
 | [webapps-deploy](https://github.com/Azure/webapps-deploy) | GitHub Action for deploying applications to Azure Web Apps from GitHub workflows. | Azure | 340 |
 | [charts](https://github.com/IBM/charts) | Helm charts for deploying IBM and third-party middleware on Kubernetes. | IBM | 310 |
-| [ovhcloud-cli](https://github.com/ovh/ovhcloud-cli) 🆕 | Official command line interface for managing OVHcloud services. | ovh | 240 |
+| [ovhcloud-cli](https://github.com/ovh/ovhcloud-cli) 🆕 | Official command line interface for managing OVHcloud services. | ovh | 241 |
 | [jitsi-helm](https://github.com/jitsi-contrib/jitsi-helm) | Helm chart for deploying the Jitsi video conferencing platform to Kubernetes. | jitsi-contrib | 204 |
 | [kubernetes-models-ts](https://github.com/tommy351/kubernetes-models-ts) | TypeScript type definitions and model classes for Kubernetes API resources. | tommy351 | 165 |
 | [node-ovh](https://github.com/ovh/node-ovh) | Node.js wrapper for calling the OVH APIs. | ovh | 148 |
