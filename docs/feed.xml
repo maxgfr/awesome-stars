@@ -3,8 +3,16 @@
   <title>maxgfr's latest GitHub stars</title>
   <link href="https://maxgfr.github.io/awesome-stars/"/>
   <id>https://maxgfr.github.io/awesome-stars/</id>
-  <updated>2026-12-11T09:20:51Z</updated>
+  <updated>2026-12-14T13:19:13Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>heydamir/unslop</title>
+    <link href="https://github.com/heydamir/unslop"/>
+    <id>https://github.com/heydamir/unslop</id>
+    <updated>2026-12-14T13:19:13Z</updated>
+    <author><name>heydamir</name></author>
+    <summary>A Claude skill that turns vibecoded, AI-looking UI into a designed interface · JavaScript</summary>
+  </entry>
   <entry>
     <title>builtbybel/Flyoobe</title>
     <link href="https://github.com/builtbybel/Flyoobe"/>
@@ -491,7 +499,7 @@
     <id>https://github.com/gamedev-skills/awesome-gamedev-agent-skills</id>
     <updated>2026-11-26T11:05:27Z</updated>
     <author><name>gamedev-skills</name></author>
-    <summary>Game-dev skills and a router for AI coding agents, covering Godot, Unity, Unreal, Roblox and more. · Python · agent-skills, ai-agents, awesome-list, bevy, claude-code</summary>
+    <summary>Game development agent skills for Claude Code, Codex, Cursor and more. 82 skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests. · Python · agent-skills, ai-agents, awesome-list, bevy, claude-code</summary>
     <category term="agent-skills"/>
     <category term="ai-agents"/>
     <category term="awesome-list"/>
@@ -568,18 +576,5 @@
     <updated>2026-11-24T18:47:13Z</updated>
     <author><name>browser-use</name></author>
     <summary>Tool for editing videos with coding agents. · Python</summary>
-  </entry>
-  <entry>
-    <title>NLnetLabs/unbound</title>
-    <link href="https://github.com/NLnetLabs/unbound"/>
-    <id>https://github.com/NLnetLabs/unbound</id>
-    <updated>2026-11-24T16:00:20Z</updated>
-    <author><name>NLnetLabs</name></author>
-    <summary>Validating, recursive, and caching DNS resolver with DNSSEC and DNS privacy support. · C · dns, dns-privacy, dnssec, recursor, resolver</summary>
-    <category term="dns"/>
-    <category term="dns-privacy"/>
-    <category term="dnssec"/>
-    <category term="recursor"/>
-    <category term="resolver"/>
   </entry>
 </feed>

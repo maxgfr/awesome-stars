@@ -5,7 +5,7 @@
 | Name | Description | Author | Stars |
 |---|---|---|---:|
 | [bitcoin](https://github.com/bitcoin/bitcoin) | Staging tree of Bitcoin Core, the reference implementation of the Bitcoin peer-to-peer network. | bitcoin | 92.4k |
-| [freqtrade](https://github.com/freqtrade/freqtrade) | Free, open-source Python bot for automated cryptocurrency trading and backtesting. | freqtrade | 57.9k |
+| [freqtrade](https://github.com/freqtrade/freqtrade) | Free, open-source Python bot for automated cryptocurrency trading and backtesting. | freqtrade | 58k |
 | [go-ethereum](https://github.com/ethereum/go-ethereum) | Go implementation of the Ethereum protocol, including the geth node client. | ethereum | 51.5k |
 | [acme.sh](https://github.com/acmesh-official/acme.sh) | Pure Unix shell script ACME client for automating SSL/TLS certificate issuance and renewal. | acmesh-official | 48k |
 | [ccxt](https://github.com/ccxt/ccxt) | Unified trading API library for connecting to over 100 cryptocurrency exchanges in multiple languages. | ccxt | 45.2k |
@@ -13,7 +13,7 @@
 | [openssl](https://github.com/openssl/openssl) | General-purpose cryptography and TLS library providing SSL and encryption tools. | openssl | 31.7k |
 | [ente](https://github.com/ente/ente) | End-to-end encrypted cloud storage for photos, files and two-factor authentication codes. | ente | 31.1k |
 | [openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts) | Library of reusable, audited Solidity contracts for building secure smart contracts on Ethereum. | OpenZeppelin | 27.4k |
-| [age](https://github.com/FiloSottile/age) | Simple, modern file encryption tool and Go library with small explicit keys and UNIX-style composability. | FiloSottile | 25k |
+| [age](https://github.com/FiloSottile/age) | Simple, modern file encryption tool and Go library with small explicit keys and UNIX-style composability. | FiloSottile | 24.9k |
 | [hummingbot](https://github.com/hummingbot/hummingbot) | Open-source software for building and deploying high-frequency crypto trading bots. | hummingbot | 21.7k |
 | [ethereumbook](https://github.com/ethereumbook/ethereumbook) | Book covering Ethereum blockchain development, smart contracts, dapps, and the devp2p network protocol. | ethereumbook | 21.6k |
 | [node-jsonwebtoken](https://github.com/auth0/node-jsonwebtoken) | JSON Web Token implementation for Node.js, used to sign and verify JWTs. | auth0 | 18.2k |
@@ -35,8 +35,8 @@
 | [hardhat](https://github.com/NomicFoundation/hardhat) | Development environment to compile, deploy, test, and debug Ethereum smart contracts and dapps. | NomicFoundation | 8.5k |
 | [chainlink](https://github.com/smartcontractkit/chainlink) | Node software for the decentralized oracle network, bridging on-chain and off-chain computation. | smartcontractkit | 8.3k |
 | [lnd](https://github.com/lightningnetwork/lnd) | Lightning Network daemon written in Go for running a Lightning node. | lightningnetwork | 8.2k |
-| [rustls](https://github.com/rustls/rustls) | Modern TLS library written in Rust. | rustls | 8k |
 | [btcpayserver](https://github.com/btcpayserver/btcpayserver) | Free, self-hosted Bitcoin payment processor for accepting payments, including over Lightning. | btcpayserver | 8k |
+| [rustls](https://github.com/rustls/rustls) | Modern TLS library written in Rust. | rustls | 7.9k |
 | [jose](https://github.com/panva/jose) | JavaScript library implementing JOSE standards for JWT, JWS, JWE, JWK, and JWKS across runtimes. | panva | 7.9k |
 | [node.bcrypt.js](https://github.com/kelektiv/node.bcrypt.js) | Library for hashing and comparing passwords with bcrypt in Node.js. | kelektiv | 7.8k |
 | [python-binance](https://github.com/sammchardy/python-binance) | Python implementation of the Binance exchange API for automated trading. | sammchardy | 7.2k |
@@ -76,17 +76,17 @@
 | [pyotp](https://github.com/pyauth/pyotp) | Python library for generating and verifying HOTP and TOTP one-time passwords for two-factor auth. | pyauth | 3.4k |
 | [bsc](https://github.com/bnb-chain/bsc) | Go client for the BNB Smart Chain, a fork of go-ethereum. | bnb-chain | 3.3k |
 | [extension](https://github.com/tahowallet/extension) | Community-owned, open-source Web3 wallet for Bitcoin and Ethereum with dapp support. | tahowallet | 3.2k |
-| [graph-node](https://github.com/graphprotocol/graph-node) | Service that indexes blockchain data such as Ethereum and serves it through a GraphQL API. | graphprotocol | 3.2k |
 | [nips](https://github.com/nostr-protocol/nips) | Nostr Implementation Possibilities, the repository of specifications for the Nostr protocol. | nostr-protocol | 3.2k |
+| [graph-node](https://github.com/graphprotocol/graph-node) | Service that indexes blockchain data such as Ethereum and serves it through a GraphQL API. | graphprotocol | 3.2k |
 | [remix-project](https://github.com/remix-project-org/remix-project) | Browser-based platform for building and debugging Ethereum contracts in Solidity, Noir, and Circom. | remix-project-org | 3.1k |
-| [metamask-mobile](https://github.com/MetaMask/metamask-mobile) | Mobile web browser for accessing Ethereum-based dapps, built with React Native for Android and iOS. | MetaMask | 3.1k |
 | [cryptofeed](https://github.com/bmoscon/cryptofeed) | Python handler that connects to cryptocurrency exchange websockets and normalizes market data feeds. | bmoscon | 3.1k |
+| [metamask-mobile](https://github.com/MetaMask/metamask-mobile) | Mobile web browser for accessing Ethereum-based dapps, built with React Native for Android and iOS. | MetaMask | 3.1k |
 | [fabric-samples](https://github.com/hyperledger/fabric-samples) | Sample code and example networks for building applications on Hyperledger Fabric. | hyperledger | 3k |
 | [polymarket-cli](https://github.com/Polymarket/polymarket-cli) |  | Polymarket | 2.9k |
 | [rainbowkit](https://github.com/rainbow-me/rainbowkit) | React library for connecting crypto wallets to decentralized apps on Ethereum. | rainbow-me | 2.8k |
 | [solana-web3.js](https://github.com/solana-foundation/solana-web3.js) | JavaScript SDK for interacting with the Solana blockchain. | solana-foundation | 2.8k |
 | [ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo) | Monorepo implementing the Ethereum L1 protocol stack and EVM in TypeScript. | ethereumjs | 2.8k |
-| [hashes](https://github.com/RustCrypto/hashes) | Pure Rust implementations of cryptographic hash functions, including BLAKE2 and GOST. | RustCrypto | 2.5k |
+| [hashes](https://github.com/RustCrypto/hashes) | Pure Rust implementations of cryptographic hash functions, including BLAKE2 and GOST. | RustCrypto | 2.4k |
 | [cryfs](https://github.com/cryfs/cryfs) | Cryptographic filesystem for cloud storage that encrypts files before they are stored remotely. | cryfs | 2.3k |
 | [bolts](https://github.com/lightning/bolts) | Specifications of the Lightning Network protocol, known as BOLTs, for interoperable implementations. | lightning | 2.3k |
 | [node-argon2](https://github.com/ranisalt/node-argon2) | Node.js bindings for the Argon2 password hashing algorithm. | ranisalt | 2.2k |
@@ -104,7 +104,6 @@
 | [hardhat-starter-kit](https://github.com/smartcontractkit/hardhat-starter-kit) | Boilerplate code for testing, deploying, and shipping Chainlink Solidity contracts with Hardhat. | smartcontractkit | 1.3k |
 | [raspibolt](https://github.com/raspibolt/raspibolt) | Guide for setting up a Bitcoin and Lightning full node on a Raspberry Pi. | raspibolt | 1.3k |
 | [lnbits](https://github.com/lnbits/lnbits) | Free and open-source Lightning wallet and accounts system with LNURL support. | lnbits | 1.3k |
-| [starknet.js](https://github.com/starknet-io/starknet.js) | JavaScript and TypeScript library for interacting with the Starknet zero-knowledge rollup. | starknet-io | 1.3k |
 | [curve25519-dalek](https://github.com/dalek-cryptography/curve25519-dalek) 🆕 | Pure Rust implementation of group operations on Ristretto and Curve25519 for elliptic curve cryptography. | dalek-cryptography | 1.2k |
 | [openzeppelin-contracts-upgradeable](https://github.com/OpenZeppelin/openzeppelin-contracts-upgradeable) | Upgradeable variant of OpenZeppelin Contracts for use in upgradeable smart contracts. | OpenZeppelin | 1.2k |
 | [libsodium.js](https://github.com/jedisct1/libsodium.js) | libsodium compiled to WebAssembly and pure JavaScript with convenient wrappers for web use. | jedisct1 | 1.2k |
@@ -112,26 +111,26 @@
 | [api](https://github.com/polkadot-js/api) | Promise and RxJS APIs for Polkadot and Substrate chains over RPC, generated from runtime metadata. | polkadot-js | 1.1k |
 | [react-native-quick-crypto](https://github.com/margelo/react-native-quick-crypto) | Fast React Native implementation of Node's crypto module, written in C/C++ with JSI. | margelo | 1.1k |
 | [extension](https://github.com/polkadot-js/extension) | Browser extension for managing Polkadot and Substrate accounts and signing extrinsics with them. | polkadot-js | 1k |
-| [AEADs](https://github.com/RustCrypto/AEADs) 🆕 | Collection of pure Rust authenticated encryption with associated data ciphers. | RustCrypto | 983 |
-| [noble-curves](https://github.com/paulmillr/noble-curves) | Audited, minimal TypeScript library implementing elliptic curve cryptography. | paulmillr | 981 |
-| [binance](https://github.com/sieblyio/binance) | Node.js and JavaScript SDK for Binance REST and WebSocket APIs, with TypeScript support. | sieblyio | 935 |
+| [AEADs](https://github.com/RustCrypto/AEADs) 🆕 | Collection of pure Rust authenticated encryption with associated data ciphers. | RustCrypto | 985 |
+| [noble-curves](https://github.com/paulmillr/noble-curves) | Audited, minimal TypeScript library implementing elliptic curve cryptography. | paulmillr | 982 |
+| [binance](https://github.com/sieblyio/binance) | Node.js and JavaScript SDK for Binance REST and WebSocket APIs, with TypeScript support. | sieblyio | 937 |
 | [moonbeam](https://github.com/moonbeam-foundation/moonbeam) | Ethereum-compatible smart contract parachain on the Polkadot network. | moonbeam-foundation | 931 |
 | [password-hashes](https://github.com/RustCrypto/password-hashes) | Pure Rust implementations of password hashing functions and key derivation functions. | RustCrypto | 928 |
 | [eth-crypto](https://github.com/pubkey/eth-crypto) | JavaScript cryptographic functions for Ethereum, such as encryption and signing. | pubkey | 922 |
-| [cello](https://github.com/hyperledger-cello/cello) | Tool for deploying and managing enterprise blockchain networks on Hyperledger infrastructure. | hyperledger-cello | 919 |
+| [cello](https://github.com/hyperledger-cello/cello) | Tool for deploying and managing enterprise blockchain networks on Hyperledger infrastructure. | hyperledger-cello | 920 |
 | [elliptic-curves](https://github.com/RustCrypto/elliptic-curves) 🆕 | Pure Rust implementations of elliptic curves, including NIST P-curves, secp256k1, and SM2. | RustCrypto | 889 |
 | [unlock](https://github.com/unlock-protocol/unlock) | Blockchain-based protocol for creating and managing memberships and subscriptions. | unlock-protocol | 883 |
 | [polar](https://github.com/jamaljsr/polar) | Desktop app for launching local Bitcoin Lightning networks with one click for development and testing. | jamaljsr | 862 |
 | [Smart-Contract-Security-Audits](https://github.com/softstack/Smart-Contract-Security-Audits) | Collection of published security audit reports for smart contracts on many blockchains. | softstack | 799 |
-| [block-ciphers](https://github.com/RustCrypto/block-ciphers) | Pure Rust implementations of block cipher algorithms. | RustCrypto | 790 |
-| [traits](https://github.com/RustCrypto/traits) | Rust crate collection of common traits for cryptographic algorithms. | RustCrypto | 766 |
+| [block-ciphers](https://github.com/RustCrypto/block-ciphers) | Pure Rust implementations of block cipher algorithms. | RustCrypto | 791 |
+| [traits](https://github.com/RustCrypto/traits) | Rust crate collection of common traits for cryptographic algorithms. | RustCrypto | 768 |
 | [binance-api-node](https://github.com/ccxt/binance-api-node) | Tested Node.js wrapper with TypeScript typings for the Binance REST and WebSocket APIs. | ccxt | 711 |
-| [utils](https://github.com/RustCrypto/utils) 🆕 | Utility crates shared across RustCrypto projects. | RustCrypto | 701 |
-| [signatures](https://github.com/RustCrypto/signatures) 🆕 | Pure Rust implementations of digital signature algorithms, including DSA, ECDSA, and Ed25519. | RustCrypto | 693 |
+| [utils](https://github.com/RustCrypto/utils) 🆕 | Utility crates shared across RustCrypto projects. | RustCrypto | 702 |
+| [signatures](https://github.com/RustCrypto/signatures) 🆕 | Pure Rust implementations of digital signature algorithms, including DSA, ECDSA, and Ed25519. | RustCrypto | 694 |
 | [solidity-by-example.github.io](https://github.com/Cyfrin/solidity-by-example.github.io) | Interactive tutorial and examples for learning the Solidity smart contract programming language. | Cyfrin | 682 |
 | [rs-clob-client](https://github.com/Polymarket/rs-clob-client) 🗄️ | Rust client for the Polymarket CLOB API. | Polymarket | 677 |
 | [openzeppelin-upgrades](https://github.com/OpenZeppelin/openzeppelin-upgrades) | Plugins for Hardhat and Foundry that deploy and manage upgradeable smart contracts on Ethereum. | OpenZeppelin | 663 |
-| [metaplex-program-library](https://github.com/metaplex-foundation/metaplex-program-library) | Solana smart contracts for digital assets and NFTs maintained by the Metaplex team. | metaplex-foundation | 644 |
+| [metaplex-program-library](https://github.com/metaplex-foundation/metaplex-program-library) | Solana smart contracts for digital assets and NFTs maintained by the Metaplex team. | metaplex-foundation | 645 |
 | [tenderly-cli](https://github.com/Tenderly/tenderly-cli) | CLI tool for smart contract error tracking, monitoring, and alerting during development. | Tenderly | 590 |
 | [contract-metadata](https://github.com/MetaMask/contract-metadata) | Mapping of Ethereum contract addresses to icons used by wallet interfaces. | MetaMask | 585 |
 | [pem](https://github.com/Dexus/pem) | Node.js library for creating private keys, certificates, and certificate signing requests. | Dexus | 574 |
@@ -140,10 +139,10 @@
 | [clob-client](https://github.com/Polymarket/clob-client) 🗄️ | TypeScript client for the Polymarket CLOB API. | Polymarket | 513 |
 | [fabric-ca](https://github.com/hyperledger/fabric-ca) | Certificate authority for issuing and managing identities in Hyperledger Fabric networks. | hyperledger | 454 |
 | [hardhat-gas-reporter](https://github.com/cgewecke/hardhat-gas-reporter) | Gas usage analytics plugin for Hardhat that reports gas costs of Solidity contract calls in tests. | cgewecke | 431 |
-| [noble-post-quantum](https://github.com/paulmillr/noble-post-quantum) | Auditable minimal JavaScript library for post-quantum public-key cryptography, per FIPS 203-206. | paulmillr | 407 |
+| [noble-post-quantum](https://github.com/paulmillr/noble-post-quantum) | Auditable minimal JavaScript library for post-quantum public-key cryptography, per FIPS 203-206. | paulmillr | 408 |
 | [MACs](https://github.com/RustCrypto/MACs) | Pure Rust implementations of message authentication code (MAC) algorithms. | RustCrypto | 384 |
 | [prisma-field-encryption](https://github.com/47ng/prisma-field-encryption) | Prisma middleware providing transparent field-level encryption of data at rest. | 47ng | 309 |
-| [libcrux](https://github.com/celabshq/libcrux) 🆕 | Formally verified cryptography library providing verified implementations of cryptographic primitives and signatures. | celabshq | 287 |
+| [libcrux](https://github.com/celabshq/libcrux) 🆕 | Formally verified cryptography library providing verified implementations of cryptographic primitives and signatures. | celabshq | 288 |
 | [providers](https://github.com/MetaMask/providers) | Ethereum provider that communicates over a stream, as injected into websites by MetaMask. | MetaMask | 267 |
 | [selfsigned](https://github.com/jfromaniello/selfsigned) | Node.js library for generating self-signed TLS certificates. | jfromaniello | 255 |
 | [wasm-crypto](https://github.com/jedisct1/wasm-crypto) | WebAssembly library of cryptographic primitives for authentication and key exchange protocols. | jedisct1 | 248 |
