@@ -5,7 +5,7 @@
 | Name | Description | Author | Stars |
 |---|---|---|---:|
 | [uBlock](https://github.com/gorhill/uBlock) | Browser extension that blocks ads and trackers in Chromium and Firefox, with low resource use. | gorhill | 70.3k |
-| [obscura](https://github.com/h4ckf0r0day/obscura) | Headless browser built for AI agents and web scraping, with anti-detection features. | h4ckf0r0day | 41.4k |
+| [obscura](https://github.com/h4ckf0r0day/obscura) | Headless browser built for AI agents and web scraping, with anti-detection features. | h4ckf0r0day | 41.5k |
 | [refined-github](https://github.com/refined-github/refined-github) | Browser extension that simplifies the GitHub interface and adds useful extra features. | refined-github | 32.6k |
 | [vimium](https://github.com/philc/vimium) | Browser extension providing Vim-style keyboard navigation and control for web pages. | philc | 27.2k |
 | [nextai-translator](https://github.com/nextai-translator/nextai-translator) | Browser extension and desktop app for selection-based translation using the ChatGPT API. | nextai-translator | 25.1k |
@@ -33,7 +33,7 @@
 | [uBOL-home](https://github.com/uBlockOrigin/uBOL-home) | Home page for the Manifest V3 version of uBlock Origin, a content-blocking browser extension. | uBlockOrigin | 4.2k |
 | [privacybadger](https://github.com/EFForg/privacybadger) | Browser extension by EFF that blocks trackers and stops companies from spying on users online. | EFForg | 3.9k |
 | [hush](https://github.com/oblador/hush) | Content blocker for Safari on iOS and macOS that hides distracting page elements. | oblador | 3.7k |
-| [awesome-userscripts](https://github.com/awesome-scripts/awesome-userscripts) | Curated list of userscripts for customizing websites, such as ad blocking and ChatGPT tools. | awesome-scripts | 3.6k |
+| [awesome-userscripts](https://github.com/awesome-scripts/awesome-userscripts) | Curated list of userscripts for customizing websites, such as ad blocking and ChatGPT tools. | awesome-scripts | 3.7k |
 | [web-ext](https://github.com/mozilla/web-ext) | Command line tool for building, running, and testing WebExtensions. | mozilla | 3.2k |
 | [webextension-polyfill](https://github.com/mozilla/webextension-polyfill) 🗄️ | Polyfill library that makes Promise-based WebExtension APIs work in Chrome. | mozilla | 3.1k |
 | [adblock-rust](https://github.com/brave/adblock-rust) | Ad-blocking engine written in Rust, used by Brave to block ads and trackers. | brave | 3k |

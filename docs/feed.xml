@@ -3,8 +3,97 @@
   <title>maxgfr's latest GitHub stars</title>
   <link href="https://maxgfr.github.io/awesome-stars/"/>
   <id>https://maxgfr.github.io/awesome-stars/</id>
-  <updated>2026-12-14T13:19:13Z</updated>
+  <updated>2026-12-16T07:57:14Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>SocialGouv-OpenSource/matomo-next</title>
+    <link href="https://github.com/SocialGouv-OpenSource/matomo-next"/>
+    <id>https://github.com/SocialGouv-OpenSource/matomo-next</id>
+    <updated>2026-12-16T07:57:14Z</updated>
+    <author><name>SocialGouv-OpenSource</name></author>
+    <summary>Matomo analytics for Next.js: page views, events, A/B tests, Tag Manager and a server-side proxy, for the App Router and the Pages Router. · TypeScript · analytics, matomo, nextjs, react, typescript</summary>
+    <category term="analytics"/>
+    <category term="matomo"/>
+    <category term="nextjs"/>
+    <category term="react"/>
+    <category term="typescript"/>
+  </entry>
+  <entry>
+    <title>FortoGraphy/prism-download-manager</title>
+    <link href="https://github.com/FortoGraphy/prism-download-manager"/>
+    <id>https://github.com/FortoGraphy/prism-download-manager</id>
+    <updated>2026-12-15T18:02:19Z</updated>
+    <author><name>FortoGraphy</name></author>
+    <summary>Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video &amp; MP3 downloads, torrents, crash-safe resume. · Rust · bittorrent, browser-extension, cross-platform, download-accelerator, download-manager</summary>
+    <category term="bittorrent"/>
+    <category term="browser-extension"/>
+    <category term="cross-platform"/>
+    <category term="download-accelerator"/>
+    <category term="download-manager"/>
+  </entry>
+  <entry>
+    <title>SocialGouv-OpenSource/ultra11y</title>
+    <link href="https://github.com/SocialGouv-OpenSource/ultra11y"/>
+    <id>https://github.com/SocialGouv-OpenSource/ultra11y</id>
+    <updated>2026-12-15T17:57:31Z</updated>
+    <author><name>SocialGouv-OpenSource</name></author>
+    <summary>Audit d'accessibilité RGAA 4.1.2, le référentiel de l'État : rapport daté, grille des 106 critères, backlog et tickets. Moteur statique, navigateur et jugement IA contre-vérifié. Il ne déclare jamais conforme ce qu'il n'a pas vérifié. Socle WCAG 2.2 AA. · JavaScript · a11y, accessibilite, accessibility, agent-skill, audit</summary>
+    <category term="a11y"/>
+    <category term="accessibilite"/>
+    <category term="accessibility"/>
+    <category term="agent-skill"/>
+    <category term="audit"/>
+  </entry>
+  <entry>
+    <title>ExistentialAudio/BlackHole</title>
+    <link href="https://github.com/ExistentialAudio/BlackHole"/>
+    <id>https://github.com/ExistentialAudio/BlackHole</id>
+    <updated>2026-12-15T16:43:46Z</updated>
+    <author><name>ExistentialAudio</name></author>
+    <summary>BlackHole is a modern macOS audio loopback driver that allows applications to pass audio to other applications with zero additional latency. · C · audio, driver, loopback, macos, virtual-audio-cable</summary>
+    <category term="audio"/>
+    <category term="driver"/>
+    <category term="loopback"/>
+    <category term="macos"/>
+    <category term="virtual-audio-cable"/>
+  </entry>
+  <entry>
+    <title>BitterSecurity/Decepticon</title>
+    <link href="https://github.com/BitterSecurity/Decepticon"/>
+    <id>https://github.com/BitterSecurity/Decepticon</id>
+    <updated>2026-12-15T16:27:01Z</updated>
+    <author><name>BitterSecurity</name></author>
+    <summary>Autonomous Hacking Agent for Red Team · Python · agent, ai, ai-penetration-testing, autonomous-exploit-testing, cybersecurity</summary>
+    <category term="agent"/>
+    <category term="ai"/>
+    <category term="ai-penetration-testing"/>
+    <category term="autonomous-exploit-testing"/>
+    <category term="cybersecurity"/>
+  </entry>
+  <entry>
+    <title>gary23w/f-ck_data_brokers</title>
+    <link href="https://github.com/gary23w/f-ck_data_brokers"/>
+    <id>https://github.com/gary23w/f-ck_data_brokers</id>
+    <updated>2026-12-15T16:24:45Z</updated>
+    <author><name>gary23w</name></author>
+    <summary>f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. · Python · ccpa, cli, data-brokers, data-deletion, gdpr</summary>
+    <category term="ccpa"/>
+    <category term="cli"/>
+    <category term="data-brokers"/>
+    <category term="data-deletion"/>
+    <category term="gdpr"/>
+  </entry>
+  <entry>
+    <title>marsidev/react-turnstile</title>
+    <link href="https://github.com/marsidev/react-turnstile"/>
+    <id>https://github.com/marsidev/react-turnstile</id>
+    <updated>2026-12-15T16:19:26Z</updated>
+    <author><name>marsidev</name></author>
+    <summary>Cloudflare Turnstile integration for React. · TypeScript · captcha, cloudflare, turnstile</summary>
+    <category term="captcha"/>
+    <category term="cloudflare"/>
+    <category term="turnstile"/>
+  </entry>
   <entry>
     <title>heydamir/unslop</title>
     <link href="https://github.com/heydamir/unslop"/>
@@ -492,89 +581,5 @@
     <category term="ai-agents"/>
     <category term="ai-video"/>
     <category term="compiler"/>
-  </entry>
-  <entry>
-    <title>gamedev-skills/awesome-gamedev-agent-skills</title>
-    <link href="https://github.com/gamedev-skills/awesome-gamedev-agent-skills"/>
-    <id>https://github.com/gamedev-skills/awesome-gamedev-agent-skills</id>
-    <updated>2026-11-26T11:05:27Z</updated>
-    <author><name>gamedev-skills</name></author>
-    <summary>Game development agent skills for Claude Code, Codex, Cursor and more. 82 skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests. · Python · agent-skills, ai-agents, awesome-list, bevy, claude-code</summary>
-    <category term="agent-skills"/>
-    <category term="ai-agents"/>
-    <category term="awesome-list"/>
-    <category term="bevy"/>
-    <category term="claude-code"/>
-  </entry>
-  <entry>
-    <title>HarnessRouter/harnessrouter</title>
-    <link href="https://github.com/HarnessRouter/harnessrouter"/>
-    <id>https://github.com/HarnessRouter/harnessrouter</id>
-    <updated>2026-11-26T11:04:24Z</updated>
-    <author><name>HarnessRouter</name></author>
-    <summary>Self-hosted gateway that runs Codex, Claude Code, Hermes and other agent harnesses via one API. · Python · agent-api, agent-framework, agent-harness, ai-agents, ai-infrastructure</summary>
-    <category term="agent-api"/>
-    <category term="agent-framework"/>
-    <category term="agent-harness"/>
-    <category term="ai-agents"/>
-    <category term="ai-infrastructure"/>
-  </entry>
-  <entry>
-    <title>haydenschmitty/floorplan</title>
-    <link href="https://github.com/haydenschmitty/floorplan"/>
-    <id>https://github.com/haydenschmitty/floorplan</id>
-    <updated>2026-11-25T16:16:51Z</updated>
-    <author><name>haydenschmitty</name></author>
-    <summary>Interactive, plain-English map of a codebase's architecture, drawn by Claude or Codex. · JavaScript · ai-coding, architecture-diagram, claude, claude-code, claude-code-plugin</summary>
-    <category term="ai-coding"/>
-    <category term="architecture-diagram"/>
-    <category term="claude"/>
-    <category term="claude-code"/>
-    <category term="claude-code-plugin"/>
-  </entry>
-  <entry>
-    <title>ovh/ovhcloud-cli</title>
-    <link href="https://github.com/ovh/ovhcloud-cli"/>
-    <id>https://github.com/ovh/ovhcloud-cli</id>
-    <updated>2026-11-25T09:57:50Z</updated>
-    <author><name>ovh</name></author>
-    <summary>Official command line interface for managing OVHcloud services. · Go · cli, cloud, ovhcloud</summary>
-    <category term="cli"/>
-    <category term="cloud"/>
-    <category term="ovhcloud"/>
-  </entry>
-  <entry>
-    <title>openclaw/Peekaboo</title>
-    <link href="https://github.com/openclaw/Peekaboo"/>
-    <id>https://github.com/openclaw/Peekaboo</id>
-    <updated>2026-11-24T19:02:00Z</updated>
-    <author><name>openclaw</name></author>
-    <summary>macOS CLI and MCP server for AI agents to capture screenshots and ask visual questions about them. · Swift · ai, macos, mcp, screenshots, swift</summary>
-    <category term="ai"/>
-    <category term="macos"/>
-    <category term="mcp"/>
-    <category term="screenshots"/>
-    <category term="swift"/>
-  </entry>
-  <entry>
-    <title>openclaw/gogcli</title>
-    <link href="https://github.com/openclaw/gogcli"/>
-    <id>https://github.com/openclaw/gogcli</id>
-    <updated>2026-11-24T18:59:19Z</updated>
-    <author><name>openclaw</name></author>
-    <summary>Terminal client for Google Workspace services including Gmail, Calendar, Drive, and Contacts. · Go · gcal, gcontacts, gdrive, gmail, google</summary>
-    <category term="gcal"/>
-    <category term="gcontacts"/>
-    <category term="gdrive"/>
-    <category term="gmail"/>
-    <category term="google"/>
-  </entry>
-  <entry>
-    <title>browser-use/video-use</title>
-    <link href="https://github.com/browser-use/video-use"/>
-    <id>https://github.com/browser-use/video-use</id>
-    <updated>2026-11-24T18:47:13Z</updated>
-    <author><name>browser-use</name></author>
-    <summary>Tool for editing videos with coding agents. · Python</summary>
   </entry>
 </feed>
