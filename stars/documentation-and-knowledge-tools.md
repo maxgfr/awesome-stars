@@ -6,14 +6,14 @@
 |---|---|---|---:|
 | [markitdown](https://github.com/microsoft/markitdown) | Python tool that converts files and Office documents to Markdown. | microsoft | 202k |
 | [javascript](https://github.com/airbnb/javascript) | Community style guide defining coding conventions for JavaScript, ES2015 and later. | airbnb | 148k |
-| [mermaid](https://github.com/mermaid-js/mermaid) | Tool that generates diagrams such as flowcharts and sequence diagrams from Markdown-like text. | mermaid-js | 91.5k |
-| [hugo](https://github.com/gohugoio/hugo) | Static site generator written in Go for building fast websites, blogs, and documentation. | gohugoio | 90.7k |
+| [mermaid](https://github.com/mermaid-js/mermaid) | Tool that generates diagrams such as flowcharts and sequence diagrams from Markdown-like text. | mermaid-js | 91.6k |
+| [hugo](https://github.com/gohugoio/hugo) | Static site generator written in Go for building fast websites, blogs, and documentation. | gohugoio | 90.8k |
 | [AFFiNE](https://github.com/toeverything/AFFiNE) | Open-source, privacy-first knowledge base combining planning, sorting, and note creation, built with Electron and CRDTs. | toeverything | 83k |
-| [diagram-design](https://github.com/cathrynlavery/diagram-design) | Skill for generating editorial diagrams as self-contained HTML and SVG, with 54 diagram types. | cathrynlavery | 82.5k |
+| [diagram-design](https://github.com/cathrynlavery/diagram-design) | Skill for generating editorial diagrams as self-contained HTML and SVG, with 54 diagram types. | cathrynlavery | 82.7k |
 | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Open source AI workspace for projects, wikis, and docs, as an alternative to Notion. | AppFlowy-IO | 80.6k |
 | [docusaurus](https://github.com/meta/docusaurus) | Tool for building and maintaining open source documentation websites with React. | meta | 66.9k |
 | [tldr](https://github.com/tldr-pages/tldr) | Community-maintained cheatsheets with simplified, practical examples for common command-line tools. | tldr-pages | 64.4k |
-| [joplin](https://github.com/laurent22/joplin) | Note-taking application with encryption and synchronization across desktop and mobile devices. | laurent22 | 57.6k |
+| [joplin](https://github.com/laurent22/joplin) | Note-taking application with encryption and synchronization across desktop and mobile devices. | laurent22 | 57.7k |
 | [slidev](https://github.com/slidevjs/slidev) | Presentation slide tool for developers that uses Markdown and Vue components. | slidevjs | 49.9k |
 | [paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | Community-supported document management system for scanning, indexing and archiving documents. | paperless-ngx | 49.4k |
 | [claude-howto](https://github.com/luongnv89/claude-howto) | Visual, example-driven guide to Claude Code with tutorials and copy-paste templates. | luongnv89 | 48k |
@@ -23,7 +23,7 @@
 | [devdocs](https://github.com/freeCodeCamp/devdocs) | Web-based browser for searching offline API documentation across many languages and frameworks. | freeCodeCamp | 39.7k |
 | [Trilium](https://github.com/TriliumNext/Trilium) | Desktop application for building a personal knowledge base of notes with a knowledge graph. | TriliumNext | 39.5k |
 | [PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | Translates PDF papers while preserving layout, using Google, DeepL, Ollama, or OpenAI services. | PDFMathTranslate | 39.1k |
-| [anki](https://github.com/ankitects/anki) | Spaced repetition flashcard program for memorizing information. | ankitects | 33.5k |
+| [anki](https://github.com/ankitects/anki) | Spaced repetition flashcard program for memorizing information. | ankitects | 33.6k |
 | [docsify](https://github.com/docsifyjs/docsify) | Documentation site generator that renders Markdown files into websites on the fly without a build step. | docsifyjs | 31.6k |
 | [OpenAPI-Specification](https://github.com/OAI/OpenAPI-Specification) | Repository hosting the OpenAPI Specification for describing HTTP APIs in a machine-readable format. | OAI | 31.4k |
 | [wiki](https://github.com/requarks/wiki) | Open-source wiki application for documentation, supporting Markdown and Git-based storage. | requarks | 29.5k |
@@ -35,7 +35,7 @@
 | [dashy](https://github.com/lissy93/dashy) | Self-hosted personal dashboard with status checks, widgets, themes, icon packs, and a UI editor. | lissy93 | 27.2k |
 | [focalboard](https://github.com/mattermost-community/focalboard) | Self-hosted open source project management tool with kanban boards, an alternative to Trello, Notion and Asana. | mattermost-community | 26.6k |
 | [redoc](https://github.com/Redocly/redoc) | Generates API reference documentation from OpenAPI and Swagger specifications. | Redocly | 26.1k |
-| [obsidian-releases](https://github.com/obsidianmd/obsidian-releases) | Community plugin and theme lists and release metadata for the Obsidian note-taking app. | obsidianmd | 24.2k |
+| [obsidian-releases](https://github.com/obsidianmd/obsidian-releases) | Community plugin and theme lists and release metadata for the Obsidian note-taking app. | obsidianmd | 24.3k |
 | [anydoc](https://github.com/firecrawl/anydoc) | Converts Word, PowerPoint, Excel, RTF, EPUB, CSV, and PDF documents to Markdown. | firecrawl | 24k |
 | [docmost](https://github.com/docmost/docmost) | Open source collaborative wiki and documentation software that serves as an alternative to Confluence and Notion. | docmost | 22.7k |
 | [mdBook](https://github.com/rust-lang/mdBook) | Tool that builds books from Markdown files, implemented in Rust and similar to GitBook. | rust-lang | 22.4k |
@@ -58,7 +58,7 @@
 | [languagetool](https://github.com/languagetool-org/languagetool) | Grammar and style checker supporting over 25 languages, used for proofreading text. | languagetool-org | 15.4k |
 | [nextra](https://github.com/shuding/nextra) | Site generation framework built on Next.js for creating documentation sites from Markdown and MDX. | shuding | 14k |
 | [tinacms](https://github.com/tinacms/tinacms) | Open-source headless CMS for Markdown content stored in a GitHub repository, with visual editing. | tinacms | 13.9k |
-| [fumadocs](https://github.com/fuma-nama/fumadocs) | React framework for building documentation sites with MDX content. | fuma-nama | 13.8k |
+| [fumadocs](https://github.com/fuma-nama/fumadocs) | React framework for building documentation sites with MDX content. | fuma-nama | 13.9k |
 | [gotenberg](https://github.com/gotenberg/gotenberg) | API for converting documents such as DOCX into PDF files, run as a Docker service. | gotenberg | 13.8k |
 | [wallabag](https://github.com/wallabag/wallabag) | Self-hostable web application for saving, classifying, and reading web articles later. | wallabag | 13.1k |
 | [zotero-pdf-translate](https://github.com/windingwind/zotero-pdf-translate) | Zotero plugin that translates PDFs, EPUBs, webpages, metadata, and notes using over 20 services. | windingwind | 12.5k |
@@ -81,7 +81,7 @@
 | [DocumentServer](https://github.com/ONLYOFFICE/DocumentServer) | Self-hosted server for collaborative online editing of documents, spreadsheets and presentations. | ONLYOFFICE | 7.2k |
 | [pdf-craft](https://github.com/oomol-lab/pdf-craft) | Converts PDFs of scanned books into other formats such as ebooks, using OCR models. | oomol-lab | 6.9k |
 | [yn](https://github.com/purocean/yn) | Extensible Markdown editor with version control, AI copilot, mind maps, and encryption. | purocean | 6.8k |
-| [discord-api-docs](https://github.com/discord/discord-api-docs) | Official documentation for the Discord developer platform and its API. | discord | 6.5k |
+| [discord-api-docs](https://github.com/discord/discord-api-docs) | Official documentation for the Discord developer platform and its API. | discord | 6.6k |
 | [mammoth.js](https://github.com/mwilliamson/mammoth.js) | Converts Word (.docx) documents to HTML. | mwilliamson | 6.4k |
 | [schemaorg](https://github.com/schemaorg/schemaorg) | Vocabulary and supporting software for Schema.org structured data, covering JSON-LD and RDF. | schemaorg | 6.3k |
 | [ai-notes](https://github.com/swyxio/ai-notes) | Notes for software engineers keeping up with AI developments, backing Latent Space articles. | swyxio | 6.3k |

@@ -6,11 +6,11 @@
 |---|---|---|---:|
 | [kubernetes](https://github.com/kubernetes/kubernetes) | Container orchestration system for automating deployment, scaling, and management of containers. | kubernetes | 128k |
 | [moby](https://github.com/moby/moby) | Open framework for assembling container-based systems, underlying the Docker container platform. | moby | 72.4k |
-| [rclone](https://github.com/rclone/rclone) | Command-line tool for syncing and managing files across many cloud storage providers, like rsync. | rclone | 61.7k |
+| [rclone](https://github.com/rclone/rclone) | Command-line tool for syncing and managing files across many cloud storage providers, like rsync. | rclone | 61.8k |
 | [serverless](https://github.com/serverless/serverless) | Framework for building auto-scaling serverless applications on AWS Lambda and other cloud services. | serverless | 46.9k |
 | [istio](https://github.com/istio/istio) | Service mesh for connecting, securing, controlling, and observing microservices. | istio | 38.6k |
 | [firecracker](https://github.com/firecracker-microvm/firecracker) | Virtual machine monitor that runs secure, lightweight microVMs for serverless and container workloads. | firecracker-microvm | 38.6k |
-| [k9s](https://github.com/derailed/k9s) | Terminal UI for viewing and managing Kubernetes clusters and resources. | derailed | 35.2k |
+| [k9s](https://github.com/derailed/k9s) | Terminal UI for viewing and managing Kubernetes clusters and resources. | derailed | 35.3k |
 | [k3s](https://github.com/k3s-io/k3s) | Lightweight Kubernetes distribution for running clusters in resource-constrained environments. | k3s-io | 34.7k |
 | [minikube](https://github.com/kubernetes/minikube) | Tool for running a single-node Kubernetes cluster locally for development and testing. | kubernetes | 32.3k |
 | [helm](https://github.com/helm/helm) | Package manager for Kubernetes that uses charts to define, install, and upgrade applications. | helm | 30.8k |
@@ -53,10 +53,10 @@
 | [prometheus-operator](https://github.com/prometheus-operator/prometheus-operator) | Kubernetes operator that creates, configures, and manages Prometheus monitoring clusters. | prometheus-operator | 10k |
 | [client-go](https://github.com/kubernetes/client-go) | Official Go client library for interacting with the Kubernetes API. | kubernetes | 9.9k |
 | [openebs](https://github.com/openebs/openebs) | Open source container native storage platform for stateful applications on Kubernetes. | openebs | 9.9k |
-| [cloudnative-pg](https://github.com/cloudnative-pg/cloudnative-pg) | Kubernetes operator for running and managing PostgreSQL clusters with automated failover and backups. | cloudnative-pg | 9.7k |
+| [cloudnative-pg](https://github.com/cloudnative-pg/cloudnative-pg) | Kubernetes operator for running and managing PostgreSQL clusters with automated failover and backups. | cloudnative-pg | 9.8k |
 | [amplify-js](https://github.com/aws-amplify/amplify-js) | JavaScript library for building applications that connect to AWS cloud services. | aws-amplify | 9.6k |
-| [microk8s](https://github.com/canonical/microk8s) | Single-package Kubernetes distribution for datacenters, edge and IoT devices. | canonical | 9.4k |
 | [kubebuilder](https://github.com/kubernetes-sigs/kubebuilder) | SDK for building Kubernetes APIs and controllers using custom resource definitions. | kubernetes-sigs | 9.4k |
+| [microk8s](https://github.com/canonical/microk8s) | Single-package Kubernetes distribution for datacenters, edge and IoT devices. | canonical | 9.4k |
 | [sealed-secrets](https://github.com/bitnami/sealed-secrets) | Kubernetes controller and CLI that encrypts Secrets so they can be stored safely in Git. | bitnami | 9.4k |
 | [external-dns](https://github.com/kubernetes-sigs/external-dns) | Controller that dynamically configures external DNS servers from Kubernetes resources. | kubernetes-sigs | 9.2k |
 | [pipeline](https://github.com/tektoncd/pipeline) | Cloud-native pipeline resource for Kubernetes, used to build CI/CD workflows with Tekton. | tektoncd | 9.1k |
@@ -105,15 +105,15 @@
 | [dragonfly](https://github.com/dragonflyoss/dragonfly) | P2P-based data distribution and acceleration system for cloud-native and container image delivery. | dragonflyoss | 3.4k |
 | [rke](https://github.com/rancher-archives/rke) 🗄️ | Rancher Kubernetes Engine, a simple Kubernetes distribution that runs entirely within containers. | rancher-archives | 3.3k |
 | [google-cloud-node](https://github.com/googleapis/google-cloud-node) | Monorepo of Google Cloud client libraries for Node.js. | googleapis | 3.2k |
-| [cloud-nuke](https://github.com/gruntwork-io/cloud-nuke) | CLI tool that deletes all resources in cloud accounts to clean them up. | gruntwork-io | 3.2k |
 | [sablier](https://github.com/sablierapp/sablier) | Starts containers on demand and stops them when idle, for Docker, Kubernetes, ECS, and Nomad. | sablierapp | 3.2k |
+| [cloud-nuke](https://github.com/gruntwork-io/cloud-nuke) | CLI tool that deletes all resources in cloud accounts to clean them up. | gruntwork-io | 3.2k |
 | [robusta](https://github.com/robusta-dev/robusta) | Kubernetes tool that groups Prometheus alerts, adds AI enrichment, and automates remediation. | robusta-dev | 3.1k |
 | [kube-score](https://github.com/zegl/kube-score) | Static analyzer that rates Kubernetes manifests and Helm charts for reliability and security. | zegl | 3.1k |
 | [configure-aws-credentials](https://github.com/aws-actions/configure-aws-credentials) | Sets AWS credential environment variables for use by later steps in GitHub Actions workflows. | aws-actions | 3k |
 | [nodejs-docs-samples](https://github.com/GoogleCloudPlatform/nodejs-docs-samples) | Node.js code samples showing how to use Google Cloud Platform products. | GoogleCloudPlatform | 3k |
 | [cloud-on-k8s](https://github.com/elastic/cloud-on-k8s) | Kubernetes operator for deploying and managing Elasticsearch and Kibana clusters. | elastic | 2.9k |
 | [aws-cf-templates](https://github.com/widdix/aws-cf-templates) | Free AWS CloudFormation templates for common AWS infrastructure setups. | widdix | 2.8k |
-| [keel](https://github.com/keel-hq/keel) | Kubernetes operator that automatically updates Helm releases, DaemonSets, StatefulSets, and Deployments. | keel-hq | 2.8k |
+| [keel](https://github.com/keel-hq/keel) | Kubernetes operator that automatically updates Helm releases, DaemonSets, StatefulSets, and Deployments. | keel-hq | 2.7k |
 | [examples](https://github.com/pulumi/examples) | Example projects for deploying cloud infrastructure, containers, and serverless apps with Pulumi. | pulumi | 2.6k |
 | [firebase-android-sdk](https://github.com/firebase/firebase-android-sdk) | Android SDK for Firebase services, including the Realtime Database and other Firebase products. | firebase | 2.6k |
 | [rke2](https://github.com/rancher/rke2) |  | rancher | 2.4k |
@@ -145,10 +145,10 @@
 | [login](https://github.com/Azure/login) | GitHub Action for signing in to Azure from workflows, supporting OpenID Connect authentication. | Azure | 577 |
 | [lightship](https://github.com/gajus/lightship) | Readiness, liveness, and startup checks with graceful shutdown for Node.js services in Kubernetes. | gajus | 533 |
 | [actions-workflow-samples](https://github.com/Azure/actions-workflow-samples) 🗄️ | Sample GitHub Actions workflows for deploying applications to Azure. | Azure | 512 |
-| [drive](https://github.com/suitenumerique/drive) | Collaborative file sharing and document management platform built with Django and React. | suitenumerique | 500 |
+| [drive](https://github.com/suitenumerique/drive) | Collaborative file sharing and document management platform built with Django and React. | suitenumerique | 501 |
 | [webapps-deploy](https://github.com/Azure/webapps-deploy) | GitHub Action for deploying applications to Azure Web Apps from GitHub workflows. | Azure | 339 |
 | [charts](https://github.com/IBM/charts) | Helm charts for deploying IBM and third-party middleware on Kubernetes. | IBM | 310 |
-| [ovhcloud-cli](https://github.com/ovh/ovhcloud-cli) 🆕 | Official command line interface for managing OVHcloud services. | ovh | 242 |
+| [ovhcloud-cli](https://github.com/ovh/ovhcloud-cli) 🆕 | Official command line interface for managing OVHcloud services. | ovh | 243 |
 | [jitsi-helm](https://github.com/jitsi-contrib/jitsi-helm) | Helm chart for deploying the Jitsi video conferencing platform to Kubernetes. | jitsi-contrib | 204 |
 | [kubernetes-models-ts](https://github.com/tommy351/kubernetes-models-ts) | TypeScript type definitions and model classes for Kubernetes API resources. | tommy351 | 165 |
 | [node-ovh](https://github.com/ovh/node-ovh) | Node.js wrapper for calling the OVH APIs. | ovh | 147 |

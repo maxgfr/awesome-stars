@@ -3,8 +3,21 @@
   <title>maxgfr's latest GitHub stars</title>
   <link href="https://maxgfr.github.io/awesome-stars/"/>
   <id>https://maxgfr.github.io/awesome-stars/</id>
-  <updated>2026-12-16T19:34:16Z</updated>
+  <updated>2026-12-17T14:12:57Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>getopenpost/openpost</title>
+    <link href="https://github.com/getopenpost/openpost"/>
+    <id>https://github.com/getopenpost/openpost</id>
+    <updated>2026-12-17T14:12:57Z</updated>
+    <author><name>getopenpost</name></author>
+    <summary>Create, adapt, schedule, and track social posts. Open-source, hosted or self-hosted. · Go · automation, content-creation, golang, mcp-server, self-hosted</summary>
+    <category term="automation"/>
+    <category term="content-creation"/>
+    <category term="golang"/>
+    <category term="mcp-server"/>
+    <category term="self-hosted"/>
+  </entry>
   <entry>
     <title>abhigyanpatwari/GitNexus</title>
     <link href="https://github.com/abhigyanpatwari/GitNexus"/>
@@ -558,18 +571,5 @@
     <author><name>Gentleman-Programming</name></author>
     <summary>Persistent memory for AI coding agents, offering SQLite FTS5 search via MCP, HTTP API, CLI and TUI. · Go · gentle-shell-package</summary>
     <category term="gentle-shell-package"/>
-  </entry>
-  <entry>
-    <title>ddalcu/mlx-serve</title>
-    <link href="https://github.com/ddalcu/mlx-serve"/>
-    <id>https://github.com/ddalcu/mlx-serve</id>
-    <updated>2026-11-29T19:19:14Z</updated>
-    <author><name>ddalcu</name></author>
-    <summary>Zig LLM inference server for Apple Silicon with OpenAI and Anthropic compatible APIs, no Python. · Zig · agent, anthropic-api, apple-silicon, claude-code, deepseek-v4</summary>
-    <category term="agent"/>
-    <category term="anthropic-api"/>
-    <category term="apple-silicon"/>
-    <category term="claude-code"/>
-    <category term="deepseek-v4"/>
   </entry>
 </feed>
