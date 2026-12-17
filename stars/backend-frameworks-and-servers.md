@@ -10,7 +10,7 @@
 | [laravel](https://github.com/laravel/laravel) | PHP web application framework with expressive syntax for building modern web applications. | laravel | 85.5k |
 | [caddy](https://github.com/caddyserver/caddy) | Extensible HTTP/1, HTTP/2 and HTTP/3 web server written in Go with automatic HTTPS. | caddyserver | 80.2k |
 | [nest](https://github.com/nestjs/nest) | TypeScript framework for building scalable server-side applications on Node.js. | nestjs | 77.2k |
-| [json-server](https://github.com/typicode/json-server) | Tool that creates a fake REST API from a JSON file, for use in frontend development and mocking. | typicode | 75.8k |
+| [json-server](https://github.com/typicode/json-server) | Tool that creates a fake REST API from a JSON file, for use in frontend development and mocking. | typicode | 75.7k |
 | [strapi](https://github.com/strapi/strapi) | Open-source headless CMS built with JavaScript and TypeScript for creating customizable content APIs. | strapi | 73.6k |
 | [flask](https://github.com/pallets/flask) | Lightweight Python web framework built on Werkzeug and Jinja for building web applications. | pallets | 73.6k |
 | [express](https://github.com/expressjs/express) | Minimal, unopinionated web framework for Node.js for building servers and APIs. | expressjs | 69.7k |
@@ -23,8 +23,8 @@
 | [grpc](https://github.com/grpc/grpc) | C++ implementation of gRPC, a high-performance remote procedure call framework with multi-language bindings. | grpc | 45.5k |
 | [kong](https://github.com/Kong/kong) | An API and AI gateway for managing, securing, and routing API and AI traffic. | Kong | 44.5k |
 | [trpc](https://github.com/trpc/trpc) | End-to-end typesafe API library for TypeScript, commonly used with Next.js and React. | trpc | 41k |
+| [fiber](https://github.com/gofiber/fiber) | Web framework for Go with an Express-like API, built on fasthttp for high performance. | gofiber | 40.7k |
 | [novu](https://github.com/novuhq/novu) | Open-source communication infrastructure for notifications across email, in-app inbox and other channels. | novuhq | 40.5k |
-| [fiber](https://github.com/gofiber/fiber) | Web framework for Go with an Express-like API, built on fasthttp for high performance. | gofiber | 40.5k |
 | [directus](https://github.com/directus/directus) | Open-source backend that turns a database into a headless CMS with instant REST and GraphQL APIs. | directus | 39k |
 | [medusa](https://github.com/medusajs/medusa) | Commerce platform for developers and AI agents, built as a flexible framework. | medusajs | 37.7k |
 | [fastify](https://github.com/fastify/fastify) | Fast, low-overhead web framework for Node.js for building HTTP APIs and servers. | fastify | 37.5k |
@@ -63,7 +63,7 @@
 | [stalwart](https://github.com/stalwartlabs/stalwart) | Self-hosted mail and collaboration server supporting IMAP, JMAP, SMTP, POP3, CalDAV, CardDAV and WebDAV. | stalwartlabs | 17k |
 | [aiohttp](https://github.com/aio-libs/aiohttp) | Asynchronous HTTP client and server framework for asyncio in Python. | aio-libs | 16.6k |
 | [hyper](https://github.com/hyperium/hyper) | Fast and correct HTTP library for Rust, supporting both client and server implementations. | hyperium | 16.6k |
-| [server](https://github.com/gotify/server) | Server for sending and receiving real-time messages over WebSocket, with a web UI. | gotify | 16.5k |
+| [server](https://github.com/gotify/server) | Server for sending and receiving real-time messages over WebSocket, with a web UI. | gotify | 16.6k |
 | [bull](https://github.com/OptimalBits/bull) | Queue package for NodeJS that handles distributed jobs and messages with priorities. | OptimalBits | 16.3k |
 | [httpx](https://github.com/encode/httpx) | Next-generation HTTP client for Python with sync and async APIs, supporting asyncio and Trio. | encode | 16k |
 | [oauth2-proxy](https://github.com/oauth2-proxy/oauth2-proxy) | Reverse proxy that adds authentication with Google, Azure, OIDC, and other identity providers. | oauth2-proxy | 15.5k |
@@ -102,7 +102,7 @@
 | [core](https://github.com/owncloud/core) | Core server of ownCloud, providing file sharing, sync, and WebDAV services in PHP. | owncloud | 8.9k |
 | [gorush](https://github.com/appleboy/gorush) | Push notification server written in Go for sending messages to Android and iOS devices. | appleboy | 8.8k |
 | [aimeos-laravel](https://github.com/aimeos/aimeos-laravel) | Laravel e-commerce package for building online shops and multi-vendor marketplaces. | aimeos | 8.7k |
-| [vendure](https://github.com/vendurehq/vendure) | Headless open-source commerce platform built with TypeScript, NestJS, React, and GraphQL. | vendurehq | 8.6k |
+| [vendure](https://github.com/vendurehq/vendure) | Headless open-source commerce platform built with TypeScript, NestJS, React, and GraphQL. | vendurehq | 8.7k |
 | [path-to-regexp](https://github.com/pillarjs/path-to-regexp) | Converts path strings such as /user/:name into regular expressions for URL matching. | pillarjs | 8.6k |
 | [Sylius](https://github.com/Sylius/Sylius) | Headless open-source eCommerce platform built on PHP, Symfony, and API Platform. | Sylius | 8.6k |
 | [graphql-yoga](https://github.com/graphql-hive/graphql-yoga) | GraphQL server built on the WHATWG Fetch API that runs on any JavaScript runtime. | graphql-hive | 8.5k |
@@ -139,9 +139,9 @@
 | [bknd](https://github.com/bknd-io/bknd) | Lightweight backend-as-a-service alternative to Firebase and Supabase that runs on many platforms. | bknd-io | 3.8k |
 | [fast-json-stringify](https://github.com/fastify/fast-json-stringify) | Fast JSON serializer that generates stringify functions from a JSON Schema to shape output. | fastify | 3.7k |
 | [node-rate-limiter-flexible](https://github.com/animir/node-rate-limiter-flexible) | Atomic and non-atomic counters and rate limiting tools for limiting resource access at scale. | animir | 3.6k |
+| [rust](https://github.com/laravel/rust) 🆕 | Full-stack web framework written in Rust for building ambitious web applications. | laravel | 3.6k |
 | [deepkit](https://github.com/marcj/deepkit) | Modular TypeScript framework with dependency injection, aimed at high-performance enterprise applications. | marcj | 3.5k |
 | [bull-board](https://github.com/felixmosh/bull-board) | Web UI for inspecting and managing background job queues built with BullMQ and Redis. | felixmosh | 3.5k |
-| [rust](https://github.com/laravel/rust) 🆕 | Full-stack web framework written in Rust for building ambitious web applications. | laravel | 3.5k |
 | [graphql-mesh](https://github.com/ardatan/graphql-mesh) | Framework that builds a unified GraphQL gateway over REST, OpenAPI, SOAP, gRPC and other APIs. | ardatan | 3.5k |
 | [passport](https://github.com/laravel/passport) | OAuth2 server implementation for Laravel applications. | laravel | 3.4k |
 | [CRUD](https://github.com/Laravel-Backpack/CRUD) | Framework for quickly building custom admin panels on Laravel. | Laravel-Backpack | 3.4k |
@@ -185,7 +185,7 @@
 | [graphql-query-complexity](https://github.com/slicknode/graphql-query-complexity) | Library that calculates and validates GraphQL query complexity to prevent denial-of-service attacks. | slicknode | 748 |
 | [federation](https://github.com/apollographql/federation) | Apollo gateway framework for combining multiple GraphQL services into a single data graph. | apollographql | 730 |
 | [jayson](https://github.com/tedeh/jayson) | JSON-RPC 2.0 and 1.0 client and server library for Node.js. | tedeh | 728 |
-| [nestjs-i18n](https://github.com/toonvanstrijp/nestjs-i18n) | Internationalization (i18n) module for NestJS applications. | toonvanstrijp | 721 |
+| [nestjs-i18n](https://github.com/toonvanstrijp/nestjs-i18n) | Internationalization (i18n) module for NestJS applications. | toonvanstrijp | 720 |
 | [pino-http](https://github.com/pinojs/pino-http) | High-speed HTTP request logger for Node.js built on the Pino logging library. | pinojs | 706 |
 | [nestjs-prometheus](https://github.com/willsoto/nestjs-prometheus) | NestJS module that exposes Prometheus metrics from NestJS applications. | willsoto | 682 |
 | [limits](https://github.com/alisaifee/limits) | Python rate limiting library with multiple strategies and storage backends such as Redis and Memcached. | alisaifee | 660 |
@@ -205,7 +205,7 @@
 | [slash-create](https://github.com/Snazzah/slash-create) | Library for creating and handling Discord slash commands and message components. | Snazzah | 364 |
 | [serve](https://github.com/syntaqx/serve) | Static HTTP file server that can be run from any directory with a single command. | syntaqx | 357 |
 | [relayer](https://github.com/fiatjaf/relayer) | Framework for building Nostr relay servers in Go. | fiatjaf | 344 |
-| [supertokens-node](https://github.com/supertokens/supertokens-node) | Node.js SDK for connecting an application to the SuperTokens core. | supertokens | 331 |
+| [supertokens-node](https://github.com/supertokens/supertokens-node) | Node.js SDK for connecting an application to the SuperTokens core. | supertokens | 330 |
 | [next-http-proxy-middleware](https://github.com/stegano/next-http-proxy-middleware) | HTTP proxy middleware for Next.js API routes. | stegano | 269 |
 | [python](https://github.com/mautrix/python) | Python 3 asyncio framework for building Matrix clients and appservices. | mautrix | 251 |
 | [fastro](https://github.com/fastrodev/fastro) | Web framework for Deno for building backend and fullstack applications. | fastrodev | 240 |

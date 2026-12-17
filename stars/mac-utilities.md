@@ -9,7 +9,7 @@
 | [open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) | Curated list of open source macOS applications, organized by category. | serhii-londar | 52.4k |
 | [brew](https://github.com/Homebrew/brew) | Command-line package manager for installing and managing software on macOS and Linux. | Homebrew | 50.6k |
 | [stats](https://github.com/exelban/stats) | macOS system monitor showing CPU, memory, disk, network, battery and fan stats in the menu bar. | exelban | 44.1k |
-| [vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | Free macOS menu bar toolkit for app switching, uninstalling apps, and keeping the Mac awake. | vorssaint | 38.9k |
+| [vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | Free macOS menu bar toolkit for app switching, uninstalling apps, and keeping the Mac awake. | vorssaint | 39k |
 | [MonitorControl](https://github.com/MonitorControl/MonitorControl) | macOS utility for adjusting external display brightness and volume with keyboard keys and native OSDs. | MonitorControl | 35k |
 | [Rectangle](https://github.com/rxhanson/Rectangle) | Window manager for macOS that moves and resizes windows using keyboard shortcuts and snap areas. | rxhanson | 30.5k |
 | [Ice](https://github.com/jordanbaird/Ice) | Menu bar manager for macOS that hides and organizes menu bar items. | jordanbaird | 30.2k |
@@ -27,11 +27,11 @@
 | [hidden](https://github.com/consolelabs/hidden) | Lightweight macOS utility that hides menu bar icons. | consolelabs | 15.9k |
 | [homebrew-core](https://github.com/Homebrew/homebrew-core) | Default Homebrew tap containing open-source formulae built from source for macOS and Linux package management. | Homebrew | 15.7k |
 | [Pearcleaner](https://github.com/alienator88/Pearcleaner) | Source-available macOS app cleaner for removing apps and leftover files. | alienator88 | 15.3k |
-| [Thaw](https://github.com/thaw-app/Thaw) | Open source menu bar manager for macOS, used to hide and organize menu bar items. | thaw-app | 13.2k |
+| [Thaw](https://github.com/thaw-app/Thaw) | Open source menu bar manager for macOS, used to hide and organize menu bar items. | thaw-app | 13.3k |
 | [boring.notch](https://github.com/TheBoredTeam/boring.notch) | macOS app that turns the MacBook notch into a customizable, interactive display area. | TheBoredTeam | 11.6k |
 | [mac-mouse-fix](https://github.com/noah-nuebling/mac-mouse-fix) | Utility that improves third-party mouse behavior on macOS, such as button mapping and scroll inversion. | noah-nuebling | 11.4k |
-| [FineTune](https://github.com/ronitsingh10/FineTune) | macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. | ronitsingh10 | 10.5k |
 | [tinycast](https://github.com/abue-ammar/tinycast) | Lightweight native macOS launcher for apps and productivity tasks, with a clipboard manager. | abue-ammar | 10.5k |
+| [FineTune](https://github.com/ronitsingh10/FineTune) | macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. | ronitsingh10 | 10.5k |
 | [Sparkle](https://github.com/sparkle-project/Sparkle) | Software update framework for macOS applications. | sparkle-project | 10.1k |
 | [whatcable](https://github.com/darrylmorley/whatcable) | macOS menu bar app that explains in plain English what each USB-C cable connected to a Mac can do. | darrylmorley | 9.5k |
 | [AlDente-Battery_Care_and_Monitoring](https://github.com/AppHouseKitchen/AlDente-Battery_Care_and_Monitoring) | macOS menu bar app that sets battery charge limits to prolong battery lifespan and monitors battery status. | AppHouseKitchen | 9.3k |
@@ -42,7 +42,7 @@
 | [eqMac](https://github.com/bitgapp/eqMac) | macOS system-wide audio equalizer and volume mixer app. | bitgapp | 6.9k |
 | [ios-app-signer](https://github.com/DanTheMan827/ios-app-signer) | macOS app that re-signs apps and packages them as IPA files ready for installation on iOS devices. | DanTheMan827 | 6.4k |
 | [imessage-exporter](https://github.com/ReagentX/imessage-exporter) | Tool that exports iMessage data and runs iMessage diagnostics. | ReagentX | 5.8k |
-| [Lunar](https://github.com/alin23/Lunar) | macOS app that adjusts brightness and contrast of external monitors using DDC/CI. | alin23 | 5.7k |
+| [Lunar](https://github.com/alin23/Lunar) | macOS app that adjusts brightness and contrast of external monitors using DDC/CI. | alin23 | 5.8k |
 | [MeetingBar](https://github.com/leits/MeetingBar) | macOS menu bar app that shows upcoming calendar meetings and lets you join them with one click. | leits | 5.4k |
 | [port-killer](https://github.com/productdevbook/port-killer) | Port management tool for monitoring ports, Kubernetes port forwards, and killing processes. | productdevbook | 5.2k |
 | [WinDiskWriter](https://github.com/TechUnRestricted/WinDiskWriter) | macOS app that creates Windows bootable USB drives and bypasses TPM and Secure Boot requirements. | TechUnRestricted | 5k |

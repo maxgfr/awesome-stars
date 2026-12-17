@@ -9,8 +9,8 @@
 | [mermaid](https://github.com/mermaid-js/mermaid) | Tool that generates diagrams such as flowcharts and sequence diagrams from Markdown-like text. | mermaid-js | 91.5k |
 | [hugo](https://github.com/gohugoio/hugo) | Static site generator written in Go for building fast websites, blogs, and documentation. | gohugoio | 90.7k |
 | [AFFiNE](https://github.com/toeverything/AFFiNE) | Open-source, privacy-first knowledge base combining planning, sorting, and note creation, built with Electron and CRDTs. | toeverything | 83k |
-| [diagram-design](https://github.com/cathrynlavery/diagram-design) | Skill for generating editorial diagrams as self-contained HTML and SVG, with 54 diagram types. | cathrynlavery | 82.4k |
-| [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Open source AI workspace for projects, wikis, and docs, as an alternative to Notion. | AppFlowy-IO | 80.5k |
+| [diagram-design](https://github.com/cathrynlavery/diagram-design) | Skill for generating editorial diagrams as self-contained HTML and SVG, with 54 diagram types. | cathrynlavery | 82.5k |
+| [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Open source AI workspace for projects, wikis, and docs, as an alternative to Notion. | AppFlowy-IO | 80.6k |
 | [docusaurus](https://github.com/meta/docusaurus) | Tool for building and maintaining open source documentation websites with React. | meta | 66.9k |
 | [tldr](https://github.com/tldr-pages/tldr) | Community-maintained cheatsheets with simplified, practical examples for common command-line tools. | tldr-pages | 64.4k |
 | [joplin](https://github.com/laurent22/joplin) | Note-taking application with encryption and synchronization across desktop and mobile devices. | laurent22 | 57.6k |
@@ -69,7 +69,7 @@
 | [azure-docs](https://github.com/MicrosoftDocs/azure-docs) | Source files for Microsoft Azure product documentation, published on Microsoft Learn. | MicrosoftDocs | 11k |
 | [pdfkit](https://github.com/foliojs/pdfkit) | JavaScript library for generating PDF documents in Node.js and the browser. | foliojs | 10.7k |
 | [spectacle](https://github.com/FormidableLabs/spectacle) | React library for building presentations with JSX, allowing live code demos within slides. | FormidableLabs | 10.2k |
-| [WeasyPrint](https://github.com/Kozea/WeasyPrint) | Python library that converts HTML and CSS into PDF documents. | Kozea | 9.8k |
+| [WeasyPrint](https://github.com/Kozea/WeasyPrint) | Python library that converts HTML and CSS into PDF documents. | Kozea | 9.9k |
 | [starlight](https://github.com/withastro/starlight) | Astro framework for building accessible, high-performance documentation websites. | withastro | 9.8k |
 | [papermark](https://github.com/papermark/papermark) | Open source DocSend alternative offering secure data rooms with built-in analytics and custom domains. | papermark | 9.5k |
 | [presenterm](https://github.com/mfontanini/presenterm) | Terminal slideshow tool that presents markdown documents. | mfontanini | 9k |
@@ -119,9 +119,9 @@
 | [markit](https://github.com/shift-labs-ai/markit) | Rust tool that converts documents of many formats into Markdown. | shift-labs-ai | 1.3k |
 | [docusaurus-openapi-docs](https://github.com/PaloAltoNetworks/docusaurus-openapi-docs) | Docusaurus v3 plugin that generates API reference documentation from OpenAPI specifications. | PaloAltoNetworks | 1.1k |
 | [fyi](https://github.com/expo/fyi) | Collection of short troubleshooting notes for using Expo tools and services, each linkable by filename. | expo | 1.1k |
-| [expressive-code](https://github.com/expressive-code/expressive-code) | Text marking and annotation engine for presenting annotated source code on the web. | expressive-code | 974 |
+| [expressive-code](https://github.com/expressive-code/expressive-code) | Text marking and annotation engine for presenting annotated source code on the web. | expressive-code | 975 |
 | [docusaurus-search-local](https://github.com/easyops-cn/docusaurus-search-local) | Offline search plugin for Docusaurus v2 and v3 sites that works without an external service. | easyops-cn | 915 |
-| [typedoc-plugin-markdown](https://github.com/typedoc2md/typedoc-plugin-markdown) | TypeDoc plugin that generates TypeScript API documentation in Markdown format. | typedoc2md | 821 |
+| [typedoc-plugin-markdown](https://github.com/typedoc2md/typedoc-plugin-markdown) | TypeDoc plugin that generates TypeScript API documentation in Markdown format. | typedoc2md | 820 |
 | [redocusaurus](https://github.com/rohit-gohri/redocusaurus) | Docusaurus plugin that renders OpenAPI specifications as documentation using Redoc. | rohit-gohri | 747 |
 | [docker-languagetool](https://github.com/Erikvl87/docker-languagetool) | Dockerfile for running a LanguageTool grammar-checking server in a container. | Erikvl87 | 738 |
 | [docs](https://github.com/minio/docs) | Documentation for MinIO object storage, built with Sphinx. | minio | 612 |

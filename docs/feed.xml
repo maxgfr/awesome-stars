@@ -3,8 +3,58 @@
   <title>maxgfr's latest GitHub stars</title>
   <link href="https://maxgfr.github.io/awesome-stars/"/>
   <id>https://maxgfr.github.io/awesome-stars/</id>
-  <updated>2026-12-16T07:57:14Z</updated>
+  <updated>2026-12-16T19:34:16Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>abhigyanpatwari/GitNexus</title>
+    <link href="https://github.com/abhigyanpatwari/GitNexus"/>
+    <id>https://github.com/abhigyanpatwari/GitNexus</id>
+    <updated>2026-12-16T19:34:16Z</updated>
+    <author><name>abhigyanpatwari</name></author>
+    <summary>GitNexus: The Zero-Server Code Intelligence Engine · TypeScript</summary>
+  </entry>
+  <entry>
+    <title>erkamyaman/unslop-anything</title>
+    <link href="https://github.com/erkamyaman/unslop-anything"/>
+    <id>https://github.com/erkamyaman/unslop-anything</id>
+    <updated>2026-12-16T19:33:47Z</updated>
+    <author><name>erkamyaman</name></author>
+    <summary>Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites. · JavaScript · accessibility, agent-skills, agent-skills-tools, agents, agentskills</summary>
+    <category term="accessibility"/>
+    <category term="agent-skills"/>
+    <category term="agent-skills-tools"/>
+    <category term="agents"/>
+    <category term="agentskills"/>
+  </entry>
+  <entry>
+    <title>walidboulanouar/freefall</title>
+    <link href="https://github.com/walidboulanouar/freefall"/>
+    <id>https://github.com/walidboulanouar/freefall</id>
+    <updated>2026-12-16T18:25:37Z</updated>
+    <author><name>walidboulanouar</name></author>
+    <summary>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. · Python · ai-agent, claude, computer-use, desktop-agent, gemini</summary>
+    <category term="ai-agent"/>
+    <category term="claude"/>
+    <category term="computer-use"/>
+    <category term="desktop-agent"/>
+    <category term="gemini"/>
+  </entry>
+  <entry>
+    <title>rokartur/rscode</title>
+    <link href="https://github.com/rokartur/rscode"/>
+    <id>https://github.com/rokartur/rscode</id>
+    <updated>2026-12-16T17:23:36Z</updated>
+    <author><name>rokartur</name></author>
+    <summary>Visual Studio Code, rebuilt in Rust · Rust</summary>
+  </entry>
+  <entry>
+    <title>iterion-cloud/iterion</title>
+    <link href="https://github.com/iterion-cloud/iterion"/>
+    <id>https://github.com/iterion-cloud/iterion</id>
+    <updated>2026-12-16T11:54:08Z</updated>
+    <author><name>iterion-cloud</name></author>
+    <summary>Build, run and orchestrate agentic AI workflows. · Go</summary>
+  </entry>
   <entry>
     <title>SocialGouv-OpenSource/matomo-next</title>
     <link href="https://github.com/SocialGouv-OpenSource/matomo-next"/>
@@ -521,65 +571,5 @@
     <category term="apple-silicon"/>
     <category term="claude-code"/>
     <category term="deepseek-v4"/>
-  </entry>
-  <entry>
-    <title>pithings/unkernel</title>
-    <link href="https://github.com/pithings/unkernel"/>
-    <id>https://github.com/pithings/unkernel</id>
-    <updated>2026-11-28T18:54:33Z</updated>
-    <author><name>pithings</name></author>
-    <summary>Runs a real Linux kernel compiled to WebAssembly, booting to a shell in under a second. · TypeScript</summary>
-  </entry>
-  <entry>
-    <title>lemomo-ai/lemo-opuscar</title>
-    <link href="https://github.com/lemomo-ai/lemo-opuscar"/>
-    <id>https://github.com/lemomo-ai/lemo-opuscar</id>
-    <updated>2026-11-27T09:20:12Z</updated>
-    <author><name>lemomo-ai</name></author>
-    <summary>Code-made film style prompts for Claude Code, each with a demo film built entirely in code. · JavaScript · agent-skills, ai-agents, ai-short-film, ai-video, animation</summary>
-    <category term="agent-skills"/>
-    <category term="ai-agents"/>
-    <category term="ai-short-film"/>
-    <category term="ai-video"/>
-    <category term="animation"/>
-  </entry>
-  <entry>
-    <title>feitangyuan/onetake</title>
-    <link href="https://github.com/feitangyuan/onetake"/>
-    <id>https://github.com/feitangyuan/onetake</id>
-    <updated>2026-11-27T08:45:48Z</updated>
-    <author><name>feitangyuan</name></author>
-    <summary>Agent skill for launch films in one continuous shot, with continuity checked by an oracle. · Python · agent-skill, animation, canvas, claude-skill, launch-video</summary>
-    <category term="agent-skill"/>
-    <category term="animation"/>
-    <category term="canvas"/>
-    <category term="claude-skill"/>
-    <category term="launch-video"/>
-  </entry>
-  <entry>
-    <title>digitalsamba/agent-video-toolkit</title>
-    <link href="https://github.com/digitalsamba/agent-video-toolkit"/>
-    <id>https://github.com/digitalsamba/agent-video-toolkit</id>
-    <updated>2026-11-27T08:45:34Z</updated>
-    <author><name>digitalsamba</name></author>
-    <summary>Lets coding agents script, voiceover, score and render videos using low-cost open-source models. · Python · agent-skills, ai-video, ai-video-generator, blender, claude</summary>
-    <category term="agent-skills"/>
-    <category term="ai-video"/>
-    <category term="ai-video-generator"/>
-    <category term="blender"/>
-    <category term="claude"/>
-  </entry>
-  <entry>
-    <title>hypit-ai/hypit</title>
-    <link href="https://github.com/hypit-ai/hypit"/>
-    <id>https://github.com/hypit-ai/hypit</id>
-    <updated>2026-11-27T08:27:43Z</updated>
-    <author><name>hypit-ai</name></author>
-    <summary>AI agent workflow that clones viral videos by swapping faces, words and B-roll into variants. · TypeScript · agentic-ai, ai, ai-agents, ai-video, compiler</summary>
-    <category term="agentic-ai"/>
-    <category term="ai"/>
-    <category term="ai-agents"/>
-    <category term="ai-video"/>
-    <category term="compiler"/>
   </entry>
 </feed>
