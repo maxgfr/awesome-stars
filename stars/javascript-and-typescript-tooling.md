@@ -6,10 +6,10 @@
 |---|---|---|---:|
 | [axios](https://github.com/axios/axios) | Promise-based HTTP client for the browser and Node.js. | axios | 109k |
 | [deno](https://github.com/denoland/deno) | Modern runtime for JavaScript and TypeScript built on V8 and Rust. | denoland | 109k |
-| [bun](https://github.com/oven-sh/bun) | Fast JavaScript runtime with built-in bundler, test runner, and package manager. | oven-sh | 97.3k |
+| [bun](https://github.com/oven-sh/bun) | Fast JavaScript runtime with built-in bundler, test runner, and package manager. | oven-sh | 97.4k |
 | [vite](https://github.com/vitejs/vite) | Frontend build tool with a fast dev server and hot module replacement. | vitejs | 84.5k |
 | [webpack](https://github.com/webpack/webpack) | Module bundler that packs JavaScript and other assets into bundles, with code splitting and loaders. | webpack | 66k |
-| [lodash](https://github.com/lodash/lodash) | Modern JavaScript utility library offering modular methods for common programming tasks. | lodash | 61.3k |
+| [lodash](https://github.com/lodash/lodash) | Modern JavaScript utility library offering modular methods for common programming tasks. | lodash | 61.4k |
 | [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped) | Repository of high-quality TypeScript type definitions for JavaScript libraries under @types. | DefinitelyTyped | 51.5k |
 | [dayjs](https://github.com/iamkun/dayjs) | Lightweight immutable date library with a Moment.js-like API for parsing and formatting dates. | iamkun | 48.6k |
 | [zx](https://github.com/google/zx) | Tool for writing scripts in JavaScript that run shell commands through child processes. | google | 45.9k |
@@ -52,7 +52,7 @@
 | [markdown-it](https://github.com/markdown-it/markdown-it) | CommonMark-compliant Markdown parser for JavaScript with support for extensions and plugins. | markdown-it | 22.1k |
 | [react-scan](https://github.com/aidenybai/react-scan) | Tool that detects and helps fix React rendering performance issues. | aidenybai | 21.9k |
 | [jsdom](https://github.com/jsdom/jsdom) | Pure JavaScript implementation of web standards, providing a DOM for use in Node.js. | jsdom | 21.8k |
-| [Inquirer.js](https://github.com/SBoudrias/Inquirer.js) | Collection of common interactive command line user interfaces for Node.js. | SBoudrias | 21.6k |
+| [Inquirer.js](https://github.com/SBoudrias/Inquirer.js) | Collection of common interactive command line user interfaces for Node.js. | SBoudrias | 21.7k |
 | [joi](https://github.com/hapijs/joi) | Schema-based data validation library for JavaScript objects, part of the hapi ecosystem. | hapijs | 21.2k |
 | [dotenv](https://github.com/motdotla/dotenv) | Loads environment variables from a .env file into process.env for Node.js projects. | motdotla | 20.6k |
 | [Fuse](https://github.com/krisk/Fuse) | Lightweight JavaScript library for fuzzy searching with weighted keys and Bitap matching. | krisk | 20.6k |
@@ -70,8 +70,8 @@
 | [luxon](https://github.com/moment/luxon) | Library for working with dates, times, durations, and time zones in JavaScript using the Intl API. | moment | 16.5k |
 | [javascript-obfuscator](https://github.com/javascript-obfuscator/javascript-obfuscator) | Tool that obfuscates JavaScript and Node.js code using techniques such as control-flow flattening and encoding. | javascript-obfuscator | 16.4k |
 | [faker](https://github.com/faker-js/faker) | Library for generating large amounts of fake data in the browser and Node.js. | faker-js | 15.6k |
-| [uuid](https://github.com/uuidjs/uuid) | Library for generating RFC-compliant UUIDs in JavaScript environments. | uuidjs | 15.3k |
-| [brotli](https://github.com/google/brotli) | Reference implementation of the Brotli compression format. | google | 15.3k |
+| [uuid](https://github.com/uuidjs/uuid) | Library for generating RFC-compliant UUIDs in JavaScript environments. | uuidjs | 15.4k |
+| [brotli](https://github.com/google/brotli) | Reference implementation of the Brotli compression format. | google | 15.2k |
 | [ts-pattern](https://github.com/gvergnaud/ts-pattern) | Exhaustive pattern matching library for TypeScript with type inference. | gvergnaud | 15.2k |
 | [got](https://github.com/sindresorhus/got) | Human-friendly HTTP request library for Node.js with retries, streams, and promise support. | sindresorhus | 15k |
 | [ajv](https://github.com/ajv-validator/ajv) | Fast JSON Schema validator supporting multiple drafts and JSON Type Definition (RFC 8927). | ajv-validator | 14.9k |
@@ -79,8 +79,8 @@
 | [formatjs](https://github.com/formatjs/formatjs) | Monorepo of FormatJS internationalization libraries, including react-intl. | formatjs | 14.8k |
 | [mitosis](https://github.com/BuilderIO/mitosis) | Compiler that lets components be written once and generated for React, Vue, Angular, Svelte and more. | BuilderIO | 14.5k |
 | [shelljs](https://github.com/shelljs/shelljs) | Portable Unix shell commands implemented in JavaScript for use in Node.js scripts. | shelljs | 14.4k |
-| [phpstan](https://github.com/phpstan/phpstan) | Static analysis tool for PHP that finds bugs in code without executing it. | phpstan | 14.2k |
 | [rolldown](https://github.com/rolldown/rolldown) | Fast JavaScript and TypeScript bundler written in Rust with a Rollup-compatible API. | rolldown | 14.2k |
+| [phpstan](https://github.com/phpstan/phpstan) | Static analysis tool for PHP that finds bugs in code without executing it. | phpstan | 14.2k |
 | [partytown](https://github.com/QwikDev/partytown) | Runs third-party scripts in a web worker to keep them off the main thread. | QwikDev | 13.8k |
 | [browserslist](https://github.com/browserslist/browserslist) | Shares target browser configuration among front-end tools such as Autoprefixer, Stylelint, and Babel. | browserslist | 13.6k |
 | [nexe](https://github.com/nexe/nexe) | Tool that packages Node.js applications into a single standalone executable. | nexe | 13.6k |
@@ -137,7 +137,7 @@
 | [node-glob](https://github.com/isaacs/node-glob) | Library providing glob pattern matching for file paths in Node.js. | isaacs | 8.7k |
 | [ts-reset](https://github.com/mattpocock/ts-reset) | A CSS-reset-style library that improves TypeScript types for common JavaScript APIs. | mattpocock | 8.7k |
 | [typedoc](https://github.com/TypeStrong/typedoc) | Documentation generator that builds API reference docs from TypeScript projects. | TypeStrong | 8.5k |
-| [openapi-typescript](https://github.com/openapi-ts/openapi-typescript) | Generates TypeScript types from OpenAPI 3 specifications. | openapi-ts | 8.4k |
+| [openapi-typescript](https://github.com/openapi-ts/openapi-typescript) | Generates TypeScript types from OpenAPI 3 specifications. | openapi-ts | 8.5k |
 | [isomorphic-git](https://github.com/isomorphic-git/isomorphic-git) | Pure JavaScript implementation of Git for Node.js and browsers. | isomorphic-git | 8.4k |
 | [microbundle](https://github.com/developit/microbundle) | Zero-configuration bundler for building small JavaScript modules, built on Rollup. | developit | 8.2k |
 | [clack](https://github.com/bombshell-dev/clack) | Toolkit for building interactive, good-looking command-line apps with prompts in Node.js. | bombshell-dev | 8.2k |
@@ -239,8 +239,8 @@
 | [plugins](https://github.com/rollup/plugins) | Official collection of plugins extending Rollup, the JavaScript module bundler. | rollup | 3.8k |
 | [flow-typed](https://github.com/flow-typed/flow-typed) | Central repository of Flow type definitions for third-party JavaScript libraries and CLI. | flow-typed | 3.8k |
 | [next-sitemap](https://github.com/iamvishnusankar/next-sitemap) | Sitemap and robots.txt generator for Next.js covering static, prerendered, and dynamic pages. | iamvishnusankar | 3.8k |
-| [email-templates](https://github.com/forwardemail/email-templates) | Tool for creating, previewing, and sending custom email templates from Node.js, with CSS inlining. | forwardemail | 3.7k |
 | [tsrs](https://github.com/oxc-project/tsrs) | Rust port of the TypeScript 7 type checker. | oxc-project | 3.7k |
+| [email-templates](https://github.com/forwardemail/email-templates) | Tool for creating, previewing, and sending custom email templates from Node.js, with CSS inlining. | forwardemail | 3.7k |
 | [source-map](https://github.com/mozilla/source-map) | JavaScript library for consuming and generating source map files. | mozilla | 3.7k |
 | [meow](https://github.com/sindresorhus/meow) | Node.js helper for building command-line apps, handling flags and help text. | sindresorhus | 3.7k |
 | [npmx.dev](https://github.com/npmx-dev/npmx.dev) | Fast, modern browser for the npm registry. | npmx-dev | 3.7k |
@@ -303,8 +303,8 @@
 | [emittery](https://github.com/sindresorhus/emittery) | Async event emitter for JavaScript and Node.js with a modern API. | sindresorhus | 2.1k |
 | [eslint-plugin-tailwindcss](https://github.com/francoismassart/eslint-plugin-tailwindcss) | ESLint plugin with rules for checking correct usage of Tailwind CSS classes. | francoismassart | 2.1k |
 | [logtape](https://github.com/dahlia/logtape) | Zero-dependency logging library for Deno, Node.js, Bun, browsers, and edge functions. | dahlia | 2.1k |
-| [fork-ts-checker-webpack-plugin](https://github.com/TypeStrong/fork-ts-checker-webpack-plugin) | Webpack plugin that runs the TypeScript type checker in a separate process to speed up builds. | TypeStrong | 2k |
 | [reylo](https://github.com/reylosql/reylo) | Imports SQL files into TypeScript with full type inference and no code generation step. | reylosql | 2k |
+| [fork-ts-checker-webpack-plugin](https://github.com/TypeStrong/fork-ts-checker-webpack-plugin) | Webpack plugin that runs the TypeScript type checker in a separate process to speed up builds. | TypeStrong | 2k |
 | [swc-node](https://github.com/swc-project/swc-node) | Fast ts-node alternative that runs TypeScript without type checking, powered by SWC. | swc-project | 2k |
 | [graphql-zeus](https://github.com/graphql-editor/graphql-zeus) | GraphQL client and code generator producing typed, autocompleting libraries for browsers and Node.js. | graphql-editor | 2k |
 | [minimizer-webpack-plugin](https://github.com/webpack/minimizer-webpack-plugin) | Webpack plugin that minimizes JavaScript output using Terser or other minifiers. | webpack | 2k |
@@ -317,8 +317,8 @@
 | [json-schema-to-ts](https://github.com/ThomasAribart/json-schema-to-ts) | TypeScript library that infers static types from JSON schemas. | ThomasAribart | 1.8k |
 | [node-website-scraper](https://github.com/website-scraper/node-website-scraper) | Node.js tool for downloading a website to a local directory, including its CSS, images, and JS. | website-scraper | 1.8k |
 | [tslog](https://github.com/fullstack-build/tslog) | Universal logger for TypeScript and JavaScript with structured JSON output and error handling. | fullstack-build | 1.8k |
-| [slugify](https://github.com/simov/slugify) | Converts a string into a URL-friendly slug. | simov | 1.7k |
 | [rnx-kit](https://github.com/microsoft/rnx-kit) | Collection of modern tools for building and maintaining cross-platform React Native applications. | microsoft | 1.7k |
+| [slugify](https://github.com/simov/slugify) | Converts a string into a URL-friendly slug. | simov | 1.7k |
 | [react-native-svg-transformer](https://github.com/kristerkari/react-native-svg-transformer) | Transformer that lets React Native projects import SVG files the way web applications do. | kristerkari | 1.7k |
 | [gitbeaker](https://github.com/jdalrymple/gitbeaker) | Typed GitLab SDK for Node.js, browsers, Deno, and the command line. | jdalrymple | 1.7k |
 | [HumanizeDuration.js](https://github.com/EvanHahn/HumanizeDuration.js) | Converts millisecond durations into readable text, for example 361000 becomes 6 minutes, 1 second. | EvanHahn | 1.7k |
@@ -387,14 +387,14 @@
 | [bundlejs](https://github.com/okikio/bundlejs) | Browser-based tool that bundles and minifies JavaScript projects and shows gzip and brotli bundle sizes. | okikio | 917 |
 | [link-preview-js](https://github.com/OP-Engineering/link-preview-js) | Extracts link metadata like title, description and images via OpenGraph, in browsers and Node.js. | OP-Engineering | 914 |
 | [normalize-url](https://github.com/sindresorhus/normalize-url) | Node.js package that normalizes URLs into a consistent form for comparison and sanitising. | sindresorhus | 886 |
-| [skott](https://github.com/antoine-coulon/skott) | Devtool that analyzes, searches, and visualizes module dependencies in JavaScript and TypeScript projects. | antoine-coulon | 882 |
+| [skott](https://github.com/antoine-coulon/skott) | Devtool that analyzes, searches, and visualizes module dependencies in JavaScript and TypeScript projects. | antoine-coulon | 881 |
 | [yoctocolors](https://github.com/sindresorhus/yoctocolors) | Minimal, fast package for adding ANSI color to command-line output in Node.js. | sindresorhus | 881 |
 | [json-mask](https://github.com/nemtsov/json-mask) | Small query language and engine for selecting specific parts of a JavaScript object. | nemtsov | 871 |
 | [effection](https://github.com/thefrontside/effection) | Library for structured concurrency and algebraic effects in JavaScript. | thefrontside | 869 |
 | [nostr-tools](https://github.com/nbd-wtf/nostr-tools) | Toolkit for developing Nostr clients in TypeScript. | nbd-wtf | 856 |
 | [opennextjs-netlify](https://github.com/opennextjs/opennextjs-netlify) | Adapter that deploys Next.js applications on Netlify. | opennextjs | 855 |
-| [debounce](https://github.com/sindresorhus/debounce) | Delays function calls until a set time has elapsed since the last invocation. | sindresorhus | 850 |
-| [yauzl](https://github.com/thejoshwolfe/yauzl) | Unzip library for Node.js that reads zip files with random access. | thejoshwolfe | 834 |
+| [debounce](https://github.com/sindresorhus/debounce) | Delays function calls until a set time has elapsed since the last invocation. | sindresorhus | 851 |
+| [yauzl](https://github.com/thejoshwolfe/yauzl) | Unzip library for Node.js that reads zip files with random access. | thejoshwolfe | 835 |
 | [postcss-normalize](https://github.com/csstools/postcss-normalize) | PostCSS plugin that includes only the parts of normalize.css or sanitize.css that a browserslist needs. | csstools | 832 |
 | [eslint-import-resolver-typescript](https://github.com/import-js/eslint-import-resolver-typescript) | Resolver that adds TypeScript support to eslint-plugin-import and eslint-plugin-import-x. | import-js | 828 |
 | [beachball](https://github.com/microsoft/beachball) | Semantic version bumper for multi-package repos, using git history and registry publishing. | microsoft | 814 |
@@ -404,7 +404,7 @@
 | [ics](https://github.com/adamgibbons/ics) | Node.js generator for iCalendar (.ics) files supporting events and alarms. | adamgibbons | 788 |
 | [e18e](https://github.com/e18e/e18e) | Ecosystem project focused on performance of JavaScript packages and tooling. | e18e | 780 |
 | [node-dependency-tree](https://github.com/dependents/node-dependency-tree) | Node.js library that computes the dependency tree of a JavaScript module by parsing its imports. | dependents | 777 |
-| [node-tmp](https://github.com/raszi/node-tmp) | Node.js library for creating temporary files and directories. | raszi | 774 |
+| [node-tmp](https://github.com/raszi/node-tmp) | Node.js library for creating temporary files and directories. | raszi | 773 |
 | [tsc-watch](https://github.com/gilamran/tsc-watch) | TypeScript compiler in watch mode with an onSuccess callback that runs after each successful build. | gilamran | 718 |
 | [quansync](https://github.com/quansync-dev/quansync) | TypeScript library for writing code that runs in either sync or async mode. | quansync-dev | 717 |
 | [next-plausible](https://github.com/4lejandrito/next-plausible) | Integration component for adding Plausible privacy-friendly analytics to Next.js applications. | 4lejandrito | 710 |
@@ -417,7 +417,7 @@
 | [find-up](https://github.com/sindresorhus/find-up) | Finds a file or directory by walking up through parent directories. | sindresorhus | 647 |
 | [flags](https://github.com/vercel/flags) | Vercel's SDK for defining and evaluating feature flags in applications. | vercel | 634 |
 | [discord-api-types](https://github.com/discordjs/discord-api-types) | TypeScript typings for the Discord API, versioned to match each API version. | discordjs | 629 |
-| [globals](https://github.com/sindresorhus/globals) | Lists of global identifiers available in different JavaScript environments. | sindresorhus | 627 |
+| [globals](https://github.com/sindresorhus/globals) | Lists of global identifiers available in different JavaScript environments. | sindresorhus | 628 |
 | [sdk](https://github.com/microlinkhq/sdk) 🗄️ | SDK for turning any URL into an embeddable link preview card. | microlinkhq | 623 |
 | [eslint-plugin-check-file](https://github.com/dukeluo/eslint-plugin-check-file) | ESLint plugin that enforces consistent naming patterns for filenames and folders using glob matching. | dukeluo | 616 |
 | [serialize-error](https://github.com/sindresorhus/serialize-error) | Serializes and deserializes Error objects into plain objects. | sindresorhus | 608 |
@@ -427,7 +427,7 @@
 | [follow-redirects](https://github.com/follow-redirects/follow-redirects) | Node.js module that automatically follows HTTP and HTTPS redirects. | follow-redirects | 591 |
 | [imapflow](https://github.com/postalsys/imapflow) | IMAP client library developed for the EmailEngine email API. | postalsys | 589 |
 | [lerna-lite](https://github.com/lerna-lite/lerna-lite) | Smaller, modular subset of Lerna for versioning and publishing multiple packages in monorepos. | lerna-lite | 567 |
-| [loglayer](https://github.com/loglayer/loglayer) | Logging library for JavaScript and TypeScript that routes logs to many backends via a fluent API. | loglayer | 551 |
+| [loglayer](https://github.com/loglayer/loglayer) | Logging library for JavaScript and TypeScript that routes logs to many backends via a fluent API. | loglayer | 552 |
 | [github](https://github.com/semantic-release/github) | semantic-release plugin that publishes GitHub releases and comments on released PRs and issues. | semantic-release | 544 |
 | [ts-auto-guard](https://github.com/rhys-vdw/ts-auto-guard) | Generates TypeScript type guard functions from interfaces. | rhys-vdw | 525 |
 | [p-throttle](https://github.com/sindresorhus/p-throttle) | Throttles promise-returning and async functions to limit how often they run. | sindresorhus | 525 |
@@ -436,7 +436,7 @@
 | [graphql.js](https://github.com/octokit/graphql.js) | GitHub GraphQL API client for browsers and Node.js. | octokit | 503 |
 | [poolifier](https://github.com/poolifier/poolifier) | Worker thread and cluster pool library for Node.js to run tasks concurrently across CPU cores. | poolifier | 454 |
 | [p-memoize](https://github.com/sindresorhus/p-memoize) | Memoizes promise-returning and async functions. | sindresorhus | 454 |
-| [bl](https://github.com/rvagg/bl) | Buffer list that collects buffers and exposes them through a standard readable Buffer interface. | rvagg | 444 |
+| [bl](https://github.com/rvagg/bl) | Buffer list that collects buffers and exposes them through a standard readable Buffer interface. | rvagg | 443 |
 | [tar-stream](https://github.com/mafintosh/tar-stream) | Streaming tar parser and generator for Node.js. | mafintosh | 439 |
 | [plugins](https://github.com/swc-project/plugins) | Plugins for the swc compiler, written in Rust. | swc-project | 388 |
 | [stylelint-prettier](https://github.com/prettier/stylelint-prettier) | Stylelint plugin that runs Prettier formatting as lint rules for stylesheets. | prettier | 380 |
@@ -470,7 +470,7 @@
 | [template](https://github.com/unjs/template) | Starter template for creating UnJS projects with TypeScript. | unjs | 177 |
 | [node-ical](https://github.com/jens-maus/node-ical) | iCalendar (RFC 5545) parser for Node.js with RRULE recurrence support. | jens-maus | 175 |
 | [import-in-the-middle](https://github.com/nodejs/import-in-the-middle) | Node.js module that hooks into ESM import statements for instrumentation and monitoring. | nodejs | 175 |
-| [winston-loki](https://github.com/JaniAnttonen/winston-loki) | Grafana Loki transport for the Winston Node.js logging library. | JaniAnttonen | 170 |
+| [winston-loki](https://github.com/JaniAnttonen/winston-loki) | Grafana Loki transport for the Winston Node.js logging library. | JaniAnttonen | 171 |
 | [unzipit](https://github.com/greggman/unzipit) | Random-access unzip library for JavaScript, suitable for reading entries from zip files. | greggman | 169 |
 | [zstd-wasm](https://github.com/bokuweb/zstd-wasm) | Zstandard compression library compiled to WebAssembly for browsers, Node.js and Deno. | bokuweb | 168 |
 | [exec](https://github.com/semantic-release/exec) | semantic-release plugin that runs custom shell commands during the release process. | semantic-release | 166 |

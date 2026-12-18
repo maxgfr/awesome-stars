@@ -11,7 +11,7 @@
 | [cpython](https://github.com/python/cpython) | Reference implementation of the Python programming language and its standard library. | python | 76.8k |
 | [protobuf](https://github.com/protocolbuffers/protobuf) | Google's language-neutral mechanism for serializing structured data, with compiler and runtime libraries. | protocolbuffers | 72.2k |
 | [swift](https://github.com/swiftlang/swift) | Source code for the Swift programming language, including its compiler and standard library. | swiftlang | 70.7k |
-| [php-src](https://github.com/php/php-src) | The source code of the PHP interpreter, which runs the PHP scripting language. | php | 41.9k |
+| [php-src](https://github.com/php/php-src) | The source code of the PHP interpreter, which runs the PHP scripting language. | php | 42k |
 | [llvm-project](https://github.com/llvm/llvm-project) | Collection of modular, reusable compiler and toolchain technologies. | llvm | 41.9k |
 | [modular](https://github.com/modular/modular) | Modular AI platform including the MAX inference framework and the Mojo programming language. | modular | 30.3k |
 | [emscripten](https://github.com/emscripten-core/emscripten) | LLVM-based compiler toolchain that compiles C and C++ code to WebAssembly. | emscripten-core | 27.8k |
@@ -24,7 +24,7 @@
 | [wasmer](https://github.com/wasmerio/wasmer) | Runtime for running WebAssembly sandboxes for apps and AI agents, supporting WASI and WASIX. | wasmerio | 21.3k |
 | [triton](https://github.com/triton-lang/triton) 🆕 | Development repository for the Triton language and compiler. | triton-lang | 20.8k |
 | [pyscript](https://github.com/pyscript/pyscript) | Open source platform for running Python in the browser via WebAssembly, with HTML integration. | pyscript | 18.7k |
-| [tinygo](https://github.com/tinygo-org/tinygo) | Go compiler for microcontrollers, WebAssembly, and command-line tools, based on LLVM. | tinygo-org | 18.2k |
+| [tinygo](https://github.com/tinygo-org/tinygo) | Go compiler for microcontrollers, WebAssembly, and command-line tools, based on LLVM. | tinygo-org | 18.3k |
 | [nix](https://github.com/NixOS/nix) | Purely functional package manager for declarative, reproducible software installation and configuration. | NixOS | 18.2k |
 | [assemblyscript](https://github.com/AssemblyScript/assemblyscript) | TypeScript-like language that compiles to WebAssembly, with a compiler and standard library. | AssemblyScript | 18.1k |
 | [pyo3](https://github.com/PyO3/pyo3) | Rust bindings for the Python interpreter, enabling Rust code to call and be called from Python. | PyO3 | 16.5k |
@@ -32,11 +32,11 @@
 | [pyodide](https://github.com/pyodide/pyodide) | Python distribution for the browser and Node.js, compiled to WebAssembly. | pyodide | 15k |
 | [quicktype](https://github.com/glideapps/quicktype) | Tool that generates typed models and converters from JSON, JSON Schema, and GraphQL for many languages. | glideapps | 13.9k |
 | [gopherjs](https://github.com/gopherjs/gopherjs) | Compiler that translates Go code to JavaScript so Go programs can run in a browser. | gopherjs | 13.2k |
-| [acorn](https://github.com/acornjs/acorn) | Small, fast JavaScript parser that produces ESTree-compatible abstract syntax trees. | acornjs | 11.5k |
 | [hermes](https://github.com/meta/hermes) | JavaScript engine optimized for running React Native applications. | meta | 11.5k |
+| [acorn](https://github.com/acornjs/acorn) | Small, fast JavaScript parser that produces ESTree-compatible abstract syntax trees. | acornjs | 11.5k |
 | [gcc](https://github.com/gcc-mirror/gcc) |  | gcc-mirror | 11.4k |
 | [sdk](https://github.com/dart-lang/sdk) | Software development kit for the Dart language, including the VM, compilers, and core libraries. | dart-lang | 11.4k |
-| [lean4](https://github.com/leanprover/lean4) | Programming language and interactive theorem prover for writing verified mathematics and software. | leanprover | 11k |
+| [lean4](https://github.com/leanprover/lean4) | Programming language and interactive theorem prover for writing verified mathematics and software. | leanprover | 11.1k |
 | [rustup](https://github.com/rust-lang/rustup) | Installer and version manager for the Rust toolchain, including compilers, tools, and targets. | rust-lang | 7.2k |
 | [scriptc](https://github.com/vercel-labs/scriptc) | Compiler that translates TypeScript to native code. | vercel-labs | 6.9k |
 | [brython](https://github.com/brython-dev/brython) | Implementation of Python 3 that runs in the browser, allowing Python scripts to execute client-side. | brython-dev | 6.6k |

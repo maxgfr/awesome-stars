@@ -9,7 +9,7 @@
 | [puppeteer](https://github.com/puppeteer/puppeteer) | JavaScript API for controlling Chrome and Firefox, mainly for browser automation and headless testing. | puppeteer | 96k |
 | [cypress](https://github.com/cypress-io/cypress) | Testing framework for end-to-end and component tests of anything that runs in a browser. | cypress-io | 51.1k |
 | [jest](https://github.com/jestjs/jest) | JavaScript testing framework focused on simplicity, with built-in mocking and assertions. | jestjs | 45.5k |
-| [browser](https://github.com/lightpanda-io/browser) | Headless browser written in Zig, built for AI agents and automation via CDP and Playwright. | lightpanda-io | 43.4k |
+| [browser](https://github.com/lightpanda-io/browser) | Headless browser written in Zig, built for AI agents and automation via CDP and Playwright. | lightpanda-io | 43.5k |
 | [selenium](https://github.com/SeleniumHQ/selenium) | Browser automation framework and ecosystem for testing web applications across languages and browsers. | SeleniumHQ | 34.7k |
 | [k6](https://github.com/grafana/k6) | Load testing tool that runs test scripts written in JavaScript on a Go-based engine. | grafana | 32.6k |
 | [lighthouse](https://github.com/GoogleChrome/lighthouse) | Automated tool that audits web pages for performance, accessibility, SEO, and best practices. | GoogleChrome | 31.4k |
@@ -32,7 +32,7 @@
 | [pytest](https://github.com/pytest-dev/pytest) | Testing framework for writing small to complex Python tests, including functional testing. | pytest-dev | 14.9k |
 | [supertest](https://github.com/forwardemail/supertest) | Super-agent based library for testing Node.js HTTP servers with a fluent assertion API. | forwardemail | 14.4k |
 | [nock](https://github.com/nock/nock) | HTTP mocking and expectation library for Node.js to simulate HTTP responses in tests. | nock | 13.1k |
-| [camofox-browser](https://github.com/jo-inc/camofox-browser) | Stealth headless browser for AI agents that evades Cloudflare and bot detection. | jo-inc | 12.7k |
+| [camofox-browser](https://github.com/jo-inc/camofox-browser) | Stealth headless browser for AI agents that evades Cloudflare and bot detection. | jo-inc | 12.8k |
 | [Detox](https://github.com/wix/Detox) | Gray-box end-to-end testing and automation framework for iOS and Android mobile apps. | wix | 12.1k |
 | [mailpit](https://github.com/axllent/mailpit) | Email and SMTP testing tool that provides a web interface and API for developers. | axllent | 11.2k |
 | [super-linter](https://github.com/super-linter/super-linter) | Combines multiple linters into one GitHub Action or standalone tool for code quality checks. | super-linter | 10.7k |
@@ -59,7 +59,7 @@
 | [cypress-example-recipes](https://github.com/cypress-io/cypress-example-recipes) | Collection of example recipes for testing common scenarios with Cypress. | cypress-io | 3.5k |
 | [react-native-testing-library](https://github.com/callstack/react-native-testing-library) | Testing utilities for React Native components that encourage tests resembling user behavior. | callstack | 3.4k |
 | [common](https://github.com/cucumber/common) | Repository for issues shared across multiple Cucumber projects. | cucumber | 3.4k |
-| [dom-testing-library](https://github.com/testing-library/dom-testing-library) | Utilities for querying and testing DOM elements in a way that encourages good testing practices. | testing-library | 3.3k |
+| [dom-testing-library](https://github.com/testing-library/dom-testing-library) | Utilities for querying and testing DOM elements in a way that encourages good testing practices. | testing-library | 3.4k |
 | [vscode-jest](https://github.com/jest-community/vscode-jest) | VS Code extension that provides an integrated workflow for running and debugging Jest tests. | jest-community | 2.9k |
 | [loadtest](https://github.com/alexfernandez/loadtest) | Node.js tool that runs load tests against a given URL, usable from the command line or its API. | alexfernandez | 2.6k |
 | [tinybench](https://github.com/tinylibs/tinybench) | Small TypeScript library for benchmarking JavaScript code performance. | tinylibs | 2.4k |
