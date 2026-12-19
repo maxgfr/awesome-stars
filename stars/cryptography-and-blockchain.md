@@ -33,7 +33,7 @@
 | [ethers.js](https://github.com/ethers-io/ethers.js) | Complete Ethereum library and wallet implementation in JavaScript and TypeScript. | ethers-io | 8.7k |
 | [electrum](https://github.com/spesmilo/electrum) | Bitcoin wallet with Lightning Network support, written in Python. | spesmilo | 8.7k |
 | [hardhat](https://github.com/NomicFoundation/hardhat) | Development environment to compile, deploy, test, and debug Ethereum smart contracts and dapps. | NomicFoundation | 8.5k |
-| [chainlink](https://github.com/smartcontractkit/chainlink) | Node software for the decentralized oracle network, bridging on-chain and off-chain computation. | smartcontractkit | 8.3k |
+| [chainlink](https://github.com/smartcontractkit/chainlink) | Node software for the decentralized oracle network, bridging on-chain and off-chain computation. | smartcontractkit | 8.2k |
 | [lnd](https://github.com/lightningnetwork/lnd) | Lightning Network daemon written in Go for running a Lightning node. | lightningnetwork | 8.2k |
 | [btcpayserver](https://github.com/btcpayserver/btcpayserver) | Free, self-hosted Bitcoin payment processor for accepting payments, including over Lightning. | btcpayserver | 8k |
 | [rustls](https://github.com/rustls/rustls) | Modern TLS library written in Rust. | rustls | 7.9k |
@@ -125,21 +125,21 @@
 | [block-ciphers](https://github.com/RustCrypto/block-ciphers) | Pure Rust implementations of block cipher algorithms. | RustCrypto | 791 |
 | [traits](https://github.com/RustCrypto/traits) | Rust crate collection of common traits for cryptographic algorithms. | RustCrypto | 770 |
 | [binance-api-node](https://github.com/ccxt/binance-api-node) | Tested Node.js wrapper with TypeScript typings for the Binance REST and WebSocket APIs. | ccxt | 711 |
-| [utils](https://github.com/RustCrypto/utils) 🆕 | Utility crates shared across RustCrypto projects. | RustCrypto | 705 |
+| [utils](https://github.com/RustCrypto/utils) 🆕 | Utility crates shared across RustCrypto projects. | RustCrypto | 706 |
 | [signatures](https://github.com/RustCrypto/signatures) 🆕 | Pure Rust implementations of digital signature algorithms, including DSA, ECDSA, and Ed25519. | RustCrypto | 697 |
 | [solidity-by-example.github.io](https://github.com/Cyfrin/solidity-by-example.github.io) | Interactive tutorial and examples for learning the Solidity smart contract programming language. | Cyfrin | 682 |
 | [rs-clob-client](https://github.com/Polymarket/rs-clob-client) 🗄️ | Rust client for the Polymarket CLOB API. | Polymarket | 677 |
 | [openzeppelin-upgrades](https://github.com/OpenZeppelin/openzeppelin-upgrades) | Plugins for Hardhat and Foundry that deploy and manage upgradeable smart contracts on Ethereum. | OpenZeppelin | 661 |
-| [metaplex-program-library](https://github.com/metaplex-foundation/metaplex-program-library) | Solana smart contracts for digital assets and NFTs maintained by the Metaplex team. | metaplex-foundation | 645 |
+| [metaplex-program-library](https://github.com/metaplex-foundation/metaplex-program-library) | Solana smart contracts for digital assets and NFTs maintained by the Metaplex team. | metaplex-foundation | 646 |
 | [tenderly-cli](https://github.com/Tenderly/tenderly-cli) | CLI tool for smart contract error tracking, monitoring, and alerting during development. | Tenderly | 589 |
 | [contract-metadata](https://github.com/MetaMask/contract-metadata) | Mapping of Ethereum contract addresses to icons used by wallet interfaces. | MetaMask | 584 |
 | [pem](https://github.com/Dexus/pem) | Node.js library for creating private keys, certificates, and certificate signing requests. | Dexus | 574 |
 | [matic.js](https://github.com/0xPolygon/matic.js) | JavaScript library for interacting with the Matic Network, a Polygon sidechain, from applications. | 0xPolygon | 567 |
 | [noble-ed25519](https://github.com/paulmillr/noble-ed25519) | Minimal, fast JavaScript implementation of Ed25519 digital signatures. | paulmillr | 528 |
 | [clob-client](https://github.com/Polymarket/clob-client) 🗄️ | TypeScript client for the Polymarket CLOB API. | Polymarket | 513 |
-| [fabric-ca](https://github.com/hyperledger/fabric-ca) | Certificate authority for issuing and managing identities in Hyperledger Fabric networks. | hyperledger | 454 |
+| [fabric-ca](https://github.com/hyperledger/fabric-ca) | Certificate authority for issuing and managing identities in Hyperledger Fabric networks. | hyperledger | 455 |
 | [hardhat-gas-reporter](https://github.com/cgewecke/hardhat-gas-reporter) | Gas usage analytics plugin for Hardhat that reports gas costs of Solidity contract calls in tests. | cgewecke | 431 |
-| [noble-post-quantum](https://github.com/paulmillr/noble-post-quantum) | Auditable minimal JavaScript library for post-quantum public-key cryptography, per FIPS 203-206. | paulmillr | 413 |
+| [noble-post-quantum](https://github.com/paulmillr/noble-post-quantum) | Auditable minimal JavaScript library for post-quantum public-key cryptography, per FIPS 203-206. | paulmillr | 414 |
 | [MACs](https://github.com/RustCrypto/MACs) | Pure Rust implementations of message authentication code (MAC) algorithms. | RustCrypto | 385 |
 | [prisma-field-encryption](https://github.com/47ng/prisma-field-encryption) | Prisma middleware providing transparent field-level encryption of data at rest. | 47ng | 309 |
 | [libcrux](https://github.com/celabshq/libcrux) 🆕 | Formally verified cryptography library providing verified implementations of cryptographic primitives and signatures. | celabshq | 291 |

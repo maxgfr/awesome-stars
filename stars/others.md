@@ -6,40 +6,40 @@
 |---|---|---|---:|
 | [linux](https://github.com/torvalds/linux) | Source tree of the Linux kernel, an open-source operating system kernel. | torvalds | 257k |
 | [opencode](https://github.com/anomalyco/opencode) | Open source coding agent for software development tasks. | anomalyco | 234k |
-| [orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. | stablyai | 194k |
+| [orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. | stablyai | 195k |
 | [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | Platform for building and running AI agents for research, content, sales, and operations. | Significant-Gravitas | 189k |
 | [codex](https://github.com/openai/codex) | Coding agent that runs in your terminal | openai | 139k |
 | [VoiceStudio](https://github.com/debpalash/VoiceStudio) | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages. | debpalash | 130k |
 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | TradingAgents: Towards Agentic Finance Research | TauricResearch | 127k |
 | [browser-use](https://github.com/browser-use/browser-use) | Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7. | browser-use | 124k |
 | [godot](https://github.com/godotengine/godot) | Open-source multi-platform engine for building 2D and 3D games. | godotengine | 122k |
-| [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | Web application for editing, converting and processing PDF files, self-hosted via Docker. | Stirling-Tools | 99.1k |
+| [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | Web application for editing, converting and processing PDF files, self-hosted via Docker. | Stirling-Tools | 99.2k |
 | [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | Turns code into interactive knowledge graphs that can be explored, searched, and queried with AI agents. | KnowifyLab | 97k |
 | [core](https://github.com/home-assistant/core) | Open source home automation platform focused on local control and privacy for IoT devices. | home-assistant | 93k |
-| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering. | OpenMontageInc | 89.5k |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering. | OpenMontageInc | 89.6k |
 | [career-ops](https://github.com/career-ops-hq/career-ops) | Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs. | career-ops-hq | 89.4k |
-| [last30days-skill](https://github.com/mvanhorn/last30days-skill) | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources. | mvanhorn | 85.6k |
-| [unsloth](https://github.com/unslothai/unsloth) | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. | unslothai | 84.6k |
+| [last30days-skill](https://github.com/mvanhorn/last30days-skill) | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources. | mvanhorn | 85.8k |
+| [unsloth](https://github.com/unslothai/unsloth) | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. | unslothai | 84.7k |
 | [realworld](https://github.com/realworld-apps/realworld) | Fullstack demo application implementing the same Medium.com-style blog across many frontend and backend stacks. | realworld-apps | 84.5k |
 | [Ventoy](https://github.com/ventoy/Ventoy) | Tool for creating bootable USB drives by copying ISO, WIM and other image files to them. | ventoy | 82.1k |
 | [system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | Leaked system prompts of ChatGPT, Claude, Gemini and other AI chatbots and coding tools. | asgeirtj | 74.9k |
 | [gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | Browser-based 3D globe that displays live open-source flight tracking and geospatial data. | bilawalsidhu | 69.7k |
 | [DeepTutor](https://github.com/HKUDS/DeepTutor) | DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info | HKUDS | 68.2k |
 | [Win11Debloat](https://github.com/Raphire/Win11Debloat) | PowerShell script that removes preinstalled apps, disables telemetry and applies other Windows customizations. | Raphire | 66.1k |
+| [Strata](https://github.com/Niko1221/Strata) 🆕 | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. | Niko1221 | 66.1k |
 | [scrapy](https://github.com/scrapy/scrapy) | Fast high-level Python framework for web crawling and scraping. | scrapy | 65.9k |
-| [Strata](https://github.com/Niko1221/Strata) 🆕 | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. | Niko1221 | 65.9k |
 | [memos](https://github.com/usememos/memos) | Self-hosted note-taking app for keeping a personal timeline of thoughts and shared notes. | usememos | 65.2k |
 | [plane](https://github.com/makeplane/plane) | Self-hostable project management platform for issues, sprints, docs, and roadmaps as an alternative to Jira. | makeplane | 64.4k |
-| [multica](https://github.com/multica-ai/multica) | The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable. | multica-ai | 60.9k |
+| [multica](https://github.com/multica-ai/multica) | The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable. | multica-ai | 61k |
 | [jellyfin](https://github.com/jellyfin/jellyfin) | Free software media system server backend and API for organizing and streaming media libraries. | jellyfin | 60.7k |
 | [odoo](https://github.com/odoo/odoo) | Open source suite of business applications including ERP, CRM, and accounting modules. | odoo | 56.6k |
 | [Ghost](https://github.com/TryGhost/Ghost) | Open-source publishing platform for blogs, memberships, subscriptions and newsletters. | TryGhost | 56.1k |
 | [trackerslist](https://github.com/ngosang/trackerslist) | Regularly updated list of public BitTorrent tracker URLs. | ngosang | 56k |
 | [hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards) | Curated list of companies that hire developers without whiteboard interviews. | poteto | 54.4k |
 | [pdf.js](https://github.com/mozilla/pdf.js) | Portable PDF rendering engine written in JavaScript for displaying PDFs in browsers. | mozilla | 54.3k |
-| [craft-anything](https://github.com/storytold/craft-anything) | Learning resource for understanding how software works and building your own. | storytold | 53.9k |
-| [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. | sickn33 | 51.7k |
-| [cal.diy](https://github.com/calcom/cal.diy) | Open-source scheduling tool for booking meetings, built with Next.js, Prisma and PostgreSQL. | calcom | 50.9k |
+| [craft-anything](https://github.com/storytold/craft-anything) | Learning resource for understanding how software works and building your own. | storytold | 54k |
+| [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. | sickn33 | 51.8k |
+| [cal.diy](https://github.com/calcom/cal.diy) | Open-source scheduling tool for booking meetings, built with Next.js, Prisma and PostgreSQL. | calcom | 51k |
 | [bevy](https://github.com/bevyengine/bevy) 🆕 | Data-driven game engine written in Rust for building games with a simple, direct design. | bevyengine | 50.6k |
 | [GitNexus](https://github.com/abhigyanpatwari/GitNexus) 🆕 | GitNexus: The Zero-Server Code Intelligence Engine | abhigyanpatwari | 49.2k |
 | [pixijs](https://github.com/pixijs/pixijs) | The HTML5 Creation Engine: Create beautiful games, apps and interactive digital content with the fastest WebGPU/WebGL engine. | pixijs | 49.2k |
@@ -49,18 +49,18 @@
 | [RSSHub](https://github.com/DIYgod/RSSHub) | Open-source RSS feed generator that turns websites and services into RSS feeds. | DIYgod | 47.7k |
 | [hyperswitch](https://github.com/juspay/hyperswitch) | Open source payments platform connecting to multiple payment, payout, fraud, and vault providers. | juspay | 47.1k |
 | [reactive-resume](https://github.com/reactive-resume/reactive-resume) | Open-source resume builder focused on privacy, with customizable templates and AI features. | reactive-resume | 46.7k |
-| [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | Open-source, secure collaboration for defense and government. | RocketChat | 46.6k |
+| [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | Open-source, secure collaboration for defense and government. | RocketChat | 46.7k |
 | [logseq](https://github.com/logseq/logseq) | A privacy-first, open-source platform for knowledge management and collaboration. Download link: http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV | logseq | 45.9k |
 | [retrofit](https://github.com/lysine-dev/retrofit) | Type-safe HTTP client for Android and the JVM. | lysine-dev | 43.9k |
-| [agno](https://github.com/agno-agi/agno) | The proactive agent platform | agno-agi | 43.5k |
+| [agno](https://github.com/agno-agi/agno) | The proactive agent platform | agno-agi | 43.6k |
 | [erpnext](https://github.com/frappe/erpnext) | Open source ERP system for accounting, CRM, distribution, and asset management. | frappe | 42.3k |
 | [financial-services](https://github.com/anthropics/financial-services) |  | anthropics | 42k |
-| [chatwoot](https://github.com/chatwoot/chatwoot) | Open-source customer support platform with live chat, email, and omnichannel inboxes. | chatwoot | 41.6k |
+| [chatwoot](https://github.com/chatwoot/chatwoot) | Open-source customer support platform with live chat, email, and omnichannel inboxes. | chatwoot | 41.7k |
 | [posthog](https://github.com/PostHog/posthog) | Open-source platform for analytics, session replay, feature flags, experiments, and errors. | PostHog | 41.6k |
 | [phaser](https://github.com/phaserjs/phaser) | Phaser is a fun, free and fast game framework for making HTML5 games for desktop and mobile web browsers. | phaserjs | 41.1k |
 | [searxng](https://github.com/searxng/searxng) | Self-hostable metasearch engine that aggregates search results without tracking users. | searxng | 40.6k |
 | [mattermost](https://github.com/mattermost/mattermost) | Open-source platform for secure team collaboration and messaging across software development. | mattermost | 39.9k |
-| [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) 🆕 | A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. | elementalsouls | 39.5k |
+| [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. | elementalsouls | 39.6k |
 | [claude-code-skills](https://github.com/VoltAgent/claude-code-skills) | Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more. | VoltAgent | 38.2k |
 | [buzz](https://github.com/block/buzz) | Communication platform described as a hive mind. | block | 38.2k |
 | [server](https://github.com/nextcloud/server) | Self-hosted file sync and collaboration platform for storing and sharing data on your own servers. | nextcloud | 37.9k |
@@ -72,15 +72,16 @@
 | [OpenCLI](https://github.com/jackwener/OpenCLI) | Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives. | jackwener | 33.6k |
 | [delta](https://github.com/dandavison/delta) | An interface for git, diff, blame, grep/ripgrep, and local code review | dandavison | 33.1k |
 | [signoz](https://github.com/SigNoz/signoz) | SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log management, infra monitoring, etc. Combined with SigNoz MCP and a native AI teammate (in SigNoz Cloud) it helps you build more resilient apps. | SigNoz | 32.9k |
+| [sculta](https://github.com/wrong-nebula/sculta) 🆕 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server | wrong-nebula | 32.6k |
 | [serena](https://github.com/oraios/serena) | MCP toolkit giving coding agents semantic code retrieval and editing capabilities. | oraios | 32.4k |
-| [sculta](https://github.com/wrong-nebula/sculta) 🆕 | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server | wrong-nebula | 32.2k |
-| [unslop](https://github.com/heydamir/unslop) 🆕 | A Claude skill that turns vibecoded, AI-looking UI into a designed interface | heydamir | 31.6k |
+| [freefall](https://github.com/walidboulanouar/freefall) 🆕 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. | walidboulanouar | 31.8k |
+| [unslop](https://github.com/heydamir/unslop) 🆕 | A Claude skill that turns vibecoded, AI-looking UI into a designed interface | heydamir | 31.7k |
 | [jsPDF](https://github.com/parallax/jsPDF) | Client-side JavaScript library for generating PDF documents in the browser. | parallax | 31.3k |
-| [open-seo](https://github.com/every-app/open-seo) | Open-source alternative to Semrush and Ahrefs for keyword research and backlink analysis. | every-app | 30.9k |
+| [open-seo](https://github.com/every-app/open-seo) | Open-source alternative to Semrush and Ahrefs for keyword research and backlink analysis. | every-app | 31k |
 | [actual](https://github.com/actualbudget/actual) | Local-first personal finance app for budgeting and tracking money. | actualbudget | 30.9k |
 | [wttr.in](https://github.com/chubin/wttr.in) | Command-line weather service that displays forecasts as ASCII art in the terminal via curl. | chubin | 30.9k |
-| [freefall](https://github.com/walidboulanouar/freefall) 🆕 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. | walidboulanouar | 30.4k |
-| [gopeed](https://github.com/GopeedLab/gopeed) | Cross-platform download manager for HTTP, BitTorrent, magnet, HLS, FTP and ed2k downloads. | GopeedLab | 30.1k |
+| [insightface](https://github.com/deepinsight/insightface) | State-of-the-art 2D and 3D Face Analysis Project | deepinsight | 30.5k |
+| [gopeed](https://github.com/GopeedLab/gopeed) | Cross-platform download manager for HTTP, BitTorrent, magnet, HLS, FTP and ed2k downloads. | GopeedLab | 30.2k |
 | [pydantic](https://github.com/pydantic/pydantic) | Data validation library for Python using type hints, with JSON Schema generation. | pydantic | 30k |
 | [planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi. | OthmanAdi | 28.7k |
 | [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) | Chromium build with Google web service integration removed, for privacy and control over browser behavior. | ungoogled-software | 28.5k |
@@ -108,8 +109,8 @@
 | [intellij-community](https://github.com/JetBrains/intellij-community) | Source code of the IntelliJ IDEA IDE and the IntelliJ Platform. | JetBrains | 20.8k |
 | [Atmosphere](https://github.com/Atmosphere-NX/Atmosphere) | Work-in-progress custom firmware for the Nintendo Switch. | Atmosphere-NX | 20.6k |
 | [BlackHole](https://github.com/ExistentialAudio/BlackHole) 🆕 | BlackHole is a modern macOS audio loopback driver that allows applications to pass audio to other applications with zero additional latency. | ExistentialAudio | 20.2k |
+| [Decepticon](https://github.com/BitterSecurity/Decepticon) 🆕 | Autonomous Hacking Agent for Red Team | BitterSecurity | 20.2k |
 | [monaspace](https://github.com/githubnext/monaspace) | Superfamily of monospaced fonts designed for code. | githubnext | 20k |
-| [Decepticon](https://github.com/BitterSecurity/Decepticon) 🆕 | Autonomous Hacking Agent for Red Team | BitterSecurity | 19.9k |
 | [esp-idf](https://github.com/espressif/esp-idf) | Official IoT development framework for Espressif SoCs. | espressif | 19.8k |
 | [wordcraft](https://github.com/storytold/wordcraft) | Open-source clean-room word processor written in pure Rust. | storytold | 19.5k |
 | [docuseal](https://github.com/docusealco/docuseal) | Open source electronic signature platform for creating, filling, and signing PDF documents. | docusealco | 19.4k |
@@ -120,18 +121,18 @@
 | [InstaPy](https://github.com/InstaPy/InstaPy) | Automation bot for performing Instagram interactions such as liking and following. | InstaPy | 18.5k |
 | [openproject](https://github.com/opf/openproject) | Open source project management software for agile planning, issue tracking, and roadmaps. | opf | 18.4k |
 | [libphonenumber](https://github.com/google/libphonenumber) | Library for parsing, formatting, and validating international phone numbers in Java, C++, and JavaScript. | google | 18.4k |
-| [apprise](https://github.com/caronc/apprise) | Library for sending push notifications to many platforms through one unified interface. | caronc | 18.1k |
+| [apprise](https://github.com/caronc/apprise) | Library for sending push notifications to many platforms through one unified interface. | caronc | 18.2k |
 | [hydra](https://github.com/hydralauncher/hydra) | Open-source game launcher and gaming platform for managing games from a single tool. | hydralauncher | 18.1k |
 | [Sonarr](https://github.com/Sonarr/Sonarr) | Smart PVR for newsgroup and BitTorrent users that monitors and downloads TV series. | Sonarr | 18.1k |
 | [arduino-esp32](https://github.com/espressif/arduino-esp32) | Arduino core for the ESP32 family of SoCs. | espressif | 18k |
-| [openbot](https://github.com/openbot-hub/openbot) | OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace. | openbot-hub | 17.9k |
+| [openbot](https://github.com/openbot-hub/openbot) | OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace. | openbot-hub | 18k |
 | [Stockfish](https://github.com/official-stockfish/Stockfish) | Free, open-source UCI chess engine written in C++. | official-stockfish | 17.8k |
 | [webvm](https://github.com/leaningtech/webvm) | Virtual machine for running Linux in the web browser, built with CheerpX and Svelte. | leaningtech | 17.6k |
 | [Carbon](https://github.com/briannesbitt/Carbon) | PHP extension of the DateTime class with a simple API for working with dates and times. | briannesbitt | 16.6k |
 | [BillionMail](https://github.com/Billionmail/BillionMail) | Self-hosted open-source mail server with newsletter and email marketing tools and no monthly fees. | Billionmail | 16.6k |
 | [Jackett](https://github.com/Jackett/Jackett) | API proxy that exposes torrent tracker indexers to applications such as Sonarr and Radarr. | Jackett | 16.5k |
+| [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) 🆕 | Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests. | gamedev-skills | 16.5k |
 | [flarum](https://github.com/flarum/flarum) | Simple open-source forum software for building online communities, written in PHP. | flarum | 16.5k |
-| [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) 🆕 | Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests. | gamedev-skills | 16.4k |
 | [pcsx2](https://github.com/PCSX2/pcsx2) | Open-source emulator for running PlayStation 2 games on PC. | PCSX2 | 16.3k |
 | [dolphin](https://github.com/dolphin-emu/dolphin) | Emulator for running GameCube and Wii games on PC. | dolphin-emu | 16k |
 | [stremio-web](https://github.com/Stremio/stremio-web) | Web version of the Stremio media streaming application, written in JavaScript. | Stremio | 16k |
@@ -141,22 +142,22 @@
 | [gpu.js](https://github.com/gpujs/gpu.js) | JavaScript library for GPU-accelerated computation, compiling functions to GLSL. | gpujs | 15.5k |
 | [scipy](https://github.com/scipy/scipy) | Python library of algorithms for scientific computing, such as optimization and integration. | scipy | 15.3k |
 | [ppsspp](https://github.com/hrydgard/ppsspp) | PSP emulator for Android, Windows, macOS, Linux, and iOS, written in C++. | hrydgard | 15.3k |
+| [horizon](https://github.com/horizon-rust/horizon) | Minecraft 26.3 rewritten in Rust. | horizon-rust | 15.3k |
 | [NodeBB](https://github.com/NodeBB/NodeBB) | Forum software built on Node.js and MongoDB for online community discussions. | NodeBB | 15.3k |
-| [horizon](https://github.com/horizon-rust/horizon) | Minecraft 26.3 rewritten in Rust. | horizon-rust | 15.2k |
 | [e2e](https://github.com/e2e-inc/e2e) | e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locators, plain-language steps, or mix both in one test. | e2e-inc | 15.2k |
 | [mathjs](https://github.com/josdejong/mathjs) | Math library for JavaScript and Node.js covering expression evaluation, matrices, complex numbers. | josdejong | 15.1k |
 | [Radarr](https://github.com/Radarr/Radarr) | Movie manager for Usenet and torrent users that organizes and automates movie downloads. | Radarr | 15k |
 | [QGIS](https://github.com/qgis/QGIS) | Free, open-source cross-platform geographic information system for Linux, Windows, and macOS. | qgis | 15k |
-| [freebuff](https://github.com/CodebuffAI/freebuff) | Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers. | CodebuffAI | 14.9k |
 | [camoucat](https://github.com/daijro/camoucat) | 🐱 Anti-detect browser based on Mozilla's Firefox | daijro | 14.9k |
+| [freebuff](https://github.com/CodebuffAI/freebuff) | Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers. | CodebuffAI | 14.9k |
 | [gs-quant](https://github.com/goldmansachs/gs-quant) | Python toolkit for quantitative finance, including derivatives, risk, and trading strategy tools. | goldmansachs | 14.8k |
 | [instaloader](https://github.com/instaloader/instaloader) | Tool to download Instagram pictures or videos with captions and metadata. | instaloader | 14.2k |
 | [browserless](https://github.com/browserless/browserless) | Self-hosted headless browsers in Docker for Puppeteer, Playwright and AI agents. Or use our cloud. | browserless | 14k |
 | [borg](https://github.com/borgbackup/borg) | Deduplicating backup tool with compression and authenticated encryption for storing archives. | borgbackup | 14k |
 | [FluidVoice](https://github.com/altic-dev/FluidVoice) | Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more | altic-dev | 13.7k |
-| [rscode](https://github.com/rokartur/rscode) 🆕 | Visual Studio Code, rebuilt in Rust | rokartur | 13.4k |
+| [rscode](https://github.com/rokartur/rscode) 🆕 | Visual Studio Code, rebuilt in Rust | rokartur | 13.6k |
+| [FreeHand](https://github.com/microsoft/FreeHand) 🆕 | The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model. | microsoft | 13.5k |
 | [Github-Ranking](https://github.com/EvanLi/Github-Ranking) | Daily-updated rankings of GitHub repositories by stars and forks, with per-language top lists. | EvanLi | 13.4k |
-| [FreeHand](https://github.com/microsoft/FreeHand) 🆕 | The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model. | microsoft | 13.4k |
 | [SeleniumBase](https://github.com/seleniumbase/SeleniumBase) | APIs for browser automation, E2E testing, and evading bot-detection. Includes CDP Mode: Stealthy config for chromium-based browsers that passes every bot-detection test. | seleniumbase | 13.3k |
 | [z3](https://github.com/Z3Prover/z3) | High-performance SMT solver and theorem prover for checking satisfiability and logical constraints. | Z3Prover | 13.1k |
 | [lz4](https://github.com/lz4/lz4) | Lossless compression algorithm focused on very fast compression and decompression speed. | lz4 | 13k |
@@ -172,7 +173,7 @@
 | [mautic](https://github.com/mautic/mautic) | Open source marketing automation platform for email campaigns and digital experiences. | mautic | 11.3k |
 | [skills](https://github.com/android/skills) | Agent skills for Android development. | android | 11.1k |
 | [copilot-sdk](https://github.com/microsoft/copilot-sdk) | Multi-platform SDK for integrating the GitHub Copilot agent into applications and services. | microsoft | 10.8k |
-| [invoiceninja](https://github.com/invoiceninja/invoiceninja) | Source-available app for invoices, quotes, projects and time tracking, built with Laravel. | invoiceninja | 10.7k |
+| [invoiceninja](https://github.com/invoiceninja/invoiceninja) | Source-available app for invoices, quotes, projects and time tracking, built with Laravel. | invoiceninja | 10.8k |
 | [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) 🆕 | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. | gary23w | 10.7k |
 | [dashbeam](https://github.com/tonyantony300/dashbeam) | Peer-to-peer app for sharing files between nearby devices over the iroh network. | tonyantony300 | 10.5k |
 | [WebKit](https://github.com/WebKit/WebKit) | Browser engine used by Safari and other Apple applications on macOS, iOS, and Linux. | WebKit | 10.5k |
@@ -242,7 +243,7 @@
 | [photoview](https://github.com/photoview/photoview) | Self-hosted photo gallery for personal servers with EXIF support and Docker deployment. | photoview | 6.6k |
 | [melonJS](https://github.com/melonjs/melonJS) | HTML5 game engine for building 2D and 3D games in JavaScript and TypeScript with WebGL rendering. | melonjs | 6.6k |
 | [DietPi](https://github.com/MichaIng/DietPi) | Lightweight Debian-based operating system distribution for single-board computers. | MichaIng | 6.5k |
-| [jsnes](https://github.com/bfirsh/jsnes) | NES emulator written in JavaScript for running games in the browser. | bfirsh | 6.4k |
+| [jsnes](https://github.com/bfirsh/jsnes) | NES emulator written in JavaScript for running games in the browser. | bfirsh | 6.5k |
 | [invoify](https://github.com/al1abb/invoify) | Invoice generator web app built with Next.js, TypeScript, and shadcn/ui. | al1abb | 6.4k |
 | [vikunja](https://github.com/go-vikunja/vikunja) | Self-hosted task and project manager with an API, for organizing todo lists and projects. | go-vikunja | 6.4k |
 | [thelounge](https://github.com/thelounge/thelounge) | Self-hosted, responsive web IRC client supporting IRCv3 on desktop and mobile. | thelounge | 6.4k |
@@ -257,8 +258,8 @@
 | [dotenvx](https://github.com/dotenvx/dotenvx) | Secure Dotenv—from the creator of `dotenv` | dotenvx | 5.9k |
 | [Lidarr](https://github.com/Lidarr/Lidarr) | Music-focused companion to Sonarr for automating music downloads via Usenet and torrents. | Lidarr | 5.9k |
 | [disposable-email-domains](https://github.com/disposable-email-domains/disposable-email-domains) | Blocklist of disposable email domains for filtering temporary email addresses. | disposable-email-domains | 5.9k |
+| [prism-download-manager](https://github.com/FortoGraphy/prism-download-manager) 🆕 | Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video &amp; MP3 downloads, torrents, crash-safe resume. | FortoGraphy | 5.8k |
 | [freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies) | Collection of free trading strategies for the Freqtrade cryptocurrency trading bot. | freqtrade | 5.7k |
-| [prism-download-manager](https://github.com/FortoGraphy/prism-download-manager) 🆕 | Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video &amp; MP3 downloads, torrents, crash-safe resume. | FortoGraphy | 5.7k |
 | [qpdf](https://github.com/qpdf/qpdf) | C++ library and command-line tool for structural, content-preserving transformation of PDF files. | qpdf | 5.7k |
 | [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | Python library for transparent financial analysis, including equities, factor analysis, and algorithmic trading. | JerBouma | 5.6k |
 | [YouTube.js](https://github.com/LuanRT/YouTube.js) | JavaScript client for YouTube's internal InnerTube API. | LuanRT | 5.5k |
@@ -277,8 +278,8 @@
 | [make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) | An agent skill that helps make your interfaces feel better. | jakubkrehel | 4.7k |
 | [reui](https://github.com/keenthemes/reui) | Design-forward shadcn kit for interfaces that stand out. 1000+ free patterns! | keenthemes | 4.6k |
 | [stripe-node](https://github.com/stripe/stripe-node) | Node.js library for accessing the Stripe API. | stripe | 4.6k |
-| [Nominatim](https://github.com/osm-search/Nominatim) | Geocoding search engine that runs on OpenStreetMap data. | osm-search | 4.6k |
 | [unslop-anything](https://github.com/erkamyaman/unslop-anything) 🆕 | Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites. | erkamyaman | 4.6k |
+| [Nominatim](https://github.com/osm-search/Nominatim) | Geocoding search engine that runs on OpenStreetMap data. | osm-search | 4.6k |
 | [Finance](https://github.com/shashankvemuri/Finance) | Python library for quantitative finance tasks such as stock analysis and strategy backtesting. | shashankvemuri | 4.4k |
 | [seanime](https://github.com/5rahim/seanime) | Open-source media server with a web interface for anime and manga, with a desktop app. | 5rahim | 4.4k |
 | [awesome-deno](https://github.com/denolib/awesome-deno) | Curated list of resources, tools, and projects related to the Deno runtime. | denolib | 4.4k |
@@ -322,8 +323,8 @@
 | [yuvomi](https://github.com/ulsklyc/yuvomi) | Self-hosted family planner PWA covering tasks, calendar, budget, meals, shopping, and health. | ulsklyc | 2.7k |
 | [stremio-core](https://github.com/Stremio/stremio-core) | Rust core library for Stremio, providing types, the addon system, UI models, and core logic. | Stremio | 2.6k |
 | [polybar-scripts](https://github.com/polybar/polybar-scripts) | Community collection of scripts for displaying information in the Polybar status bar on Linux. | polybar | 2.6k |
+| [endurain](https://github.com/endurain-project/endurain) | Self-hosted fitness tracking service that gives users full control over their data and hosting. | endurain-project | 2.5k |
 | [craftzdog-homepage](https://github.com/craftzdog/craftzdog-homepage) | Personal homepage built with Next.js, React, Chakra UI, and Three.js. | craftzdog | 2.5k |
-| [endurain](https://github.com/endurain-project/endurain) 🆕 | Self-hosted fitness tracking service that gives users full control over their data and hosting. | endurain-project | 2.5k |
 | [companion](https://github.com/bitfocus/companion) | Software that lets Elgato Stream Deck and other controllers operate video switchers, playback, and broadcast tools. | bitfocus | 2.4k |
 | [mail-archiver](https://github.com/s1t5/mail-archiver) | Web application that archives, searches, and exports email from multiple IMAP accounts. | s1t5 | 2.4k |
 | [usertour](https://github.com/usertour/usertour) | Open-source user onboarding platform for building in-app product tours, checklists, and surveys. | usertour | 2.3k |
@@ -368,9 +369,9 @@
 | [starknet.js](https://github.com/starknet-foundation/starknet.js) | JavaScript and TypeScript library for interacting with the Starknet zero-knowledge rollup. | starknet-foundation | 1.3k |
 | [comet](https://github.com/g0ldyy/comet) | Torrent, debrid, and usenet search add-on for Stremio, also for Kodi. | g0ldyy | 1.2k |
 | [NooDS](https://github.com/Hydr8gon/NooDS) | Nintendo DS emulator written in C++ with a focus on speed. | Hydr8gon | 1.2k |
+| [openpost](https://github.com/getopenpost/openpost) 🆕 | Create, adapt, schedule, and track social posts. Open-source, hosted or self-hosted. | getopenpost | 1.2k |
 | [auto-archiver](https://github.com/bellingcat/auto-archiver) | Archives links to videos, images and social media posts from sources such as Google Sheets. | bellingcat | 1.2k |
 | [spotify-dedup](https://github.com/JMPerez/spotify-dedup) | Tool that removes duplicate tracks from Spotify playlists. | JMPerez | 1.2k |
-| [openpost](https://github.com/getopenpost/openpost) 🆕 | Create, adapt, schedule, and track social posts. Open-source, hosted or self-hosted. | getopenpost | 1.2k |
 | [codemod](https://github.com/codemod/codemod) | The CLI for codemods: scaffold, share, and run multi-step transformations of any size. First-class ast-grep support. Fast, reliable, polyglot. | codemod | 1.1k |
 | [purl-spec](https://github.com/package-url/purl-spec) | Specification for package URLs (purl), a mostly universal URL scheme for identifying software packages. | package-url | 1.1k |
 | [LyricsGenius](https://github.com/johnwmillr/LyricsGenius) | Python client for downloading song lyrics and metadata from Genius.com. | johnwmillr | 1.1k |
@@ -382,7 +383,7 @@
 | [openboxes](https://github.com/openboxes/openboxes) | Warehouse management system for tracking inventory and stock movements in healthcare facilities. | openboxes | 948 |
 | [react-turnstile](https://github.com/marsidev/react-turnstile) 🆕 | Cloudflare Turnstile integration for React. | marsidev | 880 |
 | [ibeam](https://github.com/Voyz/ibeam) | Tool that automates login and maintenance of the Interactive Brokers Client Portal Web API Gateway. | Voyz | 869 |
-| [orbit](https://github.com/coollabsio/orbit) 🆕 | Self-hosted workspace for chat, issues, and docs; an alternative to Slack, Linear, and Notion. | coollabsio | 865 |
+| [orbit](https://github.com/coollabsio/orbit) 🆕 | Self-hosted workspace for chat, issues, and docs; an alternative to Slack, Linear, and Notion. | coollabsio | 866 |
 | [alltheplaces](https://github.com/alltheplaces/alltheplaces) | Scrapy spiders that extract location data from public websites and output it as GeoJSON. | alltheplaces | 862 |
 | [yahoo-finance2](https://github.com/gadicc/yahoo-finance2) | Unofficial Yahoo Finance API client with a CLI, MCP server, and agent skill. | gadicc | 822 |
 | [masto.js](https://github.com/neet/masto.js) | Universal Mastodon API client library for JavaScript. | neet | 782 |
@@ -397,11 +398,11 @@
 | [bunqueue](https://github.com/egeominotti/bunqueue) | ⚡ High-performance job queue. SQLite by default, PostgreSQL multi-broker when you scale. DLQ, cron, SQLite S3 backups, and native MCP. | egeominotti | 603 |
 | [friendlyeats-web](https://github.com/firebase/friendlyeats-web) |  | firebase | 598 |
 | [couchers](https://github.com/Couchers-org/couchers) | Open-source, community-led couchsurfing platform for connecting travelers and hosts. | Couchers-org | 580 |
-| [node-pushnotifications](https://github.com/appfeel/node-pushnotifications) | Node.js module for sending push notifications through GCM, APNS, MPNS, and Amazon services. | appfeel | 572 |
+| [node-pushnotifications](https://github.com/appfeel/node-pushnotifications) | Node.js module for sending push notifications through GCM, APNS, MPNS, and Amazon services. | appfeel | 573 |
 | [mailgun.js](https://github.com/mailgun/mailgun.js) | JavaScript SDK for sending email and accessing the Mailgun API. | mailgun | 551 |
-| [candlestick](https://github.com/cm45t3r/candlestick) | Library for detecting candlestick chart patterns in market data, used for algorithmic trading and backtesting. | cm45t3r | 549 |
+| [candlestick](https://github.com/cm45t3r/candlestick) | Library for detecting candlestick chart patterns in market data, used for algorithmic trading and backtesting. | cm45t3r | 550 |
+| [refref](https://github.com/amicalhq/refref) | Platform for running referral and affiliate marketing programs with loyalty features. | amicalhq | 531 |
 | [analytics](https://github.com/vercel/analytics) | Privacy-friendly library for collecting real-time web traffic insights. | vercel | 521 |
-| [refref](https://github.com/amicalhq/refref) | Platform for running referral and affiliate marketing programs with loyalty features. | amicalhq | 519 |
 | [worldcup.json](https://github.com/openfootball/worldcup.json) | Open public domain World Cup and club football data in JSON, with no API key required. | openfootball | 487 |
 | [discord-backup](https://github.com/Androz2091/discord-backup) | Framework for backing up and restoring Discord server structure and content using discord.js v13. | Androz2091 | 483 |
 | [RatioMaster.NET](https://github.com/NikolayIT/RatioMaster.NET) | Standalone app that fakes the upload and download statistics reported to BitTorrent trackers without transferring data. | NikolayIT | 434 |
@@ -421,14 +422,14 @@
 | [cookie-es](https://github.com/unjs/cookie-es) | Universal JavaScript parser and serializer for Cookie and Set-Cookie headers. | unjs | 255 |
 | [mattermost-plugin-jitsi](https://github.com/mattermost-community/mattermost-plugin-jitsi) | Plugin that adds Jitsi video calls to Mattermost for starting meetings within channels. | mattermost-community | 240 |
 | [academia-hugo](https://github.com/gethugothemes/academia-hugo) | Hugo theme for academic resumes, publications, talks, and documentation sites. | gethugothemes | 230 |
-| [messages](https://github.com/suiteterritoriale/messages) | Collaborative inbox application written in Python for shared message handling. | suiteterritoriale | 222 |
+| [messages](https://github.com/suiteterritoriale/messages) | Collaborative inbox application written in Python for shared message handling. | suiteterritoriale | 221 |
 | [nodejs-order-book](https://github.com/fasenderos/nodejs-order-book) | Low-latency limit order book and matching engine for Node.js and TypeScript trading systems. | fasenderos | 212 |
 | [unipdf-cli](https://github.com/unidoc/unipdf-cli) | Command-line tool for processing PDF files using the UniPDF Go library. | unidoc | 176 |
 | [adresse.data.gouv.fr](https://github.com/BaseAdresseNationale/adresse.data.gouv.fr) | Official website of the French national address base, offering address data and open datasets. | BaseAdresseNationale | 170 |
 | [nosgestesclimat](https://github.com/incubateur-ademe/nosgestesclimat) | Open-source calculation model for estimating personal carbon footprint, behind a French government tool. | incubateur-ademe | 170 |
 | [trendyways](https://github.com/rubenafo/trendyways) | Simple JavaScript library with methods for financial technical analysis, such as MACD and momentum. | rubenafo | 166 |
 | [archive-pdf-tools](https://github.com/internetarchive/archive-pdf-tools) | Tool for fast PDF generation, OCR and compression at scale, processing millions of pages daily. | internetarchive | 157 |
-| [office2pdf](https://github.com/developer0hye/office2pdf) 🆕 | Rust library and CLI converting DOCX, XLSX, and PPTX files to PDF without LibreOffice or Chromium. | developer0hye | 155 |
+| [office2pdf](https://github.com/developer0hye/office2pdf) | Rust library and CLI converting DOCX, XLSX, and PPTX files to PDF without LibreOffice or Chromium. | developer0hye | 155 |
 | [smartcard](https://github.com/tomkp/smartcard) | Node.js library for reading smart cards through PC/SC, with ISO 7816 and EMV support. | tomkp | 153 |
 | [tauri-react-example](https://github.com/lukethacoder/tauri-react-example) | 🦀 Small Tauri React Example (feat. Vite) | lukethacoder | 147 |
 | [adyen-node-api-library](https://github.com/Adyen/adyen-node-api-library) | Official Adyen API library for Node.js and TypeScript. | Adyen | 141 |
@@ -444,7 +445,7 @@
 | [pylegifrance](https://github.com/pylegifrance/pylegifrance) | Python library that simplifies querying legal content from the Légifrance database. | pylegifrance | 63 |
 | [torrent-search-mcp](https://github.com/philogicae/torrent-search-mcp) | MCP server, API and web UI for searching torrents programmatically. | philogicae | 54 |
 | [onesignal-node-api](https://github.com/OneSignal/onesignal-node-api) | Node.js client for the OneSignal REST API to send notifications and in-app messages. | OneSignal | 53 |
-| [TooGoodToGo-CLI](https://github.com/peterschwps/TooGoodToGo-CLI) | Command-line client for Too Good To Go that automates the full checkout process. | peterschwps | 36 |
+| [TooGoodToGo-CLI](https://github.com/peterschwps/TooGoodToGo-CLI) | Command-line client for Too Good To Go that automates the full checkout process. | peterschwps | 37 |
 | [noupload](https://github.com/shockz09/noupload) | Browser-based PDF, image, audio and QR tools that process files locally without uploading them. | shockz09 | 25 |
 | [prajwalsouza.github.io](https://github.com/prajwalsouza/prajwalsouza.github.io) |  | prajwalsouza | 21 |
 | [iterion](https://github.com/iterion-cloud/iterion) 🆕 | Build, run and orchestrate agentic AI workflows. | iterion-cloud | 2 |

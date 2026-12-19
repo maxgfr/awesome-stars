@@ -14,9 +14,20 @@ ai-features: categorize,describe,digest
 
 # Searchable website, deployed to GitHub Pages by the workflow
 site-dir: docs
+# Index SKILL.md paths for agents and the website, reusing cached Git trees.
+skill-scan-limit: 150
 site-url: https://maxgfr.github.io/awesome-stars/
 
 footer: |
+  ## Search from an agent
+
+  Start with [llms.txt](docs/llms.txt) or browse [repositories with detected skills](docs/skills.md).
+  With Node.js 22+ you can query the checkout directly and get ranked JSON results.
+
+  ```sh
+  node docs/search.mjs "skills de design" --skills --limit 5
+  ```
+
   ## ⭐ Make your own
 
   This list is built by [starsmith](https://github.com/maxgfr/starsmith). To get yours, add this

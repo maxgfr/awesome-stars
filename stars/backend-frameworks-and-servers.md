@@ -125,7 +125,7 @@
 | [partykit](https://github.com/partykit/partykit) | Toolkit for building multiplayer apps with real-time collaboration on edge backends using Durable Objects. | partykit | 5.8k |
 | [Haraka](https://github.com/haraka/Haraka) | Fast, extensible, event-driven SMTP server written in Node.js. | haraka | 5.7k |
 | [h3](https://github.com/h3js/h3) | Minimal, portable HTTP framework for building high-performance web servers in TypeScript. | h3js | 5.6k |
-| [epic-stack](https://github.com/epicweb-dev/epic-stack) | Full-stack Remix starter app with foundational tooling and configuration preset for new projects. | epicweb-dev | 5.5k |
+| [epic-stack](https://github.com/epicweb-dev/epic-stack) | Full-stack Remix starter app with foundational tooling and configuration preset for new projects. | epicweb-dev | 5.6k |
 | [body-parser](https://github.com/expressjs/body-parser) | Node.js middleware for parsing request bodies, such as JSON and URL-encoded data, in Express applications. | expressjs | 5.5k |
 | [oak](https://github.com/oakserver/oak) 🗄️ | Unmaintained middleware framework for handling HTTP on Deno, Node, Bun, and Cloudflare Workers. | oakserver | 5.4k |
 | [firebase-js-sdk](https://github.com/firebase/firebase-js-sdk) | Official JavaScript SDK for Firebase services including authentication, database, and messaging. | firebase | 5.2k |
@@ -137,8 +137,8 @@
 | [examples](https://github.com/actix/examples) | Collection of example projects showing how to use the Actix Web ecosystem in Rust. | actix | 4k |
 | [amqplib](https://github.com/amqp-node/amqplib) | AMQP 0-9-1 client library for Node.js, used to work with RabbitMQ message brokers. | amqp-node | 3.8k |
 | [bknd](https://github.com/bknd-io/bknd) | Lightweight backend-as-a-service alternative to Firebase and Supabase that runs on many platforms. | bknd-io | 3.8k |
-| [fast-json-stringify](https://github.com/fastify/fast-json-stringify) | Fast JSON serializer that generates stringify functions from a JSON Schema to shape output. | fastify | 3.7k |
 | [rust](https://github.com/laravel/rust) 🆕 | Full-stack web framework written in Rust for building ambitious web applications. | laravel | 3.7k |
+| [fast-json-stringify](https://github.com/fastify/fast-json-stringify) | Fast JSON serializer that generates stringify functions from a JSON Schema to shape output. | fastify | 3.7k |
 | [node-rate-limiter-flexible](https://github.com/animir/node-rate-limiter-flexible) | Atomic and non-atomic counters and rate limiting tools for limiting resource access at scale. | animir | 3.6k |
 | [deepkit](https://github.com/marcj/deepkit) | Modular TypeScript framework with dependency injection, aimed at high-performance enterprise applications. | marcj | 3.5k |
 | [bull-board](https://github.com/felixmosh/bull-board) | Web UI for inspecting and managing background job queues built with BullMQ and Redis. | felixmosh | 3.5k |
@@ -180,17 +180,17 @@
 | [souin](https://github.com/darkweak/souin) | RFC-compliant HTTP cache system that works with Caddy, Traefik, and several Go frameworks. | darkweak | 1k |
 | [express-openapi-validator](https://github.com/cdimascio/express-openapi-validator) | Express middleware validating requests, responses, and security against OpenAPI 3 specifications. | cdimascio | 1k |
 | [cqrs](https://github.com/nestjs/cqrs) | Lightweight CQRS module for the NestJS framework to handle commands, queries, and events. | nestjs | 949 |
-| [passport-saml](https://github.com/node-saml/passport-saml) | Passport authentication strategy for SAML 2.0 single sign-on in Node.js applications. | node-saml | 880 |
-| [vhost](https://github.com/expressjs/vhost) | Express middleware for hosting multiple virtual domains on one server. | expressjs | 765 |
+| [passport-saml](https://github.com/node-saml/passport-saml) | Passport authentication strategy for SAML 2.0 single sign-on in Node.js applications. | node-saml | 881 |
+| [vhost](https://github.com/expressjs/vhost) | Express middleware for hosting multiple virtual domains on one server. | expressjs | 766 |
 | [graphql-query-complexity](https://github.com/slicknode/graphql-query-complexity) | Library that calculates and validates GraphQL query complexity to prevent denial-of-service attacks. | slicknode | 748 |
 | [federation](https://github.com/apollographql/federation) | Apollo gateway framework for combining multiple GraphQL services into a single data graph. | apollographql | 730 |
-| [jayson](https://github.com/tedeh/jayson) | JSON-RPC 2.0 and 1.0 client and server library for Node.js. | tedeh | 728 |
+| [jayson](https://github.com/tedeh/jayson) | JSON-RPC 2.0 and 1.0 client and server library for Node.js. | tedeh | 729 |
 | [nestjs-i18n](https://github.com/toonvanstrijp/nestjs-i18n) | Internationalization (i18n) module for NestJS applications. | toonvanstrijp | 720 |
 | [pino-http](https://github.com/pinojs/pino-http) | High-speed HTTP request logger for Node.js built on the Pino logging library. | pinojs | 706 |
 | [nestjs-prometheus](https://github.com/willsoto/nestjs-prometheus) | NestJS module that exposes Prometheus metrics from NestJS applications. | willsoto | 682 |
 | [limits](https://github.com/alisaifee/limits) | Python rate limiting library with multiple strategies and storage backends such as Redis and Memcached. | alisaifee | 660 |
-| [method-override](https://github.com/expressjs/method-override) | Express middleware that overrides HTTP verbs, such as using PUT or DELETE from clients that cannot send them. | expressjs | 627 |
-| [inversify-express-utils](https://github.com/inversify/inversify-express-utils) | Utilities for building Express applications with InversifyJS dependency injection. | inversify | 603 |
+| [method-override](https://github.com/expressjs/method-override) | Express middleware that overrides HTTP verbs, such as using PUT or DELETE from clients that cannot send them. | expressjs | 628 |
+| [inversify-express-utils](https://github.com/inversify/inversify-express-utils) | Utilities for building Express applications with InversifyJS dependency injection. | inversify | 604 |
 | [config](https://github.com/nestjs/config) | Configuration module for NestJS applications that loads and validates environment settings. | nestjs | 594 |
 | [next-runtime](https://github.com/smeijer/next-runtime) | Helpers for handling POST requests, file uploads and API requests in Next.js getServerSideProps. | smeijer | 582 |
 | [laracart](https://github.com/lukepolo/laracart) | Laravel shopping cart package with support for coupons, discounts, and taxation. | lukepolo | 580 |
@@ -204,7 +204,7 @@
 | [FormSG](https://github.com/opengovsg/FormSG) | Form builder for Singapore government agencies to create and manage online forms. | opengovsg | 375 |
 | [slash-create](https://github.com/Snazzah/slash-create) | Library for creating and handling Discord slash commands and message components. | Snazzah | 365 |
 | [serve](https://github.com/syntaqx/serve) | Static HTTP file server that can be run from any directory with a single command. | syntaqx | 357 |
-| [relayer](https://github.com/fiatjaf/relayer) | Framework for building Nostr relay servers in Go. | fiatjaf | 345 |
+| [relayer](https://github.com/fiatjaf/relayer) | Framework for building Nostr relay servers in Go. | fiatjaf | 346 |
 | [supertokens-node](https://github.com/supertokens/supertokens-node) | Node.js SDK for connecting an application to the SuperTokens core. | supertokens | 330 |
 | [next-http-proxy-middleware](https://github.com/stegano/next-http-proxy-middleware) | HTTP proxy middleware for Next.js API routes. | stegano | 269 |
 | [python](https://github.com/mautrix/python) | Python 3 asyncio framework for building Matrix clients and appservices. | mautrix | 252 |

@@ -11,7 +11,7 @@
 | [FiraCode](https://github.com/tonsky/FiraCode) | Free monospaced font for programming with ligatures for common code operators. | tonsky | 82.2k |
 | [nerd-fonts](https://github.com/ryanoasis/nerd-fonts) | Collection of programming fonts patched with icons from popular icon sets, for terminals and editors. | ryanoasis | 65.5k |
 | [penpot](https://github.com/penpot/penpot) | Open-source design and prototyping platform for product teams, built with ClojureScript. | penpot | 63.6k |
-| [upscayl](https://github.com/upscayl/upscayl) | Free, open-source AI tool for upscaling images on Linux, macOS and Windows. | upscayl | 54.5k |
+| [upscayl](https://github.com/upscayl/upscayl) | Free, open-source AI tool for upscaling images on Linux, macOS and Windows. | upscayl | 54.6k |
 | [supervision](https://github.com/roboflow/supervision) | Python library of reusable computer vision tools for detections, datasets, and annotations. | roboflow | 52.1k |
 | [photoprism](https://github.com/photoprism/photoprism) | AI-powered photo management app for private, self-hosted organization and search of photo libraries. | photoprism | 40.6k |
 | [OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) | Python tool that adds an OCR text layer to scanned PDFs so they become searchable. | ocrmypdf | 35.6k |
@@ -77,7 +77,7 @@
 | [logo-soup](https://github.com/sanity-labs/logo-soup) | Tool that normalizes and harmonizes logo visuals for consistent display. | sanity-labs | 436 |
 | [unpic](https://github.com/ascorbic/unpic) | Universal translator for image CDN URLs, converting transformation options between providers. | ascorbic | 431 |
 | [librsvg](https://github.com/GNOME/librsvg) | Read-only mirror of a Rust library for rendering SVG documents, maintained by GNOME. | GNOME | 412 |
-| [svg2roughjs](https://github.com/fskpf/svg2roughjs) | Converts SVG images into sketchy, hand-drawn-style graphics using RoughJS. | fskpf | 226 |
+| [svg2roughjs](https://github.com/fskpf/svg2roughjs) | Converts SVG images into sketchy, hand-drawn-style graphics using RoughJS. | fskpf | 227 |
 | [optimizt](https://github.com/343dev/optimizt) | Command-line tool that optimizes images, compressing formats such as AVIF, GIF, and WebP. | 343dev | 186 |
 | [poppler_mirror](https://github.com/tsdgeos/poppler_mirror) | Mirror of the Poppler PDF rendering library with unofficial CI configuration files. | tsdgeos | 65 |
 | [javascript](https://github.com/image-charts/javascript) | Official JavaScript and Node.js client for generating chart images through the Image-Charts API. | image-charts | 46 |

@@ -8,7 +8,7 @@
 | [rust](https://github.com/rust-lang/rust) | Source code for the Rust programming language, including its compiler and standard library. | rust-lang | 122k |
 | [TypeScript](https://github.com/microsoft/TypeScript) | Typed superset of JavaScript that compiles to plain JavaScript, with a static type checker. | microsoft | 112k |
 | [java-design-patterns](https://github.com/iluwatar/java-design-patterns) | Collection of design patterns implemented in Java, with explanations and code snippets. | iluwatar | 95k |
-| [cpython](https://github.com/python/cpython) | Reference implementation of the Python programming language and its standard library. | python | 76.8k |
+| [cpython](https://github.com/python/cpython) | Reference implementation of the Python programming language and its standard library. | python | 76.9k |
 | [protobuf](https://github.com/protocolbuffers/protobuf) | Google's language-neutral mechanism for serializing structured data, with compiler and runtime libraries. | protocolbuffers | 72.2k |
 | [swift](https://github.com/swiftlang/swift) | Source code for the Swift programming language, including its compiler and standard library. | swiftlang | 70.7k |
 | [php-src](https://github.com/php/php-src) | The source code of the PHP interpreter, which runs the PHP scripting language. | php | 42k |
@@ -43,7 +43,7 @@
 | [mquickjs](https://github.com/bellard/mquickjs) | Public repository of the Micro QuickJS JavaScript engine. | bellard | 6.3k |
 | [uniffi-rs](https://github.com/mozilla/uniffi-rs) | Generator that produces foreign-language bindings for Rust crates across multiple languages. | mozilla | 5.2k |
 | [dhall-lang](https://github.com/dhall-lang/dhall-lang) | Specification and documentation for Dhall, a language for maintainable configuration files. | dhall-lang | 4.5k |
-| [verus](https://github.com/verus-lang/verus) | Verification system for Rust that lets developers prove correctness of low-level systems code. | verus-lang | 4.3k |
+| [verus](https://github.com/verus-lang/verus) | Verification system for Rust that lets developers prove correctness of low-level systems code. | verus-lang | 4.4k |
 | [isolated-vm](https://github.com/laverdet/isolated-vm) | Node.js library for running secure, isolated JavaScript environments with V8 isolates. | laverdet | 3k |
 | [numbat](https://github.com/sharkdp/numbat) | Statically typed language for scientific computation with first-class physical dimensions and units. | sharkdp | 2.9k |
 | [catala](https://github.com/CatalaLang/catala) | Programming language for writing law specifications in a literate style, with legislative texts. | CatalaLang | 2.5k |
@@ -52,6 +52,6 @@
 | [wasmer-sdk](https://github.com/wasmerio/wasmer-sdk) | SDK for running WebAssembly-based sandboxes from Node.js and browsers as an npm package. | wasmerio | 1.3k |
 | [r-source](https://github.com/wch/r-source) | Read-only mirror of the R source code, updated hourly from the official R project SVN. | wch | 1.3k |
 | [lr](https://github.com/lezer-parser/lr) 🗄️ | Incremental parsing system for building parsers that update efficiently as documents change. | lezer-parser | 686 |
-| [publicodes](https://github.com/publicodes/publicodes) | Language for writing algorithms of public interest, used for simulation and modelling. | publicodes | 212 |
+| [publicodes](https://github.com/publicodes/publicodes) | Language for writing algorithms of public interest, used for simulation and modelling. | publicodes | 213 |
 
 **Legend:** 🗄️ archived · 🆕 starred in the last 30 days
