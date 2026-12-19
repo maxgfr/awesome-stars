@@ -125,13 +125,15 @@ async function main() {
     options: {
       limit: { type: "string", default: "10" },
       source: { type: "string" },
+      recent: { type: "boolean" },
       skills: { type: "boolean" },
       help: { type: "boolean", short: "h" },
     },
     allowPositionals: true,
   });
   const query = positionals.join(" ").trim();
-  const usage = 'node search.mjs "design skills" [--skills] [--limit 10] [--source path-or-https-url]';
+  const usage =
+    'node search.mjs "design skills" [--skills] [--recent] [--limit 10] [--source path-or-https-url]';
   if (values.help) return console.log(usage);
   const limit = Number(values.limit);
   if (!query || !Number.isInteger(limit) || limit < 1 || limit > 100) throw Error(usage);
@@ -145,6 +147,7 @@ async function main() {
     data = JSON.parse(await readFile(source, "utf8"));
   }
   const hits = createSearch(data.repos)(query, values.skills);
+  if (values.recent) hits.sort((a, b) => b.repo.starredAt.localeCompare(a.repo.starredAt));
   const results = hits.slice(0, limit).map(({ repo, matched, skills }) => ({
     name: repo.name,
     url: repo.url,
@@ -152,6 +155,9 @@ async function main() {
     language: repo.language,
     stars: repo.stars,
     archived: repo.archived,
+    starredAt: repo.starredAt,
+    pushedAt: repo.pushedAt,
+    ...(repo.skillsStale && { skillsStale: true }),
     matched,
     skills,
     ...(repo.skillsPartial && { skillsPartial: true }),

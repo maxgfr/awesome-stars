@@ -22,13 +22,16 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
-      # Options live in .github/starsmith.yml. The AI turns on once the repository has an
-      # AI_PROVIDER variable (openai, anthropic, google, mistral, openrouter) and an AI_API_KEY
-      # secret; until then the list is built without it.
+      # No provider or API key. Keep fresh stars, metadata and skill paths even without enrichment.
       - uses: maxgfr/starsmith@v1
-        with:
-          ai-provider: ${{ vars.AI_PROVIDER }}
-          ai-api-key: ${{ secrets.AI_API_KEY }}
+        id: catalog
+      - name: Check public catalog and search index
+        run: |
+          node -e 'const c = require("./docs/stars.json")
+            if (c.user !== "maxgfr" || !c.total || c.total !== c.repos.length || !c.repos.some(r => r.skills?.length)) throw Error("Incomplete index")'
+          node docs/search.mjs "design" --skills --limit 3 > "$RUNNER_TEMP/design.json"
+          node -e 'if (!require(process.argv[1]).results.length) process.exit(1)' "$RUNNER_TEMP/design.json"
+          echo "Catalog updated with ${{ steps.catalog.outputs.total }} public repositories. No paid enrichment." >> "$GITHUB_STEP_SUMMARY"
       # The searchable site starsmith wrote in docs/, served at https://maxgfr.github.io/awesome-stars/
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5

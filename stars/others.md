@@ -23,7 +23,7 @@
 | [realworld](https://github.com/realworld-apps/realworld) | Fullstack demo application implementing the same Medium.com-style blog across many frontend and backend stacks. | realworld-apps | 84.5k |
 | [Ventoy](https://github.com/ventoy/Ventoy) | Tool for creating bootable USB drives by copying ISO, WIM and other image files to them. | ventoy | 82.1k |
 | [system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | Leaked system prompts of ChatGPT, Claude, Gemini and other AI chatbots and coding tools. | asgeirtj | 74.9k |
-| [gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | Browser-based 3D globe that displays live open-source flight tracking and geospatial data. | bilawalsidhu | 69.7k |
+| [gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | Browser-based 3D globe that displays live open-source flight tracking and geospatial data. | bilawalsidhu | 69.8k |
 | [DeepTutor](https://github.com/HKUDS/DeepTutor) | DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info | HKUDS | 68.3k |
 | [Strata](https://github.com/Niko1221/Strata) 🆕 | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. | Niko1221 | 66.3k |
 | [Win11Debloat](https://github.com/Raphire/Win11Debloat) | PowerShell script that removes preinstalled apps, disables telemetry and applies other Windows customizations. | Raphire | 66.2k |
@@ -175,7 +175,7 @@
 | [whoogle-search](https://github.com/benbusby/whoogle-search) 🗄️ | Self-hosted, ad-free, privacy-respecting metasearch engine. | benbusby | 11.5k |
 | [mautic](https://github.com/mautic/mautic) | Open source marketing automation platform for email campaigns and digital experiences. | mautic | 11.3k |
 | [skills](https://github.com/android/skills) | Agent skills for Android development. | android | 11.1k |
-| [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) 🆕 | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. | gary23w | 10.8k |
+| [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) 🆕 | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. | gary23w | 10.9k |
 | [copilot-sdk](https://github.com/microsoft/copilot-sdk) | Multi-platform SDK for integrating the GitHub Copilot agent into applications and services. | microsoft | 10.8k |
 | [invoiceninja](https://github.com/invoiceninja/invoiceninja) | Source-available app for invoices, quotes, projects and time tracking, built with Laravel. | invoiceninja | 10.8k |
 | [dashbeam](https://github.com/tonyantony300/dashbeam) | Peer-to-peer app for sharing files between nearby devices over the iroh network. | tonyantony300 | 10.5k |
@@ -305,7 +305,7 @@
 | [google-analytics-mcp](https://github.com/googleanalytics/google-analytics-mcp) | MCP server for Google Analytics. Lets AI assistants like Gemini and Claude query Google Analytics reports, realtime data, and account/property info via the Admin and Data APIs. Runs locally (stdio) or as a multi-tenant HTTP server with OAuth. | googleanalytics | 4k |
 | [BrowserBox](https://github.com/BrowserBox/BrowserBox) | Self-hosted remote browser isolation (RBI) that runs Chromium on your servers and streams sessions to any web browser. Commercial; 14-day evaluation. | BrowserBox | 3.9k |
 | [LimeSurvey](https://github.com/LimeSurvey/LimeSurvey) | 🔥 LimeSurvey – A powerful, open-source survey platform. A free alternative to SurveyMonkey, Typeform, Qualtrics, and Google Forms, making it simple to create online surveys and forms with unmatched flexibility. Download at https://community.limesurvey.org | LimeSurvey | 3.8k |
-| [steamac](https://github.com/fxgl/steamac) 🆕 | Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound | fxgl | 3.7k |
+| [steamac](https://github.com/fxgl/steamac) 🆕 | Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound | fxgl | 3.8k |
 | [desmume](https://github.com/TASEmulators/desmume) | Nintendo DS emulator written in C++. | TASEmulators | 3.7k |
 | [ServiceWorker](https://github.com/w3c/ServiceWorker) | Specification for Service Workers, which are scripts that intercept and handle network requests in the background. | w3c | 3.6k |
 | [helpdesk](https://github.com/frappe/helpdesk) | Open source customer service and helpdesk software built on the Frappe framework. | frappe | 3.6k |

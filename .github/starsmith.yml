@@ -7,10 +7,12 @@ description: >-
 
 group-by: ai-category
 badges: archived,stale,new
-recent-count: 15
+recent-count: 30
 
 ai: true
-ai-features: categorize,describe,digest
+# Keep verified cached annotations. New stars always use their current GitHub metadata.
+ai-features: categorize,describe
+ai-max-calls: 0
 
 # Searchable website, deployed to GitHub Pages by the workflow
 site-dir: docs

@@ -6,14 +6,6 @@
 
 **[🔎 Search all 4,621 stars](https://maxgfr.github.io/awesome-stars/)** · [llms.txt](https://maxgfr.github.io/awesome-stars/llms.txt)
 
-## ✨ Digest
-
-The stars lean heavily toward **AI agent tooling**, from the headless modeling server forma to agent skill bundles like awesome-gamedev-agent-skills and the video editor video-use. A second cluster is **Rust cryptography and systems**, with RustCrypto's signature, KEM, and AEAD crates alongside libcrux and BLAKE3, reflecting a focus on formally verified, pure-Rust primitives.
-
-Rounding out the list are **developer quality tools** like detekt, tflint, and golangci-lint, plus **security and pentesting** projects such as feroxbuster and ARTEX, and a playful streak of Android gaming emulation via Winlator and Delta.
-
-<sub>Written by AI from the 82 repositories starred in the last 30 days.</sub>
-
 ## 🆕 Recently starred
 
 - `2026-12-19` [anthropics/rattle](https://github.com/anthropics/rattle)
@@ -31,6 +23,21 @@ Rounding out the list are **developer quality tools** like detekt, tflint, and g
 - `2026-12-15` [ExistentialAudio/BlackHole](https://github.com/ExistentialAudio/BlackHole) — BlackHole is a modern macOS audio loopback driver that allows applications to pass audio to other applications with zero additional latency.
 - `2026-12-15` [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — Autonomous Hacking Agent for Red Team
 - `2026-12-15` [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
+- `2026-12-15` [marsidev/react-turnstile](https://github.com/marsidev/react-turnstile) — Cloudflare Turnstile integration for React.
+- `2026-12-14` [heydamir/unslop](https://github.com/heydamir/unslop) — A Claude skill that turns vibecoded, AI-looking UI into a designed interface
+- `2026-12-11` [builtbybel/Flyoobe](https://github.com/builtbybel/Flyoobe) — Flyoobe is the Control Panel for setting up Windows
+- `2026-12-08` [microsoft/FreeHand](https://github.com/microsoft/FreeHand) — The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.
+- `2026-12-08` [hyper-elements/hyper-elements](https://github.com/hyper-elements/hyper-elements) — React components for emails, web pages, PDFs and images, plus a local JavaScript library and CLI to check existing HTML emails and preview Outlook, Gmail and Apple Mail. No React required for HTML email testing.
+- `2026-12-08` [fxgl/steamac](https://github.com/fxgl/steamac) — Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound
+- `2026-12-07` [Niko1221/Strata](https://github.com/Niko1221/Strata) — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+- `2026-12-07` [sitespeedio/sitespeed.io](https://github.com/sitespeedio/sitespeed.io) — sitespeed.io is an open-source tool for comprehensive web performance analysis, enabling you to test, monitor, and optimize your website’s speed using real browsers in various environments.
+- `2026-12-06` [crmne/spotifast](https://github.com/crmne/spotifast) — Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows.
+- `2026-12-06` [google/osv-scanner-action](https://github.com/google/osv-scanner-action)
+- `2026-12-05` [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
+- `2026-12-05` [detekt/detekt](https://github.com/detekt/detekt) — Static code analysis for Kotlin that detects code smells and enforces quality rules via a Gradle plugin.
+- `2026-12-05` [terraform-linters/tflint](https://github.com/terraform-linters/tflint) — Pluggable linter for Terraform code that checks for errors and best-practice violations.
+- `2026-12-05` [golangci/golangci-lint](https://github.com/golangci/golangci-lint) — Fast runner that executes many Go linters in parallel, for use in local development and CI.
+- `2026-12-05` [realm/SwiftLint](https://github.com/realm/SwiftLint) — Linter that enforces Swift style and conventions across Swift source code.
 
 ## 📊 Stats
 
@@ -318,7 +325,7 @@ xychart-beta
 |---|---|---|---:|
 | [rea](https://github.com/morluto/rea) | Reverse engineering tool for analyzing app behavior and native binaries, with AI agent skills. | morluto | 505k |
 | [Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | Open-source script for activating Windows and Office using HWID, Ohook, TSforge and KMS methods. | massgravel | 204k |
-| [sherlock](https://github.com/sherlock-project/sherlock) | Command-line tool that searches for a username across many social networks to find matching accounts. | sherlock-project | 123k |
+| [sherlock](https://github.com/sherlock-project/sherlock) | Command-line tool that searches for a username across many social networks to find matching accounts. | sherlock-project | 124k |
 | [ghidra](https://github.com/NationalSecurityAgency/ghidra) | Software reverse engineering framework for disassembly, decompilation, and software analysis. | NationalSecurityAgency | 103k |
 | [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | Reference list of payloads, bypass techniques, and cheatsheets for web application security testing. | swisskyrepo | 83.7k |
 
