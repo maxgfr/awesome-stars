@@ -15,10 +15,10 @@
 | [material-ui](https://github.com/mui/material-ui) | React component library implementing Google's Material Design, with a design system for UIs. | mui | 99.5k |
 | [tailwindcss](https://github.com/tailwindlabs/tailwindcss) | Utility-first CSS framework for building custom user interfaces quickly with prebuilt classes. | tailwindlabs | 99.2k |
 | [storybook](https://github.com/storybookjs/storybook) | Tool for building, documenting, and testing UI components in isolation. | storybookjs | 92k |
-| [svelte](https://github.com/sveltejs/svelte) | Compiler that turns component templates into optimized JavaScript for building user interfaces. | sveltejs | 90.2k |
+| [svelte](https://github.com/sveltejs/svelte) | Compiler that turns component templates into optimized JavaScript for building user interfaces. | sveltejs | 90.3k |
 | [imgui](https://github.com/ocornut/imgui) | Bloat-free immediate-mode graphical user interface library for C++ with minimal dependencies. | ocornut | 77.5k |
 | [Font-Awesome](https://github.com/FortAwesome/Font-Awesome) | Icon toolkit providing SVG, font and CSS icons for websites and applications. | FortAwesome | 77.1k |
-| [anime](https://github.com/juliangarnier/anime) | JavaScript library for animating CSS properties, SVG, DOM attributes and JavaScript objects. | juliangarnier | 76.1k |
+| [anime](https://github.com/juliangarnier/anime) | JavaScript library for animating CSS properties, SVG, DOM attributes and JavaScript objects. | juliangarnier | 76.2k |
 | [reveal.js](https://github.com/hakimel/reveal.js) | HTML framework for creating presentations and slideshows in the browser. | hakimel | 72.8k |
 | [echarts](https://github.com/apache/echarts) | Interactive charting and data visualization library for browsers, using canvas and SVG rendering. | apache | 68k |
 | [Chart.js](https://github.com/chartjs/Chart.js) | JavaScript library for drawing simple, responsive HTML5 charts on the canvas element. | chartjs | 67.9k |
@@ -31,7 +31,7 @@
 | [ionic-framework](https://github.com/ionic-team/ionic-framework) | Cross-platform UI toolkit for building iOS, Android and progressive web apps with web technologies. | ionic-team | 52.8k |
 | [tldraw](https://github.com/tldraw/tldraw) | SDK for building infinite canvas applications with collaborative drawing and diagramming in React. | tldraw | 51.9k |
 | [pretext](https://github.com/chenglou/pretext) | Library for fast, accurate text measurement and layout, including line breaking and occlusion. | chenglou | 51.2k |
-| [query](https://github.com/TanStack/query) | Asynchronous state management and data fetching library for TypeScript, JavaScript, and popular frameworks. | TanStack | 50.7k |
+| [query](https://github.com/TanStack/query) | Asynchronous state management and data fetching library for TypeScript, JavaScript, and popular frameworks. | TanStack | 50.8k |
 | [bulma](https://github.com/jgthms/bulma) | Flexbox-based CSS framework for building responsive, modern web layouts. | jgthms | 50k |
 | [htmx](https://github.com/bigskysoftware/htmx) | JavaScript library that extends HTML with attributes for AJAX, transitions, and hypermedia-driven interactions. | bigskysoftware | 49.7k |
 | [Leaflet](https://github.com/Leaflet/Leaflet) | JavaScript library for building interactive maps in the browser. | Leaflet | 46.1k |
@@ -56,7 +56,7 @@
 | [floating-ui](https://github.com/floating-ui/floating-ui) | JavaScript library for positioning floating elements such as tooltips, dropdowns, and popovers. | floating-ui | 33k |
 | [egui](https://github.com/emilk/egui) | Immediate mode GUI library for Rust that runs on both native platforms and the web. | emilk | 32.9k |
 | [yew](https://github.com/yewstack/yew) | Rust framework compiled to WebAssembly for building reliable, efficient web applications. | yewstack | 32.9k |
-| [GSAP](https://github.com/greensock/GSAP) | JavaScript library for high-performance animation of DOM, SVG, canvas and other JavaScript objects. | greensock | 32.5k |
+| [GSAP](https://github.com/greensock/GSAP) | JavaScript library for high-performance animation of DOM, SVG, canvas and other JavaScript objects. | greensock | 32.6k |
 | [swr](https://github.com/vercel/swr) | React Hooks library for remote data fetching with caching, revalidation, and related features. | vercel | 32.5k |
 | [mantine](https://github.com/mantinedev/mantine) | A fully featured React components library with hooks and dark theme support. | mantinedev | 32.1k |
 | [alpine](https://github.com/alpinejs/alpine) | Minimal JavaScript framework for adding interactive behaviour to HTML markup. | alpinejs | 32.1k |
@@ -126,10 +126,10 @@
 | [plate](https://github.com/udecode/plate) | Rich-text editor with AI features built on Slate and shadcn/ui for React applications. | udecode | 16.7k |
 | [filepond](https://github.com/pqina/filepond) | JavaScript library for flexible drag-and-drop file uploads with image processing plugins. | pqina | 16.4k |
 | [tinymce](https://github.com/tinymce/tinymce) | Rich text editor library for JavaScript, with integrations for React, Vue and Angular. | tinymce | 16.3k |
-| [react-spectrum](https://github.com/adobe/react-spectrum) | Libraries and tools for building adaptive, accessible React user interfaces with ARIA support. | adobe | 16.1k |
+| [react-spectrum](https://github.com/adobe/react-spectrum) | Libraries and tools for building adaptive, accessible React user interfaces with ARIA support. | adobe | 16.2k |
 | [react-native-maps](https://github.com/react-native-maps/react-native-maps) | React Native MapView component for iOS and Android apps, with Google Maps support. | react-native-maps | 16k |
-| [react-markdown](https://github.com/remarkjs/react-markdown) | React component for rendering Markdown safely using the remark and unified ecosystem. | remarkjs | 16k |
 | [react-jsonschema-form](https://github.com/rjsf-team/react-jsonschema-form) | React component for generating web forms from JSON Schema definitions. | rjsf-team | 16k |
+| [react-markdown](https://github.com/remarkjs/react-markdown) | React component for rendering Markdown safely using the remark and unified ecosystem. | remarkjs | 16k |
 | [ag-grid](https://github.com/ag-grid/ag-grid) | Data table component for enterprise apps, supporting React, Angular, Vue and plain JavaScript. | ag-grid | 15.7k |
 | [router](https://github.com/TanStack/router) | Client-first, type-safe router and full-stack framework for React and other web frameworks. | TanStack | 15.5k |
 | [SuperTinyIcons](https://github.com/edent/SuperTinyIcons) | Collection of under 1KB SVG icons of popular website and app logos. | edent | 15.4k |
@@ -151,11 +151,12 @@
 | [react-content-loader](https://github.com/danilowoz/react-content-loader) | SVG-based React component for creating skeleton loading placeholders. | danilowoz | 14k |
 | [shiki](https://github.com/shikijs/shiki) | Syntax highlighter using TextMate grammars to produce accurate, themed code highlighting. | shikijs | 14k |
 | [fresh](https://github.com/freshframework/fresh) | Web framework for Deno that renders pages on the server using Preact and TypeScript. | freshframework | 13.8k |
-| [sonner](https://github.com/emilkowalski/sonner) | Opinionated toast notification component for React applications. | emilkowalski | 13.5k |
+| [sonner](https://github.com/emilkowalski/sonner) | Opinionated toast notification component for React applications. | emilkowalski | 13.6k |
 | [TW-Elements](https://github.com/mdbootstrap/TW-Elements) | Free, MIT-licensed collection of Tailwind CSS components, sections and templates. | mdbootstrap | 13.2k |
 | [core](https://github.com/stenciljs/core) | Toolchain for building reusable web components in TypeScript that compile to React, Angular, Vue, and others. | stenciljs | 13.2k |
 | [css](https://github.com/primer/css) | CSS implementation of Primer, GitHub's design system, for building consistent web interfaces. | primer | 13.1k |
 | [pragmatic-drag-and-drop](https://github.com/atlassian/pragmatic-drag-and-drop) | Lightweight drag and drop toolkit for building sortable and drop-target interfaces on any stack. | atlassian | 12.8k |
+| [rune](https://github.com/anomalyco/rune) | Native user interface framework written in Rust. | anomalyco | 12.8k |
 | [openlayers](https://github.com/openlayers/openlayers) | JavaScript library for rendering interactive maps and geospatial data in web browsers. | openlayers | 12.7k |
 | [react-icons](https://github.com/react-icons/react-icons) | Collection of popular icon packs exported as SVG React components. | react-icons | 12.7k |
 | [wp-calypso](https://github.com/Automattic/wp-calypso) | JavaScript and API codebase for the WordPress.com web application. | Automattic | 12.6k |
@@ -165,7 +166,6 @@
 | [bloc](https://github.com/felangel/bloc) | Predictable state management library for Dart, including AngularDart and Dart web applications. | felangel | 12.5k |
 | [evergreen](https://github.com/segmentio/evergreen) | React UI component library and design system developed by Segment. | segmentio | 12.4k |
 | [linaria](https://github.com/callstack/linaria) | Zero-runtime CSS-in-JS library for React that extracts styles at build time. | callstack | 12.4k |
-| [rune](https://github.com/anomalyco/rune) | Native user interface framework written in Rust. | anomalyco | 12.3k |
 | [downshift](https://github.com/downshift-js/downshift) | Set of accessible React primitives for building autocomplete, combobox, and select dropdown components. | downshift-js | 12.3k |
 | [hyperui](https://github.com/markmead/hyperui) | Free Tailwind CSS v4 component library for building accessible web interfaces. | markmead | 12.3k |
 | [giscus](https://github.com/giscus/giscus) | Commenting system for websites that stores comments in GitHub Discussions. | giscus | 12.3k |
@@ -221,8 +221,8 @@
 | [next-seo](https://github.com/garmeeh/next-seo) | Plugin for managing SEO meta tags and JSON-LD structured data in Next.js projects. | garmeeh | 8.5k |
 | [react-map-gl](https://github.com/visgl/react-map-gl) | React wrapper around Mapbox GL JS providing a declarative API for interactive map components. | visgl | 8.5k |
 | [model-viewer](https://github.com/google/model-viewer) | Web component for displaying interactive 3D models and augmented reality views of glTF and GLB files. | google | 8.4k |
-| [react-datepicker](https://github.com/Hacker0x01/react-datepicker) | Reusable date picker component for React applications. | Hacker0x01 | 8.4k |
 | [icons](https://github.com/pqoqubbw/icons) | Collection of animated icons, implemented in TypeScript. | pqoqubbw | 8.4k |
+| [react-datepicker](https://github.com/Hacker0x01/react-datepicker) | Reusable date picker component for React applications. | Hacker0x01 | 8.4k |
 | [grommet](https://github.com/grommet/grommet) | React framework with accessible, responsive, themeable components for building user interfaces. | grommet | 8.4k |
 | [beautiful-react-hooks](https://github.com/antonioru/beautiful-react-hooks) | Collection of React hooks for speeding up component and hook development. | antonioru | 8.3k |
 | [nativewind](https://github.com/nativewind/nativewind) | Utility-first styling library that brings Tailwind CSS to React Native and React Native Web apps. | nativewind | 8.1k |
@@ -257,8 +257,8 @@
 | [tailwindcss-typography](https://github.com/tailwindlabs/tailwindcss-typography) | Tailwind CSS plugin that adds typographic defaults to HTML content you do not control. | tailwindlabs | 6.5k |
 | [react-virtuoso](https://github.com/petyosi/react-virtuoso) | Virtual list component for React that renders large lists, feeds and chat views efficiently. | petyosi | 6.5k |
 | [google-map-react](https://github.com/GoogleMapReact/google-map-react) | React library for Google Maps that renders React components as map markers. | GoogleMapReact | 6.5k |
-| [react-konva](https://github.com/konvajs/react-konva) | React components for building interactive canvas graphics and editors with Konva and JSX. | konvajs | 6.5k |
 | [svgl](https://github.com/pheralb/svgl) | Library of SVG logos built with SvelteKit and Tailwind CSS. | pheralb | 6.5k |
+| [react-konva](https://github.com/konvajs/react-konva) | React components for building interactive canvas graphics and editors with Konva and JSX. | konvajs | 6.5k |
 | [Inputmask](https://github.com/RobinHerbots/Inputmask) | jQuery and vanilla JavaScript plugin for input masking of form fields. | RobinHerbots | 6.4k |
 | [sanity](https://github.com/sanity-io/sanity) | Open-source studio for configuring structured content workspaces in React. | sanity-io | 6.4k |
 | [next-themes](https://github.com/pacocoursey/next-themes) | Dark mode library for Next.js that supports system preference and custom themes without flashing. | pacocoursey | 6.4k |
@@ -276,11 +276,11 @@
 | [react-native-modal](https://github.com/react-native-modal/react-native-modal) | Enhanced, animated and customizable modal component for React Native. | react-native-modal | 5.6k |
 | [react-intersection-observer](https://github.com/thebuilder/react-intersection-observer) | React hooks for the Intersection Observer API to detect when elements enter or leave the viewport. | thebuilder | 5.5k |
 | [ark](https://github.com/chakra-ui/ark) | Unstyled, accessible UI component primitives for React, Vue, Solid and Svelte design systems. | chakra-ui | 5.5k |
-| [react-resizable-panels](https://github.com/bvaughn/react-resizable-panels) | React library for resizable panel groups and layouts. | bvaughn | 5.5k |
 | [Libraries.dev](https://github.com/Jakubantalik/Libraries.dev) | Collection of libraries and models for building next-generation user interfaces with motion effects. | Jakubantalik | 5.5k |
+| [react-resizable-panels](https://github.com/bvaughn/react-resizable-panels) | React library for resizable panel groups and layouts. | bvaughn | 5.5k |
+| [animate-ui](https://github.com/imskyleen/animate-ui) | Animated React components built with Motion and Tailwind, installable via the shadcn CLI. | imskyleen | 5.4k |
 | [theme-ui](https://github.com/system-ui/theme-ui) | React design system library for building themeable apps using design tokens and constraint-based layout. | system-ui | 5.4k |
 | [codehike](https://github.com/code-hike/codehike) | Library for building content-rich websites from Markdown and React components. | code-hike | 5.4k |
-| [animate-ui](https://github.com/imskyleen/animate-ui) | Animated React components built with Motion and Tailwind, installable via the shadcn CLI. | imskyleen | 5.4k |
 | [wysiwyg-editor](https://github.com/froala/wysiwyg-editor) | JavaScript WYSIWYG HTML editor for adding rich text editing to web applications. | froala | 5.4k |
 | [gluestack-ui](https://github.com/gluestack/gluestack-ui) | Copy-paste React and React Native component library built with Tailwind CSS via NativeWind. | gluestack | 5.4k |
 | [zag](https://github.com/chakra-ui/zag) | Headless UI components for React, Solid, Vue, Svelte and vanilla JS, built on finite state machines. | chakra-ui | 5.3k |
@@ -445,7 +445,7 @@
 | [next-drupal](https://github.com/chapter-three/next-drupal) | Toolkit for building headless Next.js front ends for Drupal sites with SSG, SSR, and ISR. | chapter-three | 710 |
 | [react-native-image-modal](https://github.com/dev-yakuza/react-native-image-modal) | Simple image modal component for React Native apps to display images in a full-screen view. | dev-yakuza | 702 |
 | [react-native-youtube-iframe](https://github.com/LonelyCpp/react-native-youtube-iframe) | React Native component wrapping the YouTube iframe API for embedding videos. | LonelyCpp | 701 |
-| [maplibre-react-native](https://github.com/maplibre/maplibre-react-native) | Library for rendering interactive vector tile maps with MapLibre Native in React Native and Expo apps. | maplibre | 682 |
+| [maplibre-react-native](https://github.com/maplibre/maplibre-react-native) | Library for rendering interactive vector tile maps with MapLibre Native in React Native and Expo apps. | maplibre | 683 |
 | [rsc-parser](https://github.com/alvarlagerlof/rsc-parser) | Parser for React Server Components payloads sent over the network. | alvarlagerlof | 665 |
 | [segmented-control](https://github.com/react-native-segmented-control/segmented-control) | React Native component providing a native segmented control for iOS and Android. | react-native-segmented-control | 662 |
 | [react-use-wizard](https://github.com/devrnt/react-use-wizard) | Hook-based React library for building multi-step wizards and steppers. | devrnt | 661 |
@@ -482,7 +482,7 @@
 | [keycloakify-starter](https://github.com/keycloakify/keycloakify-starter) | Starter template for creating Keycloak login and account themes with Keycloakify. | keycloakify | 363 |
 | [supertokens-auth-react](https://github.com/supertokens/supertokens-auth-react) | React authentication module for the SuperTokens open source auth system. | supertokens | 306 |
 | [shadcn-cookie-consent](https://github.com/r2hu1/shadcn-cookie-consent) | Customizable cookie consent banner components for web apps, built on shadcn/ui and Tailwind CSS. | r2hu1 | 294 |
-| [shadcn-ui-big-calendar](https://github.com/list-jonas/shadcn-ui-big-calendar) | React Big Calendar styled with shadcn CSS variables for light and dark themes, usable in Next.js. | list-jonas | 276 |
+| [shadcn-ui-big-calendar](https://github.com/list-jonas/shadcn-ui-big-calendar) | React Big Calendar styled with shadcn CSS variables for light and dark themes, usable in Next.js. | list-jonas | 275 |
 | [react-embed](https://github.com/streamich/react-embed) | Embeds third-party widgets in React applications. | streamich | 254 |
 | [react-signature-pad-wrapper](https://github.com/michaeldzjap/react-signature-pad-wrapper) | React wrapper component for the signature_pad library to capture handwritten signatures. | michaeldzjap | 231 |
 | [image](https://github.com/react-component/image) | React components for displaying images with fallback sources and preview support. | react-component | 211 |

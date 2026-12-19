@@ -36,7 +36,7 @@
 | [chainlink](https://github.com/smartcontractkit/chainlink) | Node software for the decentralized oracle network, bridging on-chain and off-chain computation. | smartcontractkit | 8.2k |
 | [lnd](https://github.com/lightningnetwork/lnd) | Lightning Network daemon written in Go for running a Lightning node. | lightningnetwork | 8.2k |
 | [btcpayserver](https://github.com/btcpayserver/btcpayserver) | Free, self-hosted Bitcoin payment processor for accepting payments, including over Lightning. | btcpayserver | 8k |
-| [rustls](https://github.com/rustls/rustls) | Modern TLS library written in Rust. | rustls | 7.9k |
+| [rustls](https://github.com/rustls/rustls) | Modern TLS library written in Rust. | rustls | 8k |
 | [jose](https://github.com/panva/jose) | JavaScript library implementing JOSE standards for JWT, JWS, JWE, JWK, and JWKS across runtimes. | panva | 7.9k |
 | [node.bcrypt.js](https://github.com/kelektiv/node.bcrypt.js) | Library for hashing and comparing passwords with bcrypt in Node.js. | kelektiv | 7.8k |
 | [python-binance](https://github.com/sammchardy/python-binance) | Python implementation of the Binance exchange API for automated trading. | sammchardy | 7.2k |

@@ -3,8 +3,42 @@
   <title>maxgfr's latest GitHub stars</title>
   <link href="https://maxgfr.github.io/awesome-stars/"/>
   <id>https://maxgfr.github.io/awesome-stars/</id>
-  <updated>2026-12-17T14:12:57Z</updated>
+  <updated>2026-12-19T16:19:39Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>anthropics/rattle</title>
+    <link href="https://github.com/anthropics/rattle"/>
+    <id>https://github.com/anthropics/rattle</id>
+    <updated>2026-12-19T16:19:39Z</updated>
+    <author><name>anthropics</name></author>
+    <summary>Rust</summary>
+  </entry>
+  <entry>
+    <title>Automattic/harper</title>
+    <link href="https://github.com/Automattic/harper"/>
+    <id>https://github.com/Automattic/harper</id>
+    <updated>2026-12-19T12:59:03Z</updated>
+    <author><name>Automattic</name></author>
+    <summary>Offline, privacy-first grammar checker. Fast, open-source, Rust-powered · Rust · chrome-extension, developer-tools, english-language, grammar-checker, nodejs</summary>
+    <category term="chrome-extension"/>
+    <category term="developer-tools"/>
+    <category term="english-language"/>
+    <category term="grammar-checker"/>
+    <category term="nodejs"/>
+  </entry>
+  <entry>
+    <title>macro-inc/macro</title>
+    <link href="https://github.com/macro-inc/macro"/>
+    <id>https://github.com/macro-inc/macro</id>
+    <updated>2026-12-19T10:06:39Z</updated>
+    <author><name>macro-inc</name></author>
+    <summary>Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory. · Rust · agent, ai, ai-agents, all-in-one, crm</summary>
+    <category term="agent"/>
+    <category term="ai"/>
+    <category term="ai-agents"/>
+    <category term="all-in-one"/>
+    <category term="crm"/>
+  </entry>
   <entry>
     <title>getopenpost/openpost</title>
     <link href="https://github.com/getopenpost/openpost"/>
@@ -536,40 +570,5 @@
     <category term="electronics"/>
     <category term="engineering"/>
     <category term="kicad"/>
-  </entry>
-  <entry>
-    <title>coollabsio/orbit</title>
-    <link href="https://github.com/coollabsio/orbit"/>
-    <id>https://github.com/coollabsio/orbit</id>
-    <updated>2026-12-01T11:07:14Z</updated>
-    <author><name>coollabsio</name></author>
-    <summary>Self-hosted workspace for chat, issues, and docs; an alternative to Slack, Linear, and Notion. · TypeScript · alternative, linear, mail, notion, self-hosted</summary>
-    <category term="alternative"/>
-    <category term="linear"/>
-    <category term="mail"/>
-    <category term="notion"/>
-    <category term="self-hosted"/>
-  </entry>
-  <entry>
-    <title>epi052/feroxbuster</title>
-    <link href="https://github.com/epi052/feroxbuster"/>
-    <id>https://github.com/epi052/feroxbuster</id>
-    <updated>2026-12-01T11:04:26Z</updated>
-    <author><name>epi052</name></author>
-    <summary>Fast recursive content discovery tool in Rust for finding hidden web paths during pentests. · Rust · content-discovery, enumeration, hacktoberfest, pentest, pentesting-tool</summary>
-    <category term="content-discovery"/>
-    <category term="enumeration"/>
-    <category term="hacktoberfest"/>
-    <category term="pentest"/>
-    <category term="pentesting-tool"/>
-  </entry>
-  <entry>
-    <title>Gentleman-Programming/engram</title>
-    <link href="https://github.com/Gentleman-Programming/engram"/>
-    <id>https://github.com/Gentleman-Programming/engram</id>
-    <updated>2026-11-30T18:32:16Z</updated>
-    <author><name>Gentleman-Programming</name></author>
-    <summary>Persistent memory for AI coding agents, offering SQLite FTS5 search via MCP, HTTP API, CLI and TUI. · Go · gentle-shell-package</summary>
-    <category term="gentle-shell-package"/>
   </entry>
 </feed>

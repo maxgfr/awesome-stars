@@ -60,7 +60,6 @@
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) (72) — Marketplace of over 100 agentic skills, commands, and plugins for product management tasks.
 - [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) (23) — Collection of agent skills for Claude, Codex, and OpenClaw.
 - [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) (26) — Agent skills for context engineering, multi-agent architectures and production agent systems.
-- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) (25) — Workspace for reviewing and annotating agent plans and code, then sending feedback to agents.
 - [millionco/react-doctor](https://github.com/millionco/react-doctor) (17) — Code review tool that detects bad React patterns in code written by AI agents.
 - [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) (34) — Claude Code skill for paid-media operations across twelve advertising platforms.
 - [mobile-next/mobile-mcp](https://github.com/mobile-next/mobile-mcp) (1) — MCP server that lets AI agents control iOS and Android apps on simulators, emulators, and real devices.
@@ -87,19 +86,20 @@
 - [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) (10) — Turns code into interactive knowledge graphs that can be explored, searched, and queried with AI agents.
 - [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) (2) — Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.
 - [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) (1) — The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (4161+) — 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (4171+) — 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) (2) — Open-source resume builder focused on privacy, with customizable templates and AI features.
 - [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) (87) — A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
 - [heydamir/unslop](https://github.com/heydamir/unslop) (1) — A Claude skill that turns vibecoded, AI-looking UI into a designed interface
 - [every-app/open-seo](https://github.com/every-app/open-seo) (29) — Open-source alternative to Semrush and Ahrefs for keyword research and backlink analysis.
 - [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) (18) — Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.
+- [backnotprop/plannotator](https://github.com/backnotprop/plannotator) (25) — The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click.
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) (83) — Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.
 - [android/skills](https://github.com/android/skills) (44) — Agent skills for Android development.
 - [melonjs/melonJS](https://github.com/melonjs/melonJS) (28) — HTML5 game engine for building 2D and 3D games in JavaScript and TypeScript with WebGL rendering.
 - [inkeep/openknowledge](https://github.com/inkeep/openknowledge) (2) — AI-native markdown IDE and LLM wiki for building personal and company knowledge bases.
 - [jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) (1) — An agent skill that helps make your interfaces feel better.
 - [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) (1) — Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.
-- [frappe/crm](https://github.com/frappe/crm) (4) — Fully featured, open source CRM
+- [frappe/crm](https://github.com/frappe/crm) (5) — Fully featured, open source CRM
 - [codemod/codemod](https://github.com/codemod/codemod) (9) — The CLI for codemods: scaffold, share, and run multi-step transformations of any size. First-class ast-grep support. Fast, reliable, polyglot.
 - [gadicc/yahoo-finance2](https://github.com/gadicc/yahoo-finance2) (2) — Unofficial Yahoo Finance API client with a CLI, MCP server, and agent skill.
 - [WH-2099/mermaid-skill](https://github.com/WH-2099/mermaid-skill) (1) — Claude Code skill for generating Mermaid diagrams of all supported diagram types.
