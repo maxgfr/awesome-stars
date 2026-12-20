@@ -5,18 +5,18 @@
 | Name | Description | Author | Stars |
 |---|---|---|---:|
 | [awesome-mac](https://github.com/jaywcjlove/awesome-mac) | Curated collection of high-quality macOS software organized by category for easy discovery. | jaywcjlove | 121k |
-| [Mole](https://github.com/tw93/Mole) | Open-source Mac and PC cleaner CLI that frees disk space and analyzes storage use. | tw93 | 78.5k |
-| [open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) | Curated list of open source macOS applications, organized by category. | serhii-londar | 52.4k |
+| [Mole](https://github.com/tw93/Mole) | Open-source Mac and PC cleaner CLI that frees disk space and analyzes storage use. | tw93 | 78.6k |
+| [open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) | Curated list of open source macOS applications, organized by category. | serhii-londar | 52.5k |
 | [brew](https://github.com/Homebrew/brew) | Command-line package manager for installing and managing software on macOS and Linux. | Homebrew | 50.6k |
 | [stats](https://github.com/exelban/stats) | macOS system monitor showing CPU, memory, disk, network, battery and fan stats in the menu bar. | exelban | 44.1k |
-| [vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | Free macOS menu bar toolkit for app switching, uninstalling apps, and keeping the Mac awake. | vorssaint | 39.3k |
+| [vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | Free macOS menu bar toolkit for app switching, uninstalling apps, and keeping the Mac awake. | vorssaint | 39.4k |
 | [MonitorControl](https://github.com/MonitorControl/MonitorControl) | macOS utility for adjusting external display brightness and volume with keyboard keys and native OSDs. | MonitorControl | 35.1k |
 | [Rectangle](https://github.com/rxhanson/Rectangle) | Window manager for macOS that moves and resizes windows using keyboard shortcuts and snap areas. | rxhanson | 30.5k |
 | [Ice](https://github.com/jordanbaird/Ice) | Menu bar manager for macOS that hides and organizes menu bar items. | jordanbaird | 30.3k |
 | [yabai](https://github.com/asmvik/yabai) | Tiling window manager for macOS that arranges windows using binary space partitioning. | asmvik | 29.9k |
 | [cmux](https://github.com/manaflow-ai/cmux) | Ghostty-based macOS terminal with vertical tabs and notifications for running AI coding agents. | manaflow-ai | 29.3k |
 | [AeroSpace](https://github.com/nikitabobko/AeroSpace) | i3-like tiling window manager for macOS. | nikitabobko | 24.2k |
-| [CodexBar](https://github.com/steipete/CodexBar) | Tool that displays OpenAI Codex and Claude Code usage statistics without requiring login. | steipete | 23.8k |
+| [CodexBar](https://github.com/steipete/CodexBar) | Tool that displays OpenAI Codex and Claude Code usage statistics without requiring login. | steipete | 23.9k |
 | [Maccy](https://github.com/p0deje/Maccy) | Lightweight clipboard manager for macOS that stores and retrieves clipboard history. | p0deje | 22.7k |
 | [homebrew-cask](https://github.com/Homebrew/homebrew-cask) | Default casks providing upstream binary packages for installation via the Homebrew package manager. | Homebrew | 22.4k |
 | [BackgroundMusic](https://github.com/kyleneideck/BackgroundMusic) | macOS audio utility that pauses music automatically, sets per-app volumes, and records system audio. | kyleneideck | 19.4k |
@@ -52,15 +52,15 @@
 | [quill](https://github.com/humanitas-labs/quill) | Minimalist macOS app for recording and transcribing audio. | humanitas-labs | 4k |
 | [Snapzy](https://github.com/duongductrong/Snapzy) | Native macOS app for screenshots and screen recording, an open-source alternative to CleanShot X. | duongductrong | 3.8k |
 | [Scroll-Reverser](https://github.com/pilotmoon/Scroll-Reverser) | Utility for macOS that sets scroll direction separately for each input device. | pilotmoon | 3.8k |
-| [terminal-mac](https://github.com/govijr/terminal-mac) | Renders the macOS graphical environment inside a terminal window. | govijr | 3.1k |
+| [terminal-mac](https://github.com/govijr/terminal-mac) | Renders the macOS graphical environment inside a terminal window. | govijr | 3.2k |
 | [AutoRaise](https://github.com/sbmpost/AutoRaise) | macOS utility that raises and focuses a window when the mouse hovers over it. | sbmpost | 2.9k |
 | [KeyboardShortcuts](https://github.com/sindresorhus/KeyboardShortcuts) | Swift package for adding user-customizable global keyboard shortcuts to macOS apps. | sindresorhus | 2.8k |
 | [timer-app](https://github.com/michaelvillar/timer-app) | Simple timer application for macOS with a desktop widget. | michaelvillar | 2.7k |
 | [mac-cleanup-py](https://github.com/mac-cleanup/mac-cleanup-py) | Python script that cleans up caches and unneeded files on macOS. | mac-cleanup | 2.4k |
 | [Insomnia](https://github.com/krishhgg/Insomnia) | macOS menu bar app that keeps a MacBook awake with the lid closed during timed agent sessions. | krishhgg | 2.3k |
 | [open-vibe-island](https://github.com/Octane0411/open-vibe-island) | Native macOS app for monitoring AI coding agent sessions and approving their actions. | Octane0411 | 2.1k |
+| [unfairplay](https://github.com/DrWhax/unfairplay) | Tool for decrypting iOS IPA files on macOS. | DrWhax | 1.7k |
 | [Turbo-Boost-Switcher](https://github.com/rugarciap/Turbo-Boost-Switcher) | Menu bar app for macOS that enables or disables Intel Turbo Boost on the CPU. | rugarciap | 1.6k |
-| [unfairplay](https://github.com/DrWhax/unfairplay) | Tool for decrypting iOS IPA files on macOS. | DrWhax | 1.5k |
 | [MailTrackerBlocker](https://github.com/apparition47/MailTrackerBlocker) | Plugin for macOS Mail that blocks email trackers, read receipts, and spy pixels. | apparition47 | 1.1k |
 | [XQuartz](https://github.com/XQuartz/XQuartz) | X11 server and client libraries for macOS, providing X Window System support. | XQuartz | 1.1k |
 | [homebrew-brew](https://github.com/mongodb/homebrew-brew) | Homebrew tap providing official MongoDB software formulas for macOS. | mongodb | 956 |

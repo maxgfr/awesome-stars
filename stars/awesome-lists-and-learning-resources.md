@@ -5,7 +5,7 @@
 | Name | Description | Author | Stars |
 |---|---|---|---:|
 | [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | Curated list of tutorials for recreating well-known technologies from scratch. | codecrafters-io | 570k |
-| [awesome](https://github.com/sindresorhus/awesome) | Curated index of other awesome lists organized by topic, with guidelines for creating them. | sindresorhus | 555k |
+| [awesome](https://github.com/sindresorhus/awesome) | Curated index of other awesome lists organized by topic, with guidelines for creating them. | sindresorhus | 556k |
 | [public-apis](https://github.com/public-apis/public-apis) | Community-maintained list of free public APIs across many categories for developers. | public-apis | 506k |
 | [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | Curated list of freely available programming books and learning resources in many languages. | EbookFoundation | 404k |
 | [system-design-primer](https://github.com/donnemartin/system-design-primer) | Guide to designing large-scale systems, with study material for system design interviews. | donnemartin | 381k |
@@ -26,7 +26,7 @@
 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Curated list of Model Context Protocol (MCP) servers for AI applications. | punkpeye | 99.4k |
 | [llm-course](https://github.com/mlabonne/llm-course) | Course with roadmaps and Colab notebooks for learning Large Language Models. | mlabonne | 85.9k |
 | [cs-video-courses](https://github.com/Developer-Y/cs-video-courses) | A curated list of computer science courses that include video lectures, covering algorithms, architecture and related fields. | Developer-Y | 85.2k |
-| [awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | Curated list of Claude Skills, resources, and tools for customizing Claude AI workflows. | ComposioHQ | 81.9k |
+| [awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | Curated list of Claude Skills, resources, and tools for customizing Claude AI workflows. | ComposioHQ | 82k |
 | [awesome-react](https://github.com/enaqx/awesome-react) | Curated list of resources covering the React and React Native ecosystem. | enaqx | 75.6k |
 | [awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) | Curated list of machine learning frameworks, libraries, and software. | josephmisiti | 75k |
 | [awesome-cpp](https://github.com/fffaraz/awesome-cpp) | Curated list of C and C++ frameworks, libraries, resources and tools. | fffaraz | 75k |
@@ -39,9 +39,9 @@
 | [awesome-flutter](https://github.com/Solido/awesome-flutter) | Curated list of Flutter libraries, tools, tutorials, and articles. | Solido | 62.3k |
 | [awesome-rust](https://github.com/rust-unofficial/awesome-rust) | Curated list of Rust libraries, tools, and learning resources. | rust-unofficial | 61.7k |
 | [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | Curated list of resources such as skills, workflows, and tools for Claude Code. | hesreallyhim | 60.4k |
-| [claude-cookbooks](https://github.com/anthropics/claude-cookbooks) | Notebooks and recipes demonstrating effective ways to use Claude. | anthropics | 56.5k |
+| [claude-cookbooks](https://github.com/anthropics/claude-cookbooks) | Notebooks and recipes demonstrating effective ways to use Claude. | anthropics | 56.6k |
 | [awesome-ios](https://github.com/vsouza/awesome-ios) | Curated list of iOS ecosystem libraries and projects in Objective-C and Swift. | vsouza | 54.4k |
-| [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | Curated, categorized list of over 5,400 skills from the official OpenClaw Skills Registry. | VoltAgent | 54.3k |
+| [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | Curated, categorized list of over 5,400 skills from the official OpenClaw Skills Registry. | VoltAgent | 54.4k |
 | [open-source-ios-apps](https://github.com/dkhamsing/open-source-ios-apps) | Community-maintained list of open-source iOS, macOS, and tvOS apps. | dkhamsing | 54k |
 | [professional-programming](https://github.com/charlax/professional-programming) | Curated learning resources on computer science and engineering concepts for software engineers. | charlax | 51.7k |
 | [awesome-java](https://github.com/akullpp/awesome-java) | Curated list of frameworks, libraries and software for the Java programming language. | akullpp | 49.8k |
@@ -57,10 +57,10 @@
 | [JavaScript](https://github.com/TheAlgorithms/JavaScript) | Algorithms and data structures implemented in JavaScript for beginners, following best practices. | TheAlgorithms | 34.3k |
 | [awesome-osint](https://github.com/jivoi/awesome-osint) | Curated list of OSINT tools, resources, and references. | jivoi | 32k |
 | [awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) | Curated list of example GitHub profile README pages, updated in real time. | abhisheknaiidu | 31.9k |
-| [awesome-quant](https://github.com/wilsonfreitas/awesome-quant) | Curated list of libraries, packages, and resources for quantitative finance. | wilsonfreitas | 31.4k |
+| [awesome-quant](https://github.com/wilsonfreitas/awesome-quant) | Curated list of libraries, packages, and resources for quantitative finance. | wilsonfreitas | 31.5k |
 | [awesome-datascience](https://github.com/academic/awesome-datascience) | Curated list of data science resources for learning and applying methods to real-world problems. | academic | 30.4k |
 | [HEAD](https://github.com/joshbuchea/HEAD) | Simple guide to HTML head elements, covering their purpose and usage. | joshbuchea | 30.3k |
-| [awesome-pentest](https://github.com/enaqx/awesome-pentest) | Curated collection of penetration testing resources and tools. | enaqx | 28k |
+| [awesome-pentest](https://github.com/enaqx/awesome-pentest) | Curated collection of penetration testing resources and tools. | enaqx | 28.1k |
 | [hacker-laws](https://github.com/dwmkerr/hacker-laws) | Collection of laws, theories, principles, and patterns relevant to software developers and technologists. | dwmkerr | 28k |
 | [awesome-falsehood](https://github.com/kdeldycke/awesome-falsehood) | Curated list of falsehoods programmers believe about topics such as dates, names, and currency. | kdeldycke | 28k |
 | [javascript-interview-questions](https://github.com/sudheerj/javascript-interview-questions) | A list of 1000 JavaScript interview questions covering core JavaScript, React, and Angular. | sudheerj | 27.7k |
@@ -98,10 +98,10 @@
 | [stack-on-a-budget](https://github.com/255kb/stack-on-a-budget) | Curated list of services offering generous free tiers for developers on a budget. | 255kb | 12.5k |
 | [The-Complete-FAANG-Preparation](https://github.com/AkashSingh3031/The-Complete-FAANG-Preparation) | Collection of study materials for data structures, algorithms, and FAANG-style interview questions. | AkashSingh3031 | 12.4k |
 | [awesome-postgres](https://github.com/dhamaniasad/awesome-postgres) | Curated list of PostgreSQL software, libraries, tools and learning resources. | dhamaniasad | 12.2k |
-| [android-foss](https://github.com/offa/android-foss) | Curated list of free and open source software apps for Android, focused on privacy. | offa | 11.9k |
+| [android-foss](https://github.com/offa/android-foss) | Curated list of free and open source software apps for Android, focused on privacy. | offa | 12k |
 | [awesome-nextjs](https://github.com/unicodeveloper/awesome-nextjs) | Curated list of books, videos, and articles about building apps with Next.js. | unicodeveloper | 11.1k |
 | [DeFi-Developer-Road-Map](https://github.com/OffcierCia/DeFi-Developer-Road-Map) | Curated handbook listing tools, resources, and references for DeFi and DApp development. | OffcierCia | 10.9k |
-| [awesome-honeypots](https://github.com/paralax/awesome-honeypots) | Curated list of honeypot resources, including tools, research, and projects. | paralax | 10.7k |
+| [awesome-honeypots](https://github.com/paralax/awesome-honeypots) | Curated list of honeypot resources, including tools, research, and projects. | paralax | 10.8k |
 | [open-source-android-apps](https://github.com/pcqpcq/open-source-android-apps) | Curated list of open-source Android apps. | pcqpcq | 10.7k |
 | [awesome-tmux](https://github.com/rothgar/awesome-tmux) | Curated list of resources for tmux, the terminal multiplexer. | rothgar | 10.5k |
 | [React-Native-Apps](https://github.com/ReactNativeNews/React-Native-Apps) | Curated list of open source React Native apps. | ReactNativeNews | 10.4k |

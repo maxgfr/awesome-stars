@@ -20,7 +20,7 @@
 - [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) (2) — Privacy-first app that removes AI watermarks from content you own.
 - [mattpocock/skills](https://github.com/mattpocock/skills) (39) — Collection of agent skills for software engineers, taken from the author's .agents directory.
 - [obra/superpowers](https://github.com/obra/superpowers) (15) — Skills framework and software development methodology for AI coding agents.
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) (948) — Agent harness of skills, memory and security tools for Claude Code, Codex, Cursor and others.
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) (949) — Agent harness of skills, memory and security tools for Claude Code, Codex, Cursor and others.
 - [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) (1) — Single CLAUDE.md file to improve Claude Code behavior, based on observed LLM coding pitfalls.
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) (14) — Agent skills that make AI coding agents write less code, favoring simple solutions over new code.
 - [anthropics/skills](https://github.com/anthropics/skills) (20) — Public repository of Agent Skills for AI agents.
@@ -37,8 +37,8 @@
 - [lobehub/lobehub](https://github.com/lobehub/lobehub) (55) — Platform for adding AI agents to team chats that run tasks autonomously.
 - [bytedance/deer-flow](https://github.com/bytedance/deer-flow) (27) — Open-source agent harness for long multi-step research, coding, and creation tasks.
 - [blader/humanizer](https://github.com/blader/humanizer) (1) — Agent skill that removes signs of AI-generated writing from text.
-- [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) (57) — Agent orchestration toolkit for Claude and other AI models, with keyword-triggered workflows.
 - [Nutlope/hallmark](https://github.com/Nutlope/hallmark) (1) — Design skill for Claude Code, Cursor, and Codex that avoids generic AI-style visual output.
+- [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) (57) — Agent orchestration toolkit for Claude and other AI models, with keyword-triggered workflows.
 - [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (53) — Agent skills for marketing tasks, including CRO, copywriting, SEO, analytics, and growth engineering, for Claude Code.
 - [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) (1) — Agent skill that makes coding agent output ADHD-friendly by keeping answers from being buried.
 - [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) (5) — Claude Code skills covering the academic research pipeline from research and writing to review and finalization.
@@ -86,7 +86,7 @@
 - [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) (10) — Turns code into interactive knowledge graphs that can be explored, searched, and queried with AI agents.
 - [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) (2) — Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.
 - [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) (1) — The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (4171+) — 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (4180+) — 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) (2) — Open-source resume builder focused on privacy, with customizable templates and AI features.
 - [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) (87) — A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
 - [heydamir/unslop](https://github.com/heydamir/unslop) (1) — A Claude skill that turns vibecoded, AI-looking UI into a designed interface

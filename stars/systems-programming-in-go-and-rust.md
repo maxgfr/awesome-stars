@@ -46,6 +46,6 @@
 | [envsubst](https://github.com/a8m/envsubst) | Go library and command for substituting environment variables in text, following envsubst syntax. | a8m | 917 |
 | [rust-ctrlc](https://github.com/Detegr/rust-ctrlc) | Rust library that provides a simple handler for Ctrl-C signals. | Detegr | 673 |
 | [num_cpus](https://github.com/seanmonstar/num_cpus) | Rust crate that returns the number of CPUs available on the system. | seanmonstar | 625 |
-| [getrandom](https://github.com/rust-random/getrandom) 🆕 | Small cross-platform Rust library for retrieving random data from the operating system source. | rust-random | 611 |
+| [getrandom](https://github.com/rust-random/getrandom) 🆕 | Small cross-platform Rust library for retrieving random data from the operating system source. | rust-random | 612 |
 
 **Legend:** 🆕 starred in the last 30 days

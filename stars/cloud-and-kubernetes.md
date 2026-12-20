@@ -152,7 +152,7 @@
 | [jitsi-helm](https://github.com/jitsi-contrib/jitsi-helm) | Helm chart for deploying the Jitsi video conferencing platform to Kubernetes. | jitsi-contrib | 204 |
 | [kubernetes-models-ts](https://github.com/tommy351/kubernetes-models-ts) | TypeScript type definitions and model classes for Kubernetes API resources. | tommy351 | 165 |
 | [node-ovh](https://github.com/ovh/node-ovh) | Node.js wrapper for calling the OVH APIs. | ovh | 147 |
-| [helm-tui](https://github.com/pidanou/helm-tui) | Terminal user interface for Helm, written in Go with the Bubble Tea framework. | pidanou | 143 |
+| [helm-tui](https://github.com/pidanou/helm-tui) | Terminal user interface for Helm, written in Go with the Bubble Tea framework. | pidanou | 144 |
 | [helm-charts](https://github.com/enix/helm-charts) | Collection of Helm charts packaged by Enix for deploying applications on Kubernetes. | enix | 61 |
 | [examples](https://github.com/open-horizon/examples) | Sample code for building and deploying edge computing services with Open Horizon. | open-horizon | 40 |
 
