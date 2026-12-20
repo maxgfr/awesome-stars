@@ -5,8 +5,8 @@
 - [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) (1) — Command-line tool that finds which LLM models and providers run on your hardware.
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) (23) — AI video editor that renders HTML to MP4, editable with Claude Code, Codex, or its Studio app.
 - [latent-spaces/brag](https://github.com/latent-spaces/brag) (2) — Generates a short, shareable launch video for a project with a single command.
-- [feitangyuan/onetake](https://github.com/feitangyuan/onetake) (1) — Agent skill for launch films in one continuous shot, with continuity checked by an oracle.
 - [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) (2) — Creates cinematic launch films and motion design from code, directed by a coding agent.
+- [feitangyuan/onetake](https://github.com/feitangyuan/onetake) (1) — Agent skill for launch films in one continuous shot, with continuity checked by an oracle.
 - [digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) (17) — Lets coding agents script, voiceover, score and render videos using low-cost open-source models.
 - [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) (19) — Curated collection of over 100 open-source AI agent and RAG applications using LLMs.
 - [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) (864) — Curated list of Claude Skills, resources, and tools for customizing Claude AI workflows.
@@ -63,7 +63,7 @@
 - [millionco/react-doctor](https://github.com/millionco/react-doctor) (17) — Code review tool that detects bad React patterns in code written by AI agents.
 - [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) (34) — Claude Code skill for paid-media operations across twelve advertising platforms.
 - [mobile-next/mobile-mcp](https://github.com/mobile-next/mobile-mcp) (1) — MCP server that lets AI agents control iOS and Android apps on simulators, emulators, and real devices.
-- [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) (99) — Claude Code skills for equity market analysis, charting, economic calendars, screening, and strategy development.
+- [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) (100) — Claude Code skills for equity market analysis, charting, economic calendars, screening, and strategy development.
 - [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) (9) — Full-stack framework for building MCP apps and MCP servers for AI agents and chat clients.
 - [numman-ali/openskills](https://github.com/numman-ali/openskills) (1) — Universal loader that installs and runs skills for AI coding agents, distributed via npm.
 - [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) (11) — Free Claude skills that test a business idea with simulated advisors, a CFO and buyer agents.
@@ -97,8 +97,8 @@
 - [android/skills](https://github.com/android/skills) (44) — Agent skills for Android development.
 - [melonjs/melonJS](https://github.com/melonjs/melonJS) (28) — HTML5 game engine for building 2D and 3D games in JavaScript and TypeScript with WebGL rendering.
 - [inkeep/openknowledge](https://github.com/inkeep/openknowledge) (2) — AI-native markdown IDE and LLM wiki for building personal and company knowledge bases.
-- [jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) (1) — An agent skill that helps make your interfaces feel better.
 - [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) (1) — Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.
+- [jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) (1) — An agent skill that helps make your interfaces feel better.
 - [frappe/crm](https://github.com/frappe/crm) (5) — Fully featured, open source CRM
 - [codemod/codemod](https://github.com/codemod/codemod) (9) — The CLI for codemods: scaffold, share, and run multi-step transformations of any size. First-class ast-grep support. Fast, reliable, polyglot.
 - [gadicc/yahoo-finance2](https://github.com/gadicc/yahoo-finance2) (2) — Unofficial Yahoo Finance API client with a CLI, MCP server, and agent skill.

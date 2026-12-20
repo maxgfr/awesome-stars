@@ -21,7 +21,7 @@
 | [milvus](https://github.com/milvus-io/milvus) | Cloud-native vector database for scalable approximate nearest neighbor search over embeddings. | milvus-io | 46.9k |
 | [streamlit](https://github.com/streamlit/streamlit) | Python framework for building data apps and dashboards for data analysis and business intelligence. | streamlit | 46.8k |
 | [spark](https://github.com/apache/spark) | Unified analytics engine for large-scale data processing with Java, Scala, Python, and R APIs. | apache | 44.8k |
-| [duckdb](https://github.com/duckdb/duckdb) | Embedded analytical SQL database system for fast OLAP queries within a single process. | duckdb | 44.1k |
+| [duckdb](https://github.com/duckdb/duckdb) | Embedded analytical SQL database system for fast OLAP queries within a single process. | duckdb | 44.2k |
 | [umami](https://github.com/umami-software/umami) | Self-hostable, privacy-focused web analytics platform that tracks traffic without cookies. | umami-software | 40.9k |
 | [tidb](https://github.com/pingcap/tidb) | Distributed SQL database offering ACID transactions, analytics, and vector search for AI workloads. | pingcap | 40.8k |
 | [polars](https://github.com/pola-rs/polars) | Fast DataFrame query engine written in Rust, with lazy and out-of-core processing. | pola-rs | 40.8k |
@@ -56,12 +56,12 @@
 | [simdjson](https://github.com/simdjson/simdjson) | C++ library for parsing JSON at gigabytes per second using SIMD instructions. | simdjson | 24.9k |
 | [prefect](https://github.com/PrefectHQ/prefect) | Workflow orchestration framework in Python for building resilient data pipelines. | PrefectHQ | 24.4k |
 | [pgvector](https://github.com/pgvector/pgvector) | Postgres extension for vector similarity search and approximate nearest neighbor queries. | pgvector | 24.1k |
-| [beekeeper-studio](https://github.com/beekeeper-studio/beekeeper-studio) | SQL client and database GUI for MySQL, Postgres, SQLite, SQL Server, and ClickHouse. | beekeeper-studio | 24k |
 | [timescaledb](https://github.com/timescale/timescaledb) | Time-series database packaged as a PostgreSQL extension for real-time analytics. | timescale | 24k |
+| [beekeeper-studio](https://github.com/beekeeper-studio/beekeeper-studio) | SQL client and database GUI for MySQL, Postgres, SQLite, SQL Server, and ClickHouse. | beekeeper-studio | 24k |
 | [matplotlib](https://github.com/matplotlib/matplotlib) | Python library for creating static, animated, and interactive plots and data visualizations. | matplotlib | 23.6k |
 | [neon](https://github.com/neondatabase/neon) | Serverless Postgres service that separates storage and compute to enable autoscaling and database branching. | neondatabase | 23.5k |
 | [rxdb](https://github.com/pubkey/rxdb) | Local-first JavaScript database that replicates with existing backends across JS runtimes. | pubkey | 23.5k |
-| [chartdb](https://github.com/chartdb/chartdb) | Web editor for visualizing and designing database schemas as entity relationship diagrams. | chartdb | 23.2k |
+| [chartdb](https://github.com/chartdb/chartdb) | Web editor for visualizing and designing database schemas as entity relationship diagrams. | chartdb | 23.3k |
 | [postgres](https://github.com/postgres/postgres) | Read-only mirror of the official PostgreSQL source repository, not accepting pull requests. | postgres | 23.2k |
 | [yjs](https://github.com/yjs/yjs) | Library of shared data types for building collaborative, offline-first software with CRDTs. | yjs | 23.2k |
 | [airbyte](https://github.com/airbytehq/airbyte) | Open source data integration platform for moving data from APIs, databases, and files to warehouses and lakes. | airbytehq | 22.5k |
@@ -151,7 +151,7 @@
 | [automerge](https://github.com/automerge/automerge) | JSON-like CRDT that lets multiple users edit concurrently and merges changes automatically. | automerge | 6.8k |
 | [gephi](https://github.com/gephi/gephi) | Desktop platform for graph visualization, exploration and analysis with OpenGL rendering. | gephi | 6.7k |
 | [TablePro](https://github.com/TableProApp/TablePro) | Free, open-source native database client for macOS, Linux, iPhone, and iPad. | TableProApp | 6.7k |
-| [pgroll](https://github.com/xataio/pgroll) | Tool for zero-downtime schema migrations in PostgreSQL. | xataio | 6.6k |
+| [pgroll](https://github.com/xataio/pgroll) | Tool for zero-downtime schema migrations in PostgreSQL. | xataio | 6.7k |
 | [node-sqlite3](https://github.com/TryGhost/node-sqlite3) 🗄️ | SQLite3 bindings for Node.js. | TryGhost | 6.4k |
 | [nokogiri](https://github.com/sparklemotion/nokogiri) | Ruby library for parsing and manipulating XML and HTML, built on libxml2 and libxslt. | sparklemotion | 6.3k |
 | [RediSearch](https://github.com/RediSearch/RediSearch) | Redis module for secondary indexing, full-text, vector similarity search and aggregations. | RediSearch | 6.3k |
@@ -226,7 +226,7 @@
 | [node-sql-parser](https://github.com/taozhi8833998/node-sql-parser) | Parser that turns SQL statements into an abstract syntax tree and converts them back to SQL. | taozhi8833998 | 1k |
 | [dukascopy-node](https://github.com/Leo4815162342/dukascopy-node) | CLI and Node.js tool for downloading historical and real-time tick price data from Dukascopy. | Leo4815162342 | 1k |
 | [prisma-editor](https://github.com/mohammed-bahumaish/prisma-editor) | Tool for visualizing and editing Prisma schemas, with ER diagrams for several databases. | mohammed-bahumaish | 1k |
-| [prismaliser](https://github.com/Ovyerus/prismaliser) | Tool that visualizes a Prisma schema as an interactive graph. | Ovyerus | 995 |
+| [prismaliser](https://github.com/Ovyerus/prismaliser) | Tool that visualizes a Prisma schema as an interactive graph. | Ovyerus | 996 |
 | [meilisearch-js](https://github.com/meilisearch/meilisearch-js) | Official JavaScript and TypeScript client library for the Meilisearch search engine API. | meilisearch | 874 |
 | [node-influx](https://github.com/node-influx/node-influx) | Client library for using InfluxDB from Node.js and browser JavaScript applications. | node-influx | 863 |
 | [defeatbeta-api](https://github.com/defeat-beta/defeatbeta-api) | Open-source market data API for financial data, including earnings call transcripts. | defeat-beta | 824 |
@@ -236,7 +236,7 @@
 | [libsql-client-ts](https://github.com/tursodatabase/libsql-client-ts) | TypeScript and JavaScript client API for libSQL, an open source fork of SQLite. | tursodatabase | 578 |
 | [datanymizer](https://github.com/datanymizer/datanymizer) | Database anonymizer that replaces sensitive data in dumps using configurable rules. | datanymizer | 571 |
 | [xlsx-template](https://github.com/optilude/xlsx-template) | Node.js module that generates .xlsx Excel files from templates created in Excel. | optilude | 460 |
-| [pgvector-node](https://github.com/pgvector/pgvector-node) | Client library for vector similarity search in PostgreSQL via pgvector, for Node.js, Deno, Bun, and TypeScript. | pgvector | 447 |
+| [pgvector-node](https://github.com/pgvector/pgvector-node) | Client library for vector similarity search in PostgreSQL via pgvector, for Node.js, Deno, Bun, and TypeScript. | pgvector | 448 |
 | [mariadb-connector-nodejs](https://github.com/mariadb-corporation/mariadb-connector-nodejs) | Node.js connector for MariaDB and MySQL databases, licensed under the LGPL. | mariadb-corporation | 413 |
 | [dgraph-js](https://github.com/dgraph-io/dgraph-js) | Official JavaScript client library for connecting to Dgraph graph databases. | dgraph-io | 334 |
 | [clickhouse-js](https://github.com/ClickHouse/clickhouse-js) | Official JavaScript client for the ClickHouse database over HTTP with streaming support. | ClickHouse | 333 |

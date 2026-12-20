@@ -111,7 +111,7 @@
 | [node-gyp](https://github.com/nodejs/node-gyp) | Cross-platform command-line tool for compiling native addon modules for Node.js. | nodejs | 10.8k |
 | [protobuf.js](https://github.com/protobufjs/protobuf.js) | Protocol Buffers implementation for JavaScript and TypeScript that requires no protoc compiler. | protobufjs | 10.6k |
 | [jszip](https://github.com/Stuk/jszip) | JavaScript library for creating, reading, and editing ZIP files. | Stuk | 10.4k |
-| [pip](https://github.com/pypa/pip) | Package installer for Python that installs and manages packages from the Python Package Index. | pypa | 10.3k |
+| [pip](https://github.com/pypa/pip) | Package installer for Python that installs and manages packages from the Python Package Index. | pypa | 10.4k |
 | [npm-check-updates](https://github.com/raineorshine/npm-check-updates) | CLI tool that finds newer package versions than those allowed by the version ranges in package.json. | raineorshine | 10.3k |
 | [cli](https://github.com/npm/cli) | Package manager and command line client for installing and publishing JavaScript packages. | npm | 10.3k |
 | [jscodeshift](https://github.com/meta/jscodeshift) | Toolkit for writing and running JavaScript codemods to transform source code automatically. | meta | 10.1k |

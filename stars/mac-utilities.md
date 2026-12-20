@@ -54,13 +54,13 @@
 | [Scroll-Reverser](https://github.com/pilotmoon/Scroll-Reverser) | Utility for macOS that sets scroll direction separately for each input device. | pilotmoon | 3.8k |
 | [terminal-mac](https://github.com/govijr/terminal-mac) | Renders the macOS graphical environment inside a terminal window. | govijr | 3.1k |
 | [AutoRaise](https://github.com/sbmpost/AutoRaise) | macOS utility that raises and focuses a window when the mouse hovers over it. | sbmpost | 2.9k |
-| [KeyboardShortcuts](https://github.com/sindresorhus/KeyboardShortcuts) | Swift package for adding user-customizable global keyboard shortcuts to macOS apps. | sindresorhus | 2.7k |
+| [KeyboardShortcuts](https://github.com/sindresorhus/KeyboardShortcuts) | Swift package for adding user-customizable global keyboard shortcuts to macOS apps. | sindresorhus | 2.8k |
 | [timer-app](https://github.com/michaelvillar/timer-app) | Simple timer application for macOS with a desktop widget. | michaelvillar | 2.7k |
 | [mac-cleanup-py](https://github.com/mac-cleanup/mac-cleanup-py) | Python script that cleans up caches and unneeded files on macOS. | mac-cleanup | 2.4k |
 | [Insomnia](https://github.com/krishhgg/Insomnia) | macOS menu bar app that keeps a MacBook awake with the lid closed during timed agent sessions. | krishhgg | 2.3k |
 | [open-vibe-island](https://github.com/Octane0411/open-vibe-island) | Native macOS app for monitoring AI coding agent sessions and approving their actions. | Octane0411 | 2.1k |
 | [Turbo-Boost-Switcher](https://github.com/rugarciap/Turbo-Boost-Switcher) | Menu bar app for macOS that enables or disables Intel Turbo Boost on the CPU. | rugarciap | 1.6k |
-| [unfairplay](https://github.com/DrWhax/unfairplay) | Tool for decrypting iOS IPA files on macOS. | DrWhax | 1.4k |
+| [unfairplay](https://github.com/DrWhax/unfairplay) | Tool for decrypting iOS IPA files on macOS. | DrWhax | 1.5k |
 | [MailTrackerBlocker](https://github.com/apparition47/MailTrackerBlocker) | Plugin for macOS Mail that blocks email trackers, read receipts, and spy pixels. | apparition47 | 1.1k |
 | [XQuartz](https://github.com/XQuartz/XQuartz) | X11 server and client libraries for macOS, providing X Window System support. | XQuartz | 1.1k |
 | [homebrew-brew](https://github.com/mongodb/homebrew-brew) | Homebrew tap providing official MongoDB software formulas for macOS. | mongodb | 956 |
