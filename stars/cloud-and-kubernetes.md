@@ -48,8 +48,8 @@
 | [charts](https://github.com/bitnami/charts) | Helm charts for deploying Bitnami packaged applications on Kubernetes. | bitnami | 10.5k |
 | [velero](https://github.com/velero-io/velero) | Tool for backing up and migrating Kubernetes applications and their persistent volumes. | velero-io | 10.4k |
 | [tilt](https://github.com/tilt-dev/tilt) | Tool for defining a development environment as code for microservice applications running on Kubernetes. | tilt-dev | 10.2k |
-| [s3fs-fuse](https://github.com/s3fs-fuse/s3fs-fuse) | FUSE-based file system that mounts Amazon S3 buckets as a local file system. | s3fs-fuse | 10.1k |
 | [mcp](https://github.com/awslabs/mcp) | Open-source MCP servers for AWS services, for use with MCP clients and hosts. | awslabs | 10.1k |
+| [s3fs-fuse](https://github.com/s3fs-fuse/s3fs-fuse) | FUSE-based file system that mounts Amazon S3 buckets as a local file system. | s3fs-fuse | 10.1k |
 | [prometheus-operator](https://github.com/prometheus-operator/prometheus-operator) | Kubernetes operator that creates, configures, and manages Prometheus monitoring clusters. | prometheus-operator | 10k |
 | [client-go](https://github.com/kubernetes/client-go) | Official Go client library for interacting with the Kubernetes API. | kubernetes | 9.9k |
 | [openebs](https://github.com/openebs/openebs) | Open source container native storage platform for stateful applications on Kubernetes. | openebs | 9.9k |

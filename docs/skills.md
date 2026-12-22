@@ -31,7 +31,7 @@
 - [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (22) — Design vocabulary for coding agents to polish, critique and audit UI and avoid generic AI output.
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) (23) — Skill and local proxy that shortens coding agent replies and tool output without losing originals.
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) (26) — Production-grade engineering skills for AI coding agents such as Claude Code, Codex, and Cursor.
-- [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) (47) — Compresses agent session activity with AI and injects relevant context back into future sessions.
+- [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) (48) — Compresses agent session activity with AI and injects relevant context back into future sessions.
 - [nexu-io/open-design](https://github.com/nexu-io/open-design) (470) — Local-first, open-source workspace where teams and AI agents create designs, prototypes, and presentations.
 - [lobehub/lobehub](https://github.com/lobehub/lobehub) (56) — Platform for adding AI agents to team chats that run tasks autonomously.
 - [bytedance/deer-flow](https://github.com/bytedance/deer-flow) (27) — Open-source agent harness for long multi-step research, coding, and creation tasks.
@@ -47,7 +47,7 @@
 - [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) (62) — Official Anthropic-managed directory of high-quality Claude Code plugins.
 - [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) (2) — Self-hosted AI chat platform with unified access to OpenAI, Claude, Gemini, and local models.
 - [vercel-labs/skills](https://github.com/vercel-labs/skills) (4) — Command-line tool for installing and managing open agent skills, run via npx.
-- [wshobson/agents](https://github.com/wshobson/agents) (186) — Plugins, agents, skills and commands for Claude Code, Codex CLI, Cursor and other AI coding tools.
+- [wshobson/agents](https://github.com/wshobson/agents) (185) — Plugins, agents, skills and commands for Claude Code, Codex CLI, Cursor and other AI coding tools.
 - [mksglu/context-mode](https://github.com/mksglu/context-mode) (10) — Local plugin that keeps tool output out of coding agent context using a SQLite FTS5 search sandbox.
 - [langfuse/langfuse](https://github.com/langfuse/langfuse) (34) — Open source platform for LLM engineering, providing an AI gateway, observability, and evaluation.
 - [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) (9) — Vercel's official collection of skills for AI coding agents.
@@ -85,7 +85,7 @@
 - [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) (10) — Turns code into interactive knowledge graphs that can be explored, searched, and queried with AI agents.
 - [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) (2) — Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.
 - [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) (1) — The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (4183+) — 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (4196+) — 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) (2) — Open-source resume builder focused on privacy, with customizable templates and AI features.
 - [volcengine/OpenViking](https://github.com/volcengine/OpenViking) (32) — Context database for AI agents that unifies agent memory, knowledge retrieval and skills.
 - [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) (88) — A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.

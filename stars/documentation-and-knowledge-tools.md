@@ -8,14 +8,14 @@
 | [javascript](https://github.com/airbnb/javascript) | Community style guide defining coding conventions for JavaScript, ES2015 and later. | airbnb | 148k |
 | [mermaid](https://github.com/mermaid-js/mermaid) | Tool that generates diagrams such as flowcharts and sequence diagrams from Markdown-like text. | mermaid-js | 91.6k |
 | [hugo](https://github.com/gohugoio/hugo) | Static site generator written in Go for building fast websites, blogs, and documentation. | gohugoio | 90.8k |
-| [diagram-design](https://github.com/cathrynlavery/diagram-design) | Skill for generating editorial diagrams as self-contained HTML and SVG, with 54 diagram types. | cathrynlavery | 83.5k |
+| [diagram-design](https://github.com/cathrynlavery/diagram-design) | Skill for generating editorial diagrams as self-contained HTML and SVG, with 54 diagram types. | cathrynlavery | 83.6k |
 | [AFFiNE](https://github.com/toeverything/AFFiNE) | Open-source, privacy-first knowledge base combining planning, sorting, and note creation, built with Electron and CRDTs. | toeverything | 83.2k |
 | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Open source AI workspace for projects, wikis, and docs, as an alternative to Notion. | AppFlowy-IO | 80.8k |
 | [docusaurus](https://github.com/meta/docusaurus) | Tool for building and maintaining open source documentation websites with React. | meta | 67k |
 | [tldr](https://github.com/tldr-pages/tldr) | Community-maintained cheatsheets with simplified, practical examples for common command-line tools. | tldr-pages | 64.5k |
 | [joplin](https://github.com/laurent22/joplin) | Note-taking application with encryption and synchronization across desktop and mobile devices. | laurent22 | 57.8k |
 | [slidev](https://github.com/slidevjs/slidev) | Presentation slide tool for developers that uses Markdown and Vue components. | slidevjs | 49.9k |
-| [paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | Community-supported document management system for scanning, indexing and archiving documents. | paperless-ngx | 49.5k |
+| [paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | Community-supported document management system for scanning, indexing and archiving documents. | paperless-ngx | 49.6k |
 | [claude-howto](https://github.com/luongnv89/claude-howto) | Visual, example-driven guide to Claude Code with tutorials and copy-paste templates. | luongnv89 | 48.1k |
 | [pandoc](https://github.com/jgm/pandoc) | Universal markup converter for transforming documents between many formats. | jgm | 47.3k |
 | [cheat.sh](https://github.com/chubin/cheat.sh) | Command-line cheat sheet service that provides quick examples for Unix commands and tools. | chubin | 41.9k |
@@ -41,7 +41,7 @@
 | [mdBook](https://github.com/rust-lang/mdBook) | Tool that builds books from Markdown files, implemented in Rust and similar to GitBook. | rust-lang | 22.4k |
 | [docs](https://github.com/github/docs) | Source repository for the documentation published on docs.github.com. | github | 21.8k |
 | [tolaria](https://github.com/refactoringhq/tolaria) | Desktop app for managing markdown-based knowledge bases. | refactoringhq | 20.7k |
-| [pdf-inspector](https://github.com/firecrawl/pdf-inspector) | Rust library that classifies PDFs as scanned or text-based and extracts their text. | firecrawl | 20.4k |
+| [pdf-inspector](https://github.com/firecrawl/pdf-inspector) | Rust library that classifies PDFs as scanned or text-based and extracts their text. | firecrawl | 20.5k |
 | [proposals](https://github.com/tc39/proposals) | Tracks ECMAScript proposals through the TC39 stages from idea to standardization. | tc39 | 19.2k |
 | [etherpad](https://github.com/ether/etherpad) | Open-source real-time collaborative document editor that runs in the browser. | ether | 18.7k |
 | [deepwiki-open](https://github.com/AsyncFuncAI/deepwiki-open) | Generates wiki-style documentation with AI for GitHub, GitLab, and Bitbucket repositories. | AsyncFuncAI | 18.6k |
@@ -95,8 +95,8 @@
 | [peps](https://github.com/python/peps) | Repository of Python Enhancement Proposals describing features, processes, and design decisions. | python | 5.1k |
 | [readme.so](https://github.com/octokatherine/readme.so) | Online drag-and-drop editor for building README files in Markdown. | octokatherine | 4.6k |
 | [docsearch](https://github.com/algolia/docsearch) | Service and open-source tooling that adds Algolia search to documentation websites. | algolia | 4.4k |
-| [markdown](https://github.com/Python-Markdown/markdown) | Python implementation of John Gruber's Markdown with support for extensions. | Python-Markdown | 4.3k |
 | [choosealicense.com](https://github.com/github/choosealicense.com) | Website that provides guidance on choosing an open source license for a project. | github | 4.3k |
+| [markdown](https://github.com/Python-Markdown/markdown) | Python implementation of John Gruber's Markdown with support for extensions. | Python-Markdown | 4.3k |
 | [compodoc](https://github.com/compodoc/compodoc) | Documentation tool that analyzes and documents Angular, NestJS and Stencil applications. | compodoc | 4.1k |
 | [surf](https://github.com/deta/surf) | Open-source AI notebook for organizing files and webpages and generating notes from them. | deta | 3.7k |
 | [honkit](https://github.com/honkit/honkit) | Tool for building books from Markdown, a fork of GitBook. | honkit | 3.5k |

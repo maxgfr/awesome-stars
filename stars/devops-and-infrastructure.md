@@ -13,7 +13,7 @@
 | [prometheus](https://github.com/prometheus/prometheus) | Monitoring system and time series database that collects metrics and evaluates alerting rules. | prometheus | 68.5k |
 | [traefik](https://github.com/traefik/traefik) | A cloud native application proxy and load balancer that integrates with container platforms. | traefik | 66.1k |
 | [windows](https://github.com/dockur/windows) | Docker container that runs Windows in a virtual machine. | dockur | 54.6k |
-| [container](https://github.com/apple/container) | Command-line tool for running Linux containers in lightweight virtual machines on Apple silicon Macs. | apple | 52.7k |
+| [container](https://github.com/apple/container) | Command-line tool for running Linux containers in lightweight virtual machines on Apple silicon Macs. | apple | 52.8k |
 | [terraform](https://github.com/hashicorp/terraform) | Infrastructure-as-code tool for building and changing infrastructure from declarative config files. | hashicorp | 50.6k |
 | [sentry](https://github.com/getsentry/sentry) | Developer-first error tracking and performance monitoring platform. | getsentry | 46k |
 | [pm2](https://github.com/Unitech/pm2) | Process manager for Node.js, Bun, and TypeScript applications, with load balancing and monitoring. | Unitech | 43.3k |
@@ -135,8 +135,8 @@
 | [tflint](https://github.com/terraform-linters/tflint) 🆕 | Pluggable linter for Terraform code that checks for errors and best-practice violations. | terraform-linters | 5.9k |
 | [action-gh-release](https://github.com/softprops/action-gh-release) | GitHub Action for creating GitHub Releases and uploading assets from workflows. | softprops | 5.8k |
 | [tempo](https://github.com/grafana/tempo) | Distributed tracing backend designed for high trace volume with minimal dependencies. | grafana | 5.6k |
-| [cache](https://github.com/actions/cache) | GitHub Action for caching dependencies and build outputs between workflow runs. | actions | 5.6k |
 | [varlock](https://github.com/dmno-dev/varlock) | Schema-driven .env file tool that lets AI agents use configuration while keeping secrets protected. | dmno-dev | 5.6k |
+| [cache](https://github.com/actions/cache) | GitHub Action for caching dependencies and build outputs between workflow runs. | actions | 5.6k |
 | [build-push-action](https://github.com/docker/build-push-action) | GitHub Action that builds and pushes Docker images using Buildx. | docker | 5.5k |
 | [actions-gh-pages](https://github.com/peaceiris/actions-gh-pages) | GitHub Actions for deploying static site files to GitHub Pages, compatible with common site generators. | peaceiris | 5.4k |
 | [dockerize](https://github.com/jwilder/dockerize) | Utility that simplifies running applications in Docker containers, such as waiting for services. | jwilder | 5.2k |
@@ -183,8 +183,8 @@
 | [windows-arm](https://github.com/dockur/windows-arm) | Docker container that runs Windows for ARM hardware using virtualization. | dockur | 2.3k |
 | [setup-python](https://github.com/actions/setup-python) | GitHub Action that sets up a specific Python version in GitHub Actions workflows. | actions | 2.3k |
 | [setup-java](https://github.com/actions/setup-java) | GitHub Action that sets up a specific Java version in a workflow. | actions | 2k |
-| [rust-cache](https://github.com/Swatinem/rust-cache) | GitHub Action that provides smart caching for Rust and Cargo projects. | Swatinem | 2k |
 | [regclient](https://github.com/regclient/regclient) | Go client library and command-line tools for working with Docker and OCI registries. | regclient | 2k |
+| [rust-cache](https://github.com/Swatinem/rust-cache) | GitHub Action that provides smart caching for Rust and Cargo projects. | Swatinem | 2k |
 | [download-artifact](https://github.com/actions/download-artifact) |  | actions | 1.9k |
 | [ytt](https://github.com/carvel-dev/ytt) | YAML templating tool that operates on YAML structure rather than plain text. | carvel-dev | 1.9k |
 | [grafana-dashboards](https://github.com/rfmoz/grafana-dashboards) | Collection of Grafana dashboards for visualizing monitoring metrics. | rfmoz | 1.8k |
