@@ -378,6 +378,12 @@ With Node.js 22+ you can query the checkout directly and get ranked JSON results
 node docs/search.mjs "skills de design" --skills --limit 5
 ```
 
+Or install the agent skill, which searches the published catalogue from any project:
+
+```sh
+npx skills add maxgfr/awesome-stars -g
+```
+
 ## ⭐ Make your own
 
 This list is built by [starsmith](https://github.com/maxgfr/starsmith). To get yours, add this

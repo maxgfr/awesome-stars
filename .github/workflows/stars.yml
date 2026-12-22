@@ -31,6 +31,9 @@ jobs:
             if (c.user !== "maxgfr" || !c.total || c.total !== c.repos.length || !c.repos.some(r => r.skills?.length)) throw Error("Incomplete index")'
           node docs/search.mjs "design" --skills --limit 3 > "$RUNNER_TEMP/design.json"
           node -e 'if (!require(process.argv[1]).results.length) process.exit(1)' "$RUNNER_TEMP/design.json"
+          # The skill ships its own copy of the search: it must still read today's catalog
+          node skills/awesome-stars/scripts/search.mjs "design" --skills --limit 3 --source docs/stars.json > "$RUNNER_TEMP/skill.json"
+          node -e 'if (!require(process.argv[1]).results.length) process.exit(1)' "$RUNNER_TEMP/skill.json"
           echo "Catalog updated with ${{ steps.catalog.outputs.total }} public repositories. No paid enrichment." >> "$GITHUB_STEP_SUMMARY"
       # The searchable site starsmith wrote in docs/, served at https://maxgfr.github.io/awesome-stars/
       - uses: actions/configure-pages@v6
