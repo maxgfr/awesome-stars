@@ -7,18 +7,18 @@
 | [immich](https://github.com/immich-app/immich) | Self-hosted photo and video management solution with mobile apps and automatic backup. | immich-app | 123k |
 | [three.js](https://github.com/mrdoob/three.js) | JavaScript library for creating and rendering 3D graphics in web browsers. | mrdoob | 122k |
 | [opencv](https://github.com/opencv/opencv) | Open source computer vision library with algorithms for image processing and deep learning. | opencv | 92.1k |
-| [photocraft](https://github.com/storytold/photocraft) | Open-source photo editor written from scratch in pure Rust. | storytold | 85.3k |
-| [FiraCode](https://github.com/tonsky/FiraCode) | Free monospaced font for programming with ligatures for common code operators. | tonsky | 82.2k |
+| [photocraft](https://github.com/storytold/photocraft) | Open-source photo editor written from scratch in pure Rust. | storytold | 85.4k |
+| [FiraCode](https://github.com/tonsky/FiraCode) | Free monospaced font for programming with ligatures for common code operators. | tonsky | 82.3k |
 | [nerd-fonts](https://github.com/ryanoasis/nerd-fonts) | Collection of programming fonts patched with icons from popular icon sets, for terminals and editors. | ryanoasis | 65.5k |
-| [penpot](https://github.com/penpot/penpot) | Open-source design and prototyping platform for product teams, built with ClojureScript. | penpot | 63.6k |
-| [upscayl](https://github.com/upscayl/upscayl) | Free, open-source AI tool for upscaling images on Linux, macOS and Windows. | upscayl | 54.6k |
+| [penpot](https://github.com/penpot/penpot) | Open-source design and prototyping platform for product teams, built with ClojureScript. | penpot | 63.7k |
+| [upscayl](https://github.com/upscayl/upscayl) | Free, open-source AI tool for upscaling images on Linux, macOS and Windows. | upscayl | 54.7k |
 | [supervision](https://github.com/roboflow/supervision) | Python library of reusable computer vision tools for detections, datasets, and annotations. | roboflow | 52.2k |
 | [photoprism](https://github.com/photoprism/photoprism) | AI-powered photo management app for private, self-hosted organization and search of photo libraries. | photoprism | 40.6k |
 | [OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) | Python tool that adds an OCR text layer to scanned PDFs so they become searchable. | ocrmypdf | 35.6k |
 | [glide](https://github.com/bumptech/glide) | Android image loading and caching library focused on smooth scrolling performance. | bumptech | 35k |
 | [zxing](https://github.com/zxing/zxing) | Java library for scanning and decoding barcodes such as QR codes and Data Matrix on desktop and Android. | zxing | 34.4k |
 | [sharp](https://github.com/lovell/sharp) | Fast Node.js module for resizing and converting JPEG, PNG, WebP, AVIF and TIFF images using libvips. | lovell | 32.9k |
-| [watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | Privacy-first app that removes AI watermarks from content you own. | guillaumemeyer | 30.9k |
+| [watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) | Privacy-first app that removes AI watermarks from content you own. | guillaumemeyer | 31k |
 | [Graphite](https://github.com/GraphiteEditor/Graphite) | Node-based 2D graphics editor for graphic design, digital art, and real-time motion graphics. | GraphiteEditor | 28.3k |
 | [Babylon.js](https://github.com/BabylonJS/Babylon.js) | JavaScript framework and engine for building 3D games and rendering in web browsers. | BabylonJS | 26.7k |
 | [rembg](https://github.com/danielgatis/rembg) | Python tool that removes the background from images using deep learning models. | danielgatis | 26.3k |
@@ -38,10 +38,10 @@
 | [node-canvas](https://github.com/Automattic/node-canvas) | Cairo-backed implementation of the HTML Canvas API for Node.js. | Automattic | 10.7k |
 | [thumbor](https://github.com/thumbor/thumbor) | Open-source service that generates image thumbnails and processes images on demand. | thumbor | 10.5k |
 | [dicebear](https://github.com/dicebear/dicebear) | Avatar library for generating customizable avatars for designers and developers. | dicebear | 10.3k |
-| [effectcraft](https://github.com/storytold/effectcraft) | Open-source motion graphics and compositing tool written from scratch in pure Rust. | storytold | 10k |
+| [effectcraft](https://github.com/storytold/effectcraft) | Open-source motion graphics and compositing tool written from scratch in pure Rust. | storytold | 10.1k |
 | [react-native-skia](https://github.com/wcandillon/react-native-skia) | 2D graphics library for React Native with WebGPU-powered rendering via Skia. | wcandillon | 8.8k |
 | [Gifski](https://github.com/sindresorhus/Gifski) | macOS app that converts videos into high-quality animated GIFs. | sindresorhus | 8.6k |
-| [jspaint](https://github.com/1j01/jspaint) | Browser-based recreation of classic MS Paint with additional features for drawing and image editing. | 1j01 | 7.9k |
+| [jspaint](https://github.com/1j01/jspaint) | Browser-based recreation of classic MS Paint with additional features for drawing and image editing. | 1j01 | 8k |
 | [svgedit](https://github.com/SVG-Edit/svgedit) | Browser-based SVG editor for creating and editing SVG images. | SVG-Edit | 7.9k |
 | [Final2x](https://github.com/EutropicAI/Final2x) | Cross-platform desktop tool for image super-resolution using low-level vision models. | EutropicAI | 7.4k |
 | [html-to-image](https://github.com/bubkoo/html-to-image) | Library that generates images from DOM nodes using canvas and SVG, returning data URLs. | bubkoo | 7.3k |
@@ -56,7 +56,6 @@
 | [freeze](https://github.com/charmbracelet/freeze) | Command-line tool that generates images of source code and terminal output. | charmbracelet | 4.9k |
 | [imageflow](https://github.com/imazen/imageflow) | High-performance image processing library and tools for web servers, including an image server and command-line tool. | imazen | 4.5k |
 | [oxipng](https://github.com/oxipng/oxipng) | Multithreaded PNG optimizer written in Rust. | oxipng | 4.4k |
-| [miniPaint](https://github.com/viliusle/miniPaint) | Online image editor that runs in the browser with canvas drawing, effects, and layers. | viliusle | 3.5k |
 | [TypeGPU](https://github.com/software-mansion/TypeGPU) | TypeScript toolkit for WebGPU that offers typed GPU programming and writing shaders in TypeScript. | software-mansion | 3.4k |
 | [odiff](https://github.com/dmtrKovalenko/odiff) | SIMD-optimized image comparison library with a Node.js API for pixel-perfect diffs. | dmtrKovalenko | 3.3k |
 | [takumi](https://github.com/kane50613/takumi) | Renders JSX, HTML and CSS to images, SVG, PDF or paint trees without a headless browser. | kane50613 | 3.3k |
@@ -71,8 +70,8 @@
 | [jpegoptim](https://github.com/tjko/jpegoptim) | Command-line utility for optimizing and compressing JPEG files. | tjko | 1.8k |
 | [barcode](https://github.com/milon/barcode) | PHP package for generating barcodes, with Laravel integration. | milon | 1.5k |
 | [withoutbg-python](https://github.com/withoutbg/withoutbg-python) | Python SDK for local and cloud background removal from images. | withoutbg | 1.3k |
-| [hayro](https://github.com/LaurenzV/hayro) | Set of Rust crates for parsing, interpreting, and rendering PDF files. | LaurenzV | 930 |
-| [uqr](https://github.com/unjs/uqr) | Universal QR code generator for any JavaScript runtime, with ANSI, Unicode, and SVG output. | unjs | 811 |
+| [hayro](https://github.com/LaurenzV/hayro) | Set of Rust crates for parsing, interpreting, and rendering PDF files. | LaurenzV | 931 |
+| [uqr](https://github.com/unjs/uqr) | Universal QR code generator for any JavaScript runtime, with ANSI, Unicode, and SVG output. | unjs | 812 |
 | [dom-to-image-more](https://github.com/IDisposable/dom-to-image-more) | Library that generates PNG and JPEG images from DOM nodes using HTML5 canvas. | IDisposable | 682 |
 | [logo-soup](https://github.com/sanity-labs/logo-soup) | Tool that normalizes and harmonizes logo visuals for consistent display. | sanity-labs | 436 |
 | [unpic](https://github.com/ascorbic/unpic) | Universal translator for image CDN URLs, converting transformation options between providers. | ascorbic | 431 |

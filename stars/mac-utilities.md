@@ -5,11 +5,11 @@
 | Name | Description | Author | Stars |
 |---|---|---|---:|
 | [awesome-mac](https://github.com/jaywcjlove/awesome-mac) | Curated collection of high-quality macOS software organized by category for easy discovery. | jaywcjlove | 121k |
-| [Mole](https://github.com/tw93/Mole) | Open-source Mac and PC cleaner CLI that frees disk space and analyzes storage use. | tw93 | 78.6k |
+| [Mole](https://github.com/tw93/Mole) | Open-source Mac and PC cleaner CLI that frees disk space and analyzes storage use. | tw93 | 78.7k |
 | [open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) | Curated list of open source macOS applications, organized by category. | serhii-londar | 52.5k |
 | [brew](https://github.com/Homebrew/brew) | Command-line package manager for installing and managing software on macOS and Linux. | Homebrew | 50.6k |
-| [stats](https://github.com/exelban/stats) | macOS system monitor showing CPU, memory, disk, network, battery and fan stats in the menu bar. | exelban | 44.1k |
-| [vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | Free macOS menu bar toolkit for app switching, uninstalling apps, and keeping the Mac awake. | vorssaint | 39.4k |
+| [stats](https://github.com/exelban/stats) | macOS system monitor showing CPU, memory, disk, network, battery and fan stats in the menu bar. | exelban | 44.2k |
+| [vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | Free macOS menu bar toolkit for app switching, uninstalling apps, and keeping the Mac awake. | vorssaint | 39.6k |
 | [MonitorControl](https://github.com/MonitorControl/MonitorControl) | macOS utility for adjusting external display brightness and volume with keyboard keys and native OSDs. | MonitorControl | 35.1k |
 | [Rectangle](https://github.com/rxhanson/Rectangle) | Window manager for macOS that moves and resizes windows using keyboard shortcuts and snap areas. | rxhanson | 30.5k |
 | [Ice](https://github.com/jordanbaird/Ice) | Menu bar manager for macOS that hides and organizes menu bar items. | jordanbaird | 30.3k |
@@ -17,21 +17,21 @@
 | [cmux](https://github.com/manaflow-ai/cmux) | Ghostty-based macOS terminal with vertical tabs and notifications for running AI coding agents. | manaflow-ai | 29.3k |
 | [AeroSpace](https://github.com/nikitabobko/AeroSpace) | i3-like tiling window manager for macOS. | nikitabobko | 24.2k |
 | [CodexBar](https://github.com/steipete/CodexBar) | Tool that displays OpenAI Codex and Claude Code usage statistics without requiring login. | steipete | 23.9k |
-| [Maccy](https://github.com/p0deje/Maccy) | Lightweight clipboard manager for macOS that stores and retrieves clipboard history. | p0deje | 22.7k |
+| [Maccy](https://github.com/p0deje/Maccy) | Lightweight clipboard manager for macOS that stores and retrieves clipboard history. | p0deje | 22.8k |
 | [homebrew-cask](https://github.com/Homebrew/homebrew-cask) | Default casks providing upstream binary packages for installation via the Homebrew package manager. | Homebrew | 22.4k |
 | [BackgroundMusic](https://github.com/kyleneideck/BackgroundMusic) | macOS audio utility that pauses music automatically, sets per-app volumes, and records system audio. | kyleneideck | 19.4k |
 | [quick-look-plugins](https://github.com/sindresorhus/quick-look-plugins) | Curated list of Quick Look plugins that add useful previews for developer file formats on macOS. | sindresorhus | 18.8k |
-| [vphone-cli](https://github.com/Lakr233/vphone-cli) | Command-line tool for running a virtual iPhone on an Apple Silicon Mac. | Lakr233 | 17.5k |
+| [vphone-cli](https://github.com/Lakr233/vphone-cli) | Command-line tool for running a virtual iPhone on an Apple Silicon Mac. | Lakr233 | 17.6k |
 | [alt-tab-macos](https://github.com/lwouis/alt-tab-macos) | Windows-style alt-tab window switcher for macOS that shows window previews. | lwouis | 16.7k |
 | [Amethyst](https://github.com/ianyh/Amethyst) | Automatic tiling window manager for macOS, inspired by xmonad. | ianyh | 16.4k |
 | [hidden](https://github.com/consolelabs/hidden) | Lightweight macOS utility that hides menu bar icons. | consolelabs | 15.9k |
 | [homebrew-core](https://github.com/Homebrew/homebrew-core) | Default Homebrew tap containing open-source formulae built from source for macOS and Linux package management. | Homebrew | 15.7k |
 | [Pearcleaner](https://github.com/alienator88/Pearcleaner) | Source-available macOS app cleaner for removing apps and leftover files. | alienator88 | 15.3k |
-| [Thaw](https://github.com/thaw-app/Thaw) | Open source menu bar manager for macOS, used to hide and organize menu bar items. | thaw-app | 13.3k |
+| [Thaw](https://github.com/thaw-app/Thaw) | Open source menu bar manager for macOS, used to hide and organize menu bar items. | thaw-app | 13.4k |
 | [boring.notch](https://github.com/TheBoredTeam/boring.notch) | macOS app that turns the MacBook notch into a customizable, interactive display area. | TheBoredTeam | 11.6k |
 | [mac-mouse-fix](https://github.com/noah-nuebling/mac-mouse-fix) | Utility that improves third-party mouse behavior on macOS, such as button mapping and scroll inversion. | noah-nuebling | 11.4k |
-| [tinycast](https://github.com/abue-ammar/tinycast) | Lightweight native macOS launcher for apps and productivity tasks, with a clipboard manager. | abue-ammar | 10.6k |
-| [FineTune](https://github.com/ronitsingh10/FineTune) | macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. | ronitsingh10 | 10.5k |
+| [tinycast](https://github.com/abue-ammar/tinycast) | Lightweight native macOS launcher for apps and productivity tasks, with a clipboard manager. | abue-ammar | 10.7k |
+| [FineTune](https://github.com/ronitsingh10/FineTune) | macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. | ronitsingh10 | 10.6k |
 | [Sparkle](https://github.com/sparkle-project/Sparkle) | Software update framework for macOS applications. | sparkle-project | 10.1k |
 | [whatcable](https://github.com/darrylmorley/whatcable) | macOS menu bar app that explains in plain English what each USB-C cable connected to a Mac can do. | darrylmorley | 9.6k |
 | [AlDente-Battery_Care_and_Monitoring](https://github.com/AppHouseKitchen/AlDente-Battery_Care_and_Monitoring) | macOS menu bar app that sets battery charge limits to prolong battery lifespan and monitors battery status. | AppHouseKitchen | 9.3k |
@@ -59,13 +59,13 @@
 | [mac-cleanup-py](https://github.com/mac-cleanup/mac-cleanup-py) | Python script that cleans up caches and unneeded files on macOS. | mac-cleanup | 2.4k |
 | [Insomnia](https://github.com/krishhgg/Insomnia) | macOS menu bar app that keeps a MacBook awake with the lid closed during timed agent sessions. | krishhgg | 2.3k |
 | [open-vibe-island](https://github.com/Octane0411/open-vibe-island) | Native macOS app for monitoring AI coding agent sessions and approving their actions. | Octane0411 | 2.1k |
-| [unfairplay](https://github.com/DrWhax/unfairplay) | Tool for decrypting iOS IPA files on macOS. | DrWhax | 1.7k |
+| [unfairplay](https://github.com/DrWhax/unfairplay) | Tool for decrypting iOS IPA files on macOS. | DrWhax | 2k |
 | [Turbo-Boost-Switcher](https://github.com/rugarciap/Turbo-Boost-Switcher) | Menu bar app for macOS that enables or disables Intel Turbo Boost on the CPU. | rugarciap | 1.6k |
 | [MailTrackerBlocker](https://github.com/apparition47/MailTrackerBlocker) | Plugin for macOS Mail that blocks email trackers, read receipts, and spy pixels. | apparition47 | 1.1k |
 | [XQuartz](https://github.com/XQuartz/XQuartz) | X11 server and client libraries for macOS, providing X Window System support. | XQuartz | 1.1k |
 | [homebrew-brew](https://github.com/mongodb/homebrew-brew) | Homebrew tap providing official MongoDB software formulas for macOS. | mongodb | 956 |
-| [apple-platform-rs](https://github.com/indygreg/apple-platform-rs) | Rust crates for Apple platform tasks such as code signing, notarization, and Mach-O parsing. | indygreg | 907 |
-| [Trimmy](https://github.com/steipete/Trimmy) | Clipboard tool that flattens multi-line shell snippets so they paste and run as one command. | steipete | 752 |
+| [apple-platform-rs](https://github.com/indygreg/apple-platform-rs) | Rust crates for Apple platform tasks such as code signing, notarization, and Mach-O parsing. | indygreg | 908 |
+| [Trimmy](https://github.com/steipete/Trimmy) | Clipboard tool that flattens multi-line shell snippets so they paste and run as one command. | steipete | 753 |
 | [osx-sign](https://github.com/electron/osx-sign) | Library for codesigning Electron macOS apps with entitlements support. | electron | 637 |
 | [notarize](https://github.com/electron/notarize) | Library for notarizing Electron macOS apps with Apple's notarization service. | electron | 197 |
 | [apple-code-sign-action](https://github.com/indygreg/apple-code-sign-action) | GitHub Action that signs and notarizes Apple applications using open source tools. | indygreg | 60 |

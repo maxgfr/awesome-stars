@@ -5,7 +5,7 @@
 | Name | Description | Author | Stars |
 |---|---|---|---:|
 | [uBlock](https://github.com/gorhill/uBlock) | Browser extension that blocks ads and trackers in Chromium and Firefox, with low resource use. | gorhill | 70.4k |
-| [obscura](https://github.com/h4ckf0r0day/obscura) | Headless browser built for AI agents and web scraping, with anti-detection features. | h4ckf0r0day | 42.2k |
+| [obscura](https://github.com/h4ckf0r0day/obscura) | Headless browser built for AI agents and web scraping, with anti-detection features. | h4ckf0r0day | 42.4k |
 | [refined-github](https://github.com/refined-github/refined-github) | Browser extension that simplifies the GitHub interface and adds useful extra features. | refined-github | 32.7k |
 | [vimium](https://github.com/philc/vimium) | Browser extension providing Vim-style keyboard navigation and control for web pages. | philc | 27.2k |
 | [nextai-translator](https://github.com/nextai-translator/nextai-translator) | Browser extension and desktop app for selection-based translation using the ChatGPT API. | nextai-translator | 25.1k |
@@ -29,8 +29,8 @@
 | [AdguardBrowserExtension](https://github.com/AdguardTeam/AdguardBrowserExtension) | Ad blocking browser extension for Chrome and Firefox, developed as open-source software. | AdguardTeam | 4.6k |
 | [videospeed](https://github.com/igrigorik/videospeed) | Browser extension for Chrome that adds speed control to HTML5 video players. | igrigorik | 4.5k |
 | [webextensions-examples](https://github.com/mdn/webextensions-examples) | Example Firefox add-ons built with the WebExtensions API for learning extension development. | mdn | 4.5k |
-| [chrome-extension-tools](https://github.com/crxjs/chrome-extension-tools) | Build tooling for browser extensions with native hot module replacement and zero-config setup. | crxjs | 4.2k |
 | [uBOL-home](https://github.com/uBlockOrigin/uBOL-home) | Home page for the Manifest V3 version of uBlock Origin, a content-blocking browser extension. | uBlockOrigin | 4.2k |
+| [chrome-extension-tools](https://github.com/crxjs/chrome-extension-tools) | Build tooling for browser extensions with native hot module replacement and zero-config setup. | crxjs | 4.2k |
 | [privacybadger](https://github.com/EFForg/privacybadger) | Browser extension by EFF that blocks trackers and stops companies from spying on users online. | EFForg | 3.9k |
 | [hush](https://github.com/oblador/hush) | Content blocker for Safari on iOS and macOS that hides distracting page elements. | oblador | 3.7k |
 | [awesome-userscripts](https://github.com/awesome-scripts/awesome-userscripts) | Curated list of userscripts for customizing websites, such as ad blocking and ChatGPT tools. | awesome-scripts | 3.7k |
@@ -54,7 +54,7 @@
 | [BrowserExtension](https://github.com/SteamDatabase/BrowserExtension) | Browser extension from SteamDB that adds price history and other data to Steam websites. | SteamDatabase | 1.3k |
 | [noscript](https://github.com/hackademix/noscript) | Browser extension blocking JavaScript by default to protect against XSS and Spectre-style attacks. | hackademix | 1.2k |
 | [adblocker](https://github.com/ghostery/adblocker) | Efficient embeddable adblocker library for filtering content using EasyList-style rules. | ghostery | 1k |
-| [random-user-agent](https://github.com/tarampampam/random-user-agent) | Browser extension that replaces the User-Agent header with a randomly selected one. | tarampampam | 766 |
+| [random-user-agent](https://github.com/tarampampam/random-user-agent) | Browser extension that replaces the User-Agent header with a randomly selected one. | tarampampam | 765 |
 | [spicetify-apps](https://github.com/harbassan/spicetify-apps) | Collection of custom Spicetify apps that extend the Spotify desktop client. | harbassan | 682 |
 | [Neat-URL](https://github.com/Smile4ever/Neat-URL) | Tool that cleans URLs by removing tracking parameters such as Google Analytics utm parameters. | Smile4ever | 673 |
 | [lightning-browser-extension](https://github.com/getAlby/lightning-browser-extension) | Browser extension wallet for connecting to Lightning nodes and signing Nostr events and transactions. | getAlby | 587 |

@@ -8,9 +8,9 @@
 | [javascript](https://github.com/airbnb/javascript) | Community style guide defining coding conventions for JavaScript, ES2015 and later. | airbnb | 148k |
 | [mermaid](https://github.com/mermaid-js/mermaid) | Tool that generates diagrams such as flowcharts and sequence diagrams from Markdown-like text. | mermaid-js | 91.6k |
 | [hugo](https://github.com/gohugoio/hugo) | Static site generator written in Go for building fast websites, blogs, and documentation. | gohugoio | 90.8k |
-| [diagram-design](https://github.com/cathrynlavery/diagram-design) | Skill for generating editorial diagrams as self-contained HTML and SVG, with 54 diagram types. | cathrynlavery | 83.2k |
-| [AFFiNE](https://github.com/toeverything/AFFiNE) | Open-source, privacy-first knowledge base combining planning, sorting, and note creation, built with Electron and CRDTs. | toeverything | 83.1k |
-| [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Open source AI workspace for projects, wikis, and docs, as an alternative to Notion. | AppFlowy-IO | 80.7k |
+| [diagram-design](https://github.com/cathrynlavery/diagram-design) | Skill for generating editorial diagrams as self-contained HTML and SVG, with 54 diagram types. | cathrynlavery | 83.4k |
+| [AFFiNE](https://github.com/toeverything/AFFiNE) | Open-source, privacy-first knowledge base combining planning, sorting, and note creation, built with Electron and CRDTs. | toeverything | 83.2k |
+| [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Open source AI workspace for projects, wikis, and docs, as an alternative to Notion. | AppFlowy-IO | 80.8k |
 | [docusaurus](https://github.com/meta/docusaurus) | Tool for building and maintaining open source documentation websites with React. | meta | 67k |
 | [tldr](https://github.com/tldr-pages/tldr) | Community-maintained cheatsheets with simplified, practical examples for common command-line tools. | tldr-pages | 64.5k |
 | [joplin](https://github.com/laurent22/joplin) | Note-taking application with encryption and synchronization across desktop and mobile devices. | laurent22 | 57.7k |
@@ -22,20 +22,20 @@
 | [outline](https://github.com/outline/outline) | Knowledge base for growing teams, with realtime collaboration and markdown support. | outline | 41.6k |
 | [devdocs](https://github.com/freeCodeCamp/devdocs) | Web-based browser for searching offline API documentation across many languages and frameworks. | freeCodeCamp | 39.7k |
 | [Trilium](https://github.com/TriliumNext/Trilium) | Desktop application for building a personal knowledge base of notes with a knowledge graph. | TriliumNext | 39.6k |
-| [PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | Translates PDF papers while preserving layout, using Google, DeepL, Ollama, or OpenAI services. | PDFMathTranslate | 39.1k |
+| [PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | Translates PDF papers while preserving layout, using Google, DeepL, Ollama, or OpenAI services. | PDFMathTranslate | 39.2k |
 | [anki](https://github.com/ankitects/anki) | Spaced repetition flashcard program for memorizing information. | ankitects | 33.6k |
 | [docsify](https://github.com/docsifyjs/docsify) | Documentation site generator that renders Markdown files into websites on the fly without a build step. | docsifyjs | 31.6k |
 | [OpenAPI-Specification](https://github.com/OAI/OpenAPI-Specification) | Repository hosting the OpenAPI Specification for describing HTTP APIs in a machine-readable format. | OAI | 31.4k |
 | [wiki](https://github.com/requarks/wiki) | Open-source wiki application for documentation, supporting Markdown and Git-based storage. | requarks | 29.5k |
 | [ArchiveBox](https://github.com/ArchiveBox/ArchiveBox) | Self-hosted web archiver that saves URLs, bookmarks, and browser history as HTML, PDFs, and media. | ArchiveBox | 29.2k |
+| [gitbook](https://github.com/GitbookIO/gitbook) | Open source frontend for rendering GitBook documentation sites from Markdown content. | GitbookIO | 29.2k |
 | [Awesome-CV](https://github.com/posquit0/Awesome-CV) | LaTeX template for writing a CV or resume for job applications. | posquit0 | 29.1k |
-| [gitbook](https://github.com/GitbookIO/gitbook) | Open source frontend for rendering GitBook documentation sites from Markdown content. | GitbookIO | 29.1k |
 | [swagger-ui](https://github.com/swagger-api/swagger-ui) | Renders interactive API documentation from OpenAPI specifications in the browser. | swagger-api | 29.1k |
 | [mkdocs-material](https://github.com/squidfunk/mkdocs-material) | Theme and framework for MkDocs documentation sites, with Material Design styling and plugins. | squidfunk | 27.7k |
-| [dashy](https://github.com/lissy93/dashy) | Self-hosted personal dashboard with status checks, widgets, themes, icon packs, and a UI editor. | lissy93 | 27.2k |
+| [dashy](https://github.com/lissy93/dashy) | Self-hosted personal dashboard with status checks, widgets, themes, icon packs, and a UI editor. | lissy93 | 27.3k |
 | [focalboard](https://github.com/mattermost-community/focalboard) | Self-hosted open source project management tool with kanban boards, an alternative to Trello, Notion and Asana. | mattermost-community | 26.6k |
 | [redoc](https://github.com/Redocly/redoc) | Generates API reference documentation from OpenAPI and Swagger specifications. | Redocly | 26.1k |
-| [obsidian-releases](https://github.com/obsidianmd/obsidian-releases) | Community plugin and theme lists and release metadata for the Obsidian note-taking app. | obsidianmd | 24.3k |
+| [obsidian-releases](https://github.com/obsidianmd/obsidian-releases) | Community plugin and theme lists and release metadata for the Obsidian note-taking app. | obsidianmd | 24.4k |
 | [anydoc](https://github.com/firecrawl/anydoc) | Converts Word, PowerPoint, Excel, RTF, EPUB, CSV, and PDF documents to Markdown. | firecrawl | 24.1k |
 | [docmost](https://github.com/docmost/docmost) | Open source collaborative wiki and documentation software that serves as an alternative to Confluence and Notion. | docmost | 22.7k |
 | [mdBook](https://github.com/rust-lang/mdBook) | Tool that builds books from Markdown files, implemented in Rust and similar to GitBook. | rust-lang | 22.4k |
@@ -49,9 +49,9 @@
 | [openwiki](https://github.com/langchain-ai/openwiki) | CLI that writes and maintains agent-oriented documentation for a codebase. | langchain-ai | 18.4k |
 | [zola](https://github.com/getzola/zola) | Fast static site generator distributed as a single binary, with built-in markdown and content management. | getzola | 17.7k |
 | [foam](https://github.com/foambubble/foam) | Personal knowledge management and note-taking system for VS Code using Markdown and graph views. | foambubble | 17.5k |
-| [docs](https://github.com/suitenumerique/docs) | Open-source web-based collaborative editor for real-time editing of structured documents, built with Django and React. | suitenumerique | 17k |
+| [docs](https://github.com/suitenumerique/docs) | Open-source web-based collaborative editor for real-time editing of structured documents, built with Django and React. | suitenumerique | 17.1k |
 | [omnivore](https://github.com/omnivore-app/omnivore) | Open source read-it-later app for saving, organizing, and reading web articles and bookmarks. | omnivore-app | 16.5k |
-| [zotero](https://github.com/zotero/zotero) | Free tool for collecting, organizing, annotating, citing, and sharing research sources. | zotero | 16.2k |
+| [zotero](https://github.com/zotero/zotero) | Free tool for collecting, organizing, annotating, citing, and sharing research sources. | zotero | 16.3k |
 | [answer](https://github.com/apache/answer) | Q&amp;A platform software for teams, usable as a community forum, help center, or knowledge base. | apache | 15.7k |
 | [ecma262](https://github.com/tc39/ecma262) | Specification text and process documents for the ECMAScript language standard, ECMA-262. | tc39 | 15.7k |
 | [jsdoc](https://github.com/jsdoc/jsdoc) | API documentation generator for JavaScript that builds docs from JSDoc comments. | jsdoc | 15.5k |
@@ -76,7 +76,7 @@
 | [markdoc](https://github.com/markdoc/markdoc) | Markdown-based authoring framework for building documentation with a customizable toolchain. | markdoc | 8.5k |
 | [conventional-changelog](https://github.com/conventional-changelog/conventional-changelog) | Generates changelogs and release notes from commit messages and project metadata. | conventional-changelog | 8.5k |
 | [readthedocs.org](https://github.com/readthedocs/readthedocs.org) | Source code of the Read the Docs platform for building and hosting documentation, built with Python. | readthedocs | 8.4k |
-| [cryptpad](https://github.com/cryptpad/cryptpad) | Open-source collaborative office suite with end-to-end encryption for editing documents and other files. | cryptpad | 8.2k |
+| [cryptpad](https://github.com/cryptpad/cryptpad) | Open-source collaborative office suite with end-to-end encryption for editing documents and other files. | cryptpad | 8.1k |
 | [hedgedoc](https://github.com/hedgedoc/hedgedoc) | Collaborative real-time markdown editor for writing and sharing documents with diagrams. | hedgedoc | 7.6k |
 | [DocumentServer](https://github.com/ONLYOFFICE/DocumentServer) | Self-hosted server for collaborative online editing of documents, spreadsheets and presentations. | ONLYOFFICE | 7.2k |
 | [pdf-craft](https://github.com/oomol-lab/pdf-craft) | Converts PDFs of scanned books into other formats such as ebooks, using OCR models. | oomol-lab | 6.9k |

@@ -48,10 +48,10 @@
 | [numbat](https://github.com/sharkdp/numbat) | Statically typed language for scientific computation with first-class physical dimensions and units. | sharkdp | 2.9k |
 | [catala](https://github.com/CatalaLang/catala) | Programming language for writing law specifications in a literate style, with legislative texts. | CatalaLang | 2.5k |
 | [creusot](https://github.com/creusot-rs/creusot) | Deductive verifier for Rust that lets developers write contracts and prove code correct. | creusot-rs | 2k |
-| [aeneas](https://github.com/AeneasVerif/aeneas) | Verification toolchain that translates Rust programs into proof assistant models for formal verification. | AeneasVerif | 1.5k |
+| [aeneas](https://github.com/AeneasVerif/aeneas) | Verification toolchain that translates Rust programs into proof assistant models for formal verification. | AeneasVerif | 1.6k |
 | [wasmer-sdk](https://github.com/wasmerio/wasmer-sdk) | SDK for running WebAssembly-based sandboxes from Node.js and browsers as an npm package. | wasmerio | 1.3k |
 | [r-source](https://github.com/wch/r-source) | Read-only mirror of the R source code, updated hourly from the official R project SVN. | wch | 1.3k |
 | [lr](https://github.com/lezer-parser/lr) 🗄️ | Incremental parsing system for building parsers that update efficiently as documents change. | lezer-parser | 686 |
-| [publicodes](https://github.com/publicodes/publicodes) | Language for writing algorithms of public interest, used for simulation and modelling. | publicodes | 213 |
+| [publicodes](https://github.com/publicodes/publicodes) | Language for writing algorithms of public interest, used for simulation and modelling. | publicodes | 214 |
 
 **Legend:** 🗄️ archived · 🆕 starred in the last 30 days

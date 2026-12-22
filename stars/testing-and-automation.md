@@ -23,7 +23,7 @@
 | [react-testing-library](https://github.com/testing-library/react-testing-library) | Utilities for testing React DOM components in a way that resembles user interaction. | testing-library | 19.7k |
 | [hurl](https://github.com/Orange-OpenSource/hurl) | Command-line tool for running and testing HTTP requests defined in plain text files. | Orange-OpenSource | 19.5k |
 | [goreplay](https://github.com/probelabs/goreplay) | Tool that captures and replays live HTTP traffic into test environments for continuous testing. | probelabs | 19.3k |
-| [artemis](https://github.com/google/artemis) | Turns plain-language instructions into Android automation with logs and AI assistant support. | google | 19.2k |
+| [artemis](https://github.com/google/artemis) | Turns plain-language instructions into Android automation with logs and AI assistant support. | google | 19.3k |
 | [msw](https://github.com/mswjs/msw) | API mocking library for JavaScript that intercepts requests at the network level. | mswjs | 18.4k |
 | [vitest](https://github.com/vitest-dev/vitest) | Next generation testing framework for JavaScript projects, powered by Vite. | vitest-dev | 17.6k |
 | [Maestro](https://github.com/mobile-dev-inc/Maestro) | End-to-end UI automation framework for testing mobile and web applications. | mobile-dev-inc | 16.8k |
@@ -34,14 +34,14 @@
 | [nock](https://github.com/nock/nock) | HTTP mocking and expectation library for Node.js to simulate HTTP responses in tests. | nock | 13.1k |
 | [camofox-browser](https://github.com/jo-inc/camofox-browser) | Stealth headless browser for AI agents that evades Cloudflare and bot detection. | jo-inc | 12.8k |
 | [Detox](https://github.com/wix/Detox) | Gray-box end-to-end testing and automation framework for iOS and Android mobile apps. | wix | 12.1k |
-| [mailpit](https://github.com/axllent/mailpit) | Email and SMTP testing tool that provides a web interface and API for developers. | axllent | 11.2k |
+| [mailpit](https://github.com/axllent/mailpit) | Email and SMTP testing tool that provides a web interface and API for developers. | axllent | 11.3k |
 | [super-linter](https://github.com/super-linter/super-linter) | Combines multiple linters into one GitHub Action or standalone tool for code quality checks. | super-linter | 10.7k |
 | [webdriverio](https://github.com/webdriverio/webdriverio) | Browser and mobile automation test framework for Node.js. | webdriverio | 9.9k |
 | [sinon](https://github.com/sinonjs/sinon) | Standalone test spies, stubs, and mocks for JavaScript. | sinonjs | 9.7k |
 | [jmeter](https://github.com/apache/jmeter) | Open-source Java application for load testing and measuring the performance of web and other services. | apache | 9.6k |
 | [artillery](https://github.com/artilleryio/artillery) | Load testing platform for HTTP, GraphQL, WebSocket, and gRPC APIs, supporting distributed runs. | artilleryio | 9.1k |
 | [chai](https://github.com/chaijs/chai) | BDD and TDD assertion library for Node.js and the browser, usable with any test framework. | chaijs | 8.3k |
-| [axe-core](https://github.com/dequelabs/axe-core) | Accessibility testing engine for automated checks of web user interfaces. | dequelabs | 8k |
+| [axe-core](https://github.com/dequelabs/axe-core) | Accessibility testing engine for automated checks of web user interfaces. | dequelabs | 8.1k |
 | [newman](https://github.com/postmanlabs/newman) | Command-line runner for Postman collections, used for automated API testing in CI pipelines. | postmanlabs | 7.3k |
 | [lighthouse-ci](https://github.com/GoogleChrome/lighthouse-ci) | Runs Lighthouse on every commit, compares results over time, and flags performance regressions. | GoogleChrome | 7.2k |
 | [ts-jest](https://github.com/kulshekhar/ts-jest) | Jest transformer with source map support for testing TypeScript projects with Jest. | kulshekhar | 7.1k |
@@ -53,7 +53,7 @@
 | [jest-dom](https://github.com/testing-library/jest-dom) | Custom Jest matchers for testing the state of the DOM. | testing-library | 4.6k |
 | [pa11y](https://github.com/pa11y/pa11y) | Automated accessibility testing tool that checks web pages for WCAG issues. | pa11y | 4.6k |
 | [tox](https://github.com/tox-dev/tox) | Command-line tool that automates test environments and CI tasks for Python projects. | tox-dev | 4k |
-| [kani](https://github.com/model-checking/kani) | Model checker for Rust programs used to verify their correctness properties. | model-checking | 3.9k |
+| [kani](https://github.com/model-checking/kani) | Model checker for Rust programs used to verify their correctness properties. | model-checking | 4k |
 | [expect](https://github.com/millionco/expect) | Tool that tests an agent's code in a real browser. | millionco | 3.6k |
 | [jest-puppeteer](https://github.com/argos-ci/jest-puppeteer) | Jest preset that runs integration tests using Puppeteer to control Chrome. | argos-ci | 3.5k |
 | [cypress-example-recipes](https://github.com/cypress-io/cypress-example-recipes) | Collection of example recipes for testing common scenarios with Cypress. | cypress-io | 3.5k |
@@ -79,18 +79,18 @@
 | [S3Mock](https://github.com/adobe/S3Mock) | Mock implementation of the AWS S3 API for testing, runnable as Docker container or JUnit extension. | adobe | 1.2k |
 | [data](https://github.com/mswjs/data) | Data querying library for modeling mock data and fixtures in JavaScript application tests. | mswjs | 1.1k |
 | [eslint-plugin-testing-library](https://github.com/testing-library/eslint-plugin-testing-library) | ESLint rules enforcing best practices and catching common mistakes when testing with Testing Library. | testing-library | 1.1k |
-| [vscode](https://github.com/vitest-dev/vscode) | VS Code extension for running and debugging Vitest tests within the editor. | vitest-dev | 934 |
+| [vscode](https://github.com/vitest-dev/vscode) | VS Code extension for running and debugging Vitest tests within the editor. | vitest-dev | 933 |
 | [jest-mock-extended](https://github.com/marchaos/jest-mock-extended) | Type-safe mocking extensions for Jest, with support for calledWith and TypeScript. | marchaos | 907 |
 | [cypress-real-events](https://github.com/dmtrKovalenko/cypress-real-events) | Cypress plugin that fires native system events, such as real keyboard and mouse input, in tests. | dmtrKovalenko | 841 |
 | [node-mocks-http](https://github.com/eugef/node-mocks-http) | Mock HTTP request and response objects for testing Express, Next.js and Koa route handlers. | eugef | 771 |
-| [axe-core-npm](https://github.com/dequelabs/axe-core-npm) |  | dequelabs | 745 |
+| [axe-core-npm](https://github.com/dequelabs/axe-core-npm) |  | dequelabs | 747 |
 | [eslint-plugin-cypress](https://github.com/cypress-io/eslint-plugin-cypress) | ESLint plugin providing linting rules for projects that use Cypress end-to-end tests. | cypress-io | 727 |
 | [interceptors](https://github.com/mswjs/interceptors) | Low-level library for intercepting network requests in Node.js. | mswjs | 695 |
 | [pa11y-ci](https://github.com/pa11y/pa11y-ci) | CI-focused accessibility test runner built on Pa11y that checks pages from a sitemap or URL list. | pa11y | 650 |
 | [cypress-axe](https://github.com/component-driven/cypress-axe) | Cypress plugin for testing web page accessibility with axe-core. | component-driven | 640 |
 | [tinyspy](https://github.com/tinylibs/tinyspy) | Minimal spy library for testing, a fork of nanospy with additional features. | tinylibs | 635 |
 | [expect-type](https://github.com/mmkal/expect-type) | Compile-time tests for TypeScript types that catch changes making types overly permissive. | mmkal | 570 |
-| [vscode-jest-runner](https://github.com/firsttris/vscode-jest-runner) | VS Code extension that runs and debugs tests from Jest, Vitest, Playwright, and other frameworks with CodeLens. | firsttris | 305 |
+| [vscode-jest-runner](https://github.com/firsttris/vscode-jest-runner) | VS Code extension that runs and debugs tests from Jest, Vitest, Playwright, and other frameworks with CodeLens. | firsttris | 304 |
 | [vitest-coverage-report-action](https://github.com/davelosert/vitest-coverage-report-action) | GitHub Action that reports Vitest test coverage results on pull requests. | davelosert | 280 |
 | [act-rules.github.io](https://github.com/act-rules/act-rules.github.io) | Accessibility conformance testing rules for HTML, used to check WCAG compliance. | act-rules | 172 |
 | [semantic-prs](https://github.com/Ezard/semantic-prs) | GitHub app that checks that pull requests follow the Conventional Commits specification. | Ezard | 149 |

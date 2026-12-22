@@ -3,8 +3,29 @@
   <title>maxgfr's latest GitHub stars</title>
   <link href="https://maxgfr.github.io/awesome-stars/"/>
   <id>https://maxgfr.github.io/awesome-stars/</id>
-  <updated>2026-12-19T16:19:39Z</updated>
+  <updated>2026-12-21T17:17:09Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>SocialGouv-OpenSource/alpaga</title>
+    <link href="https://github.com/SocialGouv-OpenSource/alpaga"/>
+    <id>https://github.com/SocialGouv-OpenSource/alpaga</id>
+    <updated>2026-12-21T17:17:09Z</updated>
+    <author><name>SocialGouv-OpenSource</name></author>
+    <summary>Client de bureau pour Tchap (Mac et Windows), à l'ergonomie de Mattermost. Non officiel, nom provisoire. · TypeScript</summary>
+  </entry>
+  <entry>
+    <title>crabrowser/cra</title>
+    <link href="https://github.com/crabrowser/cra"/>
+    <id>https://github.com/crabrowser/cra</id>
+    <updated>2026-12-21T12:11:06Z</updated>
+    <author><name>crabrowser</name></author>
+    <summary>The open-source Arc replacement for macOS, and Arc Search's on iPhone (App Store). Spaces, pinned tabs, split view, Little Windows and Arc's shortcuts on Chromium, with your Arc sidebar imported in one go. · Swift · appkit, arc, arc-alternative, arc-browser, arc-search</summary>
+    <category term="appkit"/>
+    <category term="arc"/>
+    <category term="arc-alternative"/>
+    <category term="arc-browser"/>
+    <category term="arc-search"/>
+  </entry>
   <entry>
     <title>anthropics/rattle</title>
     <link href="https://github.com/anthropics/rattle"/>
@@ -160,12 +181,12 @@
     <id>https://github.com/BitterSecurity/Decepticon</id>
     <updated>2026-12-15T16:27:01Z</updated>
     <author><name>BitterSecurity</name></author>
-    <summary>Autonomous Hacking Agent for Red Team · Python · agent, ai, ai-penetration-testing, autonomous-exploit-testing, cybersecurity</summary>
+    <summary>Autonomous Hacking Agent for Red Team · Python · agent, ai, ai-penetration-testing, aof, autonomous-exploit-testing</summary>
     <category term="agent"/>
     <category term="ai"/>
     <category term="ai-penetration-testing"/>
+    <category term="aof"/>
     <category term="autonomous-exploit-testing"/>
-    <category term="cybersecurity"/>
   </entry>
   <entry>
     <title>gary23w/f-ck_data_brokers</title>
@@ -544,31 +565,5 @@
     <category term="esign"/>
     <category term="generator"/>
     <category term="pades"/>
-  </entry>
-  <entry>
-    <title>bevyengine/bevy</title>
-    <link href="https://github.com/bevyengine/bevy"/>
-    <id>https://github.com/bevyengine/bevy</id>
-    <updated>2026-12-02T14:29:12Z</updated>
-    <author><name>bevyengine</name></author>
-    <summary>Data-driven game engine written in Rust for building games with a simple, direct design. · Rust · bevy, game-development, game-engine, gamedev, open-source</summary>
-    <category term="bevy"/>
-    <category term="game-development"/>
-    <category term="game-engine"/>
-    <category term="gamedev"/>
-    <category term="open-source"/>
-  </entry>
-  <entry>
-    <title>KiCad/kicad-source-mirror</title>
-    <link href="https://github.com/KiCad/kicad-source-mirror"/>
-    <id>https://github.com/KiCad/kicad-source-mirror</id>
-    <updated>2026-12-01T14:25:51Z</updated>
-    <author><name>KiCad</name></author>
-    <summary>Mirror of the KiCad electronics design suite source code; pull requests are not accepted here. · C++ · cad, eda, electronics, engineering, kicad</summary>
-    <category term="cad"/>
-    <category term="eda"/>
-    <category term="electronics"/>
-    <category term="engineering"/>
-    <category term="kicad"/>
   </entry>
 </feed>
