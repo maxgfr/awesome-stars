@@ -25,6 +25,20 @@ jobs:
       # No provider or API key. Keep fresh stars, metadata and skill paths even without enrichment.
       - uses: maxgfr/starsmith@v1
         id: catalog
+      # The skill ships its own copy of the search script: follow the one starsmith just wrote.
+      # The contents API signs the commit, as starsmith's own commits are.
+      - name: Keep the agent skill's search up to date
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SKILL_SEARCH: skills/awesome-stars/scripts/search.mjs
+        run: |
+          if cmp -s docs/search.mjs "$SKILL_SEARCH"; then exit 0; fi
+          cp docs/search.mjs "$SKILL_SEARCH"
+          api="repos/$GITHUB_REPOSITORY/contents/$SKILL_SEARCH"
+          sha=$(gh api "$api?ref=$GITHUB_REF_NAME" --jq .sha)
+          gh api --method PUT "$api" --silent \
+            -f message="chore: update the skill's search script" -f branch="$GITHUB_REF_NAME" \
+            -f sha="$sha" -f content="$(base64 -w0 "$SKILL_SEARCH")"
       - name: Check public catalog and search index
         run: |
           node -e 'const c = require("./docs/stars.json")
