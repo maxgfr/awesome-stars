@@ -33,7 +33,7 @@
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) (26) — Production-grade engineering skills for AI coding agents such as Claude Code, Codex, and Cursor.
 - [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) (47) — Compresses agent session activity with AI and injects relevant context back into future sessions.
 - [nexu-io/open-design](https://github.com/nexu-io/open-design) (470) — Local-first, open-source workspace where teams and AI agents create designs, prototypes, and presentations.
-- [lobehub/lobehub](https://github.com/lobehub/lobehub) (55) — Platform for adding AI agents to team chats that run tasks autonomously.
+- [lobehub/lobehub](https://github.com/lobehub/lobehub) (56) — Platform for adding AI agents to team chats that run tasks autonomously.
 - [bytedance/deer-flow](https://github.com/bytedance/deer-flow) (27) — Open-source agent harness for long multi-step research, coding, and creation tasks.
 - [blader/humanizer](https://github.com/blader/humanizer) (1) — Agent skill that removes signs of AI-generated writing from text.
 - [Nutlope/hallmark](https://github.com/Nutlope/hallmark) (1) — Design skill for Claude Code, Cursor, and Codex that avoids generic AI-style visual output.
@@ -96,8 +96,8 @@
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) (83) — Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.
 - [android/skills](https://github.com/android/skills) (44) — Agent skills for Android development.
 - [melonjs/melonJS](https://github.com/melonjs/melonJS) (28) — HTML5 game engine for building 2D and 3D games in JavaScript and TypeScript with WebGL rendering.
-- [inkeep/openknowledge](https://github.com/inkeep/openknowledge) (2) — AI-native markdown IDE and LLM wiki for building personal and company knowledge bases.
 - [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) (2) — Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.
+- [inkeep/openknowledge](https://github.com/inkeep/openknowledge) (2) — AI-native markdown IDE and LLM wiki for building personal and company knowledge bases.
 - [jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) (1) — An agent skill that helps make your interfaces feel better.
 - [frappe/crm](https://github.com/frappe/crm) (6) — Fully featured, open source CRM
 - [codemod/codemod](https://github.com/codemod/codemod) (9) — The CLI for codemods: scaffold, share, and run multi-step transformations of any size. First-class ast-grep support. Fast, reliable, polyglot.

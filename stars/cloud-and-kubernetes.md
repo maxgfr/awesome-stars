@@ -5,8 +5,8 @@
 | Name | Description | Author | Stars |
 |---|---|---|---:|
 | [kubernetes](https://github.com/kubernetes/kubernetes) | Container orchestration system for automating deployment, scaling, and management of containers. | kubernetes | 128k |
-| [moby](https://github.com/moby/moby) | Open framework for assembling container-based systems, underlying the Docker container platform. | moby | 72.4k |
-| [rclone](https://github.com/rclone/rclone) | Command-line tool for syncing and managing files across many cloud storage providers, like rsync. | rclone | 61.8k |
+| [moby](https://github.com/moby/moby) | Open framework for assembling container-based systems, underlying the Docker container platform. | moby | 72.5k |
+| [rclone](https://github.com/rclone/rclone) | Command-line tool for syncing and managing files across many cloud storage providers, like rsync. | rclone | 61.9k |
 | [serverless](https://github.com/serverless/serverless) | Framework for building auto-scaling serverless applications on AWS Lambda and other cloud services. | serverless | 46.9k |
 | [firecracker](https://github.com/firecracker-microvm/firecracker) | Virtual machine monitor that runs secure, lightweight microVMs for serverless and container workloads. | firecracker-microvm | 38.7k |
 | [istio](https://github.com/istio/istio) | Service mesh for connecting, securing, controlling, and observing microservices. | istio | 38.6k |
@@ -14,7 +14,7 @@
 | [k3s](https://github.com/k3s-io/k3s) | Lightweight Kubernetes distribution for running clusters in resource-constrained environments. | k3s-io | 34.8k |
 | [minikube](https://github.com/kubernetes/minikube) | Tool for running a single-node Kubernetes cluster locally for development and testing. | kubernetes | 32.3k |
 | [helm](https://github.com/helm/helm) | Package manager for Kubernetes that uses charts to define, install, and upgrade applications. | helm | 30.8k |
-| [harbor](https://github.com/goharbor/harbor) | CNCF container registry for managing images and OCI artifacts with access control and scanning. | goharbor | 30.2k |
+| [harbor](https://github.com/goharbor/harbor) | CNCF container registry for managing images and OCI artifacts with access control and scanning. | goharbor | 30.3k |
 | [envoy](https://github.com/envoyproxy/envoy) | High-performance C++ edge, middle, and service proxy designed for cloud-native applications. | envoyproxy | 29.4k |
 | [rancher](https://github.com/rancher/rancher) | Container management platform for running and orchestrating Kubernetes clusters. | rancher | 26.5k |
 | [faas](https://github.com/openfaas/faas) | Framework for deploying serverless functions and microservices to Docker and Kubernetes. | openfaas | 26.3k |
@@ -43,7 +43,7 @@
 | [WasmEdge](https://github.com/WasmEdge/WasmEdge) | Lightweight, high-performance WebAssembly runtime for cloud native, edge, and decentralized applications. | WasmEdge | 10.9k |
 | [keda](https://github.com/kedacore/keda) | Kubernetes-based event-driven autoscaling component that scales any container on event sources. | kedacore | 10.8k |
 | [kompose](https://github.com/kubernetes/kompose) | Tool that converts Docker Compose files into Kubernetes resource definitions. | kubernetes | 10.7k |
-| [Reloader](https://github.com/stakater/Reloader) | Kubernetes controller that performs rolling upgrades on pods when their ConfigMaps or Secrets change. | stakater | 10.6k |
+| [Reloader](https://github.com/stakater/Reloader) | Kubernetes controller that performs rolling upgrades on pods when their ConfigMaps or Secrets change. | stakater | 10.7k |
 | [aws-doc-sdk-examples](https://github.com/awsdocs/aws-doc-sdk-examples) | Code examples for AWS documentation and SDK guides, covering C++, .NET, Go, and other languages. | awsdocs | 10.5k |
 | [charts](https://github.com/bitnami/charts) | Helm charts for deploying Bitnami packaged applications on Kubernetes. | bitnami | 10.5k |
 | [velero](https://github.com/velero-io/velero) | Tool for backing up and migrating Kubernetes applications and their persistent volumes. | velero-io | 10.4k |
@@ -62,7 +62,7 @@
 | [pipeline](https://github.com/tektoncd/pipeline) | Cloud-native pipeline resource for Kubernetes, used to build CI/CD workflows with Tekton. | tektoncd | 9.1k |
 | [autoscaler](https://github.com/kubernetes/autoscaler) | Components that automatically scale Kubernetes clusters and pods based on load. | kubernetes | 9k |
 | [fission](https://github.com/fission/fission) | Serverless framework for running functions on Kubernetes with fast, simple deployment. | fission | 9k |
-| [flux2](https://github.com/fluxcd/flux2) | Kubernetes continuous delivery solution built on GitOps Toolkit components to sync clusters from Git. | fluxcd | 8.8k |
+| [flux2](https://github.com/fluxcd/flux2) | Kubernetes continuous delivery solution built on GitOps Toolkit components to sync clusters from Git. | fluxcd | 8.9k |
 | [anteon](https://github.com/getanteon/anteon) | eBPF-based Kubernetes monitoring and performance testing tool, formerly named Ddosify. | getanteon | 8.5k |
 | [kyverno](https://github.com/kyverno/kyverno) | Policy engine for Kubernetes that enforces compliance and governance through policy as code. | kyverno | 8.5k |
 | [metallb](https://github.com/metallb/metallb) | Load-balancer implementation for bare-metal Kubernetes clusters using BGP and ARP routing. | metallb | 8.4k |
@@ -75,7 +75,7 @@
 | [examples](https://github.com/kubernetes/examples) | Tutorials and example applications showing how to run workloads on Kubernetes. | kubernetes | 6.8k |
 | [actions-runner-controller](https://github.com/actions/actions-runner-controller) | Kubernetes operator that manages self-hosted GitHub Actions runners. | actions | 6.7k |
 | [k3d](https://github.com/k3d-io/k3d) | Command-line tool that runs lightweight k3s Kubernetes clusters inside Docker. | k3d-io | 6.7k |
-| [k0s](https://github.com/k0sproject/k0s) | Single-binary Kubernetes distribution with no external dependencies for building and running clusters. | k0sproject | 6.6k |
+| [k0s](https://github.com/k0sproject/k0s) | Single-binary Kubernetes distribution with no external dependencies for building and running clusters. | k0sproject | 6.7k |
 | [kube-state-metrics](https://github.com/kubernetes/kube-state-metrics) | Add-on agent that generates and exposes cluster-level Kubernetes metrics. | kubernetes | 6.3k |
 | [cni](https://github.com/containernetworking/cni) | Specification and libraries for plugins that configure network interfaces in Linux containers. | containernetworking | 6.2k |
 | [openstack](https://github.com/openstack/openstack) | Repository tracking all OpenStack projects as submodules; mirror of code on opendev.org. | openstack | 6.1k |
@@ -107,7 +107,7 @@
 | [google-cloud-node](https://github.com/googleapis/google-cloud-node) | Monorepo of Google Cloud client libraries for Node.js. | googleapis | 3.2k |
 | [sablier](https://github.com/sablierapp/sablier) | Starts containers on demand and stops them when idle, for Docker, Kubernetes, ECS, and Nomad. | sablierapp | 3.2k |
 | [cloud-nuke](https://github.com/gruntwork-io/cloud-nuke) | CLI tool that deletes all resources in cloud accounts to clean them up. | gruntwork-io | 3.2k |
-| [robusta](https://github.com/robusta-dev/robusta) | Kubernetes tool that groups Prometheus alerts, adds AI enrichment, and automates remediation. | robusta-dev | 3.1k |
+| [robusta](https://github.com/robusta-dev/robusta) | Kubernetes tool that groups Prometheus alerts, adds AI enrichment, and automates remediation. | robusta-dev | 3.2k |
 | [kube-score](https://github.com/zegl/kube-score) | Static analyzer that rates Kubernetes manifests and Helm charts for reliability and security. | zegl | 3.1k |
 | [configure-aws-credentials](https://github.com/aws-actions/configure-aws-credentials) | Sets AWS credential environment variables for use by later steps in GitHub Actions workflows. | aws-actions | 3k |
 | [nodejs-docs-samples](https://github.com/GoogleCloudPlatform/nodejs-docs-samples) | Node.js code samples showing how to use Google Cloud Platform products. | GoogleCloudPlatform | 3k |
@@ -117,7 +117,7 @@
 | [examples](https://github.com/pulumi/examples) | Example projects for deploying cloud infrastructure, containers, and serverless apps with Pulumi. | pulumi | 2.6k |
 | [firebase-android-sdk](https://github.com/firebase/firebase-android-sdk) | Android SDK for Firebase services, including the Realtime Database and other Firebase products. | firebase | 2.6k |
 | [rke2](https://github.com/rancher/rke2) |  | rancher | 2.4k |
-| [kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) | Model Context Protocol server for Kubernetes and OpenShift clusters. | containers | 2.3k |
+| [kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) | Model Context Protocol server for Kubernetes and OpenShift clusters. | containers | 2.4k |
 | [Azurite](https://github.com/Azure/Azurite) | Lightweight local emulator of Azure Storage, simulating most commands with minimal dependencies. | Azure | 2.3k |
 | [kubernetes-plugin](https://github.com/jenkinsci/kubernetes-plugin) | Jenkins plugin that runs build agents as dynamically provisioned pods in Kubernetes or Docker. | jenkinsci | 2.3k |
 | [azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | Development repository for the Azure SDK for JavaScript, covering Node.js and browser support. | Azure | 2.3k |
@@ -142,7 +142,7 @@
 | [k8s](https://github.com/nats-io/k8s) | Helm charts and tooling for deploying NATS on Kubernetes. | nats-io | 669 |
 | [storage](https://github.com/vercel/storage) | Blob storage and Edge Config libraries for Vercel serverless and edge applications. | vercel | 603 |
 | [k0sctl](https://github.com/k0sproject/k0sctl) | Command-line tool for bootstrapping and managing k0s Kubernetes clusters. | k0sproject | 593 |
-| [login](https://github.com/Azure/login) | GitHub Action for signing in to Azure from workflows, supporting OpenID Connect authentication. | Azure | 577 |
+| [login](https://github.com/Azure/login) | GitHub Action for signing in to Azure from workflows, supporting OpenID Connect authentication. | Azure | 578 |
 | [lightship](https://github.com/gajus/lightship) | Readiness, liveness, and startup checks with graceful shutdown for Node.js services in Kubernetes. | gajus | 534 |
 | [actions-workflow-samples](https://github.com/Azure/actions-workflow-samples) 🗄️ | Sample GitHub Actions workflows for deploying applications to Azure. | Azure | 512 |
 | [drive](https://github.com/suitenumerique/drive) | Collaborative file sharing and document management platform built with Django and React. | suitenumerique | 502 |

@@ -3,8 +3,21 @@
   <title>maxgfr's latest GitHub stars</title>
   <link href="https://maxgfr.github.io/awesome-stars/"/>
   <id>https://maxgfr.github.io/awesome-stars/</id>
-  <updated>2026-12-21T17:17:09Z</updated>
+  <updated>2026-12-22T07:30:28Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>watchexec/watchexec</title>
+    <link href="https://github.com/watchexec/watchexec"/>
+    <id>https://github.com/watchexec/watchexec</id>
+    <updated>2026-12-22T07:30:28Z</updated>
+    <author><name>watchexec</name></author>
+    <summary>Executes commands in response to file modifications · Rust · command-line, developer-tools, file-watchers, linux, macos</summary>
+    <category term="command-line"/>
+    <category term="developer-tools"/>
+    <category term="file-watchers"/>
+    <category term="linux"/>
+    <category term="macos"/>
+  </entry>
   <entry>
     <title>SocialGouv-OpenSource/alpaga</title>
     <link href="https://github.com/SocialGouv-OpenSource/alpaga"/>
@@ -552,18 +565,5 @@
     <category term="ai-assistant"/>
     <category term="anthropic"/>
     <category term="automation"/>
-  </entry>
-  <entry>
-    <title>LibPDF-js/core</title>
-    <link href="https://github.com/LibPDF-js/core"/>
-    <id>https://github.com/LibPDF-js/core</id>
-    <updated>2026-12-03T11:09:40Z</updated>
-    <author><name>LibPDF-js</name></author>
-    <summary>TypeScript library to parse, modify and generate PDFs, including PAdES digital signatures. · TypeScript · digital-signature, document, esign, generator, pades</summary>
-    <category term="digital-signature"/>
-    <category term="document"/>
-    <category term="esign"/>
-    <category term="generator"/>
-    <category term="pades"/>
   </entry>
 </feed>
