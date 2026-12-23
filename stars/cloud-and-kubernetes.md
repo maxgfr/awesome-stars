@@ -18,7 +18,7 @@
 | [envoy](https://github.com/envoyproxy/envoy) | High-performance C++ edge, middle, and service proxy designed for cloud-native applications. | envoyproxy | 29.4k |
 | [rancher](https://github.com/rancher/rancher) | Container management platform for running and orchestrating Kubernetes clusters. | rancher | 26.5k |
 | [faas](https://github.com/openfaas/faas) | Framework for deploying serverless functions and microservices to Docker and Kubernetes. | openfaas | 26.3k |
-| [cilium](https://github.com/cilium/cilium) | eBPF-based networking, security and observability for Kubernetes and other container workloads. | cilium | 26k |
+| [cilium](https://github.com/cilium/cilium) | eBPF-based networking, security and observability for Kubernetes and other container workloads. | cilium | 26.1k |
 | [argo-cd](https://github.com/argoproj/argo-cd) | Declarative continuous delivery tool for deploying applications to Kubernetes. | argoproj | 24.9k |
 | [lima](https://github.com/lima-vm/lima) | Runs Linux virtual machines, focused on running containers, on macOS and other hosts. | lima-vm | 22.7k |
 | [gvisor](https://github.com/gvisor/gvisor) | Application kernel that provides a sandboxed, Linux-compatible kernel for containers. | gvisor | 20.4k |
@@ -68,7 +68,7 @@
 | [metallb](https://github.com/metallb/metallb) | Load-balancer implementation for bare-metal Kubernetes clusters using BGP and ARP routing. | metallb | 8.4k |
 | [operator-sdk](https://github.com/operator-framework/operator-sdk) | Framework with high-level APIs and scaffolding for building Kubernetes operators. | operator-framework | 7.7k |
 | [calico](https://github.com/projectcalico/calico) | Cloud native networking and network security solution for containers, VMs, and hosts. | projectcalico | 7.5k |
-| [rancher-desktop](https://github.com/rancher-sandbox/rancher-desktop) | Desktop app for container management and local Kubernetes on Linux, macOS and Windows. | rancher-sandbox | 7.4k |
+| [rancher-desktop](https://github.com/rancher-sandbox/rancher-desktop) | Desktop app for container management and local Kubernetes on Linux, macOS and Windows. | rancher-sandbox | 7.5k |
 | [kubevirt](https://github.com/kubevirt/kubevirt) | Kubernetes API and runtime for defining and managing virtual machines. | kubevirt | 7.3k |
 | [krew](https://github.com/kubernetes-sigs/krew) | Plugin manager for installing and managing kubectl plugins. | kubernetes-sigs | 7.1k |
 | [external-secrets](https://github.com/external-secrets/external-secrets) | Kubernetes operator that syncs secrets from external services like AWS Secrets Manager into Kubernetes Secrets. | external-secrets | 7k |
@@ -139,7 +139,7 @@
 | [vscode-kubernetes-tools](https://github.com/vscode-kubernetes-tools/vscode-kubernetes-tools) | A Visual Studio Code extension for working with Kubernetes clusters. | vscode-kubernetes-tools | 777 |
 | [kube-image-keeper](https://github.com/enix/kube-image-keeper) | Kubernetes system for routing, mirroring, and caching container images and replicating them across registries. | enix | 759 |
 | [helm-charts](https://github.com/codecentric/helm-charts) | Curated collection of Helm charts for deploying applications such as Jenkins, Keycloak and MailHog on Kubernetes. | codecentric | 750 |
-| [k8s](https://github.com/nats-io/k8s) | Helm charts and tooling for deploying NATS on Kubernetes. | nats-io | 669 |
+| [k8s](https://github.com/nats-io/k8s) | Helm charts and tooling for deploying NATS on Kubernetes. | nats-io | 670 |
 | [storage](https://github.com/vercel/storage) | Blob storage and Edge Config libraries for Vercel serverless and edge applications. | vercel | 603 |
 | [k0sctl](https://github.com/k0sproject/k0sctl) | Command-line tool for bootstrapping and managing k0s Kubernetes clusters. | k0sproject | 593 |
 | [login](https://github.com/Azure/login) | GitHub Action for signing in to Azure from workflows, supporting OpenID Connect authentication. | Azure | 578 |
@@ -148,7 +148,7 @@
 | [drive](https://github.com/suitenumerique/drive) | Collaborative file sharing and document management platform built with Django and React. | suitenumerique | 502 |
 | [webapps-deploy](https://github.com/Azure/webapps-deploy) | GitHub Action for deploying applications to Azure Web Apps from GitHub workflows. | Azure | 340 |
 | [charts](https://github.com/IBM/charts) | Helm charts for deploying IBM and third-party middleware on Kubernetes. | IBM | 310 |
-| [ovhcloud-cli](https://github.com/ovh/ovhcloud-cli) 🆕 | Official command line interface for managing OVHcloud services. | ovh | 245 |
+| [ovhcloud-cli](https://github.com/ovh/ovhcloud-cli) 🆕 | Official command line interface for managing OVHcloud services. | ovh | 246 |
 | [jitsi-helm](https://github.com/jitsi-contrib/jitsi-helm) | Helm chart for deploying the Jitsi video conferencing platform to Kubernetes. | jitsi-contrib | 204 |
 | [kubernetes-models-ts](https://github.com/tommy351/kubernetes-models-ts) | TypeScript type definitions and model classes for Kubernetes API resources. | tommy351 | 164 |
 | [node-ovh](https://github.com/ovh/node-ovh) | Node.js wrapper for calling the OVH APIs. | ovh | 147 |

@@ -4,11 +4,11 @@
 
 | Name | Description | Author | Stars |
 |---|---|---|---:|
-| [uptime-kuma](https://github.com/louislam/uptime-kuma) | Self-hosted uptime monitoring tool with a responsive dashboard, commonly run in Docker. | louislam | 95.8k |
+| [uptime-kuma](https://github.com/louislam/uptime-kuma) | Self-hosted uptime monitoring tool with a responsive dashboard, commonly run in Docker. | louislam | 95.9k |
 | [netdata](https://github.com/netdata/netdata) | Observability platform for metrics, logs, traces and infrastructure, with anomaly detection. | netdata | 82k |
 | [grafana](https://github.com/grafana/grafana) | Open source platform for visualizing metrics, logs, and traces from many data sources. | grafana | 78.7k |
 | [act](https://github.com/nektos/act) | Command-line tool for running GitHub Actions workflows locally using Docker. | nektos | 73k |
-| [ansible](https://github.com/ansible/ansible) | IT automation platform for deploying, configuring, and maintaining applications, systems, and networks. | ansible | 71.9k |
+| [ansible](https://github.com/ansible/ansible) | IT automation platform for deploying, configuring, and maintaining applications, systems, and networks. | ansible | 72k |
 | [coolify](https://github.com/coollabsio/coolify) | Self-hostable open-source platform for deploying static sites, databases, and applications on your own servers. | coollabsio | 68.6k |
 | [prometheus](https://github.com/prometheus/prometheus) | Monitoring system and time series database that collects metrics and evaluates alerting rules. | prometheus | 68.5k |
 | [traefik](https://github.com/traefik/traefik) | A cloud native application proxy and load balancer that integrates with container platforms. | traefik | 66.1k |
@@ -49,7 +49,7 @@
 | [distroless](https://github.com/GoogleContainerTools/distroless) | Minimal Docker base images for language runtimes, containing no operating system packages, built with Bazel. | GoogleContainerTools | 23.4k |
 | [vector](https://github.com/vectordotdev/vector) | High-performance observability data pipeline for collecting, transforming and routing logs and metrics. | vectordotdev | 23.2k |
 | [macos](https://github.com/dockur/macos) | Docker container that runs macOS in a virtual machine. | dockur | 22.2k |
-| [containerd](https://github.com/containerd/containerd) | Open-source container runtime that manages container lifecycle, images, and storage on a host. | containerd | 21.6k |
+| [containerd](https://github.com/containerd/containerd) | Open-source container runtime that manages container lifecycle, images, and storage on a host. | containerd | 21.7k |
 | [goaccess](https://github.com/allinurl/goaccess) | Real-time web log analyzer and interactive viewer, usable in a terminal or through a browser. | allinurl | 21.2k |
 | [teleport](https://github.com/gravitational/teleport) | Access platform for securely connecting to servers, databases and clusters, with audit logging. | gravitational | 21.2k |
 | [nginx-proxy](https://github.com/nginx-proxy/nginx-proxy) | Docker image that automatically configures an Nginx reverse proxy for containers as they start and stop. | nginx-proxy | 20k |
@@ -134,8 +134,8 @@
 | [dependabot-core](https://github.com/dependabot/dependabot-core) | Core logic that creates dependency update pull requests across many package ecosystems. | dependabot | 5.9k |
 | [tflint](https://github.com/terraform-linters/tflint) 🆕 | Pluggable linter for Terraform code that checks for errors and best-practice violations. | terraform-linters | 5.9k |
 | [action-gh-release](https://github.com/softprops/action-gh-release) | GitHub Action for creating GitHub Releases and uploading assets from workflows. | softprops | 5.8k |
-| [tempo](https://github.com/grafana/tempo) | Distributed tracing backend designed for high trace volume with minimal dependencies. | grafana | 5.6k |
 | [varlock](https://github.com/dmno-dev/varlock) | Schema-driven .env file tool that lets AI agents use configuration while keeping secrets protected. | dmno-dev | 5.6k |
+| [tempo](https://github.com/grafana/tempo) | Distributed tracing backend designed for high trace volume with minimal dependencies. | grafana | 5.6k |
 | [cache](https://github.com/actions/cache) | GitHub Action for caching dependencies and build outputs between workflow runs. | actions | 5.6k |
 | [build-push-action](https://github.com/docker/build-push-action) | GitHub Action that builds and pushes Docker images using Buildx. | docker | 5.5k |
 | [actions-gh-pages](https://github.com/peaceiris/actions-gh-pages) | GitHub Actions for deploying static site files to GitHub Pages, compatible with common site generators. | peaceiris | 5.4k |
@@ -183,8 +183,8 @@
 | [windows-arm](https://github.com/dockur/windows-arm) | Docker container that runs Windows for ARM hardware using virtualization. | dockur | 2.3k |
 | [setup-python](https://github.com/actions/setup-python) | GitHub Action that sets up a specific Python version in GitHub Actions workflows. | actions | 2.3k |
 | [setup-java](https://github.com/actions/setup-java) | GitHub Action that sets up a specific Java version in a workflow. | actions | 2k |
-| [regclient](https://github.com/regclient/regclient) | Go client library and command-line tools for working with Docker and OCI registries. | regclient | 2k |
 | [rust-cache](https://github.com/Swatinem/rust-cache) | GitHub Action that provides smart caching for Rust and Cargo projects. | Swatinem | 2k |
+| [regclient](https://github.com/regclient/regclient) | Go client library and command-line tools for working with Docker and OCI registries. | regclient | 2k |
 | [download-artifact](https://github.com/actions/download-artifact) |  | actions | 1.9k |
 | [ytt](https://github.com/carvel-dev/ytt) | YAML templating tool that operates on YAML structure rather than plain text. | carvel-dev | 1.9k |
 | [grafana-dashboards](https://github.com/rfmoz/grafana-dashboards) | Collection of Grafana dashboards for visualizing monitoring metrics. | rfmoz | 1.8k |
@@ -221,7 +221,7 @@
 | [mcp-for-argocd](https://github.com/argoproj-labs/mcp-for-argocd) | MCP server implementation that lets AI tools interact with Argo CD. | argoproj-labs | 623 |
 | [setup-qemu-action](https://github.com/docker/setup-qemu-action) | GitHub Action that installs QEMU static binaries to enable multi-platform builds in workflows. | docker | 609 |
 | [asdf-direnv](https://github.com/asdf-community/asdf-direnv) | asdf plugin that installs and manages direnv versions for per-directory environment variables. | asdf-community | 573 |
-| [install-action](https://github.com/taiki-e/install-action) | GitHub Action that installs development tools, mainly from GitHub Releases. | taiki-e | 567 |
+| [install-action](https://github.com/taiki-e/install-action) | GitHub Action that installs development tools, mainly from GitHub Releases. | taiki-e | 568 |
 | [action-release](https://github.com/getsentry/action-release) | GitHub Action for creating Sentry releases from workflows, including tagging production deployments. | getsentry | 496 |
 | [docker-nginx-unprivileged](https://github.com/nginx/docker-nginx-unprivileged) | Dockerfiles for running NGINX as a non-root user, based on Alpine and Debian images. | nginx | 490 |
 | [action-discord](https://github.com/Ilshidur/action-discord) | GitHub Action that sends messages to a Discord channel through a webhook. | Ilshidur | 463 |
@@ -231,7 +231,7 @@
 | [wait-on-check-action](https://github.com/lewagon/wait-on-check-action) | GitHub Action that waits until a job in another workflow completes successfully. | lewagon | 400 |
 | [ghaction-import-gpg](https://github.com/crazy-max/ghaction-import-gpg) | GitHub Action that imports a GPG key into the runner for signing commits. | crazy-max | 385 |
 | [release-notes-generator](https://github.com/semantic-release/release-notes-generator) | semantic-release plugin that generates release notes from conventional commits. | semantic-release | 368 |
-| [github-slug-action](https://github.com/rlespinasse/github-slug-action) | GitHub Action that exposes slugified forms of GitHub environment variables to workflow steps. | rlespinasse | 364 |
+| [github-slug-action](https://github.com/rlespinasse/github-slug-action) | GitHub Action that exposes slugified forms of GitHub environment variables to workflow steps. | rlespinasse | 365 |
 | [git](https://github.com/semantic-release/git) | semantic-release plugin that commits release assets such as changelogs back to the git repository. | semantic-release | 337 |
 | [setup-deno](https://github.com/denoland/setup-deno) | GitHub Action that installs a specified version of Deno for use in workflows. | denoland | 335 |
 | [merge-me-action](https://github.com/ridedott/merge-me-action) | GitHub Action that automatically merges pull requests. | ridedott | 315 |

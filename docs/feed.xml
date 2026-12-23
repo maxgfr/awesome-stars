@@ -1,10 +1,44 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>maxgfr's latest GitHub stars</title>
-  <link href="https://maxgfr.github.io/awesome-stars/"/>
-  <id>https://maxgfr.github.io/awesome-stars/</id>
-  <updated>2026-12-22T07:30:28Z</updated>
+  <link href="https://awesome-stars.maxgfr.fr/"/>
+  <id>https://awesome-stars.maxgfr.fr/</id>
+  <updated>2026-12-23T10:05:40Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>pymupdf/PyMuPDF</title>
+    <link href="https://github.com/pymupdf/PyMuPDF"/>
+    <id>https://github.com/pymupdf/PyMuPDF</id>
+    <updated>2026-12-23T10:05:40Z</updated>
+    <author><name>pymupdf</name></author>
+    <summary>Layout-aware document engine for AI and a feature-rich Python toolkit for extracting, rendering and editing PDFs and other documents. Since version 2.0, its ML-based layout analysis turns PDFs and Office files into high-quality Markdown for RAG and agents, running fast on CPU and grounding every result to its source page. · Python · data-science, epub, extract-data, font, grounding</summary>
+    <category term="data-science"/>
+    <category term="epub"/>
+    <category term="extract-data"/>
+    <category term="font"/>
+    <category term="grounding"/>
+  </entry>
+  <entry>
+    <title>cloudflare/security-audit-skill</title>
+    <link href="https://github.com/cloudflare/security-audit-skill"/>
+    <id>https://github.com/cloudflare/security-audit-skill</id>
+    <updated>2026-12-23T07:17:23Z</updated>
+    <author><name>cloudflare</name></author>
+    <summary>A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings · JavaScript</summary>
+  </entry>
+  <entry>
+    <title>jub0t/Concat</title>
+    <link href="https://github.com/jub0t/Concat"/>
+    <id>https://github.com/jub0t/Concat</id>
+    <updated>2026-12-23T07:14:54Z</updated>
+    <author><name>jub0t</name></author>
+    <summary>The open-source CapCut alternative (with MCP). · Rust · ffmpeg, free-video-editor, model-context-protocol, non-linear-editor, offline-first</summary>
+    <category term="ffmpeg"/>
+    <category term="free-video-editor"/>
+    <category term="model-context-protocol"/>
+    <category term="non-linear-editor"/>
+    <category term="offline-first"/>
+  </entry>
   <entry>
     <title>watchexec/watchexec</title>
     <link href="https://github.com/watchexec/watchexec"/>
@@ -24,7 +58,7 @@
     <id>https://github.com/SocialGouv-OpenSource/alpaga</id>
     <updated>2026-12-21T17:17:09Z</updated>
     <author><name>SocialGouv-OpenSource</name></author>
-    <summary>Client de bureau pour Tchap (Mac et Windows), à l'ergonomie de Mattermost. Non officiel, nom provisoire. · TypeScript</summary>
+    <summary>Client de bureau pour Tchap (Mac et Windows), à l'ergonomie de Mattermost. Non officiel, nom provisoire. · Rust</summary>
   </entry>
   <entry>
     <title>crabrowser/cra</title>
@@ -531,39 +565,5 @@
     <updated>2026-12-04T07:57:58Z</updated>
     <author><name>BLAKE3-team</name></author>
     <summary>Official Rust and C implementations of the BLAKE3 cryptographic hash function. · Assembly</summary>
-  </entry>
-  <entry>
-    <title>bugsink/bugsink</title>
-    <link href="https://github.com/bugsink/bugsink"/>
-    <id>https://github.com/bugsink/bugsink</id>
-    <updated>2026-12-03T19:56:09Z</updated>
-    <author><name>bugsink</name></author>
-    <summary>Error tracking system designed to be simple to set up and use. · Python</summary>
-  </entry>
-  <entry>
-    <title>Notifuse/notifuse</title>
-    <link href="https://github.com/Notifuse/notifuse"/>
-    <id>https://github.com/Notifuse/notifuse</id>
-    <updated>2026-12-03T19:48:51Z</updated>
-    <author><name>Notifuse</name></author>
-    <summary>Self-hosted platform for newsletters and transactional email, with a visual MJML editor. · Go · amazon-ses, bulk-email, campaign-management, email-api, email-automation</summary>
-    <category term="amazon-ses"/>
-    <category term="bulk-email"/>
-    <category term="campaign-management"/>
-    <category term="email-api"/>
-    <category term="email-automation"/>
-  </entry>
-  <entry>
-    <title>n8n-io/nod</title>
-    <link href="https://github.com/n8n-io/nod"/>
-    <id>https://github.com/n8n-io/nod</id>
-    <updated>2026-12-03T13:05:10Z</updated>
-    <author><name>n8n-io</name></author>
-    <summary>Open-source personal agent on your own machine that performs web tasks and asks before acting. · TypeScript · agents, ai-agent, ai-assistant, anthropic, automation</summary>
-    <category term="agents"/>
-    <category term="ai-agent"/>
-    <category term="ai-assistant"/>
-    <category term="anthropic"/>
-    <category term="automation"/>
   </entry>
 </feed>
