@@ -10,7 +10,7 @@
 | [ghidra](https://github.com/NationalSecurityAgency/ghidra) | Software reverse engineering framework for disassembly, decompilation, and software analysis. | NationalSecurityAgency | 104k |
 | [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | Reference list of payloads, bypass techniques, and cheatsheets for web application security testing. | swisskyrepo | 83.8k |
 | [hackingtool](https://github.com/Z4nzu/hackingtool) | Python toolkit that bundles many hacking and security tools in one menu-driven interface. | Z4nzu | 82.9k |
-| [strix](https://github.com/usestrix/strix) | Open-source AI tool for penetration testing that finds and helps fix application vulnerabilities. | usestrix | 81.8k |
+| [strix](https://github.com/usestrix/strix) | Open-source AI tool for penetration testing that finds and helps fix application vulnerabilities. | usestrix | 81.9k |
 | [SecLists](https://github.com/danielmiessler/SecLists) | Collection of wordlists for security testing, including usernames, passwords, URLs, and sensitive data patterns. | danielmiessler | 75.5k |
 | [vaultwarden](https://github.com/dani-garcia/vaultwarden) | Unofficial Bitwarden-compatible password manager server written in Rust, for self-hosting. | dani-garcia | 73.2k |
 | [ImHex](https://github.com/WerWolv/ImHex) | Hex editor for reverse engineers and programmers, with binary analysis features. | WerWolv | 56.4k |
@@ -34,7 +34,7 @@
 | [infisical](https://github.com/Infisical/infisical) | Open-source platform for managing secrets, certificates, access, and AI agent credentials. | Infisical | 34.4k |
 | [nuclei](https://github.com/projectdiscovery/nuclei) | Fast vulnerability scanner with YAML-based templates for detecting CVEs and other security issues. | projectdiscovery | 34k |
 | [How-To-Secure-A-Linux-Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server) | A continuously updated guide with steps for hardening and securing a Linux server. | imthenachoman | 32.2k |
-| [gitleaks](https://github.com/gitleaks/gitleaks) | Scanner that detects secrets such as passwords and API keys in Git repositories and files. | gitleaks | 32k |
+| [gitleaks](https://github.com/gitleaks/gitleaks) | Scanner that detects secrets such as passwords and API keys in Git repositories and files. | gitleaks | 32.1k |
 | [hosts](https://github.com/StevenBlack/hosts) | Consolidated and extended hosts files from curated sources for blocking ads, malware, and optionally other categories. | StevenBlack | 31.6k |
 | [trufflehog](https://github.com/trufflesecurity/trufflehog) | Tool that finds, verifies, and analyzes leaked credentials in code and repositories. | trufflesecurity | 30.3k |
 | [authelia](https://github.com/authelia/authelia) | Single sign-on and multi-factor authentication portal for protecting web applications. | authelia | 30k |
@@ -102,7 +102,7 @@
 | [Sn1per](https://github.com/1N3/Sn1per) | Automated penetration testing platform covering recon, scanning, exploitation, and reporting. | 1N3 | 11.7k |
 | [bunkerweb](https://github.com/bunkerity/bunkerweb) | Cloud-native open-source web application firewall for protecting web services against attacks and bots. | bunkerity | 11.4k |
 | [dex](https://github.com/dexidp/dex) | OpenID Connect and OAuth 2.0 identity provider that federates login through pluggable connectors. | dexidp | 11.3k |
-| [beef](https://github.com/beefproject/beef) | Browser Exploitation Framework for assessing web browsers and targets through hooked browsers. | beefproject | 11.2k |
+| [beef](https://github.com/beefproject/beef) | Browser Exploitation Framework for assessing web browsers and targets through hooked browsers. | beefproject | 11.1k |
 | [clair](https://github.com/quay/clair) | Static vulnerability analysis tool for container images. | quay | 11.1k |
 | [helmet](https://github.com/helmetjs/helmet) | Express middleware that secures apps by setting various HTTP response headers. | helmetjs | 10.8k |
 | [check-if-email-exists](https://github.com/reacherhq/check-if-email-exists) | Rust library and HTTP backend that checks whether an email address exists without sending email. | reacherhq | 10.7k |
@@ -168,9 +168,9 @@
 | [InviZible](https://github.com/Gedsh/InviZible) | Android app for online privacy and security using DNSCrypt, Tor and I2P. | Gedsh | 2.9k |
 | [casbin-node-casbin](https://github.com/apache/casbin-node-casbin) | Access control library for Node.js and browsers supporting ACL, RBAC, and ABAC models. | apache | 2.9k |
 | [ettercap](https://github.com/Ettercap/ettercap) | Suite for man-in-the-middle attacks on local networks, including packet sniffing and interception. | Ettercap | 2.8k |
+| [dark-web-osint-tools](https://github.com/apurvsinghgautam/dark-web-osint-tools) | Curated list of OSINT tools, search engines, and scrapers for researching the dark web. | apurvsinghgautam | 2.7k |
 | [git-dumper](https://github.com/arthaud/git-dumper) | Dumps a git repository exposed by a website by reconstructing it from its publicly accessible files. | arthaud | 2.7k |
 | [testdisk](https://github.com/cgsecurity/testdisk) | Data recovery utilities for repairing partition tables and recovering files from disks. | cgsecurity | 2.7k |
-| [dark-web-osint-tools](https://github.com/apurvsinghgautam/dark-web-osint-tools) | Curated list of OSINT tools, search engines, and scrapers for researching the dark web. | apurvsinghgautam | 2.7k |
 | [playwright](https://github.com/oss-invisible/playwright) | Playwright-based Python library for headless Firefox automation that evades bot detection and captchas. | oss-invisible | 2.7k |
 | [scancode-toolkit](https://github.com/aboutcode-org/scancode-toolkit) | Scans code to detect licenses, copyrights, and dependencies of open source packages. | aboutcode-org | 2.7k |
 | [unblob](https://github.com/onekey-sec/unblob) | Extracts files from many kinds of container formats such as archives, compressed data and filesystem images. | onekey-sec | 2.7k |

@@ -45,7 +45,7 @@
 | [kompose](https://github.com/kubernetes/kompose) | Tool that converts Docker Compose files into Kubernetes resource definitions. | kubernetes | 10.7k |
 | [Reloader](https://github.com/stakater/Reloader) | Kubernetes controller that performs rolling upgrades on pods when their ConfigMaps or Secrets change. | stakater | 10.7k |
 | [aws-doc-sdk-examples](https://github.com/awsdocs/aws-doc-sdk-examples) | Code examples for AWS documentation and SDK guides, covering C++, .NET, Go, and other languages. | awsdocs | 10.5k |
-| [charts](https://github.com/bitnami/charts) | Helm charts for deploying Bitnami packaged applications on Kubernetes. | bitnami | 10.5k |
+| [charts](https://github.com/bitnami/charts) | Helm charts for deploying Bitnami packaged applications on Kubernetes. | bitnami | 10.4k |
 | [velero](https://github.com/velero-io/velero) | Tool for backing up and migrating Kubernetes applications and their persistent volumes. | velero-io | 10.4k |
 | [tilt](https://github.com/tilt-dev/tilt) | Tool for defining a development environment as code for microservice applications running on Kubernetes. | tilt-dev | 10.2k |
 | [mcp](https://github.com/awslabs/mcp) | Open-source MCP servers for AWS services, for use with MCP clients and hosts. | awslabs | 10.1k |

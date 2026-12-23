@@ -3,8 +3,16 @@
   <title>maxgfr's latest GitHub stars</title>
   <link href="https://awesome-stars.maxgfr.fr/"/>
   <id>https://awesome-stars.maxgfr.fr/</id>
-  <updated>2026-12-23T10:05:40Z</updated>
+  <updated>2026-12-23T14:50:54Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>madoiscool/LuaTools</title>
+    <link href="https://github.com/madoiscool/LuaTools"/>
+    <id>https://github.com/madoiscool/LuaTools</id>
+    <updated>2026-12-23T14:50:54Z</updated>
+    <author><name>madoiscool</name></author>
+    <summary>AppID Manager for ST · C#</summary>
+  </entry>
   <entry>
     <title>pymupdf/PyMuPDF</title>
     <link href="https://github.com/pymupdf/PyMuPDF"/>
@@ -113,7 +121,7 @@
     <id>https://github.com/getopenpost/openpost</id>
     <updated>2026-12-17T14:12:57Z</updated>
     <author><name>getopenpost</name></author>
-    <summary>Create, adapt, schedule, and track social posts. Open-source, hosted or self-hosted. · Go · automation, content-creation, golang, mcp-server, self-hosted</summary>
+    <summary>Create, adapt, schedule, and track social posts. Open-source, hosted or self-hosted. · TypeScript · automation, content-creation, golang, mcp-server, self-hosted</summary>
     <category term="automation"/>
     <category term="content-creation"/>
     <category term="golang"/>
@@ -557,13 +565,5 @@
     <updated>2026-12-04T07:58:13Z</updated>
     <author><name>RustCrypto</name></author>
     <summary>Utility crates shared across RustCrypto projects. · Rust</summary>
-  </entry>
-  <entry>
-    <title>BLAKE3-team/BLAKE3</title>
-    <link href="https://github.com/BLAKE3-team/BLAKE3"/>
-    <id>https://github.com/BLAKE3-team/BLAKE3</id>
-    <updated>2026-12-04T07:57:58Z</updated>
-    <author><name>BLAKE3-team</name></author>
-    <summary>Official Rust and C implementations of the BLAKE3 cryptographic hash function. · Assembly</summary>
   </entry>
 </feed>
