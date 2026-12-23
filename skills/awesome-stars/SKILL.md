@@ -9,7 +9,7 @@ Search the [maxgfr/awesome-stars](https://github.com/maxgfr/awesome-stars) catal
 day. `<skill-dir>` is the directory holding this file. Node.js 22+, nothing to install.
 
 ```sh
-node <skill-dir>/scripts/search.mjs "design skills" --skills --limit 10 --source https://maxgfr.github.io/awesome-stars/stars.json
+node <skill-dir>/scripts/search.mjs "design skills" --skills --limit 10 --source https://awesome-stars.maxgfr.fr/stars.json
 ```
 
 - `--source` takes the published catalogue or the path of a local `stars.json`. Always pass it: the
