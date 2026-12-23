@@ -23,7 +23,7 @@
 | [Files](https://github.com/files-community/Files) | A modern file manager for organizing files and folders. | files-community | 47.5k |
 | [desktop](https://github.com/zen-browser/desktop) | Firefox-based web browser focused on a calmer browsing experience. | zen-browser | 46.5k |
 | [architecture-samples](https://github.com/android/architecture-samples) | Sample Android app collection showing architecture tools and patterns for Android apps. | android | 45.9k |
-| [Handy](https://github.com/cjpais/Handy) | Open source desktop application that performs speech-to-text transcription completely offline. | cjpais | 43.6k |
+| [Handy](https://github.com/cjpais/Handy) | Open source desktop application that performs speech-to-text transcription completely offline. | cjpais | 43.7k |
 | [ShareX](https://github.com/ShareX/ShareX) | Free open-source tool for capturing screen areas and sharing images, text, and files. | ShareX | 42.6k |
 | [Alamofire](https://github.com/Alamofire/Alamofire) | Swift networking library for HTTP requests, with support for certificate pinning. | Alamofire | 42.4k |
 | [NewPipe](https://github.com/TeamNewPipe/NewPipe) | Lightweight free Android front-end for streaming and downloading media from video services. | TeamNewPipe | 41.6k |
@@ -32,15 +32,15 @@
 | [spacedrive](https://github.com/spacedriveapp/spacedrive) | Cross-platform open source file explorer built on a distributed virtual filesystem in Rust. | spacedriveapp | 39.9k |
 | [Folo](https://github.com/RSSNext/Folo) | AI-powered RSS reader for following feeds, built on RSSHub. | RSSNext | 39.5k |
 | [rufus](https://github.com/pbatard/rufus) | Utility for formatting and creating bootable USB drives from ISO images, with BIOS and UEFI support. | pbatard | 38.8k |
-| [UTM](https://github.com/utmapp/UTM) | Virtual machine app for running virtual machines on iOS and macOS, built on QEMU. | utmapp | 37.5k |
+| [UTM](https://github.com/utmapp/UTM) | Virtual machine app for running virtual machines on iOS and macOS, built on QEMU. | utmapp | 37.6k |
 | [SmartTube](https://github.com/yuliskov/SmartTube) | Android TV app for browsing media content according to user-defined rules. | yuliskov | 37.5k |
 | [bitchat](https://github.com/permissionlesstech/bitchat) | Decentralized Bluetooth mesh chat app with end-to-end encryption for iOS and macOS. | permissionlesstech | 37.4k |
 | [etcher](https://github.com/balena-io/etcher) | Desktop tool for safely flashing OS images to SD cards and USB drives. | balena-io | 35k |
 | [pear-desktop](https://github.com/pear-devs/pear-desktop) | Desktop app built with Electron that extends a music player with extra features and plugins. | pear-devs | 34.3k |
 | [tdesktop](https://github.com/telegramdesktop/tdesktop) | Desktop messaging app for Telegram on multiple platforms. | telegramdesktop | 34k |
 | [deskflow](https://github.com/deskflow/deskflow) | Software for sharing one keyboard and mouse across multiple computers over a network. | deskflow | 32.8k |
-| [flameshot](https://github.com/flameshot-org/flameshot) | Screenshot application with simple capture tools and cross-platform support for desktop systems. | flameshot-org | 32k |
 | [koreader](https://github.com/koreader/koreader) | Ebook reader application for e-ink and mobile devices supporting PDF, DjVu, EPUB, and other formats. | koreader | 32k |
+| [flameshot](https://github.com/flameshot-org/flameshot) | Screenshot application with simple capture tools and cross-platform support for desktop systems. | flameshot-org | 32k |
 | [librepods](https://github.com/librepods-org/librepods) | Open-source Android app that frees AirPods from Apple's ecosystem, with battery and ear detection. | librepods-org | 31.4k |
 | [calculator](https://github.com/microsoft/calculator) | Source code for the Windows Calculator app, which ships with Windows. | microsoft | 31.1k |
 | [Signal-Android](https://github.com/signalapp/Signal-Android) | Signal private messaging application for Android. | signalapp | 29.8k |
@@ -48,13 +48,13 @@
 | [SwitchHosts](https://github.com/oldj/SwitchHosts) | Desktop app for quickly switching between multiple hosts file configurations. | oldj | 27.6k |
 | [Cap](https://github.com/CapSoftware/Cap) | Open source screen recorder for creating shareable recordings, as an alternative to Loom. | CapSoftware | 27k |
 | [calibre](https://github.com/kovidgoyal/calibre) | Source code for calibre, a desktop ebook manager for organizing, converting, and reading ebooks. | kovidgoyal | 26.8k |
-| [DroidDeck](https://github.com/Droid-Deck/DroidDeck) | Adds the SteamOS experience to Android devices. | Droid-Deck | 25.6k |
+| [DroidDeck](https://github.com/Droid-Deck/DroidDeck) | Adds the SteamOS experience to Android devices. | Droid-Deck | 25.7k |
 | [super-productivity](https://github.com/super-productivity/super-productivity) | Offline-first, open source to-do list, time tracker and daily planner for focused personal work. | super-productivity | 24.9k |
 | [brave-browser](https://github.com/brave/brave-browser) | Source code for the Brave web browser on Android, iOS, Linux, macOS, and Windows. | brave | 24.6k |
 | [react-navigation](https://github.com/react-navigation/react-navigation) | Routing and navigation library for React Native and web apps. | react-navigation | 24.5k |
 | [pdfcraft](https://github.com/storytold/pdfcraft) | Open-source PDF reader and editor written from scratch in pure Rust. | storytold | 24.3k |
-| [electron-react-boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate) | Boilerplate for cross-platform desktop apps built with Electron, React, and ESLint. | electron-react-boilerplate | 24.2k |
 | [helium](https://github.com/imputnet/helium) | Privacy-focused Chromium-based web browser. | imputnet | 24.2k |
+| [electron-react-boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate) | Boilerplate for cross-platform desktop apps built with Electron, React, and ESLint. | electron-react-boilerplate | 24.2k |
 | [gpui-kit](https://github.com/longbridge/gpui-kit) | Rust GUI component library for building cross-platform desktop applications with GPUI. | longbridge | 23.8k |
 | [Bulk-Crap-Uninstaller](https://github.com/BCUninstaller/Bulk-Crap-Uninstaller) | Windows utility for removing many unwanted applications at once, including leftover cleanup. | BCUninstaller | 23.6k |
 | [Obtainium](https://github.com/ImranR98/Obtainium) | Android app that gets app updates directly from their source, such as APK releases. | ImranR98 | 23k |
@@ -123,7 +123,7 @@
 | [ipfs-desktop](https://github.com/ipfs/ipfs-desktop) | Desktop application for managing IPFS on Windows, macOS, and Linux. No maintainer. | ipfs | 6.6k |
 | [facebook-android-sdk](https://github.com/meta/facebook-android-sdk) | Android SDK for integrating apps with the Facebook Platform. | meta | 6.5k |
 | [flat](https://github.com/netless-io/flat) | Web, Windows and macOS client for Agora Flat, an open source online classroom application. | netless-io | 6.4k |
-| [plexo](https://github.com/anmolkapil/plexo) | Download manager that combines multiple network connections in parallel to speed up downloads. | anmolkapil | 6.3k |
+| [plexo](https://github.com/anmolkapil/plexo) | Download manager that combines multiple network connections in parallel to speed up downloads. | anmolkapil | 6.4k |
 | [Delta](https://github.com/rileytestut/Delta) | All-in-one classic video game emulator for non-jailbroken iOS devices. | rileytestut | 6.3k |
 | [pdfarranger](https://github.com/pdfarranger/pdfarranger) | GTK app for merging, splitting, rotating, cropping and rearranging PDF pages graphically. | pdfarranger | 6.2k |
 | [DesktopEditors](https://github.com/ONLYOFFICE/DesktopEditors) | Open-source desktop office suite for documents, spreadsheets, presentations, and PDF forms. | ONLYOFFICE | 6k |
@@ -205,20 +205,20 @@
 | [react-native-nitro-fetch](https://github.com/margelo/react-native-nitro-fetch) | Fast network fetching library for React Native with HTTP/2 support via Cronet and prefetching. | margelo | 1k |
 | [react-native-google-mobile-ads](https://github.com/invertase/react-native-google-mobile-ads) | React Native library for showing Google AdMob ads to monetize apps on Android and iOS. | invertase | 1k |
 | [react-native-edge-to-edge](https://github.com/zoontek/react-native-edge-to-edge) | Enables edge-to-edge display in React Native and controls the status and navigation bars. | zoontek | 1k |
-| [react-native-background-actions](https://github.com/Rapsssito/react-native-background-actions) | React Native library for running long-running background tasks on Android and iOS. | Rapsssito | 939 |
-| [ibis-office](https://github.com/ibisjp/ibis-office) | Office suite in Rust with GPU rendering for editing DOCX, XLSX and PPTX files. | ibisjp | 810 |
+| [react-native-background-actions](https://github.com/Rapsssito/react-native-background-actions) | React Native library for running long-running background tasks on Android and iOS. | Rapsssito | 938 |
+| [ibis-office](https://github.com/ibisjp/ibis-office) | Office suite in Rust with GPU rendering for editing DOCX, XLSX and PPTX files. | ibisjp | 813 |
 | [react-native-avoid-softinput](https://github.com/mateusz1913/react-native-avoid-softinput) | Native module that keeps focused inputs from being covered by the soft keyboard in React Native. | mateusz1913 | 805 |
 | [react-native-orientation-locker](https://github.com/wonday/react-native-orientation-locker) | React Native module to detect device orientation changes and lock the screen to an orientation. | wonday | 803 |
 | [freeotp-ios](https://github.com/freeotp/freeotp-ios) |  | freeotp | 774 |
 | [react-native-incall-manager](https://github.com/react-native-webrtc/react-native-incall-manager) | Manages audio routes, sensors and events during audio and video calls in React Native apps. | react-native-webrtc | 602 |
 | [react-native-fast-squircle](https://github.com/fbeccaceci/react-native-fast-squircle) | Performant React Native component for rendering squircle shapes. | fbeccaceci | 527 |
-| [qBitControl](https://github.com/Michael-128/qBitControl) | Remote client for controlling qBittorrent from iOS devices. | Michael-128 | 434 |
+| [qBitControl](https://github.com/Michael-128/qBitControl) | Remote client for controlling qBittorrent from iOS devices. | Michael-128 | 435 |
 | [sign-android-release](https://github.com/r0adkll/sign-android-release) | GitHub Action that signs Android APK or AAB files. | r0adkll | 411 |
 | [LauncherHijack](https://github.com/BaronKiko/LauncherHijack) | Project for Amazon Fire tablets and TVs that works with the device launcher. | BaronKiko | 381 |
 | [react-native-file-access](https://github.com/alpha0010/react-native-file-access) | Filesystem access module for React Native apps. | alpha0010 | 340 |
 | [react-native-asset](https://github.com/unimonkiez/react-native-asset) | Tool for linking and unlinking assets in React Native projects. | unimonkiez | 335 |
 | [react-native-get-location](https://github.com/douglasjunior/react-native-get-location) | React Native library for getting the device's GPS location on Android and iOS. | douglasjunior | 261 |
-| [olvid-android](https://github.com/olvid-io/olvid-android) | Source code of the Olvid client application for Android. | olvid-io | 246 |
+| [olvid-android](https://github.com/olvid-io/olvid-android) | Source code of the Olvid client application for Android. | olvid-io | 247 |
 | [SignTools-CI](https://github.com/SignTools/SignTools-CI) | Python tool that signs iOS apps on demand in CI as part of the SignTools platform. | SignTools | 246 |
 | [react-native-svg-app-icon](https://github.com/aeirola/react-native-svg-app-icon) | Generates app icons for React Native apps from a single SVG file. | aeirola | 179 |
 | [iTransmission](https://github.com/alexsvitlov/iTransmission) | Lightweight BitTorrent client for iOS. | alexsvitlov | 145 |

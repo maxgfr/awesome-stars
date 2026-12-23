@@ -22,7 +22,7 @@
 | [Graphite](https://github.com/GraphiteEditor/Graphite) | Node-based 2D graphics editor for graphic design, digital art, and real-time motion graphics. | GraphiteEditor | 28.4k |
 | [Babylon.js](https://github.com/BabylonJS/Babylon.js) | JavaScript framework and engine for building 3D games and rendering in web browsers. | BabylonJS | 26.8k |
 | [rembg](https://github.com/danielgatis/rembg) | Python tool that removes the background from images using deep learning models. | danielgatis | 26.3k |
-| [blender](https://github.com/blender/blender) | Official mirror of Blender, a 3D creation suite for modeling, animation and rendering. | blender | 24.2k |
+| [blender](https://github.com/blender/blender) | Official mirror of Blender, a 3D creation suite for modeling, animation and rendering. | blender | 24.1k |
 | [Iosevka](https://github.com/be5invis/Iosevka) | Open source monospaced typeface for coding, generated from code with configurable options. | be5invis | 23.6k |
 | [svgo](https://github.com/svg/svgo) | Node.js library and CLI that optimizes SVG files by minifying and cleaning markup. | svg | 22.9k |
 | [ImageMagick](https://github.com/ImageMagick/ImageMagick) | Open-source suite for creating, editing, converting, and displaying images from the command line. | ImageMagick | 18.1k |
@@ -41,7 +41,7 @@
 | [effectcraft](https://github.com/storytold/effectcraft) | Open-source motion graphics and compositing tool written from scratch in pure Rust. | storytold | 10.1k |
 | [react-native-skia](https://github.com/wcandillon/react-native-skia) | 2D graphics library for React Native with WebGPU-powered rendering via Skia. | wcandillon | 8.8k |
 | [Gifski](https://github.com/sindresorhus/Gifski) | macOS app that converts videos into high-quality animated GIFs. | sindresorhus | 8.6k |
-| [jspaint](https://github.com/1j01/jspaint) | Browser-based recreation of classic MS Paint with additional features for drawing and image editing. | 1j01 | 8k |
+| [jspaint](https://github.com/1j01/jspaint) | Browser-based recreation of classic MS Paint with additional features for drawing and image editing. | 1j01 | 7.9k |
 | [svgedit](https://github.com/SVG-Edit/svgedit) | Browser-based SVG editor for creating and editing SVG images. | SVG-Edit | 7.9k |
 | [Final2x](https://github.com/EutropicAI/Final2x) | Cross-platform desktop tool for image super-resolution using low-level vision models. | EutropicAI | 7.4k |
 | [html-to-image](https://github.com/bubkoo/html-to-image) | Library that generates images from DOM nodes using canvas and SVG, returning data URLs. | bubkoo | 7.3k |
@@ -70,7 +70,7 @@
 | [jpegoptim](https://github.com/tjko/jpegoptim) | Command-line utility for optimizing and compressing JPEG files. | tjko | 1.8k |
 | [barcode](https://github.com/milon/barcode) | PHP package for generating barcodes, with Laravel integration. | milon | 1.5k |
 | [withoutbg-python](https://github.com/withoutbg/withoutbg-python) | Python SDK for local and cloud background removal from images. | withoutbg | 1.3k |
-| [hayro](https://github.com/LaurenzV/hayro) | Set of Rust crates for parsing, interpreting, and rendering PDF files. | LaurenzV | 935 |
+| [hayro](https://github.com/LaurenzV/hayro) | Set of Rust crates for parsing, interpreting, and rendering PDF files. | LaurenzV | 936 |
 | [uqr](https://github.com/unjs/uqr) | Universal QR code generator for any JavaScript runtime, with ANSI, Unicode, and SVG output. | unjs | 813 |
 | [dom-to-image-more](https://github.com/IDisposable/dom-to-image-more) | Library that generates PNG and JPEG images from DOM nodes using HTML5 canvas. | IDisposable | 682 |
 | [logo-soup](https://github.com/sanity-labs/logo-soup) | Tool that normalizes and harmonizes logo visuals for consistent display. | sanity-labs | 436 |

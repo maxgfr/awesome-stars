@@ -35,7 +35,7 @@
 | [dashy](https://github.com/lissy93/dashy) | Self-hosted personal dashboard with status checks, widgets, themes, icon packs, and a UI editor. | lissy93 | 27.3k |
 | [focalboard](https://github.com/mattermost-community/focalboard) | Self-hosted open source project management tool with kanban boards, an alternative to Trello, Notion and Asana. | mattermost-community | 26.6k |
 | [redoc](https://github.com/Redocly/redoc) | Generates API reference documentation from OpenAPI and Swagger specifications. | Redocly | 26.1k |
-| [obsidian-releases](https://github.com/obsidianmd/obsidian-releases) | Community plugin and theme lists and release metadata for the Obsidian note-taking app. | obsidianmd | 24.4k |
+| [obsidian-releases](https://github.com/obsidianmd/obsidian-releases) | Community plugin and theme lists and release metadata for the Obsidian note-taking app. | obsidianmd | 24.3k |
 | [anydoc](https://github.com/firecrawl/anydoc) | Converts Word, PowerPoint, Excel, RTF, EPUB, CSV, and PDF documents to Markdown. | firecrawl | 24.1k |
 | [docmost](https://github.com/docmost/docmost) | Open source collaborative wiki and documentation software that serves as an alternative to Confluence and Notion. | docmost | 22.7k |
 | [mdBook](https://github.com/rust-lang/mdBook) | Tool that builds books from Markdown files, implemented in Rust and similar to GitBook. | rust-lang | 22.4k |
@@ -130,7 +130,7 @@
 | [repo2pdf](https://github.com/BankkRoll/repo2pdf) | Converts a GitHub repository into a PDF by cloning it and processing its files. | BankkRoll | 385 |
 | [putaindecode.io](https://github.com/putaindecode/putaindecode.io) | Community-driven participatory blog for French-speaking developers. | putaindecode | 268 |
 | [pdf-creator-node](https://github.com/hajareshyam/pdf-creator-node) | Node.js package that generates PDF files from HTML templates. | hajareshyam | 243 |
-| [docusaurus-prince-pdf](https://github.com/signcl/docusaurus-prince-pdf) | Tool that generates PDF documents from Docusaurus, Fumadocs, and similar sites using Prince XML. | signcl | 194 |
+| [docusaurus-prince-pdf](https://github.com/signcl/docusaurus-prince-pdf) | Tool that generates PDF documents from Docusaurus, Fumadocs, and similar sites using Prince XML. | signcl | 193 |
 | [mdx-mermaid](https://github.com/sjwall/mdx-mermaid) | Plugin that enables Mermaid diagrams in MDX files for Docusaurus 2 sites. | sjwall | 186 |
 | [graphql-markdown](https://github.com/graphql-markdown/graphql-markdown) | Generator that produces customizable MDX documentation from GraphQL schemas. | graphql-markdown | 182 |
 | [repo-to-pdf](https://github.com/josherich/repo-to-pdf) | Tool for converting a repository into a PDF file. | josherich | 141 |
