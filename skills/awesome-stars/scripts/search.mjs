@@ -74,6 +74,7 @@ function createSearch(repos) {
       if (skillsOnly && !repo.skills?.length) continue;
       let dot = 0;
       const matched = [];
+      let missing = [];
       for (const term of terms) {
         let word = vector.has(term) ? term : related.get(term)?.find((t) => vector.has(t));
         // Preserve partial keyword searches while a word is still being typed.
@@ -88,12 +89,13 @@ function createSearch(repos) {
         if (word) {
           matched.push(word);
           dot += idf(term) * vector.get(word) * (word === term ? 1 : 0.4);
-        }
+        } else missing.push(term);
       }
       const name = repo.name.toLowerCase();
       const exact = literal && (name === literal || name.split("/")[1] === literal);
       const partial = literal.length >= 2 && name.includes(literal);
-      if (literal && !partial && (!terms.length || matched.length < terms.length)) continue;
+      if (partial) missing = [];
+      else if (literal && !matched.length) continue;
       // The query norm is constant for all documents. Exact repository names win.
       const score = dot / norm + (exact ? 100 : partial ? 1 : 0);
       const paths = repo.skills || [];
@@ -109,10 +111,15 @@ function createSearch(repos) {
         .filter((link) => !links[0]?.hits || link.hits > 0)
         .slice(0, 3)
         .map(({ path }) => `${repo.url}/blob/HEAD/${path.split("/").map(encodeURIComponent).join("/")}`);
-      matches.push({ repo, score, matched, skills });
+      matches.push({ repo, score, matched, missing, skills });
     }
+    // Every word first, then the repositories that miss the fewest of them.
     return matches.sort(
-      (a, b) => b.score - a.score || b.repo.stars - a.repo.stars || a.repo.name.localeCompare(b.repo.name),
+      (a, b) =>
+        a.missing.length - b.missing.length ||
+        b.score - a.score ||
+        b.repo.stars - a.repo.stars ||
+        a.repo.name.localeCompare(b.repo.name),
     );
   };
 }
@@ -147,8 +154,13 @@ async function main() {
     data = JSON.parse(await readFile(source, "utf8"));
   }
   const hits = createSearch(data.repos)(query, values.skills);
-  if (values.recent) hits.sort((a, b) => b.repo.starredAt.localeCompare(a.repo.starredAt));
-  const results = hits.slice(0, limit).map(({ repo, matched, skills }) => ({
+  if (values.recent)
+    hits.sort(
+      (a, b) =>
+        Number(a.missing.length > 0) - Number(b.missing.length > 0) ||
+        b.repo.starredAt.localeCompare(a.repo.starredAt),
+    );
+  const results = hits.slice(0, limit).map(({ repo, matched, missing, skills }) => ({
     name: repo.name,
     url: repo.url,
     description: repo.description,
@@ -159,11 +171,17 @@ async function main() {
     pushedAt: repo.pushedAt,
     ...(repo.skillsStale && { skillsStale: true }),
     matched,
+    ...(missing.length && { missing }),
     skills,
     ...(repo.skillsPartial && { skillsPartial: true }),
   }));
+  const partial = hits.filter((hit) => hit.missing.length).length;
   console.log(
-    JSON.stringify({ user: data.user, updated: data.updated, query, total: hits.length, results }, null, 2),
+    JSON.stringify(
+      { user: data.user, updated: data.updated, query, total: hits.length, partial, results },
+      null,
+      2,
+    ),
   );
 }
 
