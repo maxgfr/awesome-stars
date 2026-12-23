@@ -49,6 +49,8 @@ jobs:
           node skills/awesome-stars/scripts/search.mjs "design" --skills --limit 3 --source docs/stars.json > "$RUNNER_TEMP/skill.json"
           node -e 'if (!require(process.argv[1]).results.length) process.exit(1)' "$RUNNER_TEMP/skill.json"
           echo "Catalog updated with ${{ steps.catalog.outputs.total }} public repositories. No paid enrichment." >> "$GITHUB_STEP_SUMMARY"
+      - name: Describe the site to search engines
+        run: node .github/describe-site.mjs docs/index.html
       # The searchable site starsmith wrote in docs/, served at https://awesome-stars.maxgfr.fr/
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
