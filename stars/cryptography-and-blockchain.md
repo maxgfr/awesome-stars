@@ -111,7 +111,7 @@
 | [api](https://github.com/polkadot-js/api) | Promise and RxJS APIs for Polkadot and Substrate chains over RPC, generated from runtime metadata. | polkadot-js | 1.1k |
 | [react-native-quick-crypto](https://github.com/margelo/react-native-quick-crypto) | Fast React Native implementation of Node's crypto module, written in C/C++ with JSI. | margelo | 1.1k |
 | [extension](https://github.com/polkadot-js/extension) | Browser extension for managing Polkadot and Substrate accounts and signing extrinsics with them. | polkadot-js | 1k |
-| [AEADs](https://github.com/RustCrypto/AEADs) 🆕 | Collection of pure Rust authenticated encryption with associated data ciphers. | RustCrypto | 985 |
+| [AEADs](https://github.com/RustCrypto/AEADs) 🆕 | Collection of pure Rust authenticated encryption with associated data ciphers. | RustCrypto | 986 |
 | [noble-curves](https://github.com/paulmillr/noble-curves) | Audited, minimal TypeScript library implementing elliptic curve cryptography. | paulmillr | 982 |
 | [binance](https://github.com/sieblyio/binance) | Node.js and JavaScript SDK for Binance REST and WebSocket APIs, with TypeScript support. | sieblyio | 938 |
 | [moonbeam](https://github.com/moonbeam-foundation/moonbeam) | Ethereum-compatible smart contract parachain on the Polkadot network. | moonbeam-foundation | 931 |
@@ -142,7 +142,7 @@
 | [noble-post-quantum](https://github.com/paulmillr/noble-post-quantum) | Auditable minimal JavaScript library for post-quantum public-key cryptography, per FIPS 203-206. | paulmillr | 418 |
 | [MACs](https://github.com/RustCrypto/MACs) | Pure Rust implementations of message authentication code (MAC) algorithms. | RustCrypto | 385 |
 | [prisma-field-encryption](https://github.com/47ng/prisma-field-encryption) | Prisma middleware providing transparent field-level encryption of data at rest. | 47ng | 309 |
-| [libcrux](https://github.com/celabshq/libcrux) 🆕 | Formally verified cryptography library providing verified implementations of cryptographic primitives and signatures. | celabshq | 291 |
+| [libcrux](https://github.com/celabshq/libcrux) 🆕 | Formally verified cryptography library providing verified implementations of cryptographic primitives and signatures. | celabshq | 292 |
 | [providers](https://github.com/MetaMask/providers) | Ethereum provider that communicates over a stream, as injected into websites by MetaMask. | MetaMask | 267 |
 | [selfsigned](https://github.com/jfromaniello/selfsigned) | Node.js library for generating self-signed TLS certificates. | jfromaniello | 255 |
 | [wasm-crypto](https://github.com/jedisct1/wasm-crypto) | WebAssembly library of cryptographic primitives for authentication and key exchange protocols. | jedisct1 | 248 |
@@ -152,7 +152,7 @@
 | [pbkdf2](https://github.com/browserify/pbkdf2) | Node.js implementation of PBKDF2 key derivation supporting any hash algorithm available in Node. | browserify | 203 |
 | [KEMs](https://github.com/RustCrypto/KEMs) 🆕 | Collection of pure Rust implementations of key encapsulation mechanisms. | RustCrypto | 136 |
 | [komodo-daemon](https://github.com/GLEECBTC/komodo-daemon) | Daemon for running a Komodo blockchain node. | GLEECBTC | 125 |
-| [KDFs](https://github.com/RustCrypto/KDFs) 🆕 | Collection of pure Rust key derivation functions. | RustCrypto | 113 |
+| [KDFs](https://github.com/RustCrypto/KDFs) 🆕 | Collection of pure Rust key derivation functions. | RustCrypto | 114 |
 | [nestjs-ethers](https://github.com/blockcoders/nestjs-ethers) | Ethereum utilities for NestJS built on Ethers.js. | blockcoders | 94 |
 | [kleros-v2](https://github.com/kleros/kleros-v2) | Version 2 of the Kleros arbitration protocol, with backend and frontend components. | kleros | 83 |
 | [mx-sdk-js-core](https://github.com/multiversx/mx-sdk-js-core) | TypeScript SDK for interacting with the MultiversX blockchain and its smart contracts. | multiversx | 73 |

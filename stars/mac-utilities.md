@@ -24,13 +24,13 @@
 | [vphone-cli](https://github.com/Lakr233/vphone-cli) | Command-line tool for running a virtual iPhone on an Apple Silicon Mac. | Lakr233 | 17.7k |
 | [alt-tab-macos](https://github.com/lwouis/alt-tab-macos) | Windows-style alt-tab window switcher for macOS that shows window previews. | lwouis | 16.7k |
 | [Amethyst](https://github.com/ianyh/Amethyst) | Automatic tiling window manager for macOS, inspired by xmonad. | ianyh | 16.4k |
-| [hidden](https://github.com/consolelabs/hidden) | Lightweight macOS utility that hides menu bar icons. | consolelabs | 15.9k |
+| [hidden](https://github.com/consolelabs/hidden) | Lightweight macOS utility that hides menu bar icons. | consolelabs | 16k |
 | [homebrew-core](https://github.com/Homebrew/homebrew-core) | Default Homebrew tap containing open-source formulae built from source for macOS and Linux package management. | Homebrew | 15.7k |
 | [Pearcleaner](https://github.com/alienator88/Pearcleaner) | Source-available macOS app cleaner for removing apps and leftover files. | alienator88 | 15.3k |
 | [Thaw](https://github.com/thaw-app/Thaw) | Open source menu bar manager for macOS, used to hide and organize menu bar items. | thaw-app | 13.4k |
 | [boring.notch](https://github.com/TheBoredTeam/boring.notch) | macOS app that turns the MacBook notch into a customizable, interactive display area. | TheBoredTeam | 11.7k |
 | [mac-mouse-fix](https://github.com/noah-nuebling/mac-mouse-fix) | Utility that improves third-party mouse behavior on macOS, such as button mapping and scroll inversion. | noah-nuebling | 11.4k |
-| [tinycast](https://github.com/abue-ammar/tinycast) | Lightweight native macOS launcher for apps and productivity tasks, with a clipboard manager. | abue-ammar | 10.8k |
+| [tinycast](https://github.com/abue-ammar/tinycast) | Lightweight native macOS launcher for apps and productivity tasks, with a clipboard manager. | abue-ammar | 11k |
 | [FineTune](https://github.com/ronitsingh10/FineTune) | macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. | ronitsingh10 | 10.6k |
 | [Sparkle](https://github.com/sparkle-project/Sparkle) | Software update framework for macOS applications. | sparkle-project | 10.1k |
 | [whatcable](https://github.com/darrylmorley/whatcable) | macOS menu bar app that explains in plain English what each USB-C cable connected to a Mac can do. | darrylmorley | 9.6k |
@@ -47,7 +47,7 @@
 | [port-killer](https://github.com/productdevbook/port-killer) | Port management tool for monitoring ports, Kubernetes port forwards, and killing processes. | productdevbook | 5.2k |
 | [WinDiskWriter](https://github.com/TechUnRestricted/WinDiskWriter) | macOS app that creates Windows bootable USB drives and bypasses TPM and Secure Boot requirements. | TechUnRestricted | 5.1k |
 | [Latest](https://github.com/mangerlahn/Latest) | macOS utility that tracks app updates and notifies you about new releases of installed apps. | mangerlahn | 4.9k |
-| [openusage](https://github.com/robinebers/openusage) | Free open-source macOS app that tracks usage of AI subscriptions like Claude, Codex, and Copilot. | robinebers | 4.7k |
+| [openusage](https://github.com/robinebers/openusage) | Free open-source macOS app that tracks usage of AI subscriptions like Claude, Codex, and Copilot. | robinebers | 4.8k |
 | [macshot](https://github.com/sw33tLie/macshot) | Native macOS tool for screenshots and recordings with annotation, PII redaction, OCR and GIFs. | sw33tLie | 4.7k |
 | [quill](https://github.com/humanitas-labs/quill) | Minimalist macOS app for recording and transcribing audio. | humanitas-labs | 4k |
 | [Snapzy](https://github.com/duongductrong/Snapzy) | Native macOS app for screenshots and screen recording, an open-source alternative to CleanShot X. | duongductrong | 3.8k |
@@ -66,6 +66,6 @@
 | [homebrew-brew](https://github.com/mongodb/homebrew-brew) | Homebrew tap providing official MongoDB software formulas for macOS. | mongodb | 956 |
 | [apple-platform-rs](https://github.com/indygreg/apple-platform-rs) | Rust crates for Apple platform tasks such as code signing, notarization, and Mach-O parsing. | indygreg | 908 |
 | [Trimmy](https://github.com/steipete/Trimmy) | Clipboard tool that flattens multi-line shell snippets so they paste and run as one command. | steipete | 753 |
-| [osx-sign](https://github.com/electron/osx-sign) | Library for codesigning Electron macOS apps with entitlements support. | electron | 637 |
+| [osx-sign](https://github.com/electron/osx-sign) | Library for codesigning Electron macOS apps with entitlements support. | electron | 638 |
 | [notarize](https://github.com/electron/notarize) | Library for notarizing Electron macOS apps with Apple's notarization service. | electron | 197 |
 | [apple-code-sign-action](https://github.com/indygreg/apple-code-sign-action) | GitHub Action that signs and notarizes Apple applications using open source tools. | indygreg | 60 |

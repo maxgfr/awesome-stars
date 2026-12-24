@@ -17,16 +17,16 @@
 | [locust](https://github.com/locustio/locust) | Tool for writing scalable load tests in plain Python code. | locustio | 28.4k |
 | [crawlee](https://github.com/apify/crawlee) | Node.js library for building reliable web crawlers and browser automation. | apify | 26.8k |
 | [vegeta](https://github.com/tsenart/vegeta) | HTTP load testing tool and library written in Go for benchmarking web services. | tsenart | 25.3k |
-| [skyvern](https://github.com/Skyvern-AI/skyvern) | AI-powered automation of browser-based workflows, controlled through an API. | Skyvern-AI | 23.7k |
+| [skyvern](https://github.com/Skyvern-AI/skyvern) | AI-powered automation of browser-based workflows, controlled through an API. | Skyvern-AI | 23.8k |
 | [mocha](https://github.com/mochajs/mocha) | Feature-rich JavaScript test framework for running tests in Node.js and browsers. | mochajs | 22.9k |
 | [appium](https://github.com/appium/appium) | Cross-platform automation framework for all app types, built on the W3C WebDriver protocol. | appium | 22.4k |
 | [react-testing-library](https://github.com/testing-library/react-testing-library) | Utilities for testing React DOM components in a way that resembles user interaction. | testing-library | 19.7k |
-| [hurl](https://github.com/Orange-OpenSource/hurl) | Command-line tool for running and testing HTTP requests defined in plain text files. | Orange-OpenSource | 19.5k |
 | [artemis](https://github.com/google/artemis) | Turns plain-language instructions into Android automation with logs and AI assistant support. | google | 19.5k |
+| [hurl](https://github.com/Orange-OpenSource/hurl) | Command-line tool for running and testing HTTP requests defined in plain text files. | Orange-OpenSource | 19.5k |
 | [goreplay](https://github.com/probelabs/goreplay) | Tool that captures and replays live HTTP traffic into test environments for continuous testing. | probelabs | 19.3k |
 | [msw](https://github.com/mswjs/msw) | API mocking library for JavaScript that intercepts requests at the network level. | mswjs | 18.4k |
 | [vitest](https://github.com/vitest-dev/vitest) | Next generation testing framework for JavaScript projects, powered by Vite. | vitest-dev | 17.7k |
-| [Maestro](https://github.com/mobile-dev-inc/Maestro) | End-to-end UI automation framework for testing mobile and web applications. | mobile-dev-inc | 16.8k |
+| [Maestro](https://github.com/mobile-dev-inc/Maestro) | End-to-end UI automation framework for testing mobile and web applications. | mobile-dev-inc | 16.9k |
 | [midscene](https://github.com/web-infra-dev/midscene) | Tool for end-to-end UI testing in natural language, letting GUI agents act like users. | web-infra-dev | 16.1k |
 | [jasmine](https://github.com/jasmine/jasmine) | Behavior-driven testing framework for JavaScript that runs in browsers and Node.js. | jasmine | 15.8k |
 | [pytest](https://github.com/pytest-dev/pytest) | Testing framework for writing small to complex Python tests, including functional testing. | pytest-dev | 15k |
@@ -69,7 +69,7 @@
 | [c8](https://github.com/bcoe/c8) | Coverage reporting tool for Node.js that uses the built-in V8 coverage data. | bcoe | 2.1k |
 | [sentry-react-native](https://github.com/getsentry/sentry-react-native) | Official Sentry SDK for capturing crashes and errors in React Native apps. | getsentry | 1.8k |
 | [cypress-testing-library](https://github.com/testing-library/cypress-testing-library) | Custom Cypress commands and utilities that promote good testing practices. | testing-library | 1.8k |
-| [ghost-cursor](https://github.com/Xetera/ghost-cursor) | Generates human-like mouse movements for Puppeteer or any 2D plane. | Xetera | 1.6k |
+| [ghost-cursor](https://github.com/Xetera/ghost-cursor) | Generates human-like mouse movements for Puppeteer or any 2D plane. | Xetera | 1.7k |
 | [start-server-and-test](https://github.com/bahmutov/start-server-and-test) | CLI that starts a server, waits for a URL to respond, runs a test command, then shuts the server down. | bahmutov | 1.6k |
 | [jest-styled-components](https://github.com/styled-components/jest-styled-components) | Jest utilities for testing styled-components, such as snapshot serialization and style assertions. | styled-components | 1.6k |
 | [github-action](https://github.com/cypress-io/github-action) | GitHub Action for running Cypress end-to-end and component tests in CI workflows. | cypress-io | 1.5k |
@@ -83,10 +83,10 @@
 | [jest-mock-extended](https://github.com/marchaos/jest-mock-extended) | Type-safe mocking extensions for Jest, with support for calledWith and TypeScript. | marchaos | 907 |
 | [cypress-real-events](https://github.com/dmtrKovalenko/cypress-real-events) | Cypress plugin that fires native system events, such as real keyboard and mouse input, in tests. | dmtrKovalenko | 841 |
 | [node-mocks-http](https://github.com/eugef/node-mocks-http) | Mock HTTP request and response objects for testing Express, Next.js and Koa route handlers. | eugef | 771 |
-| [axe-core-npm](https://github.com/dequelabs/axe-core-npm) |  | dequelabs | 747 |
+| [axe-core-npm](https://github.com/dequelabs/axe-core-npm) |  | dequelabs | 748 |
 | [eslint-plugin-cypress](https://github.com/cypress-io/eslint-plugin-cypress) | ESLint plugin providing linting rules for projects that use Cypress end-to-end tests. | cypress-io | 727 |
 | [interceptors](https://github.com/mswjs/interceptors) | Low-level library for intercepting network requests in Node.js. | mswjs | 695 |
-| [pa11y-ci](https://github.com/pa11y/pa11y-ci) | CI-focused accessibility test runner built on Pa11y that checks pages from a sitemap or URL list. | pa11y | 651 |
+| [pa11y-ci](https://github.com/pa11y/pa11y-ci) | CI-focused accessibility test runner built on Pa11y that checks pages from a sitemap or URL list. | pa11y | 652 |
 | [cypress-axe](https://github.com/component-driven/cypress-axe) | Cypress plugin for testing web page accessibility with axe-core. | component-driven | 640 |
 | [tinyspy](https://github.com/tinylibs/tinyspy) | Minimal spy library for testing, a fork of nanospy with additional features. | tinylibs | 635 |
 | [expect-type](https://github.com/mmkal/expect-type) | Compile-time tests for TypeScript types that catch changes making types overly permissive. | mmkal | 570 |

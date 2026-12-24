@@ -3,8 +3,54 @@
   <title>maxgfr's latest GitHub stars</title>
   <link href="https://awesome-stars.maxgfr.fr/"/>
   <id>https://awesome-stars.maxgfr.fr/</id>
-  <updated>2026-12-23T14:50:54Z</updated>
+  <updated>2026-12-24T19:52:19Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>herdrdev/herdr-app</title>
+    <link href="https://github.com/herdrdev/herdr-app"/>
+    <id>https://github.com/herdrdev/herdr-app</id>
+    <updated>2026-12-24T19:52:19Z</updated>
+    <author><name>herdrdev</name></author>
+    <summary>herdr desktop app · Rust</summary>
+  </entry>
+  <entry>
+    <title>Cloeille/picsou-finance</title>
+    <link href="https://github.com/Cloeille/picsou-finance"/>
+    <id>https://github.com/Cloeille/picsou-finance</id>
+    <updated>2026-12-24T12:40:11Z</updated>
+    <author><name>Cloeille</name></author>
+    <summary>Self-hosted personal finance dashboard Track bank accounts, brokerage, crypto, and net worth — all in one place. · Rust · bank, budget, finance, sync</summary>
+    <category term="bank"/>
+    <category term="budget"/>
+    <category term="finance"/>
+    <category term="sync"/>
+  </entry>
+  <entry>
+    <title>muxinc/media-chrome</title>
+    <link href="https://github.com/muxinc/media-chrome"/>
+    <id>https://github.com/muxinc/media-chrome</id>
+    <updated>2026-12-24T10:19:38Z</updated>
+    <author><name>muxinc</name></author>
+    <summary>Custom elements (web components) for making audio and video player controls that look great in your website or app. · TypeScript · audio, audio-player, media-chrome, mux, ui-components</summary>
+    <category term="audio"/>
+    <category term="audio-player"/>
+    <category term="media-chrome"/>
+    <category term="mux"/>
+    <category term="ui-components"/>
+  </entry>
+  <entry>
+    <title>aglose/apksim</title>
+    <link href="https://github.com/aglose/apksim"/>
+    <id>https://github.com/aglose/apksim</id>
+    <updated>2026-12-24T08:22:29Z</updated>
+    <author><name>aglose</name></author>
+    <summary>Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM. · Java · android, android-emulator, android-simulator, android-testing, apk</summary>
+    <category term="android"/>
+    <category term="android-emulator"/>
+    <category term="android-simulator"/>
+    <category term="android-testing"/>
+    <category term="apk"/>
+  </entry>
   <entry>
     <title>madoiscool/LuaTools</title>
     <link href="https://github.com/madoiscool/LuaTools"/>
@@ -533,37 +579,5 @@
     <updated>2026-12-04T07:58:30Z</updated>
     <author><name>dtolnay</name></author>
     <summary>Rust derive macro for implementing the Error trait on struct and enum error types. · Rust</summary>
-  </entry>
-  <entry>
-    <title>rust-random/getrandom</title>
-    <link href="https://github.com/rust-random/getrandom"/>
-    <id>https://github.com/rust-random/getrandom</id>
-    <updated>2026-12-04T07:58:26Z</updated>
-    <author><name>rust-random</name></author>
-    <summary>Small cross-platform Rust library for retrieving random data from the operating system source. · Rust</summary>
-  </entry>
-  <entry>
-    <title>RustCrypto/KDFs</title>
-    <link href="https://github.com/RustCrypto/KDFs"/>
-    <id>https://github.com/RustCrypto/KDFs</id>
-    <updated>2026-12-04T07:58:21Z</updated>
-    <author><name>RustCrypto</name></author>
-    <summary>Collection of pure Rust key derivation functions. · Rust</summary>
-  </entry>
-  <entry>
-    <title>RustCrypto/AEADs</title>
-    <link href="https://github.com/RustCrypto/AEADs"/>
-    <id>https://github.com/RustCrypto/AEADs</id>
-    <updated>2026-12-04T07:58:20Z</updated>
-    <author><name>RustCrypto</name></author>
-    <summary>Collection of pure Rust authenticated encryption with associated data ciphers. · Rust</summary>
-  </entry>
-  <entry>
-    <title>RustCrypto/utils</title>
-    <link href="https://github.com/RustCrypto/utils"/>
-    <id>https://github.com/RustCrypto/utils</id>
-    <updated>2026-12-04T07:58:13Z</updated>
-    <author><name>RustCrypto</name></author>
-    <summary>Utility crates shared across RustCrypto projects. · Rust</summary>
   </entry>
 </feed>

@@ -1,38 +1,38 @@
 {
-  "contentHash": "c1170c6aa065",
+  "contentHash": "7ab59e56189b",
   "digest": null,
   "fileHashes": {
-    "README.md": "c04593c5a3be",
+    "README.md": "fd62b2d96b04",
     "docs/.nojekyll": "055539df4a0b",
-    "docs/feed.xml": "31c7e2835fc3",
-    "docs/index.html": "e5134bd0d3b8",
-    "docs/llms.txt": "734ba4aa522c",
-    "docs/search.mjs": "ac94c95a5f18",
-    "docs/skills.md": "1f17ed22662d",
-    "docs/stars.json": "5af9ecddb923",
-    "stars/ai-and-machine-learning.md": "a4b6b0c2b75c",
-    "stars/audio-and-video-processing.md": "536bad1da2a2",
-    "stars/awesome-lists-and-learning-resources.md": "a9c5cbdcd83d",
-    "stars/backend-frameworks-and-servers.md": "1f1f67caf704",
-    "stars/browser-extensions-and-scripts.md": "2c942224d1eb",
-    "stars/cloud-and-kubernetes.md": "d046fe10fe6f",
-    "stars/cryptography-and-blockchain.md": "7e811709d01e",
-    "stars/databases-and-data-tools.md": "9afd0290f615",
-    "stars/desktop-and-mobile-apps.md": "482c6dc40cf2",
-    "stars/developer-tools-and-editors.md": "c85eac7a98b8",
-    "stars/devops-and-infrastructure.md": "6eae30207a49",
-    "stars/documentation-and-knowledge-tools.md": "e921b8cfd699",
-    "stars/frontend-ui-libraries.md": "e6f7f950f70a",
-    "stars/image-and-graphics-processing.md": "198344c19224",
-    "stars/javascript-and-typescript-tooling.md": "4078082e9c79",
-    "stars/llm-agents-and-ai-assistants.md": "594ff5708795",
-    "stars/mac-utilities.md": "92aa3d712bdf",
-    "stars/networking-and-wireless.md": "1430fc156f38",
-    "stars/others.md": "5ac69fa7e04a",
-    "stars/programming-languages-and-compilers.md": "7bb4ea4392c1",
-    "stars/security-and-penetration-testing.md": "0bdab44daf89",
-    "stars/systems-programming-in-go-and-rust.md": "94fff9aca0a5",
-    "stars/testing-and-automation.md": "d59f20f54bf0"
+    "docs/feed.xml": "c15f52991588",
+    "docs/index.html": "6c3746e8999e",
+    "docs/llms.txt": "137ab38bd9fa",
+    "docs/search.mjs": "13ff7257304f",
+    "docs/skills.md": "47d3ae04c885",
+    "docs/stars.json": "ec20d232e7cf",
+    "stars/ai-and-machine-learning.md": "4d2495aeabba",
+    "stars/audio-and-video-processing.md": "984abf41a102",
+    "stars/awesome-lists-and-learning-resources.md": "2cc70a9d8c8a",
+    "stars/backend-frameworks-and-servers.md": "fb81f220587d",
+    "stars/browser-extensions-and-scripts.md": "3c22cff998d3",
+    "stars/cloud-and-kubernetes.md": "e759a1ba6d32",
+    "stars/cryptography-and-blockchain.md": "dd21427049bb",
+    "stars/databases-and-data-tools.md": "855316a3ec60",
+    "stars/desktop-and-mobile-apps.md": "44b5b339fd7a",
+    "stars/developer-tools-and-editors.md": "91d27f2ed5b3",
+    "stars/devops-and-infrastructure.md": "c68575cad9f4",
+    "stars/documentation-and-knowledge-tools.md": "cf503e025d3e",
+    "stars/frontend-ui-libraries.md": "1f2780038a5a",
+    "stars/image-and-graphics-processing.md": "65d80b5fbc90",
+    "stars/javascript-and-typescript-tooling.md": "de37f764b212",
+    "stars/llm-agents-and-ai-assistants.md": "44becf708565",
+    "stars/mac-utilities.md": "494191ecfcf8",
+    "stars/networking-and-wireless.md": "558510c61f27",
+    "stars/others.md": "ce102cd04e41",
+    "stars/programming-languages-and-compilers.md": "42992f6d0ca9",
+    "stars/security-and-penetration-testing.md": "da42289caed2",
+    "stars/systems-programming-in-go-and-rust.md": "71bf631c1eee",
+    "stars/testing-and-automation.md": "649194b04467"
   },
   "files": [
     "README.md",
@@ -67,7 +67,7 @@
     "stars/systems-programming-in-go-and-rust.md",
     "stars/testing-and-automation.md"
   ],
-  "newest": "2026-12-23T14:50:54Z",
+  "newest": "2026-12-24T19:52:19Z",
   "repos": {
     "MDEwOlJlcG9zaXRvcnk0MDA1MzYwMg==": {
       "category": "JavaScript and TypeScript Tooling",
@@ -6649,7 +6649,7 @@
           "skills/dry-refactoring/SKILL.md",
           "skills/jscpd/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T06:58:42Z"
+        "pushedAt": "2026-12-24T19:32:11Z"
       }
     },
     "MDEwOlJlcG9zaXRvcnkxMDM1Nzc5MzM=": {
@@ -10736,7 +10736,7 @@
           "packages/melonjs/skills/melonjs-ui-and-text/SKILL.md",
           "packages/melonjs/skills/melonjs/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T02:57:45Z"
+        "pushedAt": "2026-12-24T09:45:43Z"
       }
     },
     "MDEwOlJlcG9zaXRvcnkxNTk4NjYyMjk=": {
@@ -15533,7 +15533,7 @@
           ".agents/skills/fill-translations/SKILL.md",
           ".agents/skills/release/SKILL.md"
         ],
-        "pushedAt": "2026-12-23T16:27:10Z"
+        "pushedAt": "2026-12-24T07:25:48Z"
       }
     },
     "MDEwOlJlcG9zaXRvcnkyNDkyMzY5MTg=": {
@@ -18624,7 +18624,7 @@
           ".agents/skills/improve/SKILL.md",
           "skills/yahoo-finance2/SKILL.md"
         ],
-        "pushedAt": "2026-12-23T16:38:28Z"
+        "pushedAt": "2026-12-24T20:42:31Z"
       }
     },
     "MDEwOlJlcG9zaXRvcnkzMzM0ODMxMTY=": {
@@ -21415,7 +21415,7 @@
           "skills/webperf-resources/SKILL.md",
           "skills/webperf/SKILL.md"
         ],
-        "pushedAt": "2026-12-21T04:16:06Z"
+        "pushedAt": "2026-12-24T12:31:22Z"
       }
     },
     "R_kgDOHYneGw": {
@@ -21824,7 +21824,7 @@
           ".claude/skills/codebase-design/SKILL.md",
           ".claude/skills/improve-codebase-architecture/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T07:01:31Z"
+        "pushedAt": "2026-12-24T23:05:39Z"
       }
     },
     "R_kgDOI9DLBw": {
@@ -22459,7 +22459,7 @@
           "skills/frappe-crm/SKILL.md",
           "skills/page-scripts/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T06:35:53Z"
+        "pushedAt": "2026-12-24T15:43:28Z"
       }
     },
     "R_kgDOJA_hEw": {
@@ -22678,7 +22678,7 @@
           "connectors/agent-plugin/skills/setup/SKILL.md",
           "skills/difyctl/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T06:53:26Z"
+        "pushedAt": "2026-12-24T16:31:15Z"
       }
     },
     "R_kgDOJWfS1Q": {
@@ -22893,7 +22893,7 @@
           "packages/langfuse-skills/manual/halo/langfuse/SKILL.md",
           "packages/langfuse-skills/manual/halo/reports/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T06:10:43Z"
+        "pushedAt": "2026-12-24T22:54:44Z"
       }
     },
     "R_kgDOJl1IZA": {
@@ -22978,7 +22978,7 @@
           ".agents/skills/write-landing-docs/SKILL.md",
           ".agents/skills/zustand/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T06:53:23Z"
+        "pushedAt": "2026-12-24T23:09:07Z"
       }
     },
     "R_kgDOJmmzGQ": {
@@ -24061,7 +24061,7 @@
           "resources/skills/office-transform/SKILL.md",
           "resources/skills/skill-creator/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T07:02:36Z"
+        "pushedAt": "2026-12-24T23:08:56Z"
       }
     },
     "R_kgDOLckCYw": {
@@ -25344,7 +25344,7 @@
         "paths": [
           "skills/mobile-automation/SKILL.md"
         ],
-        "pushedAt": "2026-12-21T16:42:52Z"
+        "pushedAt": "2026-12-24T15:20:13Z"
       }
     },
     "R_kgDOOQnceA": {
@@ -25466,7 +25466,7 @@
       "dh": "f2b1010d1f09",
       "skills": {
         "paths": [],
-        "pushedAt": "2026-12-24T06:09:56Z"
+        "pushedAt": "2026-12-24T21:05:11Z"
       }
     },
     "R_kgDOOd2sDw": {
@@ -25552,7 +25552,7 @@
           "skills/public/video-generation/SKILL.md",
           "skills/public/web-design-guidelines/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T07:01:33Z"
+        "pushedAt": "2026-12-24T22:55:53Z"
       }
     },
     "R_kgDOOmBWgw": {
@@ -25692,7 +25692,7 @@
           ".claude/skills/weekly-audit/SKILL.md",
           "skills/mole/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T04:04:16Z"
+        "pushedAt": "2026-12-24T21:35:14Z"
       }
     },
     "R_kgDOP1PUAQ": {
@@ -26682,7 +26682,7 @@
           "cloudflare-workers/mcp/skills/component-review/SKILL.md",
           "cloudflare-workers/mcp/skills/skill-over-mcp/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T06:45:19Z"
+        "pushedAt": "2026-12-24T19:12:33Z"
       }
     },
     "R_kgDOPK6M9A": {
@@ -26925,7 +26925,7 @@
           "plugins/ui-design/skills/visual-design-foundations/SKILL.md",
           "plugins/ui-design/skills/web-component-design/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T02:51:31Z"
+        "pushedAt": "2026-12-24T16:56:25Z"
       }
     },
     "R_kgDOPT-eoA": {
@@ -26971,7 +26971,7 @@
       "dh": "eae7ac63f720",
       "skills": {
         "paths": [],
-        "pushedAt": "2026-12-23T16:15:04Z"
+        "pushedAt": "2026-12-24T14:14:26Z"
       }
     },
     "R_kgDOPYLBrg": {
@@ -27137,7 +27137,7 @@
           "plugin/skills/what-the/SKILL.md",
           "plugin/skills/wowerpoint/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T06:54:49Z"
+        "pushedAt": "2026-12-24T22:39:45Z"
       }
     },
     "R_kgDOPnwZfg": {
@@ -27910,6 +27910,7 @@
           "plugins/agentic-awesome-skills/skills/noaa-radar-satellite-fetching/SKILL.md",
           "plugins/agentic-awesome-skills/skills/nodejs-backend-patterns/SKILL.md",
           "plugins/agentic-awesome-skills/skills/nodejs-best-practices/SKILL.md",
+          "plugins/agentic-awesome-skills/skills/noosphere/SKILL.md",
           "plugins/agentic-awesome-skills/skills/nosql-expert/SKILL.md",
           "plugins/agentic-awesome-skills/skills/not-a-vibe-coder/SKILL.md",
           "plugins/agentic-awesome-skills/skills/not-human-search-mcp/SKILL.md",
@@ -27992,6 +27993,7 @@
           "plugins/agentic-awesome-skills/skills/ontoly-software-graph/SKILL.md",
           "plugins/agentic-awesome-skills/skills/open-dynamic-workflows/SKILL.md",
           "plugins/agentic-awesome-skills/skills/open-source-marketing/SKILL.md",
+          "plugins/agentic-awesome-skills/skills/openagentforum-coordination/SKILL.md",
           "plugins/agentic-awesome-skills/skills/openapi-spec-generation/SKILL.md",
           "plugins/agentic-awesome-skills/skills/openapi-spec-generator/SKILL.md",
           "plugins/agentic-awesome-skills/skills/openclaw-deployment-hardening/SKILL.md",
@@ -28077,6 +28079,7 @@
           "plugins/agentic-awesome-skills/skills/pci-compliance/SKILL.md",
           "plugins/agentic-awesome-skills/skills/pci-dss-compliance/SKILL.md",
           "plugins/agentic-awesome-skills/skills/pdf-conversion-router/SKILL.md",
+          "plugins/agentic-awesome-skills/skills/pdf-redaction-audit/SKILL.md",
           "plugins/agentic-awesome-skills/skills/penetration-testing/SKILL.md",
           "plugins/agentic-awesome-skills/skills/pennylane/SKILL.md",
           "plugins/agentic-awesome-skills/skills/pentest-checklist/SKILL.md",
@@ -28654,6 +28657,7 @@
           "plugins/agentic-awesome-skills/skills/shopify-review-triage/SKILL.md",
           "plugins/agentic-awesome-skills/skills/short-form-video/SKILL.md",
           "plugins/agentic-awesome-skills/skills/short/SKILL.md",
+          "plugins/agentic-awesome-skills/skills/shorts-safezone-ass-caption-engine/SKILL.md",
           "plugins/agentic-awesome-skills/skills/shot-composition/SKILL.md",
           "plugins/agentic-awesome-skills/skills/show-the-change/SKILL.md",
           "plugins/agentic-awesome-skills/skills/shuffle-social-calendar/SKILL.md",
@@ -28685,6 +28689,7 @@
           "plugins/agentic-awesome-skills/skills/skill-suggester/SKILL.md",
           "plugins/agentic-awesome-skills/skills/skill-writer/SKILL.md",
           "plugins/agentic-awesome-skills/skills/skin-health-analyzer/SKILL.md",
+          "plugins/agentic-awesome-skills/skills/skipcalls-receptionist/SKILL.md",
           "plugins/agentic-awesome-skills/skills/sku-claim-review/SKILL.md",
           "plugins/agentic-awesome-skills/skills/skyvern-browser-automation/SKILL.md",
           "plugins/agentic-awesome-skills/skills/slack-automation/SKILL.md",
@@ -28780,6 +28785,7 @@
           "plugins/agentic-awesome-skills/skills/stripe-supabase-billing-guard/SKILL.md",
           "plugins/agentic-awesome-skills/skills/structmint-automation/SKILL.md",
           "plugins/agentic-awesome-skills/skills/structured-data-validator/SKILL.md",
+          "plugins/agentic-awesome-skills/skills/studiorouter/SKILL.md",
           "plugins/agentic-awesome-skills/skills/styleseed-design-review/SKILL.md",
           "plugins/agentic-awesome-skills/skills/subagent-driven-development/SKILL.md",
           "plugins/agentic-awesome-skills/skills/subagent-orchestrator/SKILL.md",
@@ -28886,6 +28892,7 @@
           "plugins/agentic-awesome-skills/skills/temporal-golang-pro/SKILL.md",
           "plugins/agentic-awesome-skills/skills/temporal-python-pro/SKILL.md",
           "plugins/agentic-awesome-skills/skills/temporal-python-testing/SKILL.md",
+          "plugins/agentic-awesome-skills/skills/tenderline-uk-procurement/SKILL.md",
           "plugins/agentic-awesome-skills/skills/terraform-aws-modules/SKILL.md",
           "plugins/agentic-awesome-skills/skills/terraform-aws/SKILL.md",
           "plugins/agentic-awesome-skills/skills/terraform-azure/SKILL.md",
@@ -28911,6 +28918,7 @@
           "plugins/agentic-awesome-skills/skills/text-to-html-converter/SKILL.md",
           "plugins/agentic-awesome-skills/skills/text-translator/SKILL.md",
           "plugins/agentic-awesome-skills/skills/textured-gradients/SKILL.md",
+          "plugins/agentic-awesome-skills/skills/the-ai-panel/SKILL.md",
           "plugins/agentic-awesome-skills/skills/the-honoured-one/SKILL.md",
           "plugins/agentic-awesome-skills/skills/theme-factory/SKILL.md",
           "plugins/agentic-awesome-skills/skills/thick-client/SKILL.md",
@@ -28971,6 +28979,7 @@
           "plugins/agentic-awesome-skills/skills/transformers-js/SKILL.md",
           "plugins/agentic-awesome-skills/skills/travel-health-analyzer/SKILL.md",
           "plugins/agentic-awesome-skills/skills/travel-planner/SKILL.md",
+          "plugins/agentic-awesome-skills/skills/traxy-outbound/SKILL.md",
           "plugins/agentic-awesome-skills/skills/tree-ring-memory/SKILL.md",
           "plugins/agentic-awesome-skills/skills/treg/SKILL.md",
           "plugins/agentic-awesome-skills/skills/trello-automation/SKILL.md",
@@ -29328,6 +29337,7 @@
           "skills/360-feedback-system/SKILL.md",
           "skills/3d-science-shorts/SKILL.md",
           "skills/3d-web-experience/SKILL.md",
+          "skills/3dstudio-ai-render/SKILL.md",
           "skills/60fps-animation/SKILL.md",
           "skills/a2a-card-lint/SKILL.md",
           "skills/a2a/SKILL.md",
@@ -29394,6 +29404,7 @@
           "skills/agent-reels/SKILL.md",
           "skills/agent-self-scheduling/SKILL.md",
           "skills/agent-skill-guard/SKILL.md",
+          "skills/agent-skill-security-audit/SKILL.md",
           "skills/agent-squad/SKILL.md",
           "skills/agent-squad/alex/SKILL.md",
           "skills/agent-squad/aria/SKILL.md",
@@ -29444,6 +29455,7 @@
           "skills/ai-engineer/SKILL.md",
           "skills/ai-engineering-toolkit/SKILL.md",
           "skills/ai-faq-creator/SKILL.md",
+          "skills/ai-film-production/SKILL.md",
           "skills/ai-headshot-studio/SKILL.md",
           "skills/ai-image-generation-studio/SKILL.md",
           "skills/ai-image-realism/SKILL.md",
@@ -29616,6 +29628,7 @@
           "skills/asset-inventory/SKILL.md",
           "skills/asset-it-management/SKILL.md",
           "skills/ast-grep-codemods/SKILL.md",
+          "skills/astra-edl-to-resolve-premiere/SKILL.md",
           "skills/astra-video-rough-cut-budget-guard/SKILL.md",
           "skills/astro/SKILL.md",
           "skills/astropy/SKILL.md",
@@ -29807,6 +29820,7 @@
           "skills/azure-vms/SKILL.md",
           "skills/azure-web-pubsub-ts/SKILL.md",
           "skills/b2b-hiring-intent-radar/SKILL.md",
+          "skills/b2b-lead-github-hn-data-intel/SKILL.md",
           "skills/babysit-pr/SKILL.md",
           "skills/backend-architect/SKILL.md",
           "skills/backend-dev-guidelines/SKILL.md",
@@ -29825,6 +29839,7 @@
           "skills/bagit-tagmanifest-coverage-audit/SKILL.md",
           "skills/bamboohr-automation/SKILL.md",
           "skills/basecamp-automation/SKILL.md",
+          "skills/baseguard/SKILL.md",
           "skills/baseline-ui/SKILL.md",
           "skills/bash-defensive-patterns/SKILL.md",
           "skills/bash-linux/SKILL.md",
@@ -30539,6 +30554,7 @@
           "skills/devops-pipeline-builder/SKILL.md",
           "skills/devops-troubleshooter/SKILL.md",
           "skills/devrel-content/SKILL.md",
+          "skills/dextrading-copy-trading/SKILL.md",
           "skills/diagnose-android-overheating/SKILL.md",
           "skills/diagnosing-bugs/SKILL.md",
           "skills/diagram-animation/SKILL.md",
@@ -30691,6 +30707,7 @@
           "skills/error-handling-patterns/SKILL.md",
           "skills/esl-price-sync/SKILL.md",
           "skills/esop-equity-tracker/SKILL.md",
+          "skills/ethalys-payment-guard/SKILL.md",
           "skills/ethical-hacking-methodology/SKILL.md",
           "skills/etsy-search-listings/SKILL.md",
           "skills/etsy-shop-sales-history/SKILL.md",
@@ -30704,6 +30721,7 @@
           "skills/event-store-design/SKILL.md",
           "skills/events-activities/SKILL.md",
           "skills/evidence-hygiene/SKILL.md",
+          "skills/evolution-concept/SKILL.md",
           "skills/evolution/SKILL.md",
           "skills/exa-search/SKILL.md",
           "skills/examprep-ai/SKILL.md",
@@ -30892,6 +30910,7 @@
           "skills/gcp-networking/SKILL.md",
           "skills/gcp-secret-manager/SKILL.md",
           "skills/gdb-cli/SKILL.md",
+          "skills/gdocs-agent-memory/SKILL.md",
           "skills/gdpr-compliance/SKILL.md",
           "skills/gdpr-data-handling/SKILL.md",
           "skills/gemini-agents/SKILL.md",
@@ -31354,6 +31373,7 @@
           "skills/kimi-delegate/SKILL.md",
           "skills/kinetic-typography/SKILL.md",
           "skills/klaviyo-automation/SKILL.md",
+          "skills/kling-cli/SKILL.md",
           "skills/knowledge-base/SKILL.md",
           "skills/konva/SKILL.md",
           "skills/korean-text-qa/SKILL.md",
@@ -31362,6 +31382,7 @@
           "skills/kpi-dashboard-design/SKILL.md",
           "skills/kpi-tracker/SKILL.md",
           "skills/krexa/SKILL.md",
+          "skills/kryptera-preflight-guard/SKILL.md",
           "skills/kubernetes-architect/SKILL.md",
           "skills/kubernetes-crd-storage-version-audit/SKILL.md",
           "skills/kubernetes-deployment/SKILL.md",
@@ -31517,7 +31538,7 @@
           "skills/loki-logging/SKILL.md",
           "skills/loki-mode/SKILL.md"
         ],
-        "pushedAt": "2026-12-23T16:57:50Z"
+        "pushedAt": "2026-12-24T19:20:31Z"
       }
     },
     "R_kgDOQ55KRw": {
@@ -32713,7 +32734,7 @@
         "paths": [
           "SKILL.md"
         ],
-        "pushedAt": "2026-12-24T06:45:18Z"
+        "pushedAt": "2026-12-24T07:18:52Z"
       }
     },
     "R_kgDOQ8WmBw": {
@@ -34213,7 +34234,7 @@
           "skills/volatility-target-sizer/SKILL.md",
           "skills/weekly-performance-digest/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T06:37:07Z"
+        "pushedAt": "2026-12-24T20:24:10Z"
       }
     },
     "R_kgDOQFcxuA": {
@@ -34558,7 +34579,7 @@
           "plugin/skills/impeccable/SKILL.md",
           "workspace/custom-skills/impeccable/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T01:56:29Z"
+        "pushedAt": "2026-12-24T21:39:40Z"
       }
     },
     "R_kgDOQYZtxg": {
@@ -34769,7 +34790,7 @@
           ".claude/skills/ui-styling/SKILL.md",
           ".claude/skills/ui-ux-pro-max/SKILL.md"
         ],
-        "pushedAt": "2026-12-23T16:04:40Z"
+        "pushedAt": "2026-12-24T22:05:46Z"
       }
     },
     "R_kgDOQhUn2g": {
@@ -34849,7 +34870,7 @@
           "packages/skills-loader-core/src/features/builtin-skills/hyperplan/SKILL.md",
           "packages/skills-loader-core/src/features/builtin-skills/security-research/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T06:17:16Z"
+        "pushedAt": "2026-12-24T22:18:25Z"
       }
     },
     "R_kgDOQiym-Q": {
@@ -35040,7 +35061,7 @@
           "apps/vibe/skills/plannotator-review/SKILL.md",
           "apps/zcode/skills/plannotator/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T06:34:50Z"
+        "pushedAt": "2026-12-24T22:58:16Z"
       }
     },
     "R_kgDOQw0zbw": {
@@ -35149,7 +35170,7 @@
           "openviking/system_assets/compile/example-skills/llm-wiki/SKILL.md",
           "openviking/system_assets/compile/example-skills/ov-session-report/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T06:31:16Z"
+        "pushedAt": "2026-12-24T16:02:31Z"
       }
     },
     "R_kgDOQz8JRg": {
@@ -35222,7 +35243,7 @@
           ".agents/skills/career-ops/SKILL.md",
           "claude-directory/skills/career-ops/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T06:06:20Z"
+        "pushedAt": "2026-12-24T19:29:32Z"
       }
     },
     "R_kgDOR5_Rkg": {
@@ -35619,7 +35640,7 @@
         "paths": [
           "skills/llmfit-advisor/SKILL.md"
         ],
-        "pushedAt": "2026-12-23T20:51:04Z"
+        "pushedAt": "2026-12-24T10:05:49Z"
       }
     },
     "R_kgDORQcoNw": {
@@ -35732,7 +35753,7 @@
           "skills/taste-skill/subskills/type/SKILL.md",
           "skills/taste-skill/subskills/workspace/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T06:32:37Z"
+        "pushedAt": "2026-12-24T22:57:13Z"
       }
     },
     "R_kgDORUyJ-g": {
@@ -35883,7 +35904,7 @@
           "skills/ctx-stats/SKILL.md",
           "skills/ctx-upgrade/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T03:26:40Z"
+        "pushedAt": "2026-12-24T07:37:58Z"
       }
     },
     "R_kgDORXFZgQ": {
@@ -36766,7 +36787,7 @@
           "deep-research/SKILL.md",
           "sr-screener/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T06:48:54Z"
+        "pushedAt": "2026-12-24T22:18:17Z"
       }
     },
     "R_kgDORZbd0w": {
@@ -36811,6 +36832,7 @@
           ".agents/skills/openseo-release-notes/SKILL.md",
           ".agents/skills/openseo-review-web-content/SKILL.md",
           ".agents/skills/papercuts/SKILL.md",
+          ".agents/skills/pull-request/SKILL.md",
           ".agents/skills/review-brief/SKILL.md",
           ".agents/skills/review-simplify/SKILL.md",
           ".agents/skills/review-ui-states/SKILL.md",
@@ -36824,7 +36846,7 @@
           ".agents/skills/test-audit/SKILL.md",
           ".agents/skills/verify-local-mcp/SKILL.md"
         ],
-        "pushedAt": "2026-12-21T20:12:40Z"
+        "pushedAt": "2026-12-24T21:58:56Z"
       }
     },
     "R_kgDORbiRyA": {
@@ -37083,7 +37105,7 @@
           "skills/slideshow/SKILL.md",
           "skills/style-sampling/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T06:59:49Z"
+        "pushedAt": "2026-12-24T22:57:15Z"
       }
     },
     "R_kgDORjyMzw": {
@@ -37142,7 +37164,6 @@
           "design-consultation/SKILL.md",
           "design-html/SKILL.md",
           "design-motion/SKILL.md",
-          "design-review/SKILL.md",
           "design-shotgun/SKILL.md",
           "design-taste/SKILL.md",
           "deslop-shared-libs/SKILL.md",
@@ -37179,8 +37200,6 @@
           "plan-eng-review/SKILL.md",
           "plan-tune/SKILL.md",
           "port/SKILL.md",
-          "qa-only/SKILL.md",
-          "qa/SKILL.md",
           "qm/sandbox/skills/gstack-plan/SKILL.md",
           "qm/sandbox/skills/gstack-review/SKILL.md",
           "retro/SKILL.md",
@@ -37199,7 +37218,7 @@
           "unfreeze/SKILL.md",
           "write-skill/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T05:00:30Z"
+        "pushedAt": "2026-12-24T22:34:30Z"
       }
     },
     "R_kgDORlpVZA": {
@@ -37209,7 +37228,7 @@
       "dh": "a93a7d79b06d",
       "skills": {
         "paths": [],
-        "pushedAt": "2026-12-20T13:12:25Z"
+        "pushedAt": "2026-12-24T13:32:44Z"
       }
     },
     "R_kgDORlqpNQ": {
@@ -37322,12 +37341,14 @@
           "jetpack-compose/ink/ink-app-builder/SKILL.md",
           "jetpack-compose/ink/ink-custom-brush-builder/SKILL.md",
           "jetpack-compose/jetpack-compose-performance/SKILL.md",
+          "jetpack-compose/migration/compose-m2-to-m3-migration/SKILL.md",
           "jetpack-compose/migration/migrate-xml-views-to-jetpack-compose/SKILL.md",
           "media/media3-cast-integration/SKILL.md",
           "migration/ios-to-android/SKILL.md",
           "navigation/navigation-3/SKILL.md",
           "navigation/navigation-event/SKILL.md",
           "performance/anr-audit-and-fix/SKILL.md",
+          "performance/bitmap-memory-analyzer/SKILL.md",
           "performance/r8-analyzer/SKILL.md",
           "play/engage-sdk-integration/SKILL.md",
           "play/play-billing-library-version-upgrade/SKILL.md",
@@ -37346,7 +37367,7 @@
           "xr/display-glasses-with-jetpack-compose-glimmer/SKILL.md",
           "xr/projected-hardware/SKILL.md"
         ],
-        "pushedAt": "2026-12-17T10:03:41Z"
+        "pushedAt": "2026-12-24T14:35:37Z"
       }
     },
     "R_kgDORpCz1g": {
@@ -37594,7 +37615,7 @@
           ".agents/skills/reverse-engineer-anything/SKILL.md",
           ".cursor-plugin/skills/reverse-engineer-anything/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T07:01:56Z"
+        "pushedAt": "2026-12-24T23:07:07Z"
       }
     },
     "R_kgDOSBUdsQ": {
@@ -37623,7 +37644,7 @@
           "archify-pr/SKILL.md",
           "archify/SKILL.md"
         ],
-        "pushedAt": "2026-12-23T16:33:52Z"
+        "pushedAt": "2026-12-24T17:07:53Z"
       }
     },
     "R_kgDOSEljpA": {
@@ -38158,7 +38179,7 @@
           "skills/writing-guidelines/SKILL.md",
           "skills/youtube-clipper/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T07:03:28Z"
+        "pushedAt": "2026-12-24T19:06:20Z"
       }
     },
     "R_kgDOSQ-Chw": {
@@ -38430,7 +38451,7 @@
           "skills/open-code-review-delegate/SKILL.md",
           "skills/open-code-review/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T06:37:34Z"
+        "pushedAt": "2026-12-24T13:13:27Z"
       }
     },
     "R_kgDOSi9aBg": {
@@ -38503,7 +38524,7 @@
           "packages/server/assets/skills/discovery/SKILL.md",
           "packages/server/assets/skills/write-skill/SKILL.md"
         ],
-        "pushedAt": "2026-12-24T07:03:30Z"
+        "pushedAt": "2026-12-24T23:08:31Z"
       }
     },
     "R_kgDOSwTR0g": {
@@ -38522,7 +38543,7 @@
           "skills/clean-user-facing-text/SKILL.md",
           "skills/remove-ai-marks/SKILL.md"
         ],
-        "pushedAt": "2026-12-21T20:25:40Z"
+        "pushedAt": "2026-12-24T17:42:33Z"
       }
     },
     "R_kgDOT1lw9w": {
@@ -39123,7 +39144,7 @@
           "rust/app-cases/trap-051-dir.in/sk/SKILL.md",
           "skills/unslop-anything/SKILL.md"
         ],
-        "pushedAt": "2026-12-23T23:38:11Z"
+        "pushedAt": "2026-12-24T20:20:08Z"
       }
     },
     "R_kgDOVsb0Wg": {
