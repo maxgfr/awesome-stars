@@ -23,12 +23,16 @@ function createSearch(repos) {
       " ",
     ),
   );
+  // "d'interface" is "interface", in a query as in a description. Not "C's", the language C.
+  const elision =
+    /(?<![\p{L}\p{N}])(?:[cdjlmnst]|(?:jus|lors|puis)?qu)['’](?=[\p{L}\p{N}])(?!s(?![\p{L}\p{N}]))/gu;
   const tokens = (text) =>
     (
       text
         .normalize("NFKD")
         .replace(/\p{M}/gu, "")
         .toLowerCase()
+        .replace(elision, "")
         .match(/[\p{L}\p{N}]+(?:\+\+|#)?/gu) || []
     ).map((t) => aliases.get(t) ?? t);
   const related = new Map([
@@ -97,7 +101,14 @@ function createSearch(repos) {
       if (partial) missing = [];
       else if (literal && !matched.length) continue;
       // The query norm is constant for all documents. Exact repository names win.
-      const score = dot / norm + (exact ? 100 : partial ? 1 : 0);
+      // Inside a word it can be there by chance ("git" in "digitalsamba"): shown, but not put first.
+      const starts =
+        partial &&
+        name
+          .split(literal)
+          .slice(0, -1)
+          .some((before) => !/[\p{L}\p{N}]$/u.test(before));
+      const score = dot / norm + (exact ? 100 : starts ? 1 : 0);
       const paths = repo.skills || [];
       const links = paths
         .map((path) => {
@@ -144,7 +155,9 @@ async function main() {
   if (values.help) return console.log(usage);
   const limit = Number(values.limit);
   if (!query || !Number.isInteger(limit) || limit < 1 || limit > 100) throw Error(usage);
-  const source = values.source || new URL("stars.json", import.meta.url);
+  // An unset variable, most often: the wrong catalogue must not answer in its place.
+  if (values.source?.trim() === "") throw Error("--source is empty: give a path or an https URL");
+  const source = values.source ?? new URL("stars.json", import.meta.url);
   let data;
   if (typeof source === "string" && source.startsWith("https://")) {
     const response = await fetch(source, { signal: AbortSignal.timeout(15000) });
@@ -153,6 +166,9 @@ async function main() {
   } else {
     data = JSON.parse(await readFile(source, "utf8"));
   }
+  const found = Array.isArray(data.repos) ? data.repos.length : 0;
+  if (!Array.isArray(data.repos) || (data.total ?? found) !== found)
+    throw Error(`Incomplete catalogue: ${found} of ${data.total ?? "?"} repositories`);
   const hits = createSearch(data.repos)(query, values.skills);
   if (values.recent)
     hits.sort(
