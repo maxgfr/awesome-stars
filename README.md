@@ -2,9 +2,11 @@
 
 > My GitHub stars, sorted and rebuilt every day by [starsmith](https://github.com/maxgfr/starsmith). Want the same for your stars? It takes one GitHub Action.
 
-![Total](https://img.shields.io/badge/Total-4627-green.svg) ![Updated](https://img.shields.io/badge/Updated-2026--12--24-blue.svg)
+[![Demo: a search for "pdf markdown" is narrowed to one language, a tag is followed, then a group is browsed newest first](docs/demo.webp)](https://awesome-stars.maxgfr.fr/)
 
-**[🔎 Search all 4,627 stars](https://awesome-stars.maxgfr.fr/)** · [llms.txt](https://awesome-stars.maxgfr.fr/llms.txt)
+![Updated](https://img.shields.io/github/last-commit/maxgfr/awesome-stars?label=Updated)
+
+**[🔎 Search all the stars](https://awesome-stars.maxgfr.fr/)** · [llms.txt](https://awesome-stars.maxgfr.fr/llms.txt)
 
 ## 🆕 Recently starred
 

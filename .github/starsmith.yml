@@ -4,6 +4,17 @@ description: >-
   My GitHub stars, sorted and rebuilt every day by
   [starsmith](https://github.com/maxgfr/starsmith). Want the same for your stars?
   It takes one GitHub Action.
+# Replaces the title block of the README, to show the demo film. The site still uses title and description.
+header: |
+  # Awesome Stars
+
+  > My GitHub stars, sorted and rebuilt every day by [starsmith](https://github.com/maxgfr/starsmith). Want the same for your stars? It takes one GitHub Action.
+
+  [![Demo: a search for "pdf markdown" is narrowed to one language, a tag is followed, then a group is browsed newest first](docs/demo.webp)](https://awesome-stars.maxgfr.fr/)
+
+  ![Updated](https://img.shields.io/github/last-commit/maxgfr/awesome-stars?label=Updated)
+
+  **[🔎 Search all the stars](https://awesome-stars.maxgfr.fr/)** · [llms.txt](https://awesome-stars.maxgfr.fr/llms.txt)
 
 group-by: ai-category
 badges: archived,stale,new
