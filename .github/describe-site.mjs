@@ -14,6 +14,7 @@ const replaced = [
   /<title>[^<]*<\/title>\n?/g,
   /<meta (?:name="(?:description|twitter:[^"]*)"|property="og:[^"]*")[^>]*>\n?/g,
   /<link rel="canonical"[^>]*>\n?/g,
+  /<link rel="icon"[^>]*>\n?/g,
   /<script type="application\/ld\+json">.*?<\/script>\n?/gs,
 ];
 const head = replaced.reduce((rest, tag) => rest.replace(tag, ""), page.slice(0, end));
