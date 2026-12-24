@@ -56,8 +56,8 @@
 | [cloudnative-pg](https://github.com/cloudnative-pg/cloudnative-pg) | Kubernetes operator for running and managing PostgreSQL clusters with automated failover and backups. | cloudnative-pg | 9.8k |
 | [amplify-js](https://github.com/aws-amplify/amplify-js) | JavaScript library for building applications that connect to AWS cloud services. | aws-amplify | 9.6k |
 | [kubebuilder](https://github.com/kubernetes-sigs/kubebuilder) | SDK for building Kubernetes APIs and controllers using custom resource definitions. | kubernetes-sigs | 9.4k |
-| [microk8s](https://github.com/canonical/microk8s) | Single-package Kubernetes distribution for datacenters, edge and IoT devices. | canonical | 9.4k |
 | [sealed-secrets](https://github.com/bitnami/sealed-secrets) | Kubernetes controller and CLI that encrypts Secrets so they can be stored safely in Git. | bitnami | 9.4k |
+| [microk8s](https://github.com/canonical/microk8s) | Single-package Kubernetes distribution for datacenters, edge and IoT devices. | canonical | 9.4k |
 | [external-dns](https://github.com/kubernetes-sigs/external-dns) | Controller that dynamically configures external DNS servers from Kubernetes resources. | kubernetes-sigs | 9.2k |
 | [pipeline](https://github.com/tektoncd/pipeline) | Cloud-native pipeline resource for Kubernetes, used to build CI/CD workflows with Tekton. | tektoncd | 9.1k |
 | [autoscaler](https://github.com/kubernetes/autoscaler) | Components that automatically scale Kubernetes clusters and pods based on load. | kubernetes | 9k |

@@ -11,7 +11,7 @@
 | [ansible](https://github.com/ansible/ansible) | IT automation platform for deploying, configuring, and maintaining applications, systems, and networks. | ansible | 72k |
 | [coolify](https://github.com/coollabsio/coolify) | Self-hostable open-source platform for deploying static sites, databases, and applications on your own servers. | coollabsio | 68.6k |
 | [prometheus](https://github.com/prometheus/prometheus) | Monitoring system and time series database that collects metrics and evaluates alerting rules. | prometheus | 68.4k |
-| [traefik](https://github.com/traefik/traefik) | A cloud native application proxy and load balancer that integrates with container platforms. | traefik | 66.1k |
+| [traefik](https://github.com/traefik/traefik) | A cloud native application proxy and load balancer that integrates with container platforms. | traefik | 66.2k |
 | [windows](https://github.com/dockur/windows) | Docker container that runs Windows in a virtual machine. | dockur | 54.6k |
 | [container](https://github.com/apple/container) | Command-line tool for running Linux containers in lightweight virtual machines on Apple silicon Macs. | apple | 52.8k |
 | [terraform](https://github.com/hashicorp/terraform) | Infrastructure-as-code tool for building and changing infrastructure from declarative config files. | hashicorp | 50.6k |
@@ -35,7 +35,7 @@
 | [consul](https://github.com/hashicorp/consul) | Service mesh and service discovery tool for connecting and configuring distributed applications. | hashicorp | 30.2k |
 | [loki](https://github.com/grafana/loki) | Log aggregation system inspired by Prometheus, designed to index logs by labels. | grafana | 29.7k |
 | [beszel](https://github.com/henrygd/beszel) | Lightweight server monitoring with historical data, Docker stats, and alerts. | henrygd | 28.4k |
-| [shields](https://github.com/badges/shields) | Generator of concise SVG and raster badges for displaying status and metadata. | badges | 27.5k |
+| [shields](https://github.com/badges/shields) | Generator of concise SVG and raster badges for displaying status and metadata. | badges | 27.6k |
 | [nixpkgs](https://github.com/NixOS/nixpkgs) | Collection of Nix packages and the NixOS Linux distribution configuration. | NixOS | 27.3k |
 | [vagrant](https://github.com/hashicorp/vagrant) | Tool for building and managing reproducible development environments on virtual machines. | hashicorp | 27.3k |
 | [jenkins](https://github.com/jenkinsci/jenkins) | Automation server for building, testing, and deploying software in CI/CD pipelines. | jenkinsci | 26.9k |
@@ -153,8 +153,8 @@
 | [pms-docker](https://github.com/plexinc/pms-docker) | Docker repository for building and running Plex Media Server containers. | plexinc | 4.1k |
 | [dockly](https://github.com/lirantal/dockly) | Terminal interface for viewing and managing Docker containers and services. | lirantal | 4k |
 | [release-drafter](https://github.com/release-drafter/release-drafter) | Drafts release notes as pull requests are merged into the master branch. | release-drafter | 4k |
-| [ansible-nas](https://github.com/davestephens/ansible-nas) | Ansible playbook for building a home server or NAS replacement on an Ubuntu machine with Docker. | davestephens | 3.8k |
 | [mcp-grafana](https://github.com/grafana/mcp-grafana) | MCP server that exposes Grafana to AI assistants. | grafana | 3.8k |
+| [ansible-nas](https://github.com/davestephens/ansible-nas) | Ansible playbook for building a home server or NAS replacement on an Ubuntu machine with Docker. | davestephens | 3.8k |
 | [composerize](https://github.com/composerize/composerize) | Converts docker run commands into docker-compose files. | composerize | 3.8k |
 | [buildroot](https://github.com/buildroot/buildroot) | Tool for building embedded Linux systems; this is an unofficial mirror, not the official repository. | buildroot | 3.7k |
 | [docker-jitsi-meet](https://github.com/jitsi/docker-jitsi-meet) | Docker setup for running Jitsi Meet, a self-hosted video conferencing platform. | jitsi | 3.6k |
@@ -223,7 +223,7 @@
 | [asdf-direnv](https://github.com/asdf-community/asdf-direnv) | asdf plugin that installs and manages direnv versions for per-directory environment variables. | asdf-community | 573 |
 | [install-action](https://github.com/taiki-e/install-action) | GitHub Action that installs development tools, mainly from GitHub Releases. | taiki-e | 568 |
 | [action-release](https://github.com/getsentry/action-release) | GitHub Action for creating Sentry releases from workflows, including tagging production deployments. | getsentry | 496 |
-| [docker-nginx-unprivileged](https://github.com/nginx/docker-nginx-unprivileged) | Dockerfiles for running NGINX as a non-root user, based on Alpine and Debian images. | nginx | 490 |
+| [docker-nginx-unprivileged](https://github.com/nginx/docker-nginx-unprivileged) | Dockerfiles for running NGINX as a non-root user, based on Alpine and Debian images. | nginx | 491 |
 | [action-discord](https://github.com/Ilshidur/action-discord) | GitHub Action that sends messages to a Discord channel through a webhook. | Ilshidur | 463 |
 | [request-action](https://github.com/octokit/request-action) | GitHub Action for sending arbitrary requests to the GitHub REST API. | octokit | 454 |
 | [commit-analyzer](https://github.com/semantic-release/commit-analyzer) | semantic-release plugin that determines the next release type from conventional commits. | semantic-release | 449 |
@@ -236,7 +236,7 @@
 | [setup-deno](https://github.com/denoland/setup-deno) | GitHub Action that installs a specified version of Deno for use in workflows. | denoland | 335 |
 | [merge-me-action](https://github.com/ridedott/merge-me-action) | GitHub Action that automatically merges pull requests. | ridedott | 315 |
 | [wait-for-secrets](https://github.com/step-security/wait-for-secrets) | GitHub Action for publishing from workflows with multi-factor authentication. | step-security | 299 |
-| [import-codesign-certs](https://github.com/Apple-Actions/import-codesign-certs) | GitHub Action that imports code-signing certificates into a macOS keychain. | Apple-Actions | 292 |
+| [import-codesign-certs](https://github.com/Apple-Actions/import-codesign-certs) | GitHub Action that imports code-signing certificates into a macOS keychain. | Apple-Actions | 293 |
 | [vhs-action](https://github.com/charmbracelet/vhs-action) | GitHub Action that regenerates terminal GIFs with VHS in CI so recordings stay up to date. | charmbracelet | 280 |
 | [actions](https://github.com/GitTools/actions) | GitHub Action that installs GitVersion and GitReleaseManager for use in workflows. | GitTools | 277 |
 | [hadolint-action](https://github.com/hadolint/hadolint-action) | GitHub Action that runs Hadolint to lint Dockerfiles. | hadolint | 273 |

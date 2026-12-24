@@ -16,7 +16,7 @@
 | [zod](https://github.com/colinhacks/zod) | TypeScript-first schema validation library with static type inference. | colinhacks | 44.7k |
 | [babel](https://github.com/babel/babel) | JavaScript compiler that converts next-generation syntax into code that runs in current environments. | babel | 44.1k |
 | [parcel](https://github.com/parcel-bundler/parcel) | Zero-configuration build tool for bundling web applications and their assets. | parcel-bundler | 44k |
-| [esbuild](https://github.com/evanw/esbuild) | A fast JavaScript and CSS bundler and minifier for the web. | evanw | 40.3k |
+| [esbuild](https://github.com/evanw/esbuild) | A fast JavaScript and CSS bundler and minifier for the web. | evanw | 40.4k |
 | [pnpm](https://github.com/pnpm/pnpm) | Fast, disk-space-efficient package manager for Node.js that shares dependencies through a content store. | pnpm | 37.3k |
 | [date-fns](https://github.com/date-fns/date-fns) | Modular JavaScript library of functions for manipulating and formatting dates. | date-fns | 36.7k |
 | [lerna](https://github.com/lerna/lerna) | Build system for managing and publishing multiple JavaScript and TypeScript packages in one repository. | lerna | 36k |
@@ -346,7 +346,7 @@
 | [stylelint-config-standard](https://github.com/stylelint/stylelint-config-standard) | Standard shareable Stylelint configuration for enforcing common CSS style rules. | stylelint | 1.4k |
 | [ufo](https://github.com/unjs/ufo) | Utilities for parsing, normalizing, and manipulating URLs in JavaScript. | unjs | 1.4k |
 | [hyper-fetch](https://github.com/BetterTyped/hyper-fetch) | Framework for data fetching and realtime data exchange with caching and Firebase support. | BetterTyped | 1.4k |
-| [picomatch](https://github.com/micromatch/picomatch) 🆕 | Dependency-free JavaScript glob matcher with Bash-style braces, extglobs, and POSIX brackets. | micromatch | 1.4k |
+| [picomatch](https://github.com/micromatch/picomatch) | Dependency-free JavaScript glob matcher with Bash-style braces, extglobs, and POSIX brackets. | micromatch | 1.4k |
 | [tslib](https://github.com/microsoft/tslib) | Runtime helpers for TypeScript-emitted code, imported rather than inlined to reduce output size. | microsoft | 1.3k |
 | [del](https://github.com/sindresorhus/del) | Node.js utility for deleting files and directories using glob patterns. | sindresorhus | 1.3k |
 | [satteri](https://github.com/bruits/satteri) | High-performance Markdown and MDX parser for the JavaScript ecosystem. | bruits | 1.3k |
@@ -431,12 +431,12 @@
 | [ts-auto-guard](https://github.com/rhys-vdw/ts-auto-guard) | Generates TypeScript type guard functions from interfaces. | rhys-vdw | 525 |
 | [p-throttle](https://github.com/sindresorhus/p-throttle) | Throttles promise-returning and async functions to limit how often they run. | sindresorhus | 525 |
 | [bunup](https://github.com/bunup/bunup) | Build tool that bundles TypeScript libraries quickly, powered by Bun. | bunup | 522 |
-| [node-ignore](https://github.com/kaelzhang/node-ignore) 🆕 | Manager and filter for .gitignore rules, used by ESLint, Prettier and other JavaScript tools. | kaelzhang | 512 |
+| [node-ignore](https://github.com/kaelzhang/node-ignore) | Manager and filter for .gitignore rules, used by ESLint, Prettier and other JavaScript tools. | kaelzhang | 512 |
 | [graphql.js](https://github.com/octokit/graphql.js) | GitHub GraphQL API client for browsers and Node.js. | octokit | 504 |
 | [poolifier](https://github.com/poolifier/poolifier) | Worker thread and cluster pool library for Node.js to run tasks concurrently across CPU cores. | poolifier | 455 |
 | [p-memoize](https://github.com/sindresorhus/p-memoize) | Memoizes promise-returning and async functions. | sindresorhus | 454 |
 | [bl](https://github.com/rvagg/bl) | Buffer list that collects buffers and exposes them through a standard readable Buffer interface. | rvagg | 444 |
-| [tar-stream](https://github.com/mafintosh/tar-stream) | Streaming tar parser and generator for Node.js. | mafintosh | 439 |
+| [tar-stream](https://github.com/mafintosh/tar-stream) | Streaming tar parser and generator for Node.js. | mafintosh | 440 |
 | [plugins](https://github.com/swc-project/plugins) | Plugins for the swc compiler, written in Rust. | swc-project | 388 |
 | [stylelint-prettier](https://github.com/prettier/stylelint-prettier) | Stylelint plugin that runs Prettier formatting as lint rules for stylesheets. | prettier | 380 |
 | [package-template](https://github.com/napi-rs/package-template) | Template project for building native Node.js packages with napi-rs. | napi-rs | 372 |
@@ -491,4 +491,4 @@
 | [node-twitch-gql](https://github.com/poespas/node-twitch-gql) |  | poespas | 6 |
 | [packages](https://github.com/stephansama/packages) | Collection of open source npm packages for JavaScript and TypeScript, including Alfred workflows. | stephansama | 5 |
 
-**Legend:** 🗄️ archived · 🆕 starred in the last 30 days
+**Legend:** 🗄️ archived

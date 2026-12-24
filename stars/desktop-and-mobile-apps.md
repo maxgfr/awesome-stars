@@ -9,13 +9,13 @@
 | [PowerToys](https://github.com/microsoft/PowerToys) | Windows utilities that boost productivity and customisation, including FancyZones and Color Picker. | microsoft | 143k |
 | [rustdesk](https://github.com/rustdesk/rustdesk) | Open-source remote desktop application for self-hosting, as an alternative to TeamViewer. | rustdesk | 137k |
 | [react-native](https://github.com/react/react-native) | Framework for building native mobile applications for iOS and Android using React. | react | 127k |
-| [electron](https://github.com/electron/electron) | Framework for building cross-platform desktop applications using JavaScript, HTML, and CSS. | electron | 124k |
+| [electron](https://github.com/electron/electron) | Framework for building cross-platform desktop applications using JavaScript, HTML, and CSS. | electron | 125k |
 | [tauri](https://github.com/tauri-apps/tauri) | Framework for building small, fast, secure desktop and mobile apps with a web frontend. | tauri-apps | 114k |
 | [localsend](https://github.com/localsend/localsend) | Open-source, cross-platform file sharing app that serves as an alternative to AirDrop. | localsend | 106k |
 | [ladybird](https://github.com/LadybirdBrowser/ladybird) | Independent web browser and browser engine project aiming to be fully independent of other engines. | LadybirdBrowser | 72.7k |
-| [termux-app](https://github.com/termux/termux-app) | Terminal emulator application for Android with extensible packages for a Linux-style environment. | termux | 67.7k |
-| [cleanyourtv](https://github.com/Gathin23/cleanyourtv) | Removes bloatware from Android and Google TV devices over Wi-Fi and adds a cleaner home screen. | Gathin23 | 66.3k |
-| [Magisk](https://github.com/topjohnwu/Magisk) | Systemless root solution for Android devices, patching the boot image to manage root access. | topjohnwu | 65k |
+| [termux-app](https://github.com/termux/termux-app) | Terminal emulator application for Android with extensible packages for a Linux-style environment. | termux | 67.8k |
+| [cleanyourtv](https://github.com/Gathin23/cleanyourtv) | Removes bloatware from Android and Google TV devices over Wi-Fi and adds a cleaner home screen. | Gathin23 | 66.4k |
+| [Magisk](https://github.com/topjohnwu/Magisk) | Systemless root solution for Android devices, patching the boot image to manage root access. | topjohnwu | 65.1k |
 | [Pake](https://github.com/tw93/Pake) | Command-line tool that packages any website as a lightweight desktop app for macOS, Windows, and Linux. | tw93 | 64.7k |
 | [drawio-desktop](https://github.com/jgraph/drawio-desktop) | Electron-based desktop build of the draw.io diagram editor. | jgraph | 64.6k |
 | [expo](https://github.com/expo/expo) | Open-source framework for building universal native apps with React for Android, iOS and web. | expo | 54.3k |
@@ -30,7 +30,7 @@
 | [nw.js](https://github.com/nwjs/nw.js) | Runtime for building desktop apps with web technologies that can call Node.js modules directly. | nwjs | 41.1k |
 | [Hyprland](https://github.com/hyprwm/Hyprland) | Dynamic tiling Wayland compositor with a strong focus on customizable appearance. | hyprwm | 41k |
 | [spacedrive](https://github.com/spacedriveapp/spacedrive) | Cross-platform open source file explorer built on a distributed virtual filesystem in Rust. | spacedriveapp | 39.9k |
-| [Folo](https://github.com/RSSNext/Folo) | AI-powered RSS reader for following feeds, built on RSSHub. | RSSNext | 39.5k |
+| [Folo](https://github.com/RSSNext/Folo) | AI-powered RSS reader for following feeds, built on RSSHub. | RSSNext | 39.6k |
 | [rufus](https://github.com/pbatard/rufus) | Utility for formatting and creating bootable USB drives from ISO images, with BIOS and UEFI support. | pbatard | 38.8k |
 | [UTM](https://github.com/utmapp/UTM) | Virtual machine app for running virtual machines on iOS and macOS, built on QEMU. | utmapp | 37.6k |
 | [SmartTube](https://github.com/yuliskov/SmartTube) | Android TV app for browsing media content according to user-defined rules. | yuliskov | 37.5k |
@@ -38,7 +38,7 @@
 | [etcher](https://github.com/balena-io/etcher) | Desktop tool for safely flashing OS images to SD cards and USB drives. | balena-io | 35k |
 | [pear-desktop](https://github.com/pear-devs/pear-desktop) | Desktop app built with Electron that extends a music player with extra features and plugins. | pear-devs | 34.3k |
 | [tdesktop](https://github.com/telegramdesktop/tdesktop) | Desktop messaging app for Telegram on multiple platforms. | telegramdesktop | 34k |
-| [deskflow](https://github.com/deskflow/deskflow) | Software for sharing one keyboard and mouse across multiple computers over a network. | deskflow | 32.8k |
+| [deskflow](https://github.com/deskflow/deskflow) | Software for sharing one keyboard and mouse across multiple computers over a network. | deskflow | 32.9k |
 | [koreader](https://github.com/koreader/koreader) | Ebook reader application for e-ink and mobile devices supporting PDF, DjVu, EPUB, and other formats. | koreader | 32k |
 | [flameshot](https://github.com/flameshot-org/flameshot) | Screenshot application with simple capture tools and cross-platform support for desktop systems. | flameshot-org | 32k |
 | [librepods](https://github.com/librepods-org/librepods) | Open-source Android app that frees AirPods from Apple's ecosystem, with battery and ear detection. | librepods-org | 31.4k |
@@ -53,7 +53,7 @@
 | [brave-browser](https://github.com/brave/brave-browser) | Source code for the Brave web browser on Android, iOS, Linux, macOS, and Windows. | brave | 24.6k |
 | [react-navigation](https://github.com/react-navigation/react-navigation) | Routing and navigation library for React Native and web apps. | react-navigation | 24.5k |
 | [pdfcraft](https://github.com/storytold/pdfcraft) | Open-source PDF reader and editor written from scratch in pure Rust. | storytold | 24.3k |
-| [helium](https://github.com/imputnet/helium) | Privacy-focused Chromium-based web browser. | imputnet | 24.2k |
+| [helium](https://github.com/imputnet/helium) | Privacy-focused Chromium-based web browser. | imputnet | 24.3k |
 | [electron-react-boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate) | Boilerplate for cross-platform desktop apps built with Electron, React, and ESLint. | electron-react-boilerplate | 24.2k |
 | [gpui-kit](https://github.com/longbridge/gpui-kit) | Rust GUI component library for building cross-platform desktop applications with GPUI. | longbridge | 23.8k |
 | [Bulk-Crap-Uninstaller](https://github.com/BCUninstaller/Bulk-Crap-Uninstaller) | Windows utility for removing many unwanted applications at once, including leftover cleanup. | BCUninstaller | 23.6k |
@@ -77,7 +77,7 @@
 | [organicmaps](https://github.com/organicmaps/organicmaps) | Offline maps app for Android and iOS built on crowd-sourced OpenStreetMap data. | organicmaps | 16.4k |
 | [GmsCore](https://github.com/microg/GmsCore) | Free open-source replacement for Google Play Services on Android devices. | microg | 15.9k |
 | [xournalpp](https://github.com/xournalpp/xournalpp) | Handwriting notetaking application with PDF annotation support, written in C++ with GTK3. | xournalpp | 15.9k |
-| [LiveContainer](https://github.com/LiveContainer/LiveContainer) | Runs iOS apps without installing them on the device. | LiveContainer | 15.8k |
+| [LiveContainer](https://github.com/LiveContainer/LiveContainer) | Runs iOS apps without installing them on the device. | LiveContainer | 15.9k |
 | [AltStore](https://github.com/altstoreio/AltStore) | Alternative app store for installing apps on non-jailbroken iOS devices. | altstoreio | 15.3k |
 | [RetroArch](https://github.com/libretro/RetroArch) | Cross-platform frontend for the libretro API for running emulators and game engines. | libretro | 14.9k |
 | [Playnite](https://github.com/JosefNemec/Playnite) | Video game library manager that unifies games from many third-party launchers and emulators. | JosefNemec | 14.8k |
@@ -107,8 +107,8 @@
 | [twinkle-tray](https://github.com/xanderfrangos/twinkle-tray) | Windows system tray app for adjusting brightness of external and built-in monitors. | xanderfrangos | 9.7k |
 | [bazzite](https://github.com/ublue-os/bazzite) | Desktop operating system based on Fedora, aimed at gaming and everyday use on PCs and handhelds. | ublue-os | 9.5k |
 | [outline-apps](https://github.com/OutlineFoundation/outline-apps) | Client and manager apps for Outline VPN servers, letting users share VPN access with others. | OutlineFoundation | 9.3k |
-| [sdmaid-se](https://github.com/d4rken-org/sdmaid-se) | Android cleaning app that finds and removes junk files, caches, and leftover data to free storage. | d4rken-org | 8.8k |
 | [mygo](https://github.com/egoist/mygo) | Framework for building desktop apps in Go with a native UI or a web frontend. | egoist | 8.8k |
+| [sdmaid-se](https://github.com/d4rken-org/sdmaid-se) | Android cleaning app that finds and removes junk files, caches, and leftover data to free storage. | d4rken-org | 8.8k |
 | [react-native-image-picker](https://github.com/react-native-image-picker/react-native-image-picker) | React Native module that opens native UI to pick photos or videos from the library or camera. | react-native-image-picker | 8.6k |
 | [libimobiledevice](https://github.com/libimobiledevice/libimobiledevice) | Cross-platform C library implementing the protocols used to communicate with iOS devices. | libimobiledevice | 8.5k |
 | [PeaZip](https://github.com/peazip/PeaZip) | Cross-platform archive manager for many formats, with encryption, compression, and volume spanning. | peazip | 8.3k |
@@ -195,7 +195,7 @@
 | [react-native-onesignal](https://github.com/OneSignal/react-native-onesignal) | React Native plugin for integrating OneSignal push notifications, in-app messages, SMS and email. | OneSignal | 1.6k |
 | [PDF4QT](https://github.com/JakubMelka/PDF4QT) | Open-source C++/Qt PDF toolkit with desktop apps, command-line tools, and a PDF engine. | JakubMelka | 1.6k |
 | [smooth-app](https://github.com/openfoodfacts/smooth-app) | Mobile app for Android and iOS to browse and contribute to the Open Food Facts database, built with Flutter. | openfoodfacts | 1.5k |
-| [look](https://github.com/kunkka19xx/look) | Cross-platform, open-source application launcher for macOS, Linux, and Windows, built with GPUI. | kunkka19xx | 1.4k |
+| [look](https://github.com/kunkka19xx/look) | Cross-platform, open-source application launcher for macOS, Linux, and Windows, built with GPUI. | kunkka19xx | 1.5k |
 | [react-native-inappbrowser](https://github.com/proyecto26/react-native-inappbrowser) | React Native library for opening web pages in in-app browser tabs on Android and iOS. | proyecto26 | 1.4k |
 | [rn-diff-purge](https://github.com/react-native-community/rn-diff-purge) | Purges and re-inits a React Native project so version upgrades appear as a clear diff. | react-native-community | 1.3k |
 | [openoffice](https://github.com/apache/openoffice) | Open-source office productivity suite with word processing, spreadsheet, and presentation tools. | apache | 1.3k |
@@ -206,7 +206,7 @@
 | [react-native-google-mobile-ads](https://github.com/invertase/react-native-google-mobile-ads) | React Native library for showing Google AdMob ads to monetize apps on Android and iOS. | invertase | 1k |
 | [react-native-edge-to-edge](https://github.com/zoontek/react-native-edge-to-edge) | Enables edge-to-edge display in React Native and controls the status and navigation bars. | zoontek | 1k |
 | [react-native-background-actions](https://github.com/Rapsssito/react-native-background-actions) | React Native library for running long-running background tasks on Android and iOS. | Rapsssito | 938 |
-| [ibis-office](https://github.com/ibisjp/ibis-office) | Office suite in Rust with GPU rendering for editing DOCX, XLSX and PPTX files. | ibisjp | 813 |
+| [ibis-office](https://github.com/ibisjp/ibis-office) | Office suite in Rust with GPU rendering for editing DOCX, XLSX and PPTX files. | ibisjp | 816 |
 | [react-native-avoid-softinput](https://github.com/mateusz1913/react-native-avoid-softinput) | Native module that keeps focused inputs from being covered by the soft keyboard in React Native. | mateusz1913 | 805 |
 | [react-native-orientation-locker](https://github.com/wonday/react-native-orientation-locker) | React Native module to detect device orientation changes and lock the screen to an orientation. | wonday | 803 |
 | [freeotp-ios](https://github.com/freeotp/freeotp-ios) |  | freeotp | 774 |
@@ -228,6 +228,6 @@
 | [olvid-ios](https://github.com/olvid-io/olvid-ios) | Source code of the Olvid client application for iOS. | olvid-io | 79 |
 | [openfoodfacts-react-native](https://github.com/openfoodfacts/openfoodfacts-react-native) | React Native code for submitting product data and photos to the Open Food Facts database. | openfoodfacts | 62 |
 | [Batch-React-Native-Plugin](https://github.com/BatchLabs/Batch-React-Native-Plugin) | React Native plugin for the Batch mobile SDK. | BatchLabs | 10 |
-| [quotadeck](https://github.com/devthefuture-org/quotadeck) 🆕 | Local-first desktop dashboard that tracks Claude, Codex, and Z.ai quota windows on Linux. | devthefuture-org | 2 |
+| [quotadeck](https://github.com/devthefuture-org/quotadeck) | Local-first desktop dashboard that tracks Claude, Codex, and Z.ai quota windows on Linux. | devthefuture-org | 2 |
 
-**Legend:** 🗄️ archived · 🆕 starred in the last 30 days
+**Legend:** 🗄️ archived

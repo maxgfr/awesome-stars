@@ -57,11 +57,10 @@
 - [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) (407) — Library of 400+ skills, agents, and plugins for Claude Code, Codex, Gemini CLI, and Cursor.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) (72) — Marketplace of over 100 agentic skills, commands, and plugins for product management tasks.
 - [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) (23) — Collection of agent skills for Claude, Codex, and OpenClaw.
-- [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) (26) — Agent skills for context engineering, multi-agent architectures and production agent systems.
+- [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) (30) — Agent skills for context engineering, multi-agent architectures and production agent systems.
 - [millionco/react-doctor](https://github.com/millionco/react-doctor) (17) — Code review tool that detects bad React patterns in code written by AI agents.
 - [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) (34) — Claude Code skill for paid-media operations across twelve advertising platforms.
 - [mobile-next/mobile-mcp](https://github.com/mobile-next/mobile-mcp) (1) — MCP server that lets AI agents control iOS and Android apps on simulators, emulators, and real devices.
-- [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) (100) — Claude Code skills for equity market analysis, charting, economic calendars, screening, and strategy development.
 - [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) (9) — Full-stack framework for building MCP apps and MCP servers for AI agents and chat clients.
 - [numman-ali/openskills](https://github.com/numman-ali/openskills) (1) — Universal loader that installs and runs skills for AI coding agents, distributed via npm.
 - [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) (11) — Free Claude skills that test a business idea with simulated advisors, a CFO and buyer agents.
@@ -95,6 +94,7 @@
 - [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) (18) — Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.
 - [backnotprop/plannotator](https://github.com/backnotprop/plannotator) (25) — The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click.
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) (83) — Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.
+- [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) (100) — Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
 - [android/skills](https://github.com/android/skills) (44) — Agent skills for Android development.
 - [21st-dev/magic-mcp](https://github.com/21st-dev/magic-mcp) (4) — The 21st MCP server for your editor, formerly Magic MCP. Find real UI with its code, show options, check the UI your agent wrote: the 21st MCP server and four skills
 - [melonjs/melonJS](https://github.com/melonjs/melonJS) (28) — HTML5 game engine for building 2D and 3D games in JavaScript and TypeScript with WebGL rendering.

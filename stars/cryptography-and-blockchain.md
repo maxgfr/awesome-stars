@@ -131,7 +131,7 @@
 | [rs-clob-client](https://github.com/Polymarket/rs-clob-client) 🗄️ | Rust client for the Polymarket CLOB API. | Polymarket | 676 |
 | [openzeppelin-upgrades](https://github.com/OpenZeppelin/openzeppelin-upgrades) | Plugins for Hardhat and Foundry that deploy and manage upgradeable smart contracts on Ethereum. | OpenZeppelin | 661 |
 | [metaplex-program-library](https://github.com/metaplex-foundation/metaplex-program-library) | Solana smart contracts for digital assets and NFTs maintained by the Metaplex team. | metaplex-foundation | 645 |
-| [tenderly-cli](https://github.com/Tenderly/tenderly-cli) | CLI tool for smart contract error tracking, monitoring, and alerting during development. | Tenderly | 588 |
+| [tenderly-cli](https://github.com/Tenderly/tenderly-cli) | CLI tool for smart contract error tracking, monitoring, and alerting during development. | Tenderly | 589 |
 | [contract-metadata](https://github.com/MetaMask/contract-metadata) | Mapping of Ethereum contract addresses to icons used by wallet interfaces. | MetaMask | 584 |
 | [pem](https://github.com/Dexus/pem) | Node.js library for creating private keys, certificates, and certificate signing requests. | Dexus | 573 |
 | [matic.js](https://github.com/0xPolygon/matic.js) | JavaScript library for interacting with the Matic Network, a Polygon sidechain, from applications. | 0xPolygon | 567 |
@@ -150,7 +150,7 @@
 | [detect-provider](https://github.com/MetaMask/detect-provider) | Utility for detecting the MetaMask Ethereum provider or any EIP-1193 compliant provider. | MetaMask | 239 |
 | [keypal](https://github.com/izadoesdev/keypal) | TypeScript library for API key management with hashing, expiration, scopes, and pluggable storage. | izadoesdev | 210 |
 | [pbkdf2](https://github.com/browserify/pbkdf2) | Node.js implementation of PBKDF2 key derivation supporting any hash algorithm available in Node. | browserify | 203 |
-| [KEMs](https://github.com/RustCrypto/KEMs) 🆕 | Collection of pure Rust implementations of key encapsulation mechanisms. | RustCrypto | 135 |
+| [KEMs](https://github.com/RustCrypto/KEMs) 🆕 | Collection of pure Rust implementations of key encapsulation mechanisms. | RustCrypto | 136 |
 | [komodo-daemon](https://github.com/GLEECBTC/komodo-daemon) | Daemon for running a Komodo blockchain node. | GLEECBTC | 125 |
 | [KDFs](https://github.com/RustCrypto/KDFs) 🆕 | Collection of pure Rust key derivation functions. | RustCrypto | 113 |
 | [nestjs-ethers](https://github.com/blockcoders/nestjs-ethers) | Ethereum utilities for NestJS built on Ethers.js. | blockcoders | 94 |
