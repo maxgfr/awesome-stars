@@ -77,22 +77,22 @@ xychart-beta
 - [Browser Extensions and Scripts (62)](stars/browser-extensions-and-scripts.md)
 - [Cloud and Kubernetes (151)](stars/cloud-and-kubernetes.md)
 - [Cryptography and Blockchain (153)](stars/cryptography-and-blockchain.md)
-- [Databases and Data Tools (245)](stars/databases-and-data-tools.md)
-- [Desktop and Mobile Apps (225)](stars/desktop-and-mobile-apps.md)
+- [Databases and Data Tools (244)](stars/databases-and-data-tools.md)
+- [Desktop and Mobile Apps (224)](stars/desktop-and-mobile-apps.md)
 - [Developer Tools and Editors (309)](stars/developer-tools-and-editors.md)
 - [DevOps and Infrastructure (257)](stars/devops-and-infrastructure.md)
 - [Documentation and Knowledge Tools (133)](stars/documentation-and-knowledge-tools.md)
-- [Frontend UI Libraries (498)](stars/frontend-ui-libraries.md)
+- [Frontend UI Libraries (497)](stars/frontend-ui-libraries.md)
 - [Image and Graphics Processing (76)](stars/image-and-graphics-processing.md)
 - [JavaScript and TypeScript Tooling (486)](stars/javascript-and-typescript-tooling.md)
 - [LLM Agents and AI Assistants (283)](stars/llm-agents-and-ai-assistants.md)
 - [Mac Utilities (65)](stars/mac-utilities.md)
-- [Networking and Wireless (105)](stars/networking-and-wireless.md)
+- [Networking and Wireless (104)](stars/networking-and-wireless.md)
 - [Programming Languages and Compilers (48)](stars/programming-languages-and-compilers.md)
 - [Security and Penetration Testing (223)](stars/security-and-penetration-testing.md)
 - [Systems Programming in Go and Rust (43)](stars/systems-programming-in-go-and-rust.md)
 - [Testing and Automation (91)](stars/testing-and-automation.md)
-- [Others (501)](stars/others.md)
+- [Others (505)](stars/others.md)
 
 ## AI and Machine Learning
 
@@ -147,7 +147,7 @@ xychart-beta
 | Name | Description | Author | Stars |
 |---|---|---|---:|
 | [uBlock](https://github.com/gorhill/uBlock) | Browser extension that blocks ads and trackers in Chromium and Firefox, with low resource use. | gorhill | 70.5k |
-| [obscura](https://github.com/h4ckf0r0day/obscura) | Headless browser built for AI agents and web scraping, with anti-detection features. | h4ckf0r0day | 44k |
+| [obscura](https://github.com/h4ckf0r0day/obscura) | Headless browser built for AI agents and web scraping, with anti-detection features. | h4ckf0r0day | 44.3k |
 | [refined-github](https://github.com/refined-github/refined-github) | Browser extension that simplifies the GitHub interface and adds useful extra features. | refined-github | 32.7k |
 | [vimium](https://github.com/philc/vimium) | Browser extension providing Vim-style keyboard navigation and control for web pages. | philc | 27.2k |
 | [nextai-translator](https://github.com/nextai-translator/nextai-translator) | Browser extension and desktop app for selection-based translation using the ChatGPT API. | nextai-translator | 25.1k |
@@ -160,7 +160,7 @@ xychart-beta
 |---|---|---|---:|
 | [kubernetes](https://github.com/kubernetes/kubernetes) | Container orchestration system for automating deployment, scaling, and management of containers. | kubernetes | 128k |
 | [moby](https://github.com/moby/moby) | Open framework for assembling container-based systems, underlying the Docker container platform. | moby | 72.5k |
-| [rclone](https://github.com/rclone/rclone) | Command-line tool for syncing and managing files across many cloud storage providers, like rsync. | rclone | 61.9k |
+| [rclone](https://github.com/rclone/rclone) | Command-line tool for syncing and managing files across many cloud storage providers, like rsync. | rclone | 62k |
 | [serverless](https://github.com/serverless/serverless) | Framework for building auto-scaling serverless applications on AWS Lambda and other cloud services. | serverless | 46.9k |
 | [firecracker](https://github.com/firecracker-microvm/firecracker) | Virtual machine monitor that runs secure, lightweight microVMs for serverless and container workloads. | firecracker-microvm | 38.7k |
 
@@ -188,7 +188,7 @@ xychart-beta
 | [superset](https://github.com/apache/superset) | Data visualization and exploration platform for business intelligence and analytics dashboards. | apache | 76.1k |
 | [nocodb](https://github.com/nocodb/nocodb) | Self-hostable alternative to Airtable that turns databases into spreadsheets with automatic REST APIs. | nocodb | 65.8k |
 
-**[→ All 245 repositories](stars/databases-and-data-tools.md)**
+**[→ All 244 repositories](stars/databases-and-data-tools.md)**
 
 ## Desktop and Mobile Apps
 
@@ -200,7 +200,7 @@ xychart-beta
 | [rustdesk](https://github.com/rustdesk/rustdesk) | Open-source remote desktop application for self-hosting, as an alternative to TeamViewer. | rustdesk | 138k |
 | [react-native](https://github.com/react/react-native) | Framework for building native mobile applications for iOS and Android using React. | react | 127k |
 
-**[→ All 225 repositories](stars/desktop-and-mobile-apps.md)**
+**[→ All 224 repositories](stars/desktop-and-mobile-apps.md)**
 
 ## Developer Tools and Editors
 
@@ -248,7 +248,7 @@ xychart-beta
 | [excalidraw](https://github.com/excalidraw/excalidraw) | Virtual whiteboard for creating hand-drawn style diagrams and sketches, with real-time collaboration. | excalidraw | 138k |
 | [ui](https://github.com/shadcn-ui/ui) | Copyable, accessible UI components you customize and extend to build your own component library. | shadcn-ui | 132k |
 
-**[→ All 498 repositories](stars/frontend-ui-libraries.md)**
+**[→ All 497 repositories](stars/frontend-ui-libraries.md)**
 
 ## Image and Graphics Processing
 
@@ -257,7 +257,7 @@ xychart-beta
 | [immich](https://github.com/immich-app/immich) | Self-hosted photo and video management solution with mobile apps and automatic backup. | immich-app | 124k |
 | [three.js](https://github.com/mrdoob/three.js) | JavaScript library for creating and rendering 3D graphics in web browsers. | mrdoob | 123k |
 | [opencv](https://github.com/opencv/opencv) | Open source computer vision library with algorithms for image processing and deep learning. | opencv | 92.2k |
-| [photocraft](https://github.com/storytold/photocraft) | Open-source photo editor written from scratch in pure Rust. | storytold | 85.9k |
+| [photocraft](https://github.com/storytold/photocraft) | Open-source photo editor written from scratch in pure Rust. | storytold | 86k |
 | [FiraCode](https://github.com/tonsky/FiraCode) | Free monospaced font for programming with ligatures for common code operators. | tonsky | 82.3k |
 
 **[→ All 76 repositories](stars/image-and-graphics-processing.md)**
@@ -291,7 +291,7 @@ xychart-beta
 | Name | Description | Author | Stars |
 |---|---|---|---:|
 | [awesome-mac](https://github.com/jaywcjlove/awesome-mac) | Curated collection of high-quality macOS software organized by category for easy discovery. | jaywcjlove | 122k |
-| [Mole](https://github.com/tw93/Mole) | Open-source Mac and PC cleaner CLI that frees disk space and analyzes storage use. | tw93 | 79k |
+| [Mole](https://github.com/tw93/Mole) | Open-source Mac and PC cleaner CLI that frees disk space and analyzes storage use. | tw93 | 79.1k |
 | [open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) | Curated list of open source macOS applications, organized by category. | serhii-londar | 52.5k |
 | [brew](https://github.com/Homebrew/brew) | Command-line package manager for installing and managing software on macOS and Linux. | Homebrew | 50.6k |
 | [stats](https://github.com/exelban/stats) | macOS system monitor showing CPU, memory, disk, network, battery and fan stats in the menu bar. | exelban | 44.2k |
@@ -306,9 +306,9 @@ xychart-beta
 | [syncthing](https://github.com/syncthing/syncthing) | Open source continuous file synchronization tool that works peer to peer between devices. | syncthing | 92.1k |
 | [pi-hole](https://github.com/pi-hole/pi-hole) | Network-wide DNS sinkhole that blocks Internet advertisements, with a web dashboard and DHCP server. | pi-hole | 63k |
 | [copyparty](https://github.com/9001/copyparty) | Single-file portable file server with resumable uploads, deduplication, WebDAV, SFTP, FTP, and media indexing. | 9001 | 47.7k |
-| [headscale](https://github.com/juanfont/headscale) | Self-hosted open-source implementation of the Tailscale control server. | juanfont | 47.3k |
+| [headscale](https://github.com/juanfont/headscale) | Self-hosted open-source implementation of the Tailscale control server. | juanfont | 47.4k |
 
-**[→ All 105 repositories](stars/networking-and-wireless.md)**
+**[→ All 104 repositories](stars/networking-and-wireless.md)**
 
 ## Programming Languages and Compilers
 
@@ -326,7 +326,7 @@ xychart-beta
 
 | Name | Description | Author | Stars |
 |---|---|---|---:|
-| [rea](https://github.com/morluto/rea) | Reverse engineering tool for analyzing app behavior and native binaries, with AI agent skills. | morluto | 510k |
+| [rea](https://github.com/morluto/rea) | Reverse engineering tool for analyzing app behavior and native binaries, with AI agent skills. | morluto | 511k |
 | [Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | Open-source script for activating Windows and Office using HWID, Ohook, TSforge and KMS methods. | massgravel | 205k |
 | [sherlock](https://github.com/sherlock-project/sherlock) | Command-line tool that searches for a username across many social networks to find matching accounts. | sherlock-project | 124k |
 | [ghidra](https://github.com/NationalSecurityAgency/ghidra) | Software reverse engineering framework for disassembly, decompilation, and software analysis. | NationalSecurityAgency | 104k |
@@ -368,7 +368,7 @@ xychart-beta
 | [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | Platform for building and running AI agents for research, content, sales, and operations. | Significant-Gravitas | 189k |
 | [dify](https://github.com/langgenius/dify) | Platform for building agentic workflows and RAG pipelines with broad AI model and tool support. | langgenius | 164k |
 
-**[→ All 501 repositories](stars/others.md)**
+**[→ All 505 repositories](stars/others.md)**
 
 **Legend:** 🗄️ archived · 🆕 starred in the last 30 days
 

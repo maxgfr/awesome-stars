@@ -14,7 +14,7 @@
 | [php-src](https://github.com/php/php-src) | The source code of the PHP interpreter, which runs the PHP scripting language. | php | 42.1k |
 | [llvm-project](https://github.com/llvm/llvm-project) | Collection of modular, reusable compiler and toolchain technologies. | llvm | 42k |
 | [modular](https://github.com/modular/modular) | Modular AI platform including the MAX inference framework and the Mojo programming language. | modular | 30.3k |
-| [tree-sitter](https://github.com/tree-sitter/tree-sitter) | Incremental parsing system that builds concrete syntax trees for source code, used by editors and tools. | tree-sitter | 27.8k |
+| [tree-sitter](https://github.com/tree-sitter/tree-sitter) | Incremental parsing system that builds concrete syntax trees for source code, used by editors and tools. | tree-sitter | 27.9k |
 | [emscripten](https://github.com/emscripten-core/emscripten) | LLVM-based compiler toolchain that compiles C and C++ code to WebAssembly. | emscripten-core | 27.8k |
 | [bend](https://github.com/bendlang/bend) | Fast parallel programming language with dependent types, targeting GPUs via CUDA and Metal. | bendlang | 26.5k |
 | [typescript-go](https://github.com/microsoft/typescript-go) 🗄️ | Staging repository for the native Go port of the TypeScript compiler. | microsoft | 26k |
@@ -50,7 +50,7 @@
 | [aeneas](https://github.com/AeneasVerif/aeneas) | Verification toolchain that translates Rust programs into proof assistant models for formal verification. | AeneasVerif | 1.6k |
 | [wasmer-sdk](https://github.com/wasmerio/wasmer-sdk) | SDK for running WebAssembly-based sandboxes from Node.js and browsers as an npm package. | wasmerio | 1.3k |
 | [r-source](https://github.com/wch/r-source) | Read-only mirror of the R source code, updated hourly from the official R project SVN. | wch | 1.3k |
-| [lr](https://github.com/lezer-parser/lr) 🗄️ | Incremental parsing system for building parsers that update efficiently as documents change. | lezer-parser | 686 |
+| [lr](https://github.com/lezer-parser/lr) 🗄️ | Incremental parsing system for building parsers that update efficiently as documents change. | lezer-parser | 685 |
 | [publicodes](https://github.com/publicodes/publicodes) | Language for writing algorithms of public interest, used for simulation and modelling. | publicodes | 214 |
 
 **Legend:** 🗄️ archived

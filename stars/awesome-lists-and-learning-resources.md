@@ -72,7 +72,7 @@
 | [awesome-shadcn-ui](https://github.com/birobirobiro/awesome-shadcn-ui) | Curated list of resources, libraries, and tools related to shadcn/ui. | birobirobiro | 21k |
 | [GoBooks](https://github.com/dariubs/GoBooks) | Curated list of books about the Go programming language. | dariubs | 19.9k |
 | [awesome-nlp](https://github.com/keon/awesome-nlp) | A curated list of resources for natural language processing. | keon | 19.2k |
-| [awesome-leetcode-resources](https://github.com/ashishps1/awesome-leetcode-resources) | Curated resources for learning data structures and algorithms and preparing for coding interviews. | ashishps1 | 18.2k |
+| [awesome-leetcode-resources](https://github.com/ashishps1/awesome-leetcode-resources) | Curated resources for learning data structures and algorithms and preparing for coding interviews. | ashishps1 | 18.3k |
 | [awesome-python-applications](https://github.com/mahmoud/awesome-python-applications) | Curated list of free, open-source desktop applications written in Python. | mahmoud | 18.2k |
 | [awesome-zsh-plugins](https://github.com/unixorn/awesome-zsh-plugins) | Curated collection of Zsh frameworks, plugins, themes, and tutorials. | unixorn | 18.2k |
 | [awesome-vite](https://github.com/vitejs/awesome-vite) | A curated list of resources, plugins and tools related to the Vite.js build tool. | vitejs | 17.3k |

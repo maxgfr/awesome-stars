@@ -15,18 +15,18 @@
 | [ponytail](https://github.com/DietrichGebert/ponytail) | Agent skills that make AI coding agents write less code, favoring simple solutions over new code. | DietrichGebert | 220k |
 | [skills](https://github.com/anthropics/skills) | Public repository of Agent Skills for AI agents. | anthropics | 212k |
 | [claw-code](https://github.com/ultraworkers/claw-code) | Rust coding agent project built with Gajae-Code and LazyCodex, per its repository description. | ultraworkers | 194k |
-| [prompts.chat](https://github.com/f/prompts.chat) | Platform for sharing, discovering and collecting AI prompts, self-hostable for organizations. | f | 181k |
+| [prompts.chat](https://github.com/f/prompts.chat) | Platform for sharing, discovering and collecting AI prompts, self-hostable for organizations. | f | 182k |
 | [agency-agents](https://github.com/msitarzewski/agency-agents) | Collection of specialized AI agent personas for roles such as frontend, marketing and QA. | msitarzewski | 178k |
-| [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | AI skill supplying design guidance for building professional UI and UX across multiple platforms. | nextlevelbuilder | 171k |
+| [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | AI skill supplying design guidance for building professional UI and UX across multiple platforms. | nextlevelbuilder | 172k |
 | [graphify](https://github.com/Graphify-Labs/graphify) | Turns codebases, docs, schemas, and PDFs into a queryable knowledge graph using local AST parsing. | Graphify-Labs | 165k |
 | [cc-switch](https://github.com/farion1231/cc-switch) | Cross-platform desktop assistant for managing Claude Code, Codex, OpenCode, and other AI coding tools. | farion1231 | 164k |
 | [open-webui](https://github.com/open-webui/open-webui) | Self-hosted web interface for LLMs, supporting Ollama and OpenAI-compatible APIs. | open-webui | 162k |
 | [claude-code](https://github.com/anthropics/claude-code) | Agentic coding tool that runs in the terminal to understand codebases and execute development tasks. | anthropics | 160k |
-| [langflow](https://github.com/langflow-ai/langflow) | Tool for building and deploying AI-powered agents and workflows. | langflow-ai | 157k |
+| [langflow](https://github.com/langflow-ai/langflow) | Tool for building and deploying AI-powered agents and workflows. | langflow-ai | 158k |
 | [langchain](https://github.com/langchain-ai/langchain) | Platform and framework for building LLM agents and applications, with tools for development and deployment. | langchain-ai | 151k |
 | [gstack](https://github.com/garrytan/gstack) | Review, QA, a destructive-command guard and self-documenting PRs for agent-written code. | garrytan | 146k |
 | [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | Collection of leaked system prompts and models of AI coding tools and assistants such as Cursor and Devin. | x1xhlol | 145k |
-| [taste-skill](https://github.com/Leonxlnx/taste-skill) | Agent skills that steer coding agents toward deliberate art direction and browser-checked UI. | Leonxlnx | 133k |
+| [taste-skill](https://github.com/Leonxlnx/taste-skill) | Agent skills that steer coding agents toward deliberate art direction and browser-checked UI. | Leonxlnx | 134k |
 | [impeccable](https://github.com/pbakaus/impeccable) | Design vocabulary for coding agents to polish, critique and audit UI and avoid generic AI output. | pbakaus | 131k |
 | [pi](https://github.com/earendil-works/pi) | Toolkit for building AI agents, with a unified LLM API, agent loop, terminal UI, and coding CLI. | earendil-works | 130k |
 | [caveman](https://github.com/JuliusBrussee/caveman) | Skill and local proxy that shortens coding agent replies and tool output without losing originals. | JuliusBrussee | 129k |
@@ -37,41 +37,41 @@
 | [t3code](https://github.com/pingdotgg/t3code) | Interface for controlling Claude Code, Codex, and other coding agents from any computer or phone. | pingdotgg | 112k |
 | [gemini-cli](https://github.com/google-gemini/gemini-cli) | Open-source AI agent that brings Gemini into the terminal. | google-gemini | 110k |
 | [odysseus](https://github.com/odysseus-dev/odysseus) | A self-hosted workspace for working with AI models. | odysseus-dev | 96.6k |
-| [OpenHands](https://github.com/OpenHands/OpenHands) | Platform for AI-driven software development with agents usable from a CLI or web interface. | OpenHands | 96.3k |
+| [OpenHands](https://github.com/OpenHands/OpenHands) | Platform for AI-driven software development with agents usable from a CLI or web interface. | OpenHands | 96.4k |
 | [worldmonitor](https://github.com/koala73/worldmonitor) | Live dashboard on geopolitics, conflicts, markets and country risk, with REST API and MCP server. | koala73 | 96.2k |
 | [ragflow](https://github.com/infiniflow/ragflow) | RAG engine and agent-native database providing context infrastructure for AI applications. | infiniflow | 95.9k |
 | [servers](https://github.com/modelcontextprotocol/servers) | Reference server implementations of the Model Context Protocol. | modelcontextprotocol | 93.2k |
-| [rtk](https://github.com/rtk-ai/rtk) | CLI proxy that filters command output to cut LLM token use by 60-90% on common dev commands. | rtk-ai | 91.1k |
+| [rtk](https://github.com/rtk-ai/rtk) | CLI proxy that filters command output to cut LLM token use by 60-90% on common dev commands. | rtk-ai | 91.2k |
 | [crawl4ai](https://github.com/unclecode/crawl4ai) | Open-source Python web crawler for extracting data from web pages for LLM and AI agent use. | unclecode | 89.4k |
 | [lobehub](https://github.com/lobehub/lobehub) | Platform for adding AI agents to team chats that run tasks autonomously. | lobehub | 86.9k |
 | [deer-flow](https://github.com/bytedance/deer-flow) | Open-source agent harness for long multi-step research, coding, and creation tasks. | bytedance | 86.8k |
 | [ruflo](https://github.com/ruvnet/ruflo) | Agent harness for deploying multi-agent swarms and autonomous workflows with adaptive memory. | ruvnet | 85.2k |
-| [humanizer](https://github.com/blader/humanizer) | Agent skill that removes signs of AI-generated writing from text. | blader | 84.3k |
+| [humanizer](https://github.com/blader/humanizer) | Agent skill that removes signs of AI-generated writing from text. | blader | 84.4k |
 | [headroom](https://github.com/headroomlabs-ai/headroom) | Compresses tool outputs, logs, files, and RAG chunks to reduce LLM token usage for coding agents. | headroomlabs-ai | 82.6k |
 | [free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Runs Claude Code, Codex and other agent tools on free model tokens from terminal, IDE, or browser. | Alishahryar1 | 82k |
-| [codegraph](https://github.com/colbymchenry/codegraph) | Pre-indexed local code knowledge graph that updates on changes, giving AI coding agents fewer tokens. | colbymchenry | 81.1k |
+| [codegraph](https://github.com/colbymchenry/codegraph) | Pre-indexed local code knowledge graph that updates on changes, giving AI coding agents fewer tokens. | colbymchenry | 81.2k |
 | [OpenSpec](https://github.com/Fission-AI/OpenSpec) | Spec-driven development framework for AI coding assistants. | Fission-AI | 77.8k |
 | [ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | Claude Code framework for job search that evaluates postings and tailors CVs and cover letters. | ai-job-search-dev | 77.1k |
-| [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Tooling that makes existing software agent-native by generating command-line interfaces for AI agents. | HKUDS | 75.8k |
+| [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Tooling that makes existing software agent-native by generating command-line interfaces for AI agents. | HKUDS | 75.9k |
 | [system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | Leaked system prompts of ChatGPT, Claude, Gemini and other AI chatbots and coding tools. | asgeirtj | 75.3k |
-| [hallmark](https://github.com/Nutlope/hallmark) | Design skill for Claude Code, Cursor, and Codex that avoids generic AI-style visual output. | Nutlope | 72.7k |
-| [cline](https://github.com/cline/cline) | Autonomous coding agent available as an SDK, IDE extension, or command-line assistant. | cline | 72.3k |
+| [hallmark](https://github.com/Nutlope/hallmark) | Design skill for Claude Code, Cursor, and Codex that avoids generic AI-style visual output. | Nutlope | 72.8k |
+| [cline](https://github.com/cline/cline) | Autonomous coding agent available as an SDK, IDE extension, or command-line assistant. | cline | 72.4k |
 | [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | Agent orchestration toolkit for Claude and other AI models, with keyword-triggered workflows. | code-yeongyu | 71.6k |
 | [mem0](https://github.com/mem0ai/mem0) | Memory layer that gives AI agents and apps persistent context across sessions. | mem0ai | 71k |
 | [anything-llm](https://github.com/Mintplex-Labs/anything-llm) | Local-first application for building AI agents and chatting with documents using any LLM. | Mintplex-Labs | 69.6k |
 | [openinterpreter](https://github.com/openinterpreter/openinterpreter) | Coding agent for open-weight models such as Kimi, DeepSeek, and Qwen. | openinterpreter | 69.1k |
-| [freellmapi](https://github.com/tashfeenahmed/freellmapi) | Proxies requests to many free LLM providers through one OpenAI-compatible /v1 endpoint. | tashfeenahmed | 68.9k |
-| [marketingskills](https://github.com/coreyhaines31/marketingskills) | Agent skills for marketing tasks, including CRO, copywriting, SEO, analytics, and growth engineering, for Claude Code. | coreyhaines31 | 68.4k |
-| [i-have-adhd](https://github.com/ayghri/i-have-adhd) | Agent skill that makes coding agent output ADHD-friendly by keeping answers from being buried. | ayghri | 67.7k |
-| [gpt4free](https://github.com/xtekky/gpt4free) | Python collection of wrappers for accessing various large language models through chatbot and API interfaces. | xtekky | 67.2k |
-| [context7](https://github.com/upstash/context7) | Platform serving up-to-date library documentation to AI agents and LLM coding tools via MCP. | upstash | 66.9k |
-| [crewAI](https://github.com/crewAIInc/crewAI) | Python framework for orchestrating role-playing autonomous AI agents that collaborate on tasks. | crewAIInc | 62.2k |
+| [freellmapi](https://github.com/tashfeenahmed/freellmapi) | Proxies requests to many free LLM providers through one OpenAI-compatible /v1 endpoint. | tashfeenahmed | 69k |
+| [marketingskills](https://github.com/coreyhaines31/marketingskills) | Agent skills for marketing tasks, including CRO, copywriting, SEO, analytics, and growth engineering, for Claude Code. | coreyhaines31 | 68.5k |
+| [i-have-adhd](https://github.com/ayghri/i-have-adhd) | Agent skill that makes coding agent output ADHD-friendly by keeping answers from being buried. | ayghri | 67.8k |
+| [gpt4free](https://github.com/xtekky/gpt4free) | Python collection of wrappers for accessing various large language models through chatbot and API interfaces. | xtekky | 67.3k |
+| [context7](https://github.com/upstash/context7) | Platform serving up-to-date library documentation to AI agents and LLM coding tools via MCP. | upstash | 67k |
+| [crewAI](https://github.com/crewAIInc/crewAI) | Python framework for orchestrating role-playing autonomous AI agents that collaborate on tasks. | crewAIInc | 62.3k |
 | [autogen](https://github.com/microsoft/autogen) 🗄️ | Framework for building multi-agent AI applications with agentic workflows. | microsoft | 62k |
 | [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | Claude Code skills covering the academic research pipeline from research and writing to review and finalization. | Imbad0202 | 61.8k |
 | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Library of validated agent skills for science, covering bioinformatics, chemoinformatics, and more. | K-Dense-AI | 61.7k |
 | [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | Service that exposes Antigravity, Codex, Claude Code, and other backends through compatible APIs. | router-for-me | 61.3k |
+| [open-code-review](https://github.com/alibaba/open-code-review) | Code review tool pairing deterministic pipelines with an LLM agent for precise line-level comments. | alibaba | 61.3k |
 | [mempalace](https://github.com/MemPalace/mempalace) | Open-source AI memory system for LLMs, exposed through MCP and backed by ChromaDB. | MemPalace | 61.1k |
-| [open-code-review](https://github.com/alibaba/open-code-review) | Code review tool pairing deterministic pipelines with an LLM agent for precise line-level comments. | alibaba | 61.1k |
 | [goose](https://github.com/aaif-goose/goose) | Open source, extensible AI agent that installs, executes, edits, and tests code using any LLM. | aaif-goose | 58.2k |
 | [private-gpt](https://github.com/zylon-ai/private-gpt) | API layer for building private AI applications on local models, supporting RAG, tools, and MCP. | zylon-ai | 57.7k |
 | [BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) | Agile AI-driven development method using context engineering and spec-driven workflows. | bmad-code-org | 57.4k |
@@ -80,14 +80,14 @@
 | [Flowise](https://github.com/FlowiseAI/Flowise) 🗄️ | Visual tool for building AI agents and chatbot workflows without writing code. | FlowiseAI | 55.6k |
 | [nanobot](https://github.com/HKUDS/nanobot) | Lightweight open-source personal AI agent framework with chatbot and Discord bot support. | HKUDS | 51k |
 | [huginn](https://github.com/huginn/huginn) | Ruby system for creating agents that monitor websites and feeds and act on your behalf. | huginn | 50.9k |
-| [aider](https://github.com/Aider-AI/aider) | Terminal-based AI pair programming tool that edits code in local git repositories with LLMs. | Aider-AI | 50.6k |
 | [claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | Official Anthropic-managed directory of high-quality Claude Code plugins. | anthropics | 50.6k |
+| [aider](https://github.com/Aider-AI/aider) | Terminal-based AI pair programming tool that edits code in local git repositories with LLMs. | Aider-AI | 50.6k |
 | [LibreChat](https://github.com/LibreChat-AI/LibreChat) | Self-hosted AI chat platform with unified access to OpenAI, Claude, Gemini, and local models. | LibreChat-AI | 48.6k |
 | [jan](https://github.com/janhq/jan) | Open-source, offline desktop app for running local LLMs as an alternative to ChatGPT. | janhq | 46.9k |
 | [langgraph](https://github.com/langchain-ai/langgraph) | Framework for building stateful, resilient LLM agents in Python. | langchain-ai | 46.8k |
-| [skills](https://github.com/vercel-labs/skills) | Command-line tool for installing and managing open agent skills, run via npx. | vercel-labs | 45k |
+| [skills](https://github.com/vercel-labs/skills) | Command-line tool for installing and managing open agent skills, run via npx. | vercel-labs | 45.1k |
 | [postiz-app](https://github.com/gitroomhq/postiz-app) | Social media scheduling tool with AI agent and MCP support, built with Next.js. | gitroomhq | 44.5k |
-| [context-mode](https://github.com/mksglu/context-mode) | Local plugin that keeps tool output out of coding agent context using a SQLite FTS5 search sandbox. | mksglu | 44.4k |
+| [context-mode](https://github.com/mksglu/context-mode) | Local plugin that keeps tool output out of coding agent context using a SQLite FTS5 search sandbox. | mksglu | 44.5k |
 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Personal trading agent that uses LLMs for backtesting and algorithmic trading via MCP. | HKUDS | 43.7k |
 | [chatbox](https://github.com/chatboxai/chatbox) | Desktop and web client for chatting with AI models such as ChatGPT, Claude, and Copilot. | chatboxai | 42.9k |
 | [oh-my-pi](https://github.com/can1357/oh-my-pi) | Command-line coding agent with an integrated IDE, built on Bun. | can1357 | 42k |
@@ -95,7 +95,7 @@
 | [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | Teams-first multi-agent orchestration layer for Claude Code. | Yeachan-Heo | 41.4k |
 | [WeKnora](https://github.com/Tencent/WeKnora) | LLM platform that turns documents into queryable RAG, reasoning agents, and self-maintaining wikis. | Tencent | 40k |
 | [mindshub](https://github.com/mindsdb/mindshub) | Unified workspace for running open-source AI models and agents to complete tasks. | mindsdb | 39.9k |
-| [langfuse](https://github.com/langfuse/langfuse) | Open source platform for LLM engineering, providing an AI gateway, observability, and evaluation. | langfuse | 39k |
+| [langfuse](https://github.com/langfuse/langfuse) | Open source platform for LLM engineering, providing an AI gateway, observability, and evaluation. | langfuse | 39.1k |
 | [knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | Open-source plugins for Claude Cowork aimed at knowledge workers. | anthropics | 38.6k |
 | [next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | Web and desktop app plus MCP server for drawing and editing draw.io diagrams by chatting with AI. | DayuanJiang | 37.7k |
 | [cua](https://github.com/trycua/cua) | Open-source drivers, cross-OS sandboxes, and benchmarks for training and evaluating computer-use AI agents. | trycua | 37.1k |
@@ -108,7 +108,7 @@
 | [meetily](https://github.com/Zackriya-Solutions/meetily) | On-device meeting note taker with Whisper or Parakeet transcription and speaker diarization. | Zackriya-Solutions | 33.7k |
 | [gpt-pilot](https://github.com/Pythagora-io/gpt-pilot) | AI developer tool that writes complete applications with GPT models, acting as a coding assistant. | Pythagora-io | 33.6k |
 | [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Open-source alternative to Grok Bot, with a virtual machine that bots can use for computer tasks. | milind-soni | 33.3k |
-| [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) 🆕 | Code-made film style prompts for Claude Code, each with a demo film built entirely in code. | lemomo-ai | 33.2k |
+| [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) 🆕 | Code-made film style prompts for Claude Code, each with a demo film built entirely in code. | lemomo-ai | 33.3k |
 | [anatomy](https://github.com/wheresryan22/anatomy) | Agent skill that generates interactive isometric SVG illustrations of machines and systems. | wheresryan22 | 33.1k |
 | [Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent) | AI agent that automates job searching and applying to matching jobs based on a resume. | feder-cr | 33k |
 | [openai-python](https://github.com/openai/openai-python) | Official Python client library for the OpenAI API. | openai | 32.4k |
@@ -140,9 +140,9 @@
 | [claude-video](https://github.com/bradautomates/claude-video) | Lets Claude watch videos by downloading them, extracting frames, and transcribing audio. | bradautomates | 24.4k |
 | [Roo-Code](https://github.com/RooCodeInc/Roo-Code) 🗄️ | AI coding agents for code editors that plan, write, and modify code in a team-like workflow. | RooCodeInc | 24.2k |
 | [Archon](https://github.com/coleam00/Archon) | Open-source harness builder for AI coding that makes it deterministic and repeatable. | coleam00 | 24.2k |
-| [jcode](https://github.com/1jehuang/jcode) | Rust coding agent harness built for heavy multi-agent development workflows. | 1jehuang | 24k |
+| [jcode](https://github.com/1jehuang/jcode) | Rust coding agent harness built for heavy multi-agent development workflows. | 1jehuang | 24.1k |
 | [SuperClaude_Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) | Configuration framework that extends Claude Code with specialized commands, personas and methodologies. | SuperClaude-Org | 24k |
-| [ag-ui](https://github.com/ag-ui-protocol/ag-ui) | Protocol for connecting AI agents to frontend applications, covering agent-user interaction. | ag-ui-protocol | 23.9k |
+| [ag-ui](https://github.com/ag-ui-protocol/ag-ui) | Protocol for connecting AI agents to frontend applications, covering agent-user interaction. | ag-ui-protocol | 24k |
 | [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | MCP server letting AI assistants debug, edit, validate, and build workflows on n8n instances. | czlonkowski | 23.5k |
 | [openshell](https://github.com/ai-openshell/openshell) | Safe, private runtime for running autonomous AI agents. | ai-openshell | 22.8k |
 | [babyagi](https://github.com/yoheinakajima/babyagi) |  | yoheinakajima | 22.4k |
@@ -168,7 +168,7 @@
 | [react-doctor](https://github.com/millionco/react-doctor) | Code review tool that detects bad React patterns in code written by AI agents. | millionco | 15.4k |
 | [QuantDinger](https://github.com/OpenByteInc/QuantDinger) | Self-hosted agentic trading OS for AI research, backtesting, optimization, and trade execution. | OpenByteInc | 14.7k |
 | [Aperant](https://github.com/AndyMik90/Aperant) | Tool for autonomous AI coding across multiple sessions. | AndyMik90 | 14.6k |
-| [anarlog](https://github.com/fastrepl/anarlog) | Local-first, open-source AI notepad for meetings with BYOK support and local SQLite storage. | fastrepl | 14.4k |
+| [anarlog](https://github.com/fastrepl/anarlog) | Local-first, open-source AI notepad for meetings with BYOK support and local SQLite storage. | fastrepl | 14.5k |
 | [typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | Official TypeScript SDK for building Model Context Protocol clients and servers. | modelcontextprotocol | 14k |
 | [context-engineering-intro](https://github.com/coleam00/context-engineering-intro) | Template repository for context engineering to guide AI coding assistants, centered on Claude Code. | coleam00 | 13.9k |
 | [assistant-ui](https://github.com/assistant-ui/assistant-ui) | TypeScript and React library for building AI chat interfaces and assistant UIs. | assistant-ui | 13.8k |
@@ -178,7 +178,7 @@
 | [bisheng](https://github.com/dataelement/bisheng) | Open-source enterprise platform for building, deploying and managing AI agents, workflows and RAG applications. | dataelement | 12.7k |
 | [open_deep_research](https://github.com/langchain-ai/open_deep_research) 🗄️ |  | langchain-ai | 12.7k |
 | [cocoindex](https://github.com/cocoindex-io/cocoindex) | Incremental data processing engine for agent context, codebase indexing, and change-data-capture pipelines. | cocoindex-io | 12.1k |
-| [claude-ads](https://github.com/AgriciDaniel/claude-ads) | Claude Code skill for paid-media operations across twelve advertising platforms. | AgriciDaniel | 12k |
+| [claude-ads](https://github.com/AgriciDaniel/claude-ads) | Claude Code skill for paid-media operations across twelve advertising platforms. | AgriciDaniel | 12.1k |
 | [copilot-cli](https://github.com/github/copilot-cli) | Terminal tool that brings the GitHub Copilot coding agent to the command line. | github | 11.6k |
 | [mobile-mcp](https://github.com/mobile-next/mobile-mcp) | MCP server that lets AI agents control iOS and Android apps on simulators, emulators, and real devices. | mobile-next | 11.6k |
 | [inspector](https://github.com/modelcontextprotocol/inspector) | Developer tool for testing and debugging MCP servers, with CLI, TUI and web interfaces. | modelcontextprotocol | 11.6k |
@@ -189,10 +189,10 @@
 | [valuecell](https://github.com/ValueCell-ai/valuecell) | Community-driven multi-agent platform for financial applications covering equities and crypto. | ValueCell-ai | 11.1k |
 | [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | Minimal AI agent in about 100 lines that resolves GitHub issues and runs shell commands. | SWE-agent | 10.9k |
 | [openskills](https://github.com/numman-ali/openskills) | Universal loader that installs and runs skills for AI coding agents, distributed via npm. | numman-ali | 10.8k |
+| [claude-code-action](https://github.com/anthropics/claude-code-action) |  | anthropics | 10.8k |
 | [typebot.io](https://github.com/baptisteArno/typebot.io) | Self-hostable chatbot builder for creating and deploying conversational bots and forms. | baptisteArno | 10.8k |
 | [DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) | MCP server giving Claude terminal control, file system search, and diff-based file editing. | wonderwhy-er | 10.7k |
 | [chathub](https://github.com/chathub-dev/chathub) | Browser extension for chatting with multiple AI chatbots in one interface. | chathub-dev | 10.7k |
-| [claude-code-action](https://github.com/anthropics/claude-code-action) |  | anthropics | 10.7k |
 | [open-slide](https://github.com/open-slide/open-slide) | Slide framework designed for AI agents to build presentations, built with React. | open-slide | 10.4k |
 | [modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol) | Specification and documentation for the Model Context Protocol. | modelcontextprotocol | 10k |
 | [TokenEconomizer](https://github.com/microsoft/TokenEconomizer) | Black-box cost control for coding agents that uses past experience to reduce token spend. | microsoft | 9.7k |
@@ -208,7 +208,7 @@
 | [pxpipe](https://github.com/teamchong/pxpipe) | Reduces Claude Code token usage by rendering text context as images. | teamchong | 8.1k |
 | [nod](https://github.com/n8n-io/nod) 🆕 | Open-source personal agent on your own machine that performs web tasks and asks before acting. | n8n-io | 8k |
 | [Upsonic](https://github.com/Upsonic/Upsonic) | Python framework for building autonomous AI agents with tool use and computer use support. | Upsonic | 8k |
-| [earshot](https://github.com/Leonxlnx/earshot) | Renders sound effects for coding agents from plain-language requests, CPU-only and open source. | Leonxlnx | 7.8k |
+| [earshot](https://github.com/Leonxlnx/earshot) | Renders sound effects for coding agents from plain-language requests, CPU-only and open source. | Leonxlnx | 7.9k |
 | [code2prompt](https://github.com/mufeedvh/code2prompt) | CLI tool that converts a codebase into one LLM prompt with a source tree and token counts. | mufeedvh | 7.8k |
 | [kubectl-ai](https://github.com/gke-labs/kubectl-ai) | AI-powered assistant for Kubernetes operations, usable from the command line. | gke-labs | 7.6k |
 | [big-AGI](https://github.com/enricoros/big-AGI) | Web workspace for chatting with 800+ AI models side by side, with BYO API keys and self-hosting. | enricoros | 7.2k |
@@ -239,7 +239,7 @@
 | [ChatGPT-CodeReview](https://github.com/anc95/ChatGPT-CodeReview) | Probot-based bot that performs automated code reviews on pull requests using ChatGPT. | anc95 | 4.5k |
 | [skills](https://github.com/expo/skills) | Collection of AI agent skills for working with Expo projects and Expo Application Services. | expo | 4.5k |
 | [one-skill-to-rule-them-all](https://github.com/rebelytics/one-skill-to-rule-them-all) | Meta-skill that converts session corrections and workflows into updates for AI agent skills. | rebelytics | 4.3k |
-| [OrcaRouter-Lite](https://github.com/Continuum-AI-Corp/OrcaRouter-Lite) | Self-hosted, OpenAI-compatible LLM router for single workspaces, with streaming and BYOK support. | Continuum-AI-Corp | 4.2k |
+| [OrcaRouter-Lite](https://github.com/Continuum-AI-Corp/OrcaRouter-Lite) | Self-hosted, OpenAI-compatible LLM router for single workspaces, with streaming and BYOK support. | Continuum-AI-Corp | 4.3k |
 | [playwriter](https://github.com/remorses/playwriter) | Chrome extension and CLI that lets agents control your browser via stateful Playwright snippets, with MCP support. | remorses | 4.2k |
 | [browser-agent](https://github.com/magnitudedev/browser-agent) | Vision-first browser automation agent framework built on Playwright, written in TypeScript. | magnitudedev | 4.2k |
 | [OpenOutreach](https://github.com/eracle/OpenOutreach) | Self-hosted CLI agent that finds B2B leads for your product and emails them from your mailbox. | eracle | 4.1k |
@@ -277,9 +277,9 @@
 | [google-docs-mcp](https://github.com/a-bonus/google-docs-mcp) | MCP server giving AI assistants access to Google Docs, Sheets, Drive, Gmail, and Calendar. | a-bonus | 696 |
 | [mcp-server-youtube-transcript](https://github.com/kimtaeyoon83/mcp-server-youtube-transcript) | MCP server that downloads transcripts of YouTube videos for use by AI assistants. | kimtaeyoon83 | 621 |
 | [qgis-mcp](https://github.com/nkarasiak/qgis-mcp) | Connects QGIS to AI agents through the Model Context Protocol (MCP). | nkarasiak | 526 |
-| [accessibility-agents](https://github.com/Community-Access/accessibility-agents) | WCAG 2.2 AA accessibility review skills, edit gate, and scanners for AI coding tools. | Community-Access | 480 |
+| [accessibility-agents](https://github.com/Community-Access/accessibility-agents) | WCAG 2.2 AA accessibility review skills, edit gate, and scanners for AI coding tools. | Community-Access | 481 |
 | [uteke](https://github.com/codecoradev/uteke) | Offline long-term memory for AI agents over MCP, built as a single Rust binary. | codecoradev | 347 |
-| [mcp-server-tauri](https://github.com/hypothesi/mcp-server-tauri) | MCP server and plugin for Tauri v2 development, enabling AI-driven automation of Tauri apps. | hypothesi | 345 |
+| [mcp-server-tauri](https://github.com/hypothesi/mcp-server-tauri) | MCP server and plugin for Tauri v2 development, enabling AI-driven automation of Tauri apps. | hypothesi | 346 |
 | [skilld](https://github.com/skilld-dev/skilld) | Open-source CLI for managing agent skills in Claude Code, Codex, and Cursor, with privacy in mind. | skilld-dev | 342 |
 | [interactive-brokers-mcp](https://github.com/code-rabi/interactive-brokers-mcp) | MCP server exposing Interactive Brokers trading and account data to AI assistants. | code-rabi | 229 |
 | [agent-tui](https://github.com/pproenca/agent-tui) | Library for automating terminal applications from code, with a JSON-RPC interface for AI agents. | pproenca | 123 |

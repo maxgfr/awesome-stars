@@ -10,7 +10,7 @@
 | [laravel](https://github.com/laravel/laravel) | PHP web application framework with expressive syntax for building modern web applications. | laravel | 85.7k |
 | [caddy](https://github.com/caddyserver/caddy) | Extensible HTTP/1, HTTP/2 and HTTP/3 web server written in Go with automatic HTTPS. | caddyserver | 80.5k |
 | [nest](https://github.com/nestjs/nest) | TypeScript framework for building scalable server-side applications on Node.js. | nestjs | 77.4k |
-| [json-server](https://github.com/typicode/json-server) | Tool that creates a fake REST API from a JSON file, for use in frontend development and mocking. | typicode | 75.7k |
+| [json-server](https://github.com/typicode/json-server) | Tool that creates a fake REST API from a JSON file, for use in frontend development and mocking. | typicode | 75.8k |
 | [flask](https://github.com/pallets/flask) | Lightweight Python web framework built on Werkzeug and Jinja for building web applications. | pallets | 73.7k |
 | [strapi](https://github.com/strapi/strapi) | Open-source headless CMS built with JavaScript and TypeScript for creating customizable content APIs. | strapi | 73.7k |
 | [express](https://github.com/expressjs/express) | Minimal, unopinionated web framework for Node.js for building servers and APIs. | expressjs | 69.9k |
@@ -119,7 +119,7 @@
 | [session](https://github.com/expressjs/session) | Simple session middleware for Express applications running on Node.js. | expressjs | 6.4k |
 | [express-validator](https://github.com/express-validator/express-validator) | Express.js middleware for validating and sanitizing requests using validator.js. | express-validator | 6.2k |
 | [cors](https://github.com/expressjs/cors) | Node.js middleware for enabling Cross-Origin Resource Sharing (CORS) in Express apps. | expressjs | 6.2k |
-| [inngest](https://github.com/inngest/inngest) | Workflow orchestration platform for running stateful step functions and AI workflows on serverless or servers. | inngest | 6.1k |
+| [inngest](https://github.com/inngest/inngest) | Workflow orchestration platform for running stateful step functions and AI workflows on serverless or servers. | inngest | 6.2k |
 | [twisted](https://github.com/twisted/twisted) | Event-driven networking engine in Python for building asynchronous network protocols and applications. | twisted | 6k |
 | [orpc](https://github.com/middleapi/orpc) | Type-safe, contract-first API library for TypeScript, with support for Bun, Deno, and Cloudflare. | middleapi | 5.8k |
 | [partykit](https://github.com/partykit/partykit) | Toolkit for building multiplayer apps with real-time collaboration on edge backends using Durable Objects. | partykit | 5.8k |
