@@ -8,21 +8,21 @@
 | [iptv](https://github.com/iptv-org/iptv) | Collection of publicly available IPTV channel playlists from around the world. | iptv-org | 148k |
 | [youtube-dl](https://github.com/ytdl-org/youtube-dl) | Command-line program for downloading videos from YouTube.com and other video sites. | ytdl-org | 142k |
 | [OpenCut](https://github.com/OpenCut-app/OpenCut) | Open-source video editor intended as an alternative to CapCut. | OpenCut-app | 101k |
-| [obs-studio](https://github.com/obsproject/obs-studio) | Free, open source software for live streaming and screen recording on Windows, macOS, and Linux. | obsproject | 81.6k |
-| [remotion](https://github.com/remotion-dev/remotion) | Library for creating videos programmatically with React. | remotion-dev | 81.3k |
+| [obs-studio](https://github.com/obsproject/obs-studio) | Free, open source software for live streaming and screen recording on Windows, macOS, and Linux. | obsproject | 81.7k |
+| [remotion](https://github.com/remotion-dev/remotion) | Library for creating videos programmatically with React. | remotion-dev | 81.5k |
 | [FFmpeg](https://github.com/FFmpeg/FFmpeg) | Mirror of the FFmpeg codebase, a library and toolset for converting and streaming audio and video. | FFmpeg | 70.4k |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | C/C++ port of OpenAI's Whisper speech recognition model for fast inference. | ggml-org | 56.4k |
 | [cobalt](https://github.com/imputnet/cobalt) | Tool for downloading media such as videos, audio, and images from services like Instagram and Reddit. | imputnet | 48.2k |
 | [iina](https://github.com/iina/iina) | Modern video player for macOS based on mpv. | iina | 47.7k |
-| [lossless-cut](https://github.com/mifi/lossless-cut) | Editor for lossless cutting and trimming of video and audio files, built on FFmpeg. | mifi | 47.5k |
+| [lossless-cut](https://github.com/mifi/lossless-cut) | Editor for lossless cutting and trimming of video and audio files, built on FFmpeg. | mifi | 47.6k |
 | [manim](https://github.com/ManimCommunity/manim) | Community-maintained Python framework for programmatically creating mathematical animations and videos. | ManimCommunity | 44.9k |
 | [video.js](https://github.com/videojs/video.js) | HTML and React media player framework for playing video and audio in web applications. | videojs | 40.3k |
-| [ChatTTS](https://github.com/2noise/ChatTTS) | Generative speech model for daily dialogue, with a focus on Chinese language speech. | 2noise | 40.1k |
+| [ChatTTS](https://github.com/2noise/ChatTTS) | Generative speech model for daily dialogue, with a focus on Chinese language speech. | 2noise | 40.2k |
 | [Recordly](https://github.com/webadderallorg/Recordly) | Desktop screen recorder for making polished demo videos without editing skills. | webadderallorg | 38.9k |
 | [mpv](https://github.com/mpv-player/mpv) | Command-line media player for playing audio and video files with scripting and customization support. | mpv-player | 38.8k |
 | [fish-speech](https://github.com/fishaudio/fish-speech) | Open-source text-to-speech system built on transformer and VQ-GAN models. | fishaudio | 34.3k |
 | [hypit](https://github.com/hypit-ai/hypit) 🆕 | AI agent workflow that clones viral videos by swapping faces, words and B-roll into variants. | hypit-ai | 33.5k |
-| [video-use](https://github.com/browser-use/video-use) 🆕 | Tool for editing videos with coding agents. | browser-use | 32.7k |
+| [video-use](https://github.com/browser-use/video-use) | Tool for editing videos with coding agents. | browser-use | 32.7k |
 | [Seal](https://github.com/JunkFood02/Seal) | Android app for downloading videos and audio using yt-dlp, built with Jetpack Compose and Material Design. | JunkFood02 | 32k |
 | [lux](https://github.com/iawia002/lux) | Command-line tool and Go library for downloading videos from sites such as Bilibili. | iawia002 | 31.9k |
 | [jitsi-meet](https://github.com/jitsi/jitsi-meet) | Open-source video conferencing app, usable as a standalone app or embedded in web applications. | jitsi | 30.5k |
@@ -31,30 +31,30 @@
 | [ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui) | GUI for a vocal remover that uses deep neural networks to separate vocals and instruments. | Anjok07 | 28.3k |
 | [ScreenToGif](https://github.com/NickeManarin/ScreenToGif) | Windows app that records a screen area and edits the result as a GIF or video. | NickeManarin | 28.1k |
 | [spotify-downloader](https://github.com/spotDL/spotify-downloader) | Downloads Spotify playlists and songs as MP3 files with metadata and album art, sourced from YouTube. | spotDL | 27.3k |
-| [brag](https://github.com/latent-spaces/brag) | Generates a short, shareable launch video for a project with a single command. | latent-spaces | 24.8k |
+| [brag](https://github.com/latent-spaces/brag) | Generates a short, shareable launch video for a project with a single command. | latent-spaces | 24.9k |
 | [audiocraft](https://github.com/facebookresearch/audiocraft) | Library for audio processing and generation, including the EnCodec compressor and MusicGen model. | facebookresearch | 24.1k |
-| [buzz](https://github.com/chidiwilliams/buzz) | Desktop tool that transcribes and translates audio offline using OpenAI's Whisper model. | chidiwilliams | 23.6k |
+| [buzz](https://github.com/chidiwilliams/buzz) | Desktop tool that transcribes and translates audio offline using OpenAI's Whisper model. | chidiwilliams | 23.7k |
 | [livekit](https://github.com/livekit/livekit) | Go realtime stack with an SFU media server for connecting people and AI in voice and video. | livekit | 22.9k |
 | [FreeTube](https://github.com/FreeTubeApp/FreeTube) | Open-source privacy-focused YouTube client for desktop with subscription management. | FreeTubeApp | 22.8k |
 | [mediamtx](https://github.com/bluenviron/mediamtx) | Live media server and proxy supporting WebRTC, RTSP, RTMP, HLS, SRT, and MPEG-TS streams. | bluenviron | 21k |
 | [vlc](https://github.com/videolan/vlc) | Cross-platform media player and framework that plays most audio and video formats. | videolan | 20.9k |
-| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | Large-scale open video generative models for text-to-video and image-to-video generation. | Wan-Video | 20.7k |
+| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | Large-scale open video generative models for text-to-video and image-to-video generation. | Wan-Video | 20.8k |
 | [filmcraft](https://github.com/storytold/filmcraft) | Open-source nonlinear video editor written from scratch in pure Rust. | storytold | 20.3k |
 | [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | Tool that animates portrait images and videos by transferring facial motion from a driving video. | KlingAIResearch | 19.9k |
-| [audacity](https://github.com/audacity/audacity) | Cross-platform open-source audio editor for recording, editing, and processing sound files. | audacity | 19.4k |
+| [audacity](https://github.com/audacity/audacity) | Cross-platform open-source audio editor for recording, editing, and processing sound files. | audacity | 19.5k |
 | [nuclear](https://github.com/nukeop/nuclear) | Desktop streaming music player that finds free music to play, with MCP server support. | nukeop | 19.2k |
-| [asciinema](https://github.com/asciinema/asciinema) | Command-line tool for recording, streaming, and playing back terminal sessions as asciicasts. | asciinema | 18k |
+| [asciinema](https://github.com/asciinema/asciinema) | Command-line tool for recording, streaming, and playing back terminal sessions as asciicasts. | asciinema | 18.1k |
 | [hls.js](https://github.com/video-dev/hls.js) | JavaScript library for playing HLS video streams in browsers using Media Source Extensions. | video-dev | 17.1k |
 | [YoutubeDownloader](https://github.com/Tyrrrz/YoutubeDownloader) | Desktop application for downloading YouTube videos and playlists as MP4 or MP3 files. | Tyrrrz | 17k |
 | [beets](https://github.com/beetbox/beets) | Command-line music library manager that tags audio files using MusicBrainz metadata. | beetbox | 16.1k |
-| [shotcut](https://github.com/mltframework/shotcut) | Cross-platform, open-source video editor built with Qt on the MLT multimedia framework. | mltframework | 16k |
+| [shotcut](https://github.com/mltframework/shotcut) | Cross-platform, open-source video editor built with Qt on the MLT multimedia framework. | mltframework | 16.1k |
 | [metube](https://github.com/alexta69/metube) | Self-hosted web interface for downloading videos from YouTube and other sites using yt-dlp. | alexta69 | 15.5k |
 | [PeerTube](https://github.com/Chocobozzz/PeerTube) | Federated video streaming platform using ActivityPub, with peer-to-peer delivery in the browser. | Chocobozzz | 15.5k |
 | [Tone.js](https://github.com/Tonejs/Tone.js) | Web Audio framework for creating interactive music in the browser, with synthesis and scheduling. | Tonejs | 15.2k |
 | [openwhispr](https://github.com/OpenWhispr/openwhispr) | Cross-platform voice-to-text dictation app using local Whisper or Parakeet models or cloud APIs. | OpenWhispr | 14.1k |
 | [LibreTube](https://github.com/libre-tube/LibreTube) | Alternative privacy-focused YouTube frontend for Android, written in Kotlin. | libre-tube | 13.2k |
 | [edge-tts](https://github.com/rany2/edge-tts) | Python library and CLI for Microsoft Edge text-to-speech with neural voices and SRT subtitles. | rany2 | 12.9k |
-| [cinetic](https://github.com/Leonxlnx/cinetic) | Creates cinematic launch films and motion design from code, directed by a coding agent. | Leonxlnx | 12.3k |
+| [cinetic](https://github.com/Leonxlnx/cinetic) | Creates cinematic launch films and motion design from code, directed by a coding agent. | Leonxlnx | 12.7k |
 | [streamlink](https://github.com/streamlink/streamlink) | Command-line utility that pipes streams from various services into a video player. | streamlink | 12.1k |
 | [ytdlnis](https://github.com/deniscerri/ytdlnis) | Android app for downloading audio and video from online sources using yt-dlp, with a Material Design interface. | deniscerri | 11.8k |
 | [moonshine](https://github.com/moonshine-ai/moonshine) | Low-latency speech-to-text, intent recognition, and text-to-speech library for voice agents. | moonshine-ai | 11.8k |
@@ -74,13 +74,13 @@
 | [shaka-player](https://github.com/shaka-project/shaka-player) | JavaScript library for playing adaptive DASH and HLS streams using Media Source Extensions and EME. | shaka-project | 8.3k |
 | [iptvnator](https://github.com/4gray/iptvnator) | Cross-platform IPTV player supporting M3U playlists, favorites, TV guide and catch-up. | 4gray | 8.2k |
 | [ffsubsync](https://github.com/smacke/ffsubsync) | Tool that automatically synchronizes subtitle files with the audio track of a video. | smacke | 8k |
+| [fframes](https://github.com/dmtrKovalenko/fframes) | Programmatic video rendering framework for motion graphics, built for speed. | dmtrKovalenko | 7.8k |
 | [react-native-video](https://github.com/TheWidlarzGroup/react-native-video) | Video component for React Native for playing video content. | TheWidlarzGroup | 7.8k |
-| [fframes](https://github.com/dmtrKovalenko/fframes) | Programmatic video rendering framework for motion graphics, built for speed. | dmtrKovalenko | 7.7k |
 | [mediabunny](https://github.com/Vanilagy/mediabunny) | TypeScript library for reading, writing, and converting video and audio files in the browser. | Vanilagy | 7.7k |
 | [mediasoup](https://github.com/versatica/mediasoup) | WebRTC Selective Forwarding Unit for video conferencing, with Node.js bindings and a C++ core. | versatica | 7.4k |
 | [librespot](https://github.com/librespot-org/librespot) | Open-source Spotify client library in Rust that connects as a Spotify Connect device. | librespot-org | 7.4k |
 | [auto-editor](https://github.com/WyattBlue/auto-editor) | Command-line tool that automatically cuts silent or still sections out of video and audio files. | WyattBlue | 6.6k |
-| [onetake](https://github.com/feitangyuan/onetake) 🆕 | Agent skill for launch films in one continuous shot, with continuity checked by an oracle. | feitangyuan | 5.3k |
+| [onetake](https://github.com/feitangyuan/onetake) 🆕 | Agent skill for launch films in one continuous shot, with continuity checked by an oracle. | feitangyuan | 5.4k |
 | [restreamer](https://github.com/datarhei/restreamer) | Self-hosted streaming server that relays live streams to platforms like YouTube, Twitch, and Facebook via FFmpeg. | datarhei | 5.3k |
 | [HunyuanVideo-1.5](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) | Lightweight video generation model for text-to-video and image-to-video tasks. | Tencent-Hunyuan | 4.7k |
 | [obs-websocket](https://github.com/obsproject/obs-websocket) | OBS Studio plugin that provides a WebSocket server for remote control of OBS Studio. | obsproject | 4.4k |
@@ -90,7 +90,7 @@
 | [react-native-track-player](https://github.com/doublesymmetry/react-native-track-player) | Audio player library for React Native with background playback, caching, and Android Auto support. | doublesymmetry | 3.7k |
 | [peaks.js](https://github.com/bbc/peaks.js) | JavaScript UI component for displaying and interacting with audio waveforms in web applications. | bbc | 3.4k |
 | [zrythm](https://github.com/zrythm/zrythm) | Digital audio workstation focused on automation and an intuitive workflow; official mirror. | zrythm | 3.2k |
-| [agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) 🆕 | Lets coding agents script, voiceover, score and render videos using low-cost open-source models. | digitalsamba | 3.1k |
+| [agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) 🆕 | Lets coding agents script, voiceover, score and render videos using low-cost open-source models. | digitalsamba | 3.2k |
 | [react-native-sound](https://github.com/zmxv/react-native-sound) | React Native module for loading and playing sound clips in iOS and Android apps. | zmxv | 2.9k |
 | [streamlink-twitch-gui](https://github.com/streamlink/streamlink-twitch-gui) | Cross-platform desktop GUI for browsing Twitch and playing streams through Streamlink. | streamlink | 2.9k |
 | [http-streaming](https://github.com/videojs/http-streaming) | Library for playing HLS, DASH, and other HTTP streaming protocols in video.js. | videojs | 2.7k |

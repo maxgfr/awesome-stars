@@ -25,7 +25,6 @@
 - [anthropics/skills](https://github.com/anthropics/skills) (20) — Public repository of Agent Skills for AI agents.
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (7) — AI skill supplying design guidance for building professional UI and UX across multiple platforms.
 - [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) (1) — Turns codebases, docs, schemas, and PDFs into a queryable knowledge graph using local AST parsing.
-- [langgenius/dify](https://github.com/langgenius/dify) (12) — Platform for building agentic workflows and RAG pipelines with broad AI model and tool support.
 - [garrytan/gstack](https://github.com/garrytan/gstack) (72) — Review, QA, a destructive-command guard and self-documenting PRs for agent-written code.
 - [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) (17) — Agent skills that steer coding agents toward deliberate art direction and browser-checked UI.
 - [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (22) — Design vocabulary for coding agents to polish, critique and audit UI and avoid generic AI output.
@@ -50,8 +49,8 @@
 - [langfuse/langfuse](https://github.com/langfuse/langfuse) (34) — Open source platform for LLM engineering, providing an AI gateway, observability, and evaluation.
 - [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) (9) — Vercel's official collection of skills for AI coding agents.
 - [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) (925) — Open-source registry and CLI for installing Claude Code agents, commands, skills, hooks and MCPs.
-- [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) (1) — Agent skill that generates interactive isometric SVG illustrations of machines and systems.
 - [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) (2) — Code-made film style prompts for Claude Code, each with a demo film built entirely in code.
+- [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) (1) — Agent skill that generates interactive isometric SVG illustrations of machines and systems.
 - [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) (407) — Library of 400+ skills, agents, and plugins for Claude Code, Codex, Gemini CLI, and Cursor.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) (72) — Marketplace of over 100 agentic skills, commands, and plugins for product management tasks.
 - [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) (23) — Collection of agent skills for Claude, Codex, and OpenClaw.
@@ -78,6 +77,7 @@
 - [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) (89) — Skill router pack for reverse engineering and authorized penetration testing with AI agents.
 - [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) (818) — Structured cybersecurity skills for AI agents, mapped to MITRE ATT&amp;CK and NIST CSF 2.0.
 - [trailofbits/skills](https://github.com/trailofbits/skills) (98) — Agent skills for security research, vulnerability detection, and audit workflows.
+- [langgenius/dify](https://github.com/langgenius/dify) (12) — Platform for building agentic workflows and RAG pipelines with broad AI model and tool support.
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) (23) — Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
 - [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) (10) — Turns code into interactive knowledge graphs that can be explored, searched, and queried with AI agents.
 - [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) (2) — Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.

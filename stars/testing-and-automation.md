@@ -4,16 +4,16 @@
 
 | Name | Description | Author | Stars |
 |---|---|---|---:|
-| [Scrapling](https://github.com/D4Vinci/Scrapling) | Web scraping framework for everything from single requests to full-scale crawls. | D4Vinci | 110k |
+| [Scrapling](https://github.com/D4Vinci/Scrapling) | Web scraping framework for everything from single requests to full-scale crawls. | D4Vinci | 111k |
 | [playwright](https://github.com/microsoft/playwright) | Framework for web testing and automation across Chromium, Firefox and WebKit with a single API. | microsoft | 103k |
 | [puppeteer](https://github.com/puppeteer/puppeteer) | JavaScript API for controlling Chrome and Firefox, mainly for browser automation and headless testing. | puppeteer | 96k |
 | [cypress](https://github.com/cypress-io/cypress) | Testing framework for end-to-end and component tests of anything that runs in a browser. | cypress-io | 51.1k |
 | [jest](https://github.com/jestjs/jest) | JavaScript testing framework focused on simplicity, with built-in mocking and assertions. | jestjs | 45.5k |
-| [browser](https://github.com/lightpanda-io/browser) | Headless browser written in Zig, built for AI agents and automation via CDP and Playwright. | lightpanda-io | 43.8k |
+| [browser](https://github.com/lightpanda-io/browser) | Headless browser written in Zig, built for AI agents and automation via CDP and Playwright. | lightpanda-io | 43.9k |
 | [selenium](https://github.com/SeleniumHQ/selenium) | Browser automation framework and ecosystem for testing web applications across languages and browsers. | SeleniumHQ | 34.7k |
 | [k6](https://github.com/grafana/k6) | Load testing tool that runs test scripts written in JavaScript on a Go-based engine. | grafana | 32.6k |
 | [lighthouse](https://github.com/GoogleChrome/lighthouse) | Automated tool that audits web pages for performance, accessibility, SEO, and best practices. | GoogleChrome | 31.4k |
-| [promptfoo](https://github.com/promptfoo/promptfoo) | Tool for testing prompts, agents and RAG systems, with red teaming and model comparison. | promptfoo | 28.8k |
+| [promptfoo](https://github.com/promptfoo/promptfoo) | Tool for testing prompts, agents and RAG systems, with red teaming and model comparison. | promptfoo | 28.9k |
 | [locust](https://github.com/locustio/locust) | Tool for writing scalable load tests in plain Python code. | locustio | 28.4k |
 | [crawlee](https://github.com/apify/crawlee) | Node.js library for building reliable web crawlers and browser automation. | apify | 26.8k |
 | [vegeta](https://github.com/tsenart/vegeta) | HTTP load testing tool and library written in Go for benchmarking web services. | tsenart | 25.3k |
@@ -21,7 +21,7 @@
 | [mocha](https://github.com/mochajs/mocha) | Feature-rich JavaScript test framework for running tests in Node.js and browsers. | mochajs | 22.9k |
 | [appium](https://github.com/appium/appium) | Cross-platform automation framework for all app types, built on the W3C WebDriver protocol. | appium | 22.4k |
 | [react-testing-library](https://github.com/testing-library/react-testing-library) | Utilities for testing React DOM components in a way that resembles user interaction. | testing-library | 19.7k |
-| [artemis](https://github.com/google/artemis) | Turns plain-language instructions into Android automation with logs and AI assistant support. | google | 19.5k |
+| [artemis](https://github.com/google/artemis) | Turns plain-language instructions into Android automation with logs and AI assistant support. | google | 19.6k |
 | [hurl](https://github.com/Orange-OpenSource/hurl) | Command-line tool for running and testing HTTP requests defined in plain text files. | Orange-OpenSource | 19.5k |
 | [goreplay](https://github.com/probelabs/goreplay) | Tool that captures and replays live HTTP traffic into test environments for continuous testing. | probelabs | 19.3k |
 | [msw](https://github.com/mswjs/msw) | API mocking library for JavaScript that intercepts requests at the network level. | mswjs | 18.4k |
@@ -50,10 +50,10 @@
 | [cucumber-js](https://github.com/cucumber/cucumber-js) | Cucumber behavior-driven testing tool for JavaScript and TypeScript. | cucumber | 5.4k |
 | [prism](https://github.com/stoplightio/prism) | Tool that turns OpenAPI and Postman collection files into mock API servers with validation. | stoplightio | 5.1k |
 | [happy-dom](https://github.com/capricorn86/happy-dom) | JavaScript implementation of a web browser's DOM and APIs without a graphical interface, for testing. | capricorn86 | 4.8k |
-| [jest-dom](https://github.com/testing-library/jest-dom) | Custom Jest matchers for testing the state of the DOM. | testing-library | 4.6k |
 | [pa11y](https://github.com/pa11y/pa11y) | Automated accessibility testing tool that checks web pages for WCAG issues. | pa11y | 4.6k |
-| [tox](https://github.com/tox-dev/tox) | Command-line tool that automates test environments and CI tasks for Python projects. | tox-dev | 4k |
+| [jest-dom](https://github.com/testing-library/jest-dom) | Custom Jest matchers for testing the state of the DOM. | testing-library | 4.6k |
 | [kani](https://github.com/model-checking/kani) | Model checker for Rust programs used to verify their correctness properties. | model-checking | 4k |
+| [tox](https://github.com/tox-dev/tox) | Command-line tool that automates test environments and CI tasks for Python projects. | tox-dev | 4k |
 | [expect](https://github.com/millionco/expect) | Tool that tests an agent's code in a real browser. | millionco | 3.6k |
 | [jest-puppeteer](https://github.com/argos-ci/jest-puppeteer) | Jest preset that runs integration tests using Puppeteer to control Chrome. | argos-ci | 3.5k |
 | [cypress-example-recipes](https://github.com/cypress-io/cypress-example-recipes) | Collection of example recipes for testing common scenarios with Cypress. | cypress-io | 3.5k |

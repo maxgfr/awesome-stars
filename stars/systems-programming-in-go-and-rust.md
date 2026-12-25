@@ -10,7 +10,7 @@
 | [iced](https://github.com/iced-rs/iced) | Cross-platform, renderer-agnostic GUI library for Rust, inspired by Elm. | iced-rs | 32.4k |
 | [zstd](https://github.com/meta/zstd) | Fast real-time lossless compression algorithm and reference library. | meta | 28.6k |
 | [Rust](https://github.com/TheAlgorithms/Rust) | Collection of algorithms and data structures implemented in Rust for learning purposes. | TheAlgorithms | 26.3k |
-| [coreutils](https://github.com/uutils/coreutils) | Cross-platform rewrite of GNU coreutils utilities in Rust. | uutils | 24.5k |
+| [coreutils](https://github.com/uutils/coreutils) | Cross-platform rewrite of GNU coreutils utilities in Rust. | uutils | 24.6k |
 | [ratatui](https://github.com/ratatui/ratatui) | Rust library for building terminal user interfaces (TUIs). | ratatui | 23.7k |
 | [wasmtime](https://github.com/bytecodealliance/wasmtime) | Lightweight, fast, and secure WebAssembly runtime that follows standards. | bytecodealliance | 19k |
 | [cargo](https://github.com/rust-lang/cargo) | Package manager for the Rust language that handles dependencies, builds, and tests Rust crates. | rust-lang | 16k |
@@ -39,7 +39,7 @@
 | [lopdf](https://github.com/J-F-Liu/lopdf) | Rust library for manipulating PDF documents. | J-F-Liu | 2.3k |
 | [choose](https://github.com/theryangeary/choose) | Human-friendly, fast alternative to cut for selecting fields from lines of text. | theryangeary | 2.3k |
 | [ureq](https://github.com/algesten/ureq) | Simple, safe HTTP client library for Rust. | algesten | 2.3k |
-| [rand](https://github.com/rust-random/rand) 🆕 | Rust library for random number generation. | rust-random | 2.2k |
+| [rand](https://github.com/rust-random/rand) | Rust library for random number generation. | rust-random | 2.2k |
 | [rust-toolchain](https://github.com/dtolnay/rust-toolchain) | GitHub Action for installing a Rust toolchain. | dtolnay | 1.6k |
 | [slotmap](https://github.com/orlp/slotmap) | Rust slot map data structure that provides stable keys for inserting and removing items. | orlp | 1.4k |
 | [self_update](https://github.com/jaemk/self_update) | Rust library that lets executables update themselves to newer releases. | jaemk | 973 |

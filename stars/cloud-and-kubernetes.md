@@ -33,7 +33,7 @@
 | [kind](https://github.com/kubernetes-sigs/kind) | Tool for running local Kubernetes clusters using Docker containers as nodes, mainly for testing. | kubernetes-sigs | 15.7k |
 | [azure-quickstart-templates](https://github.com/Azure/azure-quickstart-templates) | Collection of Azure Resource Manager and Bicep templates for deploying common Azure resources. | Azure | 14.9k |
 | [cert-manager](https://github.com/cert-manager/cert-manager) | Controller that automatically issues and renews TLS certificates in Kubernetes clusters. | cert-manager | 14.2k |
-| [rook](https://github.com/rook/rook) | Storage orchestration for Kubernetes, managing Ceph and other storage systems. | rook | 13.7k |
+| [rook](https://github.com/rook/rook) | Storage orchestration for Kubernetes, managing Ceph and other storage systems. | rook | 13.8k |
 | [aws-cdk](https://github.com/aws/aws-cdk) | Framework for defining AWS cloud infrastructure in code using languages such as TypeScript. | aws | 13k |
 | [eureka](https://github.com/Netflix/eureka) | Service registry from Netflix for discovery, load balancing, and failover of mid-tier services. | Netflix | 12.8k |
 | [crossplane](https://github.com/crossplane/crossplane) | Cloud-native control plane for provisioning and managing infrastructure through Kubernetes APIs. | crossplane | 12.3k |
