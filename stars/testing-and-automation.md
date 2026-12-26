@@ -5,7 +5,7 @@
 | Name | Description | Author | Stars |
 |---|---|---|---:|
 | [Scrapling](https://github.com/D4Vinci/Scrapling) | Web scraping framework for everything from single requests to full-scale crawls. | D4Vinci | 111k |
-| [playwright](https://github.com/microsoft/playwright) | Framework for web testing and automation across Chromium, Firefox and WebKit with a single API. | microsoft | 103k |
+| [playwright](https://github.com/microsoft/playwright) | Framework for web testing and automation across Chromium, Firefox and WebKit with a single API. | microsoft | 104k |
 | [puppeteer](https://github.com/puppeteer/puppeteer) | JavaScript API for controlling Chrome and Firefox, mainly for browser automation and headless testing. | puppeteer | 96k |
 | [cypress](https://github.com/cypress-io/cypress) | Testing framework for end-to-end and component tests of anything that runs in a browser. | cypress-io | 51.1k |
 | [jest](https://github.com/jestjs/jest) | JavaScript testing framework focused on simplicity, with built-in mocking and assertions. | jestjs | 45.5k |
@@ -15,13 +15,13 @@
 | [lighthouse](https://github.com/GoogleChrome/lighthouse) | Automated tool that audits web pages for performance, accessibility, SEO, and best practices. | GoogleChrome | 31.4k |
 | [promptfoo](https://github.com/promptfoo/promptfoo) | Tool for testing prompts, agents and RAG systems, with red teaming and model comparison. | promptfoo | 28.9k |
 | [locust](https://github.com/locustio/locust) | Tool for writing scalable load tests in plain Python code. | locustio | 28.4k |
-| [crawlee](https://github.com/apify/crawlee) | Node.js library for building reliable web crawlers and browser automation. | apify | 26.8k |
+| [crawlee](https://github.com/apify/crawlee) | Node.js library for building reliable web crawlers and browser automation. | apify | 26.9k |
 | [vegeta](https://github.com/tsenart/vegeta) | HTTP load testing tool and library written in Go for benchmarking web services. | tsenart | 25.3k |
 | [skyvern](https://github.com/Skyvern-AI/skyvern) | AI-powered automation of browser-based workflows, controlled through an API. | Skyvern-AI | 23.8k |
 | [mocha](https://github.com/mochajs/mocha) | Feature-rich JavaScript test framework for running tests in Node.js and browsers. | mochajs | 22.9k |
 | [appium](https://github.com/appium/appium) | Cross-platform automation framework for all app types, built on the W3C WebDriver protocol. | appium | 22.4k |
-| [react-testing-library](https://github.com/testing-library/react-testing-library) | Utilities for testing React DOM components in a way that resembles user interaction. | testing-library | 19.7k |
 | [artemis](https://github.com/google/artemis) | Turns plain-language instructions into Android automation with logs and AI assistant support. | google | 19.7k |
+| [react-testing-library](https://github.com/testing-library/react-testing-library) | Utilities for testing React DOM components in a way that resembles user interaction. | testing-library | 19.7k |
 | [hurl](https://github.com/Orange-OpenSource/hurl) | Command-line tool for running and testing HTTP requests defined in plain text files. | Orange-OpenSource | 19.5k |
 | [goreplay](https://github.com/probelabs/goreplay) | Tool that captures and replays live HTTP traffic into test environments for continuous testing. | probelabs | 19.3k |
 | [msw](https://github.com/mswjs/msw) | API mocking library for JavaScript that intercepts requests at the network level. | mswjs | 18.4k |
@@ -29,7 +29,7 @@
 | [Maestro](https://github.com/mobile-dev-inc/Maestro) | End-to-end UI automation framework for testing mobile and web applications. | mobile-dev-inc | 16.9k |
 | [midscene](https://github.com/web-infra-dev/midscene) | Tool for end-to-end UI testing in natural language, letting GUI agents act like users. | web-infra-dev | 16.1k |
 | [jasmine](https://github.com/jasmine/jasmine) | Behavior-driven testing framework for JavaScript that runs in browsers and Node.js. | jasmine | 15.8k |
-| [pytest](https://github.com/pytest-dev/pytest) | Testing framework for writing small to complex Python tests, including functional testing. | pytest-dev | 15k |
+| [pytest](https://github.com/pytest-dev/pytest) | Testing framework for writing small to complex Python tests, including functional testing. | pytest-dev | 15.1k |
 | [supertest](https://github.com/forwardemail/supertest) | Super-agent based library for testing Node.js HTTP servers with a fluent assertion API. | forwardemail | 14.4k |
 | [nock](https://github.com/nock/nock) | HTTP mocking and expectation library for Node.js to simulate HTTP responses in tests. | nock | 13.1k |
 | [camofox-browser](https://github.com/jo-inc/camofox-browser) | Stealth headless browser for AI agents that evades Cloudflare and bot detection. | jo-inc | 12.8k |
@@ -50,8 +50,8 @@
 | [cucumber-js](https://github.com/cucumber/cucumber-js) | Cucumber behavior-driven testing tool for JavaScript and TypeScript. | cucumber | 5.4k |
 | [prism](https://github.com/stoplightio/prism) | Tool that turns OpenAPI and Postman collection files into mock API servers with validation. | stoplightio | 5.1k |
 | [happy-dom](https://github.com/capricorn86/happy-dom) | JavaScript implementation of a web browser's DOM and APIs without a graphical interface, for testing. | capricorn86 | 4.8k |
-| [pa11y](https://github.com/pa11y/pa11y) | Automated accessibility testing tool that checks web pages for WCAG issues. | pa11y | 4.6k |
 | [jest-dom](https://github.com/testing-library/jest-dom) | Custom Jest matchers for testing the state of the DOM. | testing-library | 4.6k |
+| [pa11y](https://github.com/pa11y/pa11y) | Automated accessibility testing tool that checks web pages for WCAG issues. | pa11y | 4.6k |
 | [kani](https://github.com/model-checking/kani) | Model checker for Rust programs used to verify their correctness properties. | model-checking | 4k |
 | [tox](https://github.com/tox-dev/tox) | Command-line tool that automates test environments and CI tasks for Python projects. | tox-dev | 4k |
 | [expect](https://github.com/millionco/expect) | Tool that tests an agent's code in a real browser. | millionco | 3.6k |
@@ -83,7 +83,7 @@
 | [jest-mock-extended](https://github.com/marchaos/jest-mock-extended) | Type-safe mocking extensions for Jest, with support for calledWith and TypeScript. | marchaos | 907 |
 | [cypress-real-events](https://github.com/dmtrKovalenko/cypress-real-events) | Cypress plugin that fires native system events, such as real keyboard and mouse input, in tests. | dmtrKovalenko | 841 |
 | [node-mocks-http](https://github.com/eugef/node-mocks-http) | Mock HTTP request and response objects for testing Express, Next.js and Koa route handlers. | eugef | 772 |
-| [axe-core-npm](https://github.com/dequelabs/axe-core-npm) |  | dequelabs | 748 |
+| [axe-core-npm](https://github.com/dequelabs/axe-core-npm) |  | dequelabs | 749 |
 | [eslint-plugin-cypress](https://github.com/cypress-io/eslint-plugin-cypress) | ESLint plugin providing linting rules for projects that use Cypress end-to-end tests. | cypress-io | 727 |
 | [interceptors](https://github.com/mswjs/interceptors) | Low-level library for intercepting network requests in Node.js. | mswjs | 695 |
 | [pa11y-ci](https://github.com/pa11y/pa11y-ci) | CI-focused accessibility test runner built on Pa11y that checks pages from a sitemap or URL list. | pa11y | 652 |

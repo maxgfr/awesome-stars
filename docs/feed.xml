@@ -14,11 +14,11 @@
     <summary>herdr desktop app · Rust</summary>
   </entry>
   <entry>
-    <title>Cloeille/picsou-finance</title>
-    <link href="https://github.com/Cloeille/picsou-finance"/>
-    <id>https://github.com/Cloeille/picsou-finance</id>
+    <title>Picsou-Finance/picsou-finance</title>
+    <link href="https://github.com/Picsou-Finance/picsou-finance"/>
+    <id>https://github.com/Picsou-Finance/picsou-finance</id>
     <updated>2026-12-24T12:40:11Z</updated>
-    <author><name>Cloeille</name></author>
+    <author><name>Picsou-Finance</name></author>
     <summary>Self-hosted personal finance dashboard Track bank accounts, brokerage, crypto, and net worth — all in one place. · Rust · bank, budget, finance, sync</summary>
     <category term="bank"/>
     <category term="budget"/>

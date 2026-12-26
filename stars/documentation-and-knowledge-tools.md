@@ -4,11 +4,11 @@
 
 | Name | Description | Author | Stars |
 |---|---|---|---:|
-| [markitdown](https://github.com/microsoft/markitdown) | Python tool that converts files and Office documents to Markdown. | microsoft | 204k |
+| [markitdown](https://github.com/microsoft/markitdown) | Python tool that converts files and Office documents to Markdown. | microsoft | 205k |
 | [javascript](https://github.com/airbnb/javascript) | Community style guide defining coding conventions for JavaScript, ES2015 and later. | airbnb | 148k |
 | [mermaid](https://github.com/mermaid-js/mermaid) | Tool that generates diagrams such as flowcharts and sequence diagrams from Markdown-like text. | mermaid-js | 91.6k |
 | [hugo](https://github.com/gohugoio/hugo) | Static site generator written in Go for building fast websites, blogs, and documentation. | gohugoio | 91.1k |
-| [diagram-design](https://github.com/cathrynlavery/diagram-design) | Skill for generating editorial diagrams as self-contained HTML and SVG, with 54 diagram types. | cathrynlavery | 84k |
+| [diagram-design](https://github.com/cathrynlavery/diagram-design) | Skill for generating editorial diagrams as self-contained HTML and SVG, with 54 diagram types. | cathrynlavery | 84.2k |
 | [AFFiNE](https://github.com/toeverything/AFFiNE) | Open-source, privacy-first knowledge base combining planning, sorting, and note creation, built with Electron and CRDTs. | toeverything | 83.3k |
 | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Open source AI workspace for projects, wikis, and docs, as an alternative to Notion. | AppFlowy-IO | 80.9k |
 | [docusaurus](https://github.com/meta/docusaurus) | Tool for building and maintaining open source documentation websites with React. | meta | 67k |
@@ -34,7 +34,7 @@
 | [dashy](https://github.com/lissy93/dashy) | Self-hosted personal dashboard with status checks, widgets, themes, icon packs, and a UI editor. | lissy93 | 27.3k |
 | [focalboard](https://github.com/mattermost-community/focalboard) | Self-hosted open source project management tool with kanban boards, an alternative to Trello, Notion and Asana. | mattermost-community | 26.6k |
 | [redoc](https://github.com/Redocly/redoc) | Generates API reference documentation from OpenAPI and Swagger specifications. | Redocly | 26.1k |
-| [obsidian-releases](https://github.com/obsidianmd/obsidian-releases) | Community plugin and theme lists and release metadata for the Obsidian note-taking app. | obsidianmd | 24.3k |
+| [obsidian-releases](https://github.com/obsidianmd/obsidian-releases) | Community plugin and theme lists and release metadata for the Obsidian note-taking app. | obsidianmd | 24.4k |
 | [anydoc](https://github.com/firecrawl/anydoc) | Converts Word, PowerPoint, Excel, RTF, EPUB, CSV, and PDF documents to Markdown. | firecrawl | 24.1k |
 | [docmost](https://github.com/docmost/docmost) | Open source collaborative wiki and documentation software that serves as an alternative to Confluence and Notion. | docmost | 22.7k |
 | [mdBook](https://github.com/rust-lang/mdBook) | Tool that builds books from Markdown files, implemented in Rust and similar to GitBook. | rust-lang | 22.4k |
@@ -58,21 +58,20 @@
 | [nextra](https://github.com/shuding/nextra) | Site generation framework built on Next.js for creating documentation sites from Markdown and MDX. | shuding | 14k |
 | [tinacms](https://github.com/tinacms/tinacms) | Open-source headless CMS for Markdown content stored in a GitHub repository, with visual editing. | tinacms | 13.9k |
 | [fumadocs](https://github.com/fuma-nama/fumadocs) | React framework for building documentation sites with MDX content. | fuma-nama | 13.9k |
-| [gotenberg](https://github.com/gotenberg/gotenberg) | API for converting documents such as DOCX into PDF files, run as a Docker service. | gotenberg | 13.8k |
 | [wallabag](https://github.com/wallabag/wallabag) | Self-hostable web application for saving, classifying, and reading web articles later. | wallabag | 13.1k |
 | [zotero-pdf-translate](https://github.com/windingwind/zotero-pdf-translate) | Zotero plugin that translates PDFs, EPUBs, webpages, metadata, and notes using over 20 services. | windingwind | 12.5k |
 | [milkdown](https://github.com/Milkdown/milkdown) | Plugin-driven WYSIWYG markdown editor framework built on ProseMirror. | Milkdown | 12.2k |
 | [blinko](https://github.com/blinkospace/blinko) | Self-hosted, privacy-focused AI note-taking tool with Markdown notebooks. | blinkospace | 11.3k |
 | [content](https://github.com/mdn/content) | Official source content for MDN Web Docs, covering HTML, CSS, JavaScript, HTTP and Web APIs. | mdn | 11.2k |
-| [reference](https://github.com/Fechin/reference) | Collection of quick reference cheat sheets for developers covering tools such as bash and awk. | Fechin | 11.1k |
+| [reference](https://github.com/Fechin/reference) | Collection of quick reference cheat sheets for developers covering tools such as bash and awk. | Fechin | 11k |
 | [azure-docs](https://github.com/MicrosoftDocs/azure-docs) | Source files for Microsoft Azure product documentation, published on Microsoft Learn. | MicrosoftDocs | 11k |
 | [pdfkit](https://github.com/foliojs/pdfkit) | JavaScript library for generating PDF documents in Node.js and the browser. | foliojs | 10.8k |
 | [spectacle](https://github.com/FormidableLabs/spectacle) | React library for building presentations with JSX, allowing live code demos within slides. | FormidableLabs | 10.2k |
 | [WeasyPrint](https://github.com/Kozea/WeasyPrint) | Python library that converts HTML and CSS into PDF documents. | Kozea | 9.9k |
 | [starlight](https://github.com/withastro/starlight) | Astro framework for building accessible, high-performance documentation websites. | withastro | 9.8k |
 | [papermark](https://github.com/papermark/papermark) | Open source DocSend alternative offering secure data rooms with built-in analytics and custom domains. | papermark | 9.6k |
-| [presenterm](https://github.com/mfontanini/presenterm) | Terminal slideshow tool that presents markdown documents. | mfontanini | 9k |
-| [markdoc](https://github.com/markdoc/markdoc) | Markdown-based authoring framework for building documentation with a customizable toolchain. | markdoc | 8.5k |
+| [presenterm](https://github.com/mfontanini/presenterm) | Terminal slideshow tool that presents markdown documents. | mfontanini | 9.1k |
+| [markdoc](https://github.com/markdoc/markdoc) | Markdown-based authoring framework for building documentation with a customizable toolchain. | markdoc | 8.6k |
 | [conventional-changelog](https://github.com/conventional-changelog/conventional-changelog) | Generates changelogs and release notes from commit messages and project metadata. | conventional-changelog | 8.5k |
 | [readthedocs.org](https://github.com/readthedocs/readthedocs.org) | Source code of the Read the Docs platform for building and hosting documentation, built with Python. | readthedocs | 8.4k |
 | [cryptpad](https://github.com/cryptpad/cryptpad) | Open-source collaborative office suite with end-to-end encryption for editing documents and other files. | cryptpad | 8.2k |
@@ -118,7 +117,7 @@
 | [markit](https://github.com/shift-labs-ai/markit) | Rust tool that converts documents of many formats into Markdown. | shift-labs-ai | 1.3k |
 | [docusaurus-openapi-docs](https://github.com/PaloAltoNetworks/docusaurus-openapi-docs) | Docusaurus v3 plugin that generates API reference documentation from OpenAPI specifications. | PaloAltoNetworks | 1.1k |
 | [fyi](https://github.com/expo/fyi) | Collection of short troubleshooting notes for using Expo tools and services, each linkable by filename. | expo | 1.1k |
-| [expressive-code](https://github.com/expressive-code/expressive-code) | Text marking and annotation engine for presenting annotated source code on the web. | expressive-code | 977 |
+| [expressive-code](https://github.com/expressive-code/expressive-code) | Text marking and annotation engine for presenting annotated source code on the web. | expressive-code | 978 |
 | [docusaurus-search-local](https://github.com/easyops-cn/docusaurus-search-local) | Offline search plugin for Docusaurus v2 and v3 sites that works without an external service. | easyops-cn | 915 |
 | [typedoc-plugin-markdown](https://github.com/typedoc2md/typedoc-plugin-markdown) | TypeDoc plugin that generates TypeScript API documentation in Markdown format. | typedoc2md | 820 |
 | [redocusaurus](https://github.com/rohit-gohri/redocusaurus) | Docusaurus plugin that renders OpenAPI specifications as documentation using Redoc. | rohit-gohri | 747 |
