@@ -42,8 +42,8 @@
 | [kubeshark](https://github.com/kubeshark/kubeshark) | eBPF-based network observability for Kubernetes that indexes L4/L7 traffic and decrypts TLS. | kubeshark | 12.2k |
 | [WasmEdge](https://github.com/WasmEdge/WasmEdge) | Lightweight, high-performance WebAssembly runtime for cloud native, edge, and decentralized applications. | WasmEdge | 10.9k |
 | [keda](https://github.com/kedacore/keda) | Kubernetes-based event-driven autoscaling component that scales any container on event sources. | kedacore | 10.8k |
-| [kompose](https://github.com/kubernetes/kompose) | Tool that converts Docker Compose files into Kubernetes resource definitions. | kubernetes | 10.7k |
 | [Reloader](https://github.com/stakater/Reloader) | Kubernetes controller that performs rolling upgrades on pods when their ConfigMaps or Secrets change. | stakater | 10.7k |
+| [kompose](https://github.com/kubernetes/kompose) | Tool that converts Docker Compose files into Kubernetes resource definitions. | kubernetes | 10.7k |
 | [aws-doc-sdk-examples](https://github.com/awsdocs/aws-doc-sdk-examples) | Code examples for AWS documentation and SDK guides, covering C++, .NET, Go, and other languages. | awsdocs | 10.5k |
 | [charts](https://github.com/bitnami/charts) | Helm charts for deploying Bitnami packaged applications on Kubernetes. | bitnami | 10.4k |
 | [velero](https://github.com/velero-io/velero) | Tool for backing up and migrating Kubernetes applications and their persistent volumes. | velero-io | 10.4k |
@@ -139,13 +139,13 @@
 | [vscode-kubernetes-tools](https://github.com/vscode-kubernetes-tools/vscode-kubernetes-tools) | A Visual Studio Code extension for working with Kubernetes clusters. | vscode-kubernetes-tools | 778 |
 | [kube-image-keeper](https://github.com/enix/kube-image-keeper) | Kubernetes system for routing, mirroring, and caching container images and replicating them across registries. | enix | 759 |
 | [helm-charts](https://github.com/codecentric/helm-charts) | Curated collection of Helm charts for deploying applications such as Jenkins, Keycloak and MailHog on Kubernetes. | codecentric | 750 |
-| [k8s](https://github.com/nats-io/k8s) | Helm charts and tooling for deploying NATS on Kubernetes. | nats-io | 670 |
+| [k8s](https://github.com/nats-io/k8s) | Helm charts and tooling for deploying NATS on Kubernetes. | nats-io | 671 |
 | [storage](https://github.com/vercel/storage) | Blob storage and Edge Config libraries for Vercel serverless and edge applications. | vercel | 603 |
-| [k0sctl](https://github.com/k0sproject/k0sctl) | Command-line tool for bootstrapping and managing k0s Kubernetes clusters. | k0sproject | 594 |
+| [k0sctl](https://github.com/k0sproject/k0sctl) | Command-line tool for bootstrapping and managing k0s Kubernetes clusters. | k0sproject | 595 |
 | [login](https://github.com/Azure/login) | GitHub Action for signing in to Azure from workflows, supporting OpenID Connect authentication. | Azure | 578 |
 | [lightship](https://github.com/gajus/lightship) | Readiness, liveness, and startup checks with graceful shutdown for Node.js services in Kubernetes. | gajus | 534 |
 | [actions-workflow-samples](https://github.com/Azure/actions-workflow-samples) 🗄️ | Sample GitHub Actions workflows for deploying applications to Azure. | Azure | 512 |
-| [drive](https://github.com/suitenumerique/drive) | Collaborative file sharing and document management platform built with Django and React. | suitenumerique | 502 |
+| [drive](https://github.com/suitenumerique/drive) | Collaborative file sharing and document management platform built with Django and React. | suitenumerique | 504 |
 | [webapps-deploy](https://github.com/Azure/webapps-deploy) | GitHub Action for deploying applications to Azure Web Apps from GitHub workflows. | Azure | 340 |
 | [charts](https://github.com/IBM/charts) | Helm charts for deploying IBM and third-party middleware on Kubernetes. | IBM | 310 |
 | [ovhcloud-cli](https://github.com/ovh/ovhcloud-cli) | Official command line interface for managing OVHcloud services. | ovh | 247 |
