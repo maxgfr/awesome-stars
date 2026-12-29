@@ -5,7 +5,7 @@
 | Name | Description | Author | Stars |
 |---|---|---|---:|
 | [uBlock](https://github.com/gorhill/uBlock) | Browser extension that blocks ads and trackers in Chromium and Firefox, with low resource use. | gorhill | 70.6k |
-| [obscura](https://github.com/h4ckf0r0day/obscura) | Headless browser built for AI agents and web scraping, with anti-detection features. | h4ckf0r0day | 46k |
+| [obscura](https://github.com/h4ckf0r0day/obscura) | Headless browser built for AI agents and web scraping, with anti-detection features. | h4ckf0r0day | 46.3k |
 | [refined-github](https://github.com/refined-github/refined-github) | Browser extension that simplifies the GitHub interface and adds useful extra features. | refined-github | 32.7k |
 | [vimium](https://github.com/philc/vimium) | Browser extension providing Vim-style keyboard navigation and control for web pages. | philc | 27.2k |
 | [nextai-translator](https://github.com/nextai-translator/nextai-translator) | Browser extension and desktop app for selection-based translation using the ChatGPT API. | nextai-translator | 25.2k |
@@ -35,7 +35,7 @@
 | [awesome-userscripts](https://github.com/awesome-scripts/awesome-userscripts) | Curated list of userscripts for customizing websites, such as ad blocking and ChatGPT tools. | awesome-scripts | 3.7k |
 | [web-ext](https://github.com/mozilla/web-ext) | Command line tool for building, running, and testing WebExtensions. | mozilla | 3.2k |
 | [webextension-polyfill](https://github.com/mozilla/webextension-polyfill) 🗄️ | Polyfill library that makes Promise-based WebExtension APIs work in Chrome. | mozilla | 3.1k |
-| [adblock-rust](https://github.com/brave/adblock-rust) | Ad-blocking engine written in Rust, used by Brave to block ads and trackers. | brave | 3k |
+| [adblock-rust](https://github.com/brave/adblock-rust) | Ad-blocking engine written in Rust, used by Brave to block ads and trackers. | brave | 3.1k |
 | [TwitchNoSub](https://github.com/besuper/TwitchNoSub) | Browser extension that lets users watch subscriber-only Twitch VODs without a subscription. | besuper | 2.9k |
 | [chrome-extension-typescript-starter](https://github.com/chibat/chrome-extension-typescript-starter) | Starter template for building Chrome extensions with TypeScript and React. | chibat | 2.8k |
 | [OldTwitter](https://github.com/dimdenGD/OldTwitter) | Browser extension that restores the Twitter layout from 2015 and 2018. | dimdenGD | 2.8k |

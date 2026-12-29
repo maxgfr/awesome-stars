@@ -6,14 +6,14 @@
 |---|---|---|---:|
 | [axios](https://github.com/axios/axios) | Promise-based HTTP client for the browser and Node.js. | axios | 110k |
 | [deno](https://github.com/denoland/deno) | Modern runtime for JavaScript and TypeScript built on V8 and Rust. | denoland | 109k |
-| [bun](https://github.com/oven-sh/bun) | Fast JavaScript runtime with built-in bundler, test runner, and package manager. | oven-sh | 97.6k |
+| [bun](https://github.com/oven-sh/bun) | Fast JavaScript runtime with built-in bundler, test runner, and package manager. | oven-sh | 97.7k |
 | [vite](https://github.com/vitejs/vite) | Frontend build tool with a fast dev server and hot module replacement. | vitejs | 85.1k |
 | [webpack](https://github.com/webpack/webpack) | Module bundler that packs JavaScript and other assets into bundles, with code splitting and loaders. | webpack | 66k |
-| [lodash](https://github.com/lodash/lodash) | Modern JavaScript utility library offering modular methods for common programming tasks. | lodash | 61.6k |
+| [lodash](https://github.com/lodash/lodash) | Modern JavaScript utility library offering modular methods for common programming tasks. | lodash | 61.5k |
 | [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped) | Repository of high-quality TypeScript type definitions for JavaScript libraries under @types. | DefinitelyTyped | 51.5k |
 | [dayjs](https://github.com/iamkun/dayjs) | Lightweight immutable date library with a Moment.js-like API for parsing and formatting dates. | iamkun | 48.6k |
 | [zx](https://github.com/google/zx) 🗄️ | Tool for writing scripts in JavaScript that run shell commands through child processes. | google | 45.9k |
-| [zod](https://github.com/colinhacks/zod) | TypeScript-first schema validation library with static type inference. | colinhacks | 44.7k |
+| [zod](https://github.com/colinhacks/zod) | TypeScript-first schema validation library with static type inference. | colinhacks | 44.8k |
 | [babel](https://github.com/babel/babel) | JavaScript compiler that converts next-generation syntax into code that runs in current environments. | babel | 44.1k |
 | [parcel](https://github.com/parcel-bundler/parcel) | Zero-configuration build tool for bundling web applications and their assets. | parcel-bundler | 44k |
 | [esbuild](https://github.com/evanw/esbuild) | A fast JavaScript and CSS bundler and minifier for the web. | evanw | 40.4k |
@@ -33,7 +33,7 @@
 | [commander.js](https://github.com/tj/commander.js) | Node.js library for building command-line interfaces. | tj | 28.5k |
 | [async](https://github.com/caolan/async) | Utility functions for asynchronous control flow and collections in Node.js and browsers. | caolan | 28.1k |
 | [eslint](https://github.com/eslint/eslint) | Pluggable static analysis tool that finds and reports problems in JavaScript code. | eslint | 27.8k |
-| [openapi-generator](https://github.com/OpenAPITools/openapi-generator) | Tool that generates API client SDKs, server stubs, and documentation from OpenAPI specifications. | OpenAPITools | 26.9k |
+| [openapi-generator](https://github.com/OpenAPITools/openapi-generator) | Tool that generates API client SDKs, server stubs, and documentation from OpenAPI specifications. | OpenAPITools | 27k |
 | [discord.js](https://github.com/discordjs/discord.js) | JavaScript library for building Discord bots and applications through the Discord API. | discordjs | 26.9k |
 | [nodemon](https://github.com/remy/nodemon) | Tool that watches Node.js project files and restarts the application automatically on changes. | remy | 26.7k |
 | [biome](https://github.com/biomejs/biome) | Toolchain for web projects with a formatter and linter, usable from the CLI and LSP. | biomejs | 26.6k |
@@ -197,8 +197,8 @@
 | [wretch](https://github.com/elbywan/wretch) | Small wrapper around fetch with a chainable syntax for making HTTP requests. | elbywan | 5.2k |
 | [memlab](https://github.com/meta/memlab) | Framework for finding JavaScript memory leaks and analyzing heap snapshots. | meta | 5.1k |
 | [async-storage](https://github.com/react-native-async-storage/async-storage) | Asynchronous, persistent key-value storage system for React Native apps. | react-native-async-storage | 5.1k |
-| [cssnano](https://github.com/cssnano/cssnano) | Modular CSS minifier built on the PostCSS ecosystem, used to optimise stylesheets for production. | cssnano | 5k |
 | [tsdoc](https://github.com/microsoft/tsdoc) | Doc comment standard and parser for TypeScript, defining syntax for documentation comments. | microsoft | 5k |
+| [cssnano](https://github.com/cssnano/cssnano) | Modular CSS minifier built on the PostCSS ecosystem, used to optimise stylesheets for production. | cssnano | 5k |
 | [babel-loader](https://github.com/babel/babel-loader) | Webpack loader that transpiles JavaScript files with Babel. | babel | 4.8k |
 | [htmlparser2](https://github.com/fb55/htmlparser2) | Fast and forgiving HTML and XML parser for JavaScript. | fb55 | 4.8k |
 | [mini-css-extract-plugin](https://github.com/webpack/mini-css-extract-plugin) 🗄️ | A lightweight webpack plugin that extracts CSS into separate files. | webpack | 4.7k |
@@ -231,7 +231,7 @@
 | [current-device](https://github.com/matthewhudson/current-device) | Library for writing conditional CSS and JavaScript based on device OS, orientation, and type. | matthewhudson | 3.9k |
 | [schemastore](https://github.com/SchemaStore/schemastore) | Collection of JSON schema files for validating and describing configuration and data files. | SchemaStore | 3.9k |
 | [corepack](https://github.com/nodejs/corepack) | Node.js tool that manages package manager versions such as npm, pnpm, and yarn for projects. | nodejs | 3.9k |
-| [tsrs](https://github.com/oxc-project/tsrs) | Rust port of the TypeScript 7 type checker. | oxc-project | 3.8k |
+| [tsrs](https://github.com/oxc-project/tsrs) | Rust port of the TypeScript 7 type checker. | oxc-project | 3.9k |
 | [umbrella](https://github.com/thi-ng/umbrella) | Mono-repository of TypeScript libraries for functional, data-driven development, including geometry and color. | thi-ng | 3.8k |
 | [react-docgen](https://github.com/reactjs/react-docgen) | CLI and library that extracts information from React component files to generate documentation. | reactjs | 3.8k |
 | [i18n-js](https://github.com/fnando/i18n-js) | Small library that provides I18n translations in JavaScript, with Rails support. | fnando | 3.8k |
@@ -315,8 +315,8 @@
 | [node-website-scraper](https://github.com/website-scraper/node-website-scraper) | Node.js tool for downloading a website to a local directory, including its CSS, images, and JS. | website-scraper | 1.8k |
 | [tslog](https://github.com/fullstack-build/tslog) | Universal logger for TypeScript and JavaScript with structured JSON output and error handling. | fullstack-build | 1.8k |
 | [rnx-kit](https://github.com/microsoft/rnx-kit) | Collection of modern tools for building and maintaining cross-platform React Native applications. | microsoft | 1.7k |
-| [slugify](https://github.com/simov/slugify) | Converts a string into a URL-friendly slug. | simov | 1.7k |
 | [react-native-svg-transformer](https://github.com/kristerkari/react-native-svg-transformer) | Transformer that lets React Native projects import SVG files the way web applications do. | kristerkari | 1.7k |
+| [slugify](https://github.com/simov/slugify) | Converts a string into a URL-friendly slug. | simov | 1.7k |
 | [gitbeaker](https://github.com/jdalrymple/gitbeaker) | Typed GitLab SDK for Node.js, browsers, Deno, and the command line. | jdalrymple | 1.7k |
 | [HumanizeDuration.js](https://github.com/EvanHahn/HumanizeDuration.js) | Converts millisecond durations into readable text, for example 361000 becomes 6 minutes, 1 second. | EvanHahn | 1.7k |
 | [yaml](https://github.com/eemeli/yaml) | Parser and serialiser for YAML in JavaScript, with tools for editing YAML documents. | eemeli | 1.7k |
@@ -370,8 +370,8 @@
 | [dotenv-expand](https://github.com/dotenvx/dotenv-expand) | Expands variables already in the environment for use within .env files. | dotenvx | 1.1k |
 | [public-ip](https://github.com/sindresorhus/public-ip) | Library that quickly retrieves the machine's public IP address from external services. | sindresorhus | 1.1k |
 | [manypkg](https://github.com/Thinkmill/manypkg) | Command-line tool for validating and managing packages in JavaScript monorepos. | Thinkmill | 1k |
-| [remark-lint](https://github.com/remarkjs/remark-lint) | Collection of remark plugins that lint Markdown files to check code style. | remarkjs | 1k |
 | [expo-server-sdk-node](https://github.com/expo/expo-server-sdk-node) | Node.js library for sending push notifications through the Expo push notification service. | expo | 1k |
+| [remark-lint](https://github.com/remarkjs/remark-lint) | Collection of remark plugins that lint Markdown files to check code style. | remarkjs | 1k |
 | [inngest-js](https://github.com/inngest/inngest-js) | TypeScript and JavaScript SDK for building reliable background workflows, queues, and scheduled jobs. | inngest | 1k |
 | [eslint-plugin-functional](https://github.com/eslint-functional/eslint-plugin-functional) | ESLint rules that disable mutation and enforce functional programming patterns in JavaScript and TypeScript. | eslint-functional | 1k |
 | [expo-monorepo-example](https://github.com/byCedric/expo-monorepo-example) | Monorepo starter with pnpm and Turborepo for cross-platform apps built with Expo and React Native. | byCedric | 995 |
@@ -379,7 +379,7 @@
 | [i18next-browser-languageDetector](https://github.com/i18next/i18next-browser-languageDetector) | Browser language detection plugin for i18next that determines the user's preferred language. | i18next | 973 |
 | [nx-examples](https://github.com/nrwl/nx-examples) | Example Nx monorepo workspace using Angular, React, Cypress, and Jest. | nrwl | 967 |
 | [stylelint-order](https://github.com/hudochenkov/stylelint-order) | Stylelint plugin pack with linting rules for ordering properties and related CSS constructs. | hudochenkov | 963 |
-| [node-tar](https://github.com/isaacs/node-tar) | Node.js implementation of the tar archive format for creating and extracting tar files. | isaacs | 941 |
+| [node-tar](https://github.com/isaacs/node-tar) | Node.js implementation of the tar archive format for creating and extracting tar files. | isaacs | 942 |
 | [pkg](https://github.com/yao-pkg/pkg) | Tool that packages a Node.js project into a single executable file. | yao-pkg | 938 |
 | [bundlejs](https://github.com/okikio/bundlejs) | Browser-based tool that bundles and minifies JavaScript projects and shows gzip and brotli bundle sizes. | okikio | 918 |
 | [link-preview-js](https://github.com/OP-Engineering/link-preview-js) | Extracts link metadata like title, description and images via OpenGraph, in browsers and Node.js. | OP-Engineering | 914 |
@@ -393,7 +393,7 @@
 | [debounce](https://github.com/sindresorhus/debounce) | Delays function calls until a set time has elapsed since the last invocation. | sindresorhus | 851 |
 | [yauzl](https://github.com/thejoshwolfe/yauzl) | Unzip library for Node.js that reads zip files with random access. | thejoshwolfe | 836 |
 | [postcss-normalize](https://github.com/csstools/postcss-normalize) | PostCSS plugin that includes only the parts of normalize.css or sanitize.css that a browserslist needs. | csstools | 832 |
-| [eslint-import-resolver-typescript](https://github.com/import-js/eslint-import-resolver-typescript) | Resolver that adds TypeScript support to eslint-plugin-import and eslint-plugin-import-x. | import-js | 831 |
+| [eslint-import-resolver-typescript](https://github.com/import-js/eslint-import-resolver-typescript) | Resolver that adds TypeScript support to eslint-plugin-import and eslint-plugin-import-x. | import-js | 830 |
 | [beachball](https://github.com/microsoft/beachball) | Semantic version bumper for multi-package repos, using git history and registry publishing. | microsoft | 814 |
 | [npmgraph](https://github.com/npmgraph/npmgraph) | Tool for exploring npm modules and their dependencies. | npmgraph | 808 |
 | [react-native-version-check](https://github.com/kimxogus/react-native-version-check) | Version checker for React Native applications that determines whether an app update is available. | kimxogus | 803 |
@@ -412,9 +412,9 @@
 | [tumblr.js](https://github.com/tumblr/tumblr.js) | JavaScript client library for the Tumblr API. | tumblr | 664 |
 | [only-allow](https://github.com/pnpm/only-allow) 🗄️ | Tool that enforces use of a specific package manager for a project. | pnpm | 659 |
 | [find-up](https://github.com/sindresorhus/find-up) | Finds a file or directory by walking up through parent directories. | sindresorhus | 647 |
-| [flags](https://github.com/vercel/flags) | Vercel's SDK for defining and evaluating feature flags in applications. | vercel | 634 |
+| [flags](https://github.com/vercel/flags) | Vercel's SDK for defining and evaluating feature flags in applications. | vercel | 635 |
+| [discord-api-types](https://github.com/discordjs/discord-api-types) | TypeScript typings for the Discord API, versioned to match each API version. | discordjs | 631 |
 | [globals](https://github.com/sindresorhus/globals) | Lists of global identifiers available in different JavaScript environments. | sindresorhus | 631 |
-| [discord-api-types](https://github.com/discordjs/discord-api-types) | TypeScript typings for the Discord API, versioned to match each API version. | discordjs | 630 |
 | [sdk](https://github.com/microlinkhq/sdk) 🗄️ | SDK for turning any URL into an embeddable link preview card. | microlinkhq | 625 |
 | [eslint-plugin-check-file](https://github.com/dukeluo/eslint-plugin-check-file) | ESLint plugin that enforces consistent naming patterns for filenames and folders using glob matching. | dukeluo | 616 |
 | [serialize-error](https://github.com/sindresorhus/serialize-error) | Serializes and deserializes Error objects into plain objects. | sindresorhus | 608 |

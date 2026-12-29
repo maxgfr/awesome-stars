@@ -25,7 +25,7 @@
 | [triton](https://github.com/triton-lang/triton) | Development repository for the Triton language and compiler. | triton-lang | 20.8k |
 | [pyscript](https://github.com/pyscript/pyscript) | Open source platform for running Python in the browser via WebAssembly, with HTML integration. | pyscript | 18.7k |
 | [tinygo](https://github.com/tinygo-org/tinygo) | Go compiler for microcontrollers, WebAssembly, and command-line tools, based on LLVM. | tinygo-org | 18.3k |
-| [nix](https://github.com/NixOS/nix) | Purely functional package manager for declarative, reproducible software installation and configuration. | NixOS | 18.2k |
+| [nix](https://github.com/NixOS/nix) | Purely functional package manager for declarative, reproducible software installation and configuration. | NixOS | 18.3k |
 | [assemblyscript](https://github.com/AssemblyScript/assemblyscript) | TypeScript-like language that compiles to WebAssembly, with a compiler and standard library. | AssemblyScript | 18.1k |
 | [pyo3](https://github.com/PyO3/pyo3) | Rust bindings for the Python interpreter, enabling Rust code to call and be called from Python. | PyO3 | 16.5k |
 | [pyright](https://github.com/microsoft/pyright) | Static type checker for Python. | microsoft | 15.8k |
@@ -41,7 +41,7 @@
 | [brython](https://github.com/brython-dev/brython) | Implementation of Python 3 that runs in the browser, allowing Python scripts to execute client-side. | brython-dev | 6.6k |
 | [mquickjs](https://github.com/bellard/mquickjs) | Public repository of the Micro QuickJS JavaScript engine. | bellard | 6.3k |
 | [uniffi-rs](https://github.com/mozilla/uniffi-rs) | Generator that produces foreign-language bindings for Rust crates across multiple languages. | mozilla | 5.3k |
-| [verus](https://github.com/verus-lang/verus) | Verification system for Rust that lets developers prove correctness of low-level systems code. | verus-lang | 4.5k |
+| [verus](https://github.com/verus-lang/verus) | Verification system for Rust that lets developers prove correctness of low-level systems code. | verus-lang | 4.6k |
 | [dhall-lang](https://github.com/dhall-lang/dhall-lang) | Specification and documentation for Dhall, a language for maintainable configuration files. | dhall-lang | 4.5k |
 | [isolated-vm](https://github.com/laverdet/isolated-vm) | Node.js library for running secure, isolated JavaScript environments with V8 isolates. | laverdet | 3k |
 | [numbat](https://github.com/sharkdp/numbat) | Statically typed language for scientific computation with first-class physical dimensions and units. | sharkdp | 2.9k |

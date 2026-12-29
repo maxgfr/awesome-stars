@@ -6,7 +6,7 @@
 - [latent-spaces/brag](https://github.com/latent-spaces/brag) (2) — Generates a short, shareable launch video for a project with a single command.
 - [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) (2) — Creates cinematic launch films and motion design from code, directed by a coding agent.
 - [feitangyuan/onetake](https://github.com/feitangyuan/onetake) (1) — Agent skill for launch films in one continuous shot, with continuity checked by an oracle.
-- [digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) (17) — Lets coding agents script, voiceover, score and render videos using low-cost open-source models.
+- [digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) (18) — Lets coding agents script, voiceover, score and render videos using low-cost open-source models.
 - [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) (18) — Curated collection of over 100 open-source AI agent and RAG applications using LLMs.
 - [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) (864) — Curated list of Claude Skills, resources, and tools for customizing Claude AI workflows.
 - [nucliweb/webperf-snippets](https://github.com/nucliweb/webperf-snippets) (12) — Tested JavaScript snippets for measuring and debugging web performance in DevTools or via AI agents.
@@ -35,7 +35,7 @@
 - [bytedance/deer-flow](https://github.com/bytedance/deer-flow) (27) — Open-source agent harness for long multi-step research, coding, and creation tasks.
 - [lobehub/lobehub](https://github.com/lobehub/lobehub) (57) — Platform for adding AI agents to team chats that run tasks autonomously.
 - [Nutlope/hallmark](https://github.com/Nutlope/hallmark) (1) — Design skill for Claude Code, Cursor, and Codex that avoids generic AI-style visual output.
-- [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) (57) — Agent orchestration toolkit for Claude and other AI models, with keyword-triggered workflows.
+- [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) (58) — Agent orchestration toolkit for Claude and other AI models, with keyword-triggered workflows.
 - [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) (53) — Agent skills for marketing tasks, including CRO, copywriting, SEO, analytics, and growth engineering, for Claude Code.
 - [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) (1) — Agent skill that makes coding agent output ADHD-friendly by keeping answers from being buried.
 - [alibaba/open-code-review](https://github.com/alibaba/open-code-review) (2) — Code review tool pairing deterministic pipelines with an LLM agent for precise line-level comments.
@@ -47,7 +47,7 @@
 - [mksglu/context-mode](https://github.com/mksglu/context-mode) (10) — Local plugin that keeps tool output out of coding agent context using a SQLite FTS5 search sandbox.
 - [langfuse/langfuse](https://github.com/langfuse/langfuse) (34) — Open source platform for LLM engineering, providing an AI gateway, observability, and evaluation.
 - [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) (9) — Vercel's official collection of skills for AI coding agents.
-- [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) (927) — Open-source registry and CLI for installing Claude Code agents, commands, skills, hooks and MCPs.
+- [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) (928) — Open-source registry and CLI for installing Claude Code agents, commands, skills, hooks and MCPs.
 - [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) (2) — Code-made film style prompts for Claude Code, each with a demo film built entirely in code.
 - [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) (1) — Agent skill that generates interactive isometric SVG illustrations of machines and systems.
 - [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) (407) — Library of 400+ skills, agents, and plugins for Claude Code, Codex, Gemini CLI, and Cursor.
@@ -83,11 +83,11 @@
 - [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) (2) — A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
 - [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) (1) — The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.
 - [blader/humanizer](https://github.com/blader/humanizer) (1) — Agent skill that removes signs of AI-generated writing from text.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (4311+) — 4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (4320+) — 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) (48) — Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.
 - [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) (2) — Open-source resume builder focused on privacy, with customizable templates and AI features.
-- [wshobson/agents](https://github.com/wshobson/agents) (186) — Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
 - [volcengine/OpenViking](https://github.com/volcengine/OpenViking) (33) — Context database for AI agents that unifies agent memory, knowledge retrieval and skills.
+- [wshobson/agents](https://github.com/wshobson/agents) (186) — Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
 - [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) (88) — A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
 - [heydamir/unslop](https://github.com/heydamir/unslop) (1) — A Claude skill that turns vibecoded, AI-looking UI into a designed interface
 - [every-app/open-seo](https://github.com/every-app/open-seo) (30) — Open-source alternative to Semrush and Ahrefs for keyword research and backlink analysis.
