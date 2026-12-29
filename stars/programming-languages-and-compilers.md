@@ -32,11 +32,10 @@
 | [pyodide](https://github.com/pyodide/pyodide) | Python distribution for the browser and Node.js, compiled to WebAssembly. | pyodide | 15k |
 | [quicktype](https://github.com/glideapps/quicktype) | Tool that generates typed models and converters from JSON, JSON Schema, and GraphQL for many languages. | glideapps | 13.9k |
 | [gopherjs](https://github.com/gopherjs/gopherjs) | Compiler that translates Go code to JavaScript so Go programs can run in a browser. | gopherjs | 13.2k |
-| [hermes](https://github.com/meta/hermes) | JavaScript engine optimized for running React Native applications. | meta | 11.5k |
 | [acorn](https://github.com/acornjs/acorn) | Small, fast JavaScript parser that produces ESTree-compatible abstract syntax trees. | acornjs | 11.5k |
-| [gcc](https://github.com/gcc-mirror/gcc) |  | gcc-mirror | 11.4k |
+| [gcc](https://github.com/gcc-mirror/gcc) |  | gcc-mirror | 11.5k |
 | [sdk](https://github.com/dart-lang/sdk) | Software development kit for the Dart language, including the VM, compilers, and core libraries. | dart-lang | 11.4k |
-| [lean4](https://github.com/leanprover/lean4) | Programming language and interactive theorem prover for writing verified mathematics and software. | leanprover | 11.2k |
+| [lean4](https://github.com/leanprover/lean4) | Programming language and interactive theorem prover for writing verified mathematics and software. | leanprover | 11.3k |
 | [rustup](https://github.com/rust-lang/rustup) | Installer and version manager for the Rust toolchain, including compilers, tools, and targets. | rust-lang | 7.2k |
 | [scriptc](https://github.com/vercel-labs/scriptc) | Compiler that translates TypeScript to native code. | vercel-labs | 6.9k |
 | [brython](https://github.com/brython-dev/brython) | Implementation of Python 3 that runs in the browser, allowing Python scripts to execute client-side. | brython-dev | 6.6k |

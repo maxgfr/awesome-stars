@@ -7,26 +7,26 @@
 | [node](https://github.com/nodejs/node) | JavaScript runtime built on V8 for running server-side and command-line JavaScript applications. | nodejs | 123k |
 | [fastapi](https://github.com/fastapi/fastapi) | Python web framework for building high-performance APIs with automatic JSON Schema validation. | fastapi | 106k |
 | [gin](https://github.com/gin-gonic/gin) | High-performance HTTP web framework for Go, with a Martini-like API and router middleware. | gin-gonic | 89.9k |
-| [laravel](https://github.com/laravel/laravel) | PHP web application framework with expressive syntax for building modern web applications. | laravel | 85.7k |
-| [caddy](https://github.com/caddyserver/caddy) | Extensible HTTP/1, HTTP/2 and HTTP/3 web server written in Go with automatic HTTPS. | caddyserver | 80.5k |
+| [laravel](https://github.com/laravel/laravel) | PHP web application framework with expressive syntax for building modern web applications. | laravel | 85.8k |
+| [caddy](https://github.com/caddyserver/caddy) | Extensible HTTP/1, HTTP/2 and HTTP/3 web server written in Go with automatic HTTPS. | caddyserver | 80.6k |
 | [nest](https://github.com/nestjs/nest) | TypeScript framework for building scalable server-side applications on Node.js. | nestjs | 77.5k |
-| [json-server](https://github.com/typicode/json-server) | Tool that creates a fake REST API from a JSON file, for use in frontend development and mocking. | typicode | 75.7k |
+| [json-server](https://github.com/typicode/json-server) | Tool that creates a fake REST API from a JSON file, for use in frontend development and mocking. | typicode | 75.8k |
 | [flask](https://github.com/pallets/flask) | Lightweight Python web framework built on Werkzeug and Jinja for building web applications. | pallets | 73.8k |
 | [strapi](https://github.com/strapi/strapi) | Open-source headless CMS built with JavaScript and TypeScript for creating customizable content APIs. | strapi | 73.7k |
-| [express](https://github.com/expressjs/express) | Minimal, unopinionated web framework for Node.js for building servers and APIs. | expressjs | 69.9k |
+| [express](https://github.com/expressjs/express) | Minimal, unopinionated web framework for Node.js for building servers and APIs. | expressjs | 70k |
 | [socket.io](https://github.com/socketio/socket.io) | Library for bidirectional, low-latency real-time communication between clients and servers across platforms. | socketio | 63.3k |
 | [pocketbase](https://github.com/pocketbase/pocketbase) 🗄️ | Open-source realtime backend delivered as a single file, providing a database, authentication, and APIs. | pocketbase | 61.6k |
 | [appwrite](https://github.com/appwrite/appwrite) | Self-hostable backend platform providing auth, databases, storage, functions, messaging, and realtime APIs. | appwrite | 59.5k |
-| [requests](https://github.com/psf/requests) | Python HTTP library for sending requests with a simple, human-friendly API. | psf | 55k |
+| [requests](https://github.com/psf/requests) | Python HTTP library for sending requests with a simple, human-friendly API. | psf | 55.1k |
 | [mastodon](https://github.com/mastodon/mastodon) | Self-hosted, federated microblogging server that interoperates with the fediverse via ActivityPub. | mastodon | 51k |
 | [payload](https://github.com/payloadcms/payload) | Open-source Next.js framework with a TypeScript backend and admin panel, usable as a headless CMS. | payloadcms | 46.4k |
 | [grpc](https://github.com/grpc/grpc) | C++ implementation of gRPC, a high-performance remote procedure call framework with multi-language bindings. | grpc | 45.6k |
 | [kong](https://github.com/Kong/kong) | An API and AI gateway for managing, securing, and routing API and AI traffic. | Kong | 44.6k |
 | [fiber](https://github.com/gofiber/fiber) | Web framework for Go with an Express-like API, built on fasthttp for high performance. | gofiber | 41.2k |
 | [trpc](https://github.com/trpc/trpc) | End-to-end typesafe API library for TypeScript, commonly used with Next.js and React. | trpc | 41.1k |
-| [novu](https://github.com/novuhq/novu) | Open-source communication infrastructure for notifications across email, in-app inbox and other channels. | novuhq | 40.5k |
-| [directus](https://github.com/directus/directus) | Open-source backend that turns a database into a headless CMS with instant REST and GraphQL APIs. | directus | 39.6k |
-| [medusa](https://github.com/medusajs/medusa) | Commerce platform for developers and AI agents, built as a flexible framework. | medusajs | 37.9k |
+| [novu](https://github.com/novuhq/novu) | Open-source communication infrastructure for notifications across email, in-app inbox and other channels. | novuhq | 40.6k |
+| [directus](https://github.com/directus/directus) | Open-source backend that turns a database into a headless CMS with instant REST and GraphQL APIs. | directus | 39.7k |
+| [medusa](https://github.com/medusajs/medusa) | Commerce platform for developers and AI agents, built as a flexible framework. | medusajs | 38k |
 | [fastify](https://github.com/fastify/fastify) | Fast, low-overhead web framework for Node.js for building HTTP APIs and servers. | fastify | 37.6k |
 | [ntfy](https://github.com/binwiederhier/ntfy) | Service for sending push notifications to phones or desktops via simple HTTP PUT or POST requests. | binwiederhier | 36.4k |
 | [framework](https://github.com/laravel/framework) | PHP web framework with an expressive, elegant syntax for building web applications. | laravel | 35.4k |
@@ -35,9 +35,9 @@
 | [hono](https://github.com/honojs/hono) | Web framework built on Web Standards for running on Cloudflare Workers, Deno, Bun, and AWS Lambda. | honojs | 33.7k |
 | [remix](https://github.com/remix-run/remix) | Full-stack web framework built on standard web APIs. | remix-run | 33.5k |
 | [symfony](https://github.com/symfony/symfony) | Full-stack PHP framework and set of reusable components for building web applications and APIs. | symfony | 31.5k |
-| [better-auth](https://github.com/better-auth/better-auth) | Comprehensive authentication framework for TypeScript with OAuth, OIDC, and SSO support. | better-auth | 31.2k |
-| [celery](https://github.com/celery/celery) | Distributed Python task queue for running asynchronous and scheduled jobs across worker processes. | celery | 29.4k |
-| [pingora](https://github.com/cloudflare/pingora) | Rust library for building fast, reliable, and evolvable network services. | cloudflare | 28.5k |
+| [better-auth](https://github.com/better-auth/better-auth) | Comprehensive authentication framework for TypeScript with OAuth, OIDC, and SSO support. | better-auth | 31.3k |
+| [celery](https://github.com/celery/celery) | Distributed Python task queue for running asynchronous and scheduled jobs across worker processes. | celery | 29.5k |
+| [pingora](https://github.com/cloudflare/pingora) | Rust library for building fast, reliable, and evolvable network services. | cloudflare | 28.6k |
 | [next-auth](https://github.com/nextauthjs/next-auth) | Authentication library for Next.js and the web, supporting sessions, JWT, and CSRF protection. | nextauthjs | 28.4k |
 | [axum](https://github.com/tokio-rs/axum) | Ergonomic and modular HTTP routing and request-handling library for Rust. | tokio-rs | 28.4k |
 | [Rocket](https://github.com/rwf2/Rocket) | Web framework for Rust that emphasizes type safety, ease of use, and performance. | rwf2 | 25.9k |
@@ -133,14 +133,14 @@
 | [liveblocks](https://github.com/liveblocks/liveblocks) | Realtime infrastructure for building multiplayer apps, collaboration features, and AI agents. | liveblocks | 4.8k |
 | [drupal](https://github.com/drupal/drupal) | Mirror of the Drupal core repository; pull requests are not accepted on GitHub. | drupal | 4.3k |
 | [iron-session](https://github.com/vvo/iron-session) | Secure, stateless, cookie-based session library for Next.js and other JavaScript frameworks. | vvo | 4.2k |
+| [rust](https://github.com/laravel/rust) 🆕 | Full-stack web framework written in Rust for building ambitious web applications. | laravel | 4k |
 | [examples](https://github.com/actix/examples) | Collection of example projects showing how to use the Actix Web ecosystem in Rust. | actix | 4k |
-| [rust](https://github.com/laravel/rust) 🆕 | Full-stack web framework written in Rust for building ambitious web applications. | laravel | 3.9k |
 | [amqplib](https://github.com/amqp-node/amqplib) | AMQP 0-9-1 client library for Node.js, used to work with RabbitMQ message brokers. | amqp-node | 3.8k |
 | [bknd](https://github.com/bknd-io/bknd) | Lightweight backend-as-a-service alternative to Firebase and Supabase that runs on many platforms. | bknd-io | 3.8k |
 | [fast-json-stringify](https://github.com/fastify/fast-json-stringify) | Fast JSON serializer that generates stringify functions from a JSON Schema to shape output. | fastify | 3.7k |
 | [node-rate-limiter-flexible](https://github.com/animir/node-rate-limiter-flexible) | Atomic and non-atomic counters and rate limiting tools for limiting resource access at scale. | animir | 3.6k |
-| [deepkit](https://github.com/marcj/deepkit) | Modular TypeScript framework with dependency injection, aimed at high-performance enterprise applications. | marcj | 3.6k |
 | [bull-board](https://github.com/felixmosh/bull-board) | Web UI for inspecting and managing background job queues built with BullMQ and Redis. | felixmosh | 3.6k |
+| [deepkit](https://github.com/marcj/deepkit) | Modular TypeScript framework with dependency injection, aimed at high-performance enterprise applications. | marcj | 3.6k |
 | [graphql-mesh](https://github.com/ardatan/graphql-mesh) | Framework that builds a unified GraphQL gateway over REST, OpenAPI, SOAP, gRPC and other APIs. | ardatan | 3.5k |
 | [passport](https://github.com/laravel/passport) | OAuth2 server implementation for Laravel applications. | laravel | 3.4k |
 | [CRUD](https://github.com/Laravel-Backpack/CRUD) | Framework for quickly building custom admin panels on Laravel. | Laravel-Backpack | 3.4k |
@@ -159,7 +159,6 @@
 | [pothos](https://github.com/hayes/pothos) | Code-first library for building strongly typed GraphQL schemas in TypeScript. | hayes | 2.6k |
 | [workflow](https://github.com/vercel/workflow) | TypeScript SDK for building durable, observable apps and AI agents with workflow orchestration. | vercel | 2.6k |
 | [django-react-boilerplate](https://github.com/vintasoftware/django-react-boilerplate) | Project boilerplate combining Django 5, React, Tailwind 4, Webpack, and Celery for web applications. | vintasoftware | 2.3k |
-| [emailengine](https://github.com/postalsys/emailengine) | Headless email client that exposes email accounts through an API. | postalsys | 2.3k |
 | [typescript-starter](https://github.com/nestjs/typescript-starter) | TypeScript starter project template for the Nest framework. | nestjs | 2.2k |
 | [wildduck](https://github.com/zone-eu/wildduck) | Opinionated email server providing IMAP, POP3 and LMTP services backed by MongoDB. | zone-eu | 2.1k |
 | [cookie-parser](https://github.com/expressjs/cookie-parser) | Express middleware for parsing HTTP request cookies into req.cookies. | expressjs | 2k |

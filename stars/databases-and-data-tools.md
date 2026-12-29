@@ -10,7 +10,7 @@
 | [superset](https://github.com/apache/superset) | Data visualization and exploration platform for business intelligence and analytics dashboards. | apache | 76.2k |
 | [nocodb](https://github.com/nocodb/nocodb) | Self-hostable alternative to Airtable that turns databases into spreadsheets with automatic REST APIs. | nocodb | 65.9k |
 | [pathway](https://github.com/pathwaycom/pathway) | Python framework for ETL, stream processing, real-time analytics, LLM pipelines, and RAG. | pathwaycom | 61.8k |
-| [meilisearch](https://github.com/meilisearch/meilisearch) | Fast search engine API offering AI-powered hybrid search for websites and applications. | meilisearch | 60.3k |
+| [meilisearch](https://github.com/meilisearch/meilisearch) | Fast search engine API offering AI-powered hybrid search for websites and applications. | meilisearch | 60.4k |
 | [etcd](https://github.com/etcd-io/etcd) | Distributed, reliable key-value store for the critical data of distributed systems. | etcd-io | 52.9k |
 | [dbeaver](https://github.com/dbeaver/dbeaver) | Free universal database tool and SQL client with ER diagrams and support for many databases. | dbeaver | 52.8k |
 | [ClickHouse](https://github.com/ClickHouse/ClickHouse) | Column-oriented real-time analytics database management system for large-scale data processing. | ClickHouse | 51.8k |
@@ -18,16 +18,16 @@
 | [pandas](https://github.com/pandas-dev/pandas) | Python library for data analysis and manipulation with labeled data structures like DataFrames. | pandas-dev | 51k |
 | [airflow](https://github.com/apache/airflow) | Platform for programmatically authoring, scheduling, and monitoring data workflows as DAGs. | apache | 48.1k |
 | [orm](https://github.com/prisma/orm) | TypeScript ORM for querying databases with type-safe, human-readable queries instead of raw SQL. | prisma | 47.8k |
-| [streamlit](https://github.com/streamlit/streamlit) | Python framework for building data apps and dashboards for data analysis and business intelligence. | streamlit | 47k |
+| [streamlit](https://github.com/streamlit/streamlit) | Python framework for building data apps and dashboards for data analysis and business intelligence. | streamlit | 47.1k |
 | [milvus](https://github.com/milvus-io/milvus) | Cloud-native vector database for scalable approximate nearest neighbor search over embeddings. | milvus-io | 47k |
 | [spark](https://github.com/apache/spark) | Unified analytics engine for large-scale data processing with Java, Scala, Python, and R APIs. | apache | 44.9k |
-| [duckdb](https://github.com/duckdb/duckdb) | Embedded analytical SQL database system for fast OLAP queries within a single process. | duckdb | 44.5k |
+| [duckdb](https://github.com/duckdb/duckdb) | Embedded analytical SQL database system for fast OLAP queries within a single process. | duckdb | 44.6k |
 | [umami](https://github.com/umami-software/umami) | Self-hostable, privacy-focused web analytics platform that tracks traffic without cookies. | umami-software | 41.1k |
 | [polars](https://github.com/pola-rs/polars) | Fast DataFrame query engine written in Rust, with lazy and out-of-core processing. | pola-rs | 40.9k |
 | [tidb](https://github.com/pingcap/tidb) | Distributed SQL database offering ACID transactions, analytics, and vector search for AI workloads. | pingcap | 40.9k |
 | [drawdb](https://github.com/drawdb-io/drawdb) | Online database diagram editor that generates SQL from designed schemas. | drawdb-io | 40.5k |
 | [leveldb](https://github.com/google/leveldb) | Fast C++ key-value storage library providing an ordered mapping from string keys to values. | google | 39.6k |
-| [rustfs](https://github.com/rustfs/rustfs) | S3-compatible, high-performance object storage that supports migration from MinIO and Ceph. | rustfs | 37.6k |
+| [rustfs](https://github.com/rustfs/rustfs) | S3-compatible, high-performance object storage that supports migration from MinIO and Ceph. | rustfs | 37.7k |
 | [seaweedfs](https://github.com/seaweedfs/seaweedfs) | A distributed storage system for object storage, file systems, and billions of files. | seaweedfs | 36.8k |
 | [drizzle-orm](https://github.com/drizzle-team/drizzle-orm) | TypeScript ORM for MySQL and PostgreSQL databases, usable from Node.js and Bun. | drizzle-team | 36.8k |
 | [typeorm](https://github.com/typeorm/typeorm) | ORM for TypeScript and JavaScript on Node.js, supporting many SQL databases. | typeorm | 36.7k |
@@ -38,7 +38,7 @@
 | [graphql-engine](https://github.com/hasura/graphql-engine) | Realtime GraphQL API engine for databases with access control and webhooks on database events. | hasura | 32.1k |
 | [dragonfly](https://github.com/dragonflydb/dragonfly) | In-memory data store compatible with Redis and Memcached APIs, used as a cache and database. | dragonflydb | 32.1k |
 | [influxdb](https://github.com/influxdata/influxdb) | Time series database for storing and querying metrics, events, and real-time analytics data. | influxdata | 31.9k |
-| [analytics](https://github.com/plausible/analytics) | Self-hostable, privacy-focused web analytics platform and cookie-free alternative to Google Analytics. | plausible | 30.2k |
+| [analytics](https://github.com/plausible/analytics) | Self-hostable, privacy-focused web analytics platform and cookie-free alternative to Google Analytics. | plausible | 30.3k |
 | [chroma](https://github.com/chroma-core/chroma) | Search infrastructure for AI applications and agents. | chroma-core | 30k |
 | [redash](https://github.com/getredash/redash) | Platform for connecting to many data sources to query, visualize, dashboard, and share data. | getredash | 28.9k |
 | [mongo](https://github.com/mongodb/mongo) | Source code of the MongoDB document database server. | mongodb | 28.9k |
@@ -138,7 +138,7 @@
 | [dejavu](https://github.com/appbaseio/dejavu) | Web UI for browsing, importing, and editing data in Elasticsearch and OpenSearch. | appbaseio | 8.5k |
 | [dasel](https://github.com/TomWright/dasel) | Command-line tool for querying and modifying JSON, YAML, TOML, XML, CSV, and other formats. | TomWright | 8.2k |
 | [asyncpg](https://github.com/MagicStack/asyncpg) | Fast PostgreSQL client library for Python built on asyncio. | MagicStack | 8.1k |
-| [steampipe](https://github.com/turbot/steampipe) | Tool for querying cloud and other services with SQL, using live queries and no database required. | turbot | 8k |
+| [steampipe](https://github.com/turbot/steampipe) | Tool for querying cloud and other services with SQL, using live queries and no database required. | turbot | 8.1k |
 | [adminer](https://github.com/vrana/adminer) | Single-file PHP web tool for managing MySQL, MariaDB, PostgreSQL, SQLite, MS SQL and Oracle databases. | vrana | 8k |
 | [elasticsearch-dump](https://github.com/elasticsearch-dump/elasticsearch-dump) | Import and export tools for moving Elasticsearch and OpenSearch data for backup and migration. | elasticsearch-dump | 7.9k |
 | [dbmate](https://github.com/amacneil/dbmate) | Lightweight, framework-agnostic database migration tool. | amacneil | 7.6k |
@@ -171,7 +171,7 @@
 | [USearch](https://github.com/unum-cloud/USearch) | Vector search engine with approximate nearest neighbor search, clustering and fuzzy matching. | unum-cloud | 4.4k |
 | [kinto](https://github.com/Kinto/kinto) | Generic JSON document store with an HTTP API, sharing and synchronisation capabilities. | Kinto | 4.4k |
 | [node-csv](https://github.com/adaltas/node-csv) | Full-featured CSV parser for Node.js with a simple API, tested on large datasets. | adaltas | 4.3k |
-| [pg-boss](https://github.com/timgit/pg-boss) | Job queue for Node.js that stores and processes jobs in PostgreSQL. | timgit | 4.2k |
+| [pg-boss](https://github.com/timgit/pg-boss) | Job queue for Node.js that stores and processes jobs in PostgreSQL. | timgit | 4.3k |
 | [pgadmin4](https://github.com/pgadmin-org/pgadmin4) | Open source administration and development platform for PostgreSQL databases. | pgadmin-org | 4k |
 | [qsv](https://github.com/dathere/qsv) | Fast Rust toolkit for wrangling and analyzing CSV data, with AI-assisted features. | dathere | 3.9k |
 | [camelot](https://github.com/camelot-dev/camelot) | Python library for extracting tables from PDF documents into structured data. | camelot-dev | 3.9k |
@@ -219,13 +219,13 @@
 | [openfoodfacts-server](https://github.com/openfoodfacts/openfoodfacts-server) | Server, API, and web interface for the Open Food Facts food product database. | openfoodfacts | 1.2k |
 | [json-joy](https://github.com/streamich/json-joy) | Library implementing real-time collaborative editing algorithms and a JSON CRDT for JSON data. | streamich | 1.1k |
 | [mongo-tools](https://github.com/mongodb/mongo-tools) |  | mongodb | 1.1k |
-| [node-sql-parser](https://github.com/taozhi8833998/node-sql-parser) | Parser that turns SQL statements into an abstract syntax tree and converts them back to SQL. | taozhi8833998 | 1k |
 | [dukascopy-node](https://github.com/Leo4815162342/dukascopy-node) | CLI and Node.js tool for downloading historical and real-time tick price data from Dukascopy. | Leo4815162342 | 1k |
+| [node-sql-parser](https://github.com/taozhi8833998/node-sql-parser) | Parser that turns SQL statements into an abstract syntax tree and converts them back to SQL. | taozhi8833998 | 1k |
 | [prisma-editor](https://github.com/mohammed-bahumaish/prisma-editor) | Tool for visualizing and editing Prisma schemas, with ER diagrams for several databases. | mohammed-bahumaish | 1k |
 | [prismaliser](https://github.com/Ovyerus/prismaliser) | Tool that visualizes a Prisma schema as an interactive graph. | Ovyerus | 996 |
 | [meilisearch-js](https://github.com/meilisearch/meilisearch-js) | Official JavaScript and TypeScript client library for the Meilisearch search engine API. | meilisearch | 873 |
 | [node-influx](https://github.com/node-influx/node-influx) | Client library for using InfluxDB from Node.js and browser JavaScript applications. | node-influx | 863 |
-| [defeatbeta-api](https://github.com/defeat-beta/defeatbeta-api) | Open-source market data API for financial data, including earnings call transcripts. | defeat-beta | 832 |
+| [defeatbeta-api](https://github.com/defeat-beta/defeatbeta-api) | Open-source market data API for financial data, including earnings call transcripts. | defeat-beta | 833 |
 | [npm-pdfreader](https://github.com/adrienjoly/npm-pdfreader) | JavaScript library that parses text and tables from PDF files. | adrienjoly | 703 |
 | [couchdb-nano](https://github.com/apache/couchdb-nano) | Official Apache CouchDB library for Node.js applications. | apache | 693 |
 | [duck-ui](https://github.com/caioricciuti/duck-ui) | Browser-based DuckDB workbench with a SQL editor, notebooks, charts, and an AI assistant. | caioricciuti | 672 |

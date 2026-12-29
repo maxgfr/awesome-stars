@@ -36,36 +36,36 @@
 - `2026-12-15` [ExistentialAudio/BlackHole](https://github.com/ExistentialAudio/BlackHole) — BlackHole is a modern macOS audio loopback driver that allows applications to pass audio to other applications with zero additional latency.
 - `2026-12-15` [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — Autonomous Hacking Agent for Red Team
 - `2026-12-15` [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
-- `2026-12-15` [marsidev/react-turnstile](https://github.com/marsidev/react-turnstile) — Cloudflare Turnstile integration for React.
+- `2026-12-15` [marsidev/react-turnstile](https://github.com/marsidev/react-turnstile) — Zero-dependency Cloudflare Turnstile component for React 17/18/19, Next.js, TanStack Start, and SSR frameworks.
 - `2026-12-14` [heydamir/unslop](https://github.com/heydamir/unslop) — A Claude skill that turns vibecoded, AI-looking UI into a designed interface
 - `2026-12-11` [builtbybel/Flyoobe](https://github.com/builtbybel/Flyoobe) — Flyoobe is the Control Panel for setting up Windows
 - `2026-12-08` [microsoft/FreeHand](https://github.com/microsoft/FreeHand) — The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.
 
 ## 📊 Stats
 
-**4631** repositories · **79** languages · **59** archived · starred since 2017-02-02
+**4630** repositories · **79** languages · **59** archived · starred since 2017-02-02
 
 ```mermaid
 pie showData title Top languages
-    "TypeScript" : 1518
-    "JavaScript" : 701
-    "Python" : 601
+    "TypeScript" : 1519
+    "JavaScript" : 700
+    "Python" : 600
     "Go" : 374
-    "Rust" : 351
-    "C++" : 156
+    "Rust" : 352
+    "C++" : 157
     "C" : 105
-    "Java" : 97
+    "Java" : 96
     "Shell" : 91
     "Swift" : 75
-    "Other languages" : 443
-    "No language" : 119
+    "Other languages" : 441
+    "No language" : 120
 ```
 
 ```mermaid
 xychart-beta
     title "Stars per year"
     x-axis [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
-    bar [56, 117, 96, 456, 923, 779, 600, 415, 399, 790]
+    bar [56, 117, 96, 456, 923, 779, 600, 415, 399, 789]
 ```
 
 ## Contents
@@ -73,26 +73,26 @@ xychart-beta
 - [AI and Machine Learning (212)](stars/ai-and-machine-learning.md)
 - [Audio and Video Processing (112)](stars/audio-and-video-processing.md)
 - [Awesome Lists and Learning Resources (145)](stars/awesome-lists-and-learning-resources.md)
-- [Backend Frameworks and Servers (206)](stars/backend-frameworks-and-servers.md)
-- [Browser Extensions and Scripts (62)](stars/browser-extensions-and-scripts.md)
+- [Backend Frameworks and Servers (205)](stars/backend-frameworks-and-servers.md)
+- [Browser Extensions and Scripts (61)](stars/browser-extensions-and-scripts.md)
 - [Cloud and Kubernetes (151)](stars/cloud-and-kubernetes.md)
 - [Cryptography and Blockchain (153)](stars/cryptography-and-blockchain.md)
 - [Databases and Data Tools (243)](stars/databases-and-data-tools.md)
-- [Desktop and Mobile Apps (223)](stars/desktop-and-mobile-apps.md)
+- [Desktop and Mobile Apps (221)](stars/desktop-and-mobile-apps.md)
 - [Developer Tools and Editors (309)](stars/developer-tools-and-editors.md)
 - [DevOps and Infrastructure (257)](stars/devops-and-infrastructure.md)
-- [Documentation and Knowledge Tools (132)](stars/documentation-and-knowledge-tools.md)
+- [Documentation and Knowledge Tools (131)](stars/documentation-and-knowledge-tools.md)
 - [Frontend UI Libraries (497)](stars/frontend-ui-libraries.md)
 - [Image and Graphics Processing (76)](stars/image-and-graphics-processing.md)
-- [JavaScript and TypeScript Tooling (483)](stars/javascript-and-typescript-tooling.md)
-- [LLM Agents and AI Assistants (281)](stars/llm-agents-and-ai-assistants.md)
+- [JavaScript and TypeScript Tooling (484)](stars/javascript-and-typescript-tooling.md)
+- [LLM Agents and AI Assistants (278)](stars/llm-agents-and-ai-assistants.md)
 - [Mac Utilities (65)](stars/mac-utilities.md)
 - [Networking and Wireless (104)](stars/networking-and-wireless.md)
-- [Programming Languages and Compilers (49)](stars/programming-languages-and-compilers.md)
-- [Security and Penetration Testing (220)](stars/security-and-penetration-testing.md)
+- [Programming Languages and Compilers (48)](stars/programming-languages-and-compilers.md)
+- [Security and Penetration Testing (219)](stars/security-and-penetration-testing.md)
 - [Systems Programming in Go and Rust (43)](stars/systems-programming-in-go-and-rust.md)
 - [Testing and Automation (91)](stars/testing-and-automation.md)
-- [Others (517)](stars/others.md)
+- [Others (525)](stars/others.md)
 
 ## AI and Machine Learning
 
@@ -101,7 +101,7 @@ xychart-beta
 | [tensorflow](https://github.com/tensorflow/tensorflow) | Open source machine learning framework for building and training distributed deep neural networks. | tensorflow | 200k |
 | [ollama](https://github.com/ollama/ollama) | Tool for running open models such as DeepSeek, Gemma, GLM, gpt-oss, Qwen and Kimi locally. | ollama | 192k |
 | [transformers](https://github.com/huggingface/transformers) | Python framework providing model definitions for machine learning models across text, vision, audio, and multimodal tasks. | huggingface | 170k |
-| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Node-based graph interface and backend for running diffusion models locally. | Comfy-Org | 153k |
+| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Node-based graph interface and backend for running diffusion models locally. | Comfy-Org | 154k |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | C/C++ inference of large language models using the ggml tensor library. | ggml-org | 141k |
 
 **[→ All 212 repositories](stars/ai-and-machine-learning.md)**
@@ -114,7 +114,7 @@ xychart-beta
 | [iptv](https://github.com/iptv-org/iptv) | Collection of publicly available IPTV channel playlists from around the world. | iptv-org | 148k |
 | [youtube-dl](https://github.com/ytdl-org/youtube-dl) | Command-line program for downloading videos from YouTube.com and other video sites. | ytdl-org | 142k |
 | [OpenCut](https://github.com/OpenCut-app/OpenCut) | Open-source video editor intended as an alternative to CapCut. | OpenCut-app | 101k |
-| [remotion](https://github.com/remotion-dev/remotion) | Library for creating videos programmatically with React. | remotion-dev | 81.9k |
+| [remotion](https://github.com/remotion-dev/remotion) | Library for creating videos programmatically with React. | remotion-dev | 82.1k |
 
 **[→ All 112 repositories](stars/audio-and-video-processing.md)**
 
@@ -125,7 +125,7 @@ xychart-beta
 | [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | Curated list of tutorials for recreating well-known technologies from scratch. | codecrafters-io | 572k |
 | [awesome](https://github.com/sindresorhus/awesome) | Curated index of other awesome lists organized by topic, with guidelines for creating them. | sindresorhus | 560k |
 | [public-apis](https://github.com/public-apis/public-apis) | Community-maintained list of free public APIs across many categories for developers. | public-apis | 507k |
-| [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | Curated list of freely available programming books and learning resources in many languages. | EbookFoundation | 404k |
+| [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | Curated list of freely available programming books and learning resources in many languages. | EbookFoundation | 405k |
 | [system-design-primer](https://github.com/donnemartin/system-design-primer) | Guide to designing large-scale systems, with study material for system design interviews. | donnemartin | 382k |
 
 **[→ All 145 repositories](stars/awesome-lists-and-learning-resources.md)**
@@ -137,22 +137,22 @@ xychart-beta
 | [node](https://github.com/nodejs/node) | JavaScript runtime built on V8 for running server-side and command-line JavaScript applications. | nodejs | 123k |
 | [fastapi](https://github.com/fastapi/fastapi) | Python web framework for building high-performance APIs with automatic JSON Schema validation. | fastapi | 106k |
 | [gin](https://github.com/gin-gonic/gin) | High-performance HTTP web framework for Go, with a Martini-like API and router middleware. | gin-gonic | 89.9k |
-| [laravel](https://github.com/laravel/laravel) | PHP web application framework with expressive syntax for building modern web applications. | laravel | 85.7k |
-| [caddy](https://github.com/caddyserver/caddy) | Extensible HTTP/1, HTTP/2 and HTTP/3 web server written in Go with automatic HTTPS. | caddyserver | 80.5k |
+| [laravel](https://github.com/laravel/laravel) | PHP web application framework with expressive syntax for building modern web applications. | laravel | 85.8k |
+| [caddy](https://github.com/caddyserver/caddy) | Extensible HTTP/1, HTTP/2 and HTTP/3 web server written in Go with automatic HTTPS. | caddyserver | 80.6k |
 
-**[→ All 206 repositories](stars/backend-frameworks-and-servers.md)**
+**[→ All 205 repositories](stars/backend-frameworks-and-servers.md)**
 
 ## Browser Extensions and Scripts
 
 | Name | Description | Author | Stars |
 |---|---|---|---:|
 | [uBlock](https://github.com/gorhill/uBlock) | Browser extension that blocks ads and trackers in Chromium and Firefox, with low resource use. | gorhill | 70.6k |
-| [obscura](https://github.com/h4ckf0r0day/obscura) | Headless browser built for AI agents and web scraping, with anti-detection features. | h4ckf0r0day | 45.5k |
+| [obscura](https://github.com/h4ckf0r0day/obscura) | Headless browser built for AI agents and web scraping, with anti-detection features. | h4ckf0r0day | 46k |
 | [refined-github](https://github.com/refined-github/refined-github) | Browser extension that simplifies the GitHub interface and adds useful extra features. | refined-github | 32.7k |
 | [vimium](https://github.com/philc/vimium) | Browser extension providing Vim-style keyboard navigation and control for web pages. | philc | 27.2k |
-| [nextai-translator](https://github.com/nextai-translator/nextai-translator) | Browser extension and desktop app for selection-based translation using the ChatGPT API. | nextai-translator | 25.1k |
+| [nextai-translator](https://github.com/nextai-translator/nextai-translator) | Browser extension and desktop app for selection-based translation using the ChatGPT API. | nextai-translator | 25.2k |
 
-**[→ All 62 repositories](stars/browser-extensions-and-scripts.md)**
+**[→ All 61 repositories](stars/browser-extensions-and-scripts.md)**
 
 ## Cloud and Kubernetes
 
@@ -162,7 +162,7 @@ xychart-beta
 | [moby](https://github.com/moby/moby) | Open framework for assembling container-based systems, underlying the Docker container platform. | moby | 72.5k |
 | [rclone](https://github.com/rclone/rclone) | Command-line tool for syncing and managing files across many cloud storage providers, like rsync. | rclone | 62k |
 | [serverless](https://github.com/serverless/serverless) | Framework for building auto-scaling serverless applications on AWS Lambda and other cloud services. | serverless | 46.9k |
-| [firecracker](https://github.com/firecracker-microvm/firecracker) | Virtual machine monitor that runs secure, lightweight microVMs for serverless and container workloads. | firecracker-microvm | 38.7k |
+| [firecracker](https://github.com/firecracker-microvm/firecracker) | Virtual machine monitor that runs secure, lightweight microVMs for serverless and container workloads. | firecracker-microvm | 38.8k |
 
 **[→ All 151 repositories](stars/cloud-and-kubernetes.md)**
 
@@ -200,7 +200,7 @@ xychart-beta
 | [rustdesk](https://github.com/rustdesk/rustdesk) | Open-source remote desktop application for self-hosting, as an alternative to TeamViewer. | rustdesk | 138k |
 | [react-native](https://github.com/react/react-native) | Framework for building native mobile applications for iOS and Android using React. | react | 127k |
 
-**[→ All 223 repositories](stars/desktop-and-mobile-apps.md)**
+**[→ All 221 repositories](stars/desktop-and-mobile-apps.md)**
 
 ## Developer Tools and Editors
 
@@ -234,9 +234,9 @@ xychart-beta
 | [javascript](https://github.com/airbnb/javascript) | Community style guide defining coding conventions for JavaScript, ES2015 and later. | airbnb | 148k |
 | [mermaid](https://github.com/mermaid-js/mermaid) | Tool that generates diagrams such as flowcharts and sequence diagrams from Markdown-like text. | mermaid-js | 91.7k |
 | [hugo](https://github.com/gohugoio/hugo) | Static site generator written in Go for building fast websites, blogs, and documentation. | gohugoio | 91.1k |
-| [diagram-design](https://github.com/cathrynlavery/diagram-design) | Skill for generating editorial diagrams as self-contained HTML and SVG, with 54 diagram types. | cathrynlavery | 84.3k |
+| [diagram-design](https://github.com/cathrynlavery/diagram-design) | Skill for generating editorial diagrams as self-contained HTML and SVG, with 54 diagram types. | cathrynlavery | 84.5k |
 
-**[→ All 132 repositories](stars/documentation-and-knowledge-tools.md)**
+**[→ All 131 repositories](stars/documentation-and-knowledge-tools.md)**
 
 ## Frontend UI Libraries
 
@@ -254,10 +254,10 @@ xychart-beta
 
 | Name | Description | Author | Stars |
 |---|---|---|---:|
-| [immich](https://github.com/immich-app/immich) | Self-hosted photo and video management solution with mobile apps and automatic backup. | immich-app | 124k |
+| [immich](https://github.com/immich-app/immich) | Self-hosted photo and video management solution with mobile apps and automatic backup. | immich-app | 125k |
 | [three.js](https://github.com/mrdoob/three.js) | JavaScript library for creating and rendering 3D graphics in web browsers. | mrdoob | 123k |
 | [opencv](https://github.com/opencv/opencv) | Open source computer vision library with algorithms for image processing and deep learning. | opencv | 92.2k |
-| [photocraft](https://github.com/storytold/photocraft) | Open-source photo editor written from scratch in pure Rust. | storytold | 86.3k |
+| [photocraft](https://github.com/storytold/photocraft) | Open-source photo editor written from scratch in pure Rust. | storytold | 86.6k |
 | [FiraCode](https://github.com/tonsky/FiraCode) | Free monospaced font for programming with ligatures for common code operators. | tonsky | 82.3k |
 
 **[→ All 76 repositories](stars/image-and-graphics-processing.md)**
@@ -272,7 +272,7 @@ xychart-beta
 | [vite](https://github.com/vitejs/vite) | Frontend build tool with a fast dev server and hot module replacement. | vitejs | 85.1k |
 | [webpack](https://github.com/webpack/webpack) | Module bundler that packs JavaScript and other assets into bundles, with code splitting and loaders. | webpack | 66k |
 
-**[→ All 483 repositories](stars/javascript-and-typescript-tooling.md)**
+**[→ All 484 repositories](stars/javascript-and-typescript-tooling.md)**
 
 ## LLM Agents and AI Assistants
 
@@ -281,17 +281,17 @@ xychart-beta
 | [openclaw](https://github.com/openclaw/openclaw) | Personal AI assistant that carries out tasks on any operating system and messaging platform. | openclaw | 397k |
 | [skills](https://github.com/mattpocock/skills) | Collection of agent skills for software engineers, taken from the author's .agents directory. | mattpocock | 359k |
 | [superpowers](https://github.com/obra/superpowers) | Skills framework and software development methodology for AI coding agents. | obra | 345k |
-| [ECC](https://github.com/affaan-m/ECC) | Agent harness of skills, memory and security tools for Claude Code, Codex, Cursor and others. | affaan-m | 330k |
-| [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | Plugin-based agent harness for DeepSeek, built on Cordis, where everything is a plugin. | deepseek-ai | 301k |
+| [ECC](https://github.com/affaan-m/ECC) | Agent harness of skills, memory and security tools for Claude Code, Codex, Cursor and others. | affaan-m | 331k |
+| [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | Plugin-based agent harness for DeepSeek, built on Cordis, where everything is a plugin. | deepseek-ai | 302k |
 
-**[→ All 281 repositories](stars/llm-agents-and-ai-assistants.md)**
+**[→ All 278 repositories](stars/llm-agents-and-ai-assistants.md)**
 
 ## Mac Utilities
 
 | Name | Description | Author | Stars |
 |---|---|---|---:|
 | [awesome-mac](https://github.com/jaywcjlove/awesome-mac) | Curated collection of high-quality macOS software organized by category for easy discovery. | jaywcjlove | 122k |
-| [Mole](https://github.com/tw93/Mole) | Open-source Mac and PC cleaner CLI that frees disk space and analyzes storage use. | tw93 | 79.2k |
+| [Mole](https://github.com/tw93/Mole) | Open-source Mac and PC cleaner CLI that frees disk space and analyzes storage use. | tw93 | 79.3k |
 | [open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) | Curated list of open source macOS applications, organized by category. | serhii-londar | 52.7k |
 | [brew](https://github.com/Homebrew/brew) | Command-line package manager for installing and managing software on macOS and Linux. | Homebrew | 50.7k |
 | [stats](https://github.com/exelban/stats) | macOS system monitor showing CPU, memory, disk, network, battery and fan stats in the menu bar. | exelban | 44.3k |
@@ -303,10 +303,10 @@ xychart-beta
 | Name | Description | Author | Stars |
 |---|---|---|---:|
 | [frp](https://github.com/fatedier/frp) | Fast reverse proxy that exposes a local server behind a NAT or firewall to the internet. | fatedier | 111k |
-| [syncthing](https://github.com/syncthing/syncthing) | Open source continuous file synchronization tool that works peer to peer between devices. | syncthing | 92.2k |
+| [syncthing](https://github.com/syncthing/syncthing) | Open source continuous file synchronization tool that works peer to peer between devices. | syncthing | 92.3k |
 | [pi-hole](https://github.com/pi-hole/pi-hole) | Network-wide DNS sinkhole that blocks Internet advertisements, with a web dashboard and DHCP server. | pi-hole | 63.1k |
 | [copyparty](https://github.com/9001/copyparty) | Single-file portable file server with resumable uploads, deduplication, WebDAV, SFTP, FTP, and media indexing. | 9001 | 47.8k |
-| [headscale](https://github.com/juanfont/headscale) | Self-hosted open-source implementation of the Tailscale control server. | juanfont | 47.4k |
+| [headscale](https://github.com/juanfont/headscale) | Self-hosted open-source implementation of the Tailscale control server. | juanfont | 47.5k |
 
 **[→ All 104 repositories](stars/networking-and-wireless.md)**
 
@@ -320,19 +320,19 @@ xychart-beta
 | [java-design-patterns](https://github.com/iluwatar/java-design-patterns) | Collection of design patterns implemented in Java, with explanations and code snippets. | iluwatar | 95k |
 | [cpython](https://github.com/python/cpython) | Reference implementation of the Python programming language and its standard library. | python | 77k |
 
-**[→ All 49 repositories](stars/programming-languages-and-compilers.md)**
+**[→ All 48 repositories](stars/programming-languages-and-compilers.md)**
 
 ## Security and Penetration Testing
 
 | Name | Description | Author | Stars |
 |---|---|---|---:|
 | [Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | Open-source script for activating Windows and Office using HWID, Ohook, TSforge and KMS methods. | massgravel | 205k |
-| [sherlock](https://github.com/sherlock-project/sherlock) | Command-line tool that searches for a username across many social networks to find matching accounts. | sherlock-project | 124k |
+| [sherlock](https://github.com/sherlock-project/sherlock) | Command-line tool that searches for a username across many social networks to find matching accounts. | sherlock-project | 125k |
 | [ghidra](https://github.com/NationalSecurityAgency/ghidra) | Software reverse engineering framework for disassembly, decompilation, and software analysis. | NationalSecurityAgency | 104k |
 | [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | Reference list of payloads, bypass techniques, and cheatsheets for web application security testing. | swisskyrepo | 84k |
-| [hackingtool](https://github.com/Z4nzu/hackingtool) | Python toolkit that bundles many hacking and security tools in one menu-driven interface. | Z4nzu | 83k |
+| [strix](https://github.com/usestrix/strix) | Open-source AI tool for penetration testing that finds and helps fix application vulnerabilities. | usestrix | 83k |
 
-**[→ All 220 repositories](stars/security-and-penetration-testing.md)**
+**[→ All 219 repositories](stars/security-and-penetration-testing.md)**
 
 ## Systems Programming in Go and Rust
 
@@ -362,13 +362,13 @@ xychart-beta
 
 | Name | Description | Author | Stars |
 |---|---|---|---:|
-| [rea](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools | morluto | 513k |
+| [rea](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools | morluto | 514k |
 | [linux](https://github.com/torvalds/linux) | Source tree of the Linux kernel, an open-source operating system kernel. | torvalds | 258k |
 | [opencode](https://github.com/anomalyco/opencode) | Open source coding agent for software development tasks. | anomalyco | 237k |
-| [orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. | stablyai | 217k |
+| [orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. | stablyai | 220k |
 | [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | Platform for building and running AI agents for research, content, sales, and operations. | Significant-Gravitas | 189k |
 
-**[→ All 517 repositories](stars/others.md)**
+**[→ All 525 repositories](stars/others.md)**
 
 **Legend:** 🗄️ archived · 🆕 starred in the last 30 days
 
@@ -413,4 +413,4 @@ For AI categories, descriptions and a digest, add `group-by: ai-category`, `ai: 
 `ai-provider` and an `ai-api-key` secret. Every option is in the
 [starsmith README](https://github.com/maxgfr/starsmith#options).
 
-<sub>Generated by [starsmith](https://github.com/maxgfr/starsmith) · 2026-12-27</sub>
+<sub>Generated by [starsmith](https://github.com/maxgfr/starsmith) · 2026-12-29</sub>

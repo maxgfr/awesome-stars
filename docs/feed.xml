@@ -308,10 +308,12 @@
     <id>https://github.com/marsidev/react-turnstile</id>
     <updated>2026-12-15T16:19:26Z</updated>
     <author><name>marsidev</name></author>
-    <summary>Cloudflare Turnstile integration for React. · TypeScript · captcha, cloudflare, turnstile</summary>
+    <summary>Zero-dependency Cloudflare Turnstile component for React 17/18/19, Next.js, TanStack Start, and SSR frameworks. · TypeScript · bot-protection, captcha, cloudflare, cloudflare-turnstile, nextjs</summary>
+    <category term="bot-protection"/>
     <category term="captcha"/>
     <category term="cloudflare"/>
-    <category term="turnstile"/>
+    <category term="cloudflare-turnstile"/>
+    <category term="nextjs"/>
   </entry>
   <entry>
     <title>heydamir/unslop</title>
