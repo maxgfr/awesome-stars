@@ -15,7 +15,7 @@
 - [googleworkspace/cli](https://github.com/googleworkspace/cli) (95) — Community command-line client for Google Workspace APIs, designed for AI agents and automation.
 - [eclipse-theia/theia](https://github.com/eclipse-theia/theia) (2) — Open-source platform for building custom browser and desktop IDEs and AI-native tools.
 - [kucherenko/jscpd](https://github.com/kucherenko/jscpd) (5) — Copy-paste detector for source code across 220+ languages, with reporters and an MCP server.
-- [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) (1) — Skill for generating editorial diagrams as self-contained HTML and SVG, with 54 diagram types.
+- [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) (2) — Skill for generating editorial diagrams as self-contained HTML and SVG, with 54 diagram types.
 - [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) (2) — Privacy-first app that removes AI watermarks from content you own.
 - [mattpocock/skills](https://github.com/mattpocock/skills) (39) — Collection of agent skills for software engineers, taken from the author's .agents directory.
 - [obra/superpowers](https://github.com/obra/superpowers) (15) — Skills framework and software development methodology for AI coding agents.
@@ -83,7 +83,7 @@
 - [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) (2) — A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
 - [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) (1) — The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.
 - [blader/humanizer](https://github.com/blader/humanizer) (1) — Agent skill that removes signs of AI-generated writing from text.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (4320+) — 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (4340+) — 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) (48) — Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.
 - [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) (2) — Open-source resume builder focused on privacy, with customizable templates and AI features.
 - [volcengine/OpenViking](https://github.com/volcengine/OpenViking) (33) — Context database for AI agents that unifies agent memory, knowledge retrieval and skills.

@@ -9,11 +9,11 @@
 | [puppeteer](https://github.com/puppeteer/puppeteer) | JavaScript API for controlling Chrome and Firefox, mainly for browser automation and headless testing. | puppeteer | 96k |
 | [cypress](https://github.com/cypress-io/cypress) | Testing framework for end-to-end and component tests of anything that runs in a browser. | cypress-io | 51.1k |
 | [jest](https://github.com/jestjs/jest) | JavaScript testing framework focused on simplicity, with built-in mocking and assertions. | jestjs | 45.5k |
-| [browser](https://github.com/lightpanda-io/browser) | Headless browser written in Zig, built for AI agents and automation via CDP and Playwright. | lightpanda-io | 44k |
+| [browser](https://github.com/lightpanda-io/browser) | Headless browser written in Zig, built for AI agents and automation via CDP and Playwright. | lightpanda-io | 44.1k |
 | [selenium](https://github.com/SeleniumHQ/selenium) | Browser automation framework and ecosystem for testing web applications across languages and browsers. | SeleniumHQ | 34.7k |
-| [k6](https://github.com/grafana/k6) | Load testing tool that runs test scripts written in JavaScript on a Go-based engine. | grafana | 32.6k |
+| [k6](https://github.com/grafana/k6) | Load testing tool that runs test scripts written in JavaScript on a Go-based engine. | grafana | 32.7k |
 | [lighthouse](https://github.com/GoogleChrome/lighthouse) | Automated tool that audits web pages for performance, accessibility, SEO, and best practices. | GoogleChrome | 31.5k |
-| [promptfoo](https://github.com/promptfoo/promptfoo) | Tool for testing prompts, agents and RAG systems, with red teaming and model comparison. | promptfoo | 29k |
+| [promptfoo](https://github.com/promptfoo/promptfoo) | Tool for testing prompts, agents and RAG systems, with red teaming and model comparison. | promptfoo | 29.1k |
 | [locust](https://github.com/locustio/locust) | Tool for writing scalable load tests in plain Python code. | locustio | 28.4k |
 | [crawlee](https://github.com/apify/crawlee) | Node.js library for building reliable web crawlers and browser automation. | apify | 26.9k |
 | [vegeta](https://github.com/tsenart/vegeta) | HTTP load testing tool and library written in Go for benchmarking web services. | tsenart | 25.3k |
@@ -58,8 +58,8 @@
 | [jest-puppeteer](https://github.com/argos-ci/jest-puppeteer) | Jest preset that runs integration tests using Puppeteer to control Chrome. | argos-ci | 3.5k |
 | [cypress-example-recipes](https://github.com/cypress-io/cypress-example-recipes) | Collection of example recipes for testing common scenarios with Cypress. | cypress-io | 3.5k |
 | [react-native-testing-library](https://github.com/callstack/react-native-testing-library) | Testing utilities for React Native components that encourage tests resembling user behavior. | callstack | 3.4k |
-| [dom-testing-library](https://github.com/testing-library/dom-testing-library) | Utilities for querying and testing DOM elements in a way that encourages good testing practices. | testing-library | 3.4k |
 | [common](https://github.com/cucumber/common) | Repository for issues shared across multiple Cucumber projects. | cucumber | 3.4k |
+| [dom-testing-library](https://github.com/testing-library/dom-testing-library) | Utilities for querying and testing DOM elements in a way that encourages good testing practices. | testing-library | 3.4k |
 | [vscode-jest](https://github.com/jest-community/vscode-jest) | VS Code extension that provides an integrated workflow for running and debugging Jest tests. | jest-community | 2.9k |
 | [loadtest](https://github.com/alexfernandez/loadtest) | Node.js tool that runs load tests against a given URL, usable from the command line or its API. | alexfernandez | 2.6k |
 | [tinybench](https://github.com/tinylibs/tinybench) | Small TypeScript library for benchmarking JavaScript code performance. | tinylibs | 2.4k |

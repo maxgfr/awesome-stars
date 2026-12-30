@@ -3,8 +3,16 @@
   <title>maxgfr's latest GitHub stars</title>
   <link href="https://awesome-stars.maxgfr.fr/"/>
   <id>https://awesome-stars.maxgfr.fr/</id>
-  <updated>2026-12-24T19:52:19Z</updated>
+  <updated>2026-12-30T17:40:36Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>agentclientprotocol/agent-client-protocol</title>
+    <link href="https://github.com/agentclientprotocol/agent-client-protocol"/>
+    <id>https://github.com/agentclientprotocol/agent-client-protocol</id>
+    <updated>2026-12-30T17:40:36Z</updated>
+    <author><name>agentclientprotocol</name></author>
+    <summary>A protocol for connecting any editor to any agent · Rust</summary>
+  </entry>
   <entry>
     <title>herdrdev/herdr-app</title>
     <link href="https://github.com/herdrdev/herdr-app"/>
@@ -188,7 +196,7 @@
     <id>https://github.com/erkamyaman/unslop-anything</id>
     <updated>2026-12-16T19:33:47Z</updated>
     <author><name>erkamyaman</name></author>
-    <summary>Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites. · JavaScript · accessibility, agent-skills, agent-skills-tools, agents, agentskills</summary>
+    <summary>Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites. · TypeScript · accessibility, agent-skills, agent-skills-tools, agents, agentskills</summary>
     <category term="accessibility"/>
     <category term="agent-skills"/>
     <category term="agent-skills-tools"/>
@@ -573,13 +581,5 @@
     <category term="edwards-curve"/>
     <category term="elliptic-curves"/>
     <category term="montgomery"/>
-  </entry>
-  <entry>
-    <title>dtolnay/thiserror</title>
-    <link href="https://github.com/dtolnay/thiserror"/>
-    <id>https://github.com/dtolnay/thiserror</id>
-    <updated>2026-12-04T07:58:30Z</updated>
-    <author><name>dtolnay</name></author>
-    <summary>Rust derive macro for implementing the Error trait on struct and enum error types. · Rust</summary>
   </entry>
 </feed>

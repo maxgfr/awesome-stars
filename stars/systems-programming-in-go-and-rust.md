@@ -43,9 +43,9 @@
 | [rust-toolchain](https://github.com/dtolnay/rust-toolchain) | GitHub Action for installing a Rust toolchain. | dtolnay | 1.6k |
 | [slotmap](https://github.com/orlp/slotmap) | Rust slot map data structure that provides stable keys for inserting and removing items. | orlp | 1.4k |
 | [self_update](https://github.com/jaemk/self_update) | Rust library that lets executables update themselves to newer releases. | jaemk | 973 |
-| [envsubst](https://github.com/a8m/envsubst) | Go library and command for substituting environment variables in text, following envsubst syntax. | a8m | 919 |
+| [envsubst](https://github.com/a8m/envsubst) | Go library and command for substituting environment variables in text, following envsubst syntax. | a8m | 918 |
 | [rust-ctrlc](https://github.com/Detegr/rust-ctrlc) | Rust library that provides a simple handler for Ctrl-C signals. | Detegr | 673 |
 | [num_cpus](https://github.com/seanmonstar/num_cpus) | Rust crate that returns the number of CPUs available on the system. | seanmonstar | 625 |
-| [getrandom](https://github.com/rust-random/getrandom) 🆕 | Small cross-platform Rust library for retrieving random data from the operating system source. | rust-random | 613 |
+| [getrandom](https://github.com/rust-random/getrandom) 🆕 | Small cross-platform Rust library for retrieving random data from the operating system source. | rust-random | 614 |
 
 **Legend:** 🆕 starred in the last 30 days
