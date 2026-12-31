@@ -5,15 +5,15 @@
 | Name | Description | Author | Stars |
 |---|---|---|---:|
 | [uBlock](https://github.com/gorhill/uBlock) | Browser extension that blocks ads and trackers in Chromium and Firefox, with low resource use. | gorhill | 70.7k |
-| [obscura](https://github.com/h4ckf0r0day/obscura) | Headless browser built for AI agents and web scraping, with anti-detection features. | h4ckf0r0day | 46.9k |
+| [obscura](https://github.com/h4ckf0r0day/obscura) | Headless browser built for AI agents and web scraping, with anti-detection features. | h4ckf0r0day | 47.3k |
 | [refined-github](https://github.com/refined-github/refined-github) | Browser extension that simplifies the GitHub interface and adds useful extra features. | refined-github | 32.7k |
 | [vimium](https://github.com/philc/vimium) | Browser extension providing Vim-style keyboard navigation and control for web pages. | philc | 27.2k |
-| [nextai-translator](https://github.com/nextai-translator/nextai-translator) | Browser extension and desktop app for selection-based translation using the ChatGPT API. | nextai-translator | 25.1k |
+| [nextai-translator](https://github.com/nextai-translator/nextai-translator) | Browser extension and desktop app for selection-based translation using the ChatGPT API. | nextai-translator | 25.2k |
 | [SingleFile](https://github.com/gildas-lormeau/SingleFile) | Browser extension that saves a complete web page as a single HTML file, with annotations and auto-save. | gildas-lormeau | 23.3k |
 | [darkreader](https://github.com/darkreader/darkreader) | Browser extension that applies a dark theme to web pages in Chrome and Firefox. | darkreader | 22.7k |
-| [automa](https://github.com/AutomaApp/automa) | Browser extension for automating browser tasks by connecting blocks into visual workflows. | AutomaApp | 21.7k |
+| [automa](https://github.com/AutomaApp/automa) | Browser extension for automating browser tasks by connecting blocks into visual workflows. | AutomaApp | 21.8k |
 | [screenity](https://github.com/alyssaxuu/screenity) | Free, privacy-friendly browser extension for screen recording with annotation tools. | alyssaxuu | 19.1k |
-| [SponsorBlock](https://github.com/ajayyy/SponsorBlock) | Browser extension that skips sponsored segments in YouTube videos. | ajayyy | 14.4k |
+| [SponsorBlock](https://github.com/ajayyy/SponsorBlock) | Browser extension that skips sponsored segments in YouTube videos. | ajayyy | 14.5k |
 | [return-youtube-dislike](https://github.com/Anarios/return-youtube-dislike) | Chrome and Firefox extension that restores YouTube dislike counts on videos. | Anarios | 13.9k |
 | [plasmo](https://github.com/PlasmoHQ/plasmo) | Framework for building browser extensions with bundling and a modern development workflow. | PlasmoHQ | 13.4k |
 | [GitHub-Dark](https://github.com/StylishThemes/GitHub-Dark) | Dark GitHub style with custom syntax themes for code, editors, and notebooks. | StylishThemes | 10k |
@@ -24,7 +24,7 @@
 | [ublacklist](https://github.com/iorate/ublacklist) | Browser extension that hides specified websites from Google search results. | iorate | 6.7k |
 | [uAssets](https://github.com/uBlockOrigin/uAssets) | Filter lists for uBlock Origin and uBlock Origin Lite content blocking. | uBlockOrigin | 6.3k |
 | [MSEdgeRedirect](https://github.com/rcmaehl/MSEdgeRedirect) | Tool that redirects Microsoft Edge news, search, widget and weather links to the default browser. | rcmaehl | 6k |
-| [youtube](https://github.com/code-charity/youtube) | Browser extension that adds playback, discovery, and other tweaks to YouTube. | code-charity | 4.7k |
+| [youtube](https://github.com/code-charity/youtube) | Browser extension that adds playback, discovery, and other tweaks to YouTube. | code-charity | 4.8k |
 | [AdguardBrowserExtension](https://github.com/AdguardTeam/AdguardBrowserExtension) | Ad blocking browser extension for Chrome and Firefox, developed as open-source software. | AdguardTeam | 4.6k |
 | [videospeed](https://github.com/igrigorik/videospeed) | Browser extension for Chrome that adds speed control to HTML5 video players. | igrigorik | 4.5k |
 | [webextensions-examples](https://github.com/mdn/webextensions-examples) | Example Firefox add-ons built with the WebExtensions API for learning extension development. | mdn | 4.5k |
@@ -54,12 +54,12 @@
 | [noscript](https://github.com/hackademix/noscript) | Browser extension blocking JavaScript by default to protect against XSS and Spectre-style attacks. | hackademix | 1.2k |
 | [adblocker](https://github.com/ghostery/adblocker) | Efficient embeddable adblocker library for filtering content using EasyList-style rules. | ghostery | 1k |
 | [random-user-agent](https://github.com/tarampampam/random-user-agent) | Browser extension that replaces the User-Agent header with a randomly selected one. | tarampampam | 767 |
-| [spicetify-apps](https://github.com/harbassan/spicetify-apps) | Collection of custom Spicetify apps that extend the Spotify desktop client. | harbassan | 684 |
+| [spicetify-apps](https://github.com/harbassan/spicetify-apps) | Collection of custom Spicetify apps that extend the Spotify desktop client. | harbassan | 685 |
 | [Neat-URL](https://github.com/Smile4ever/Neat-URL) | Tool that cleans URLs by removing tracking parameters such as Google Analytics utm parameters. | Smile4ever | 673 |
 | [lightning-browser-extension](https://github.com/getAlby/lightning-browser-extension) | Browser extension wallet for connecting to Lightning nodes and signing Nostr events and transactions. | getAlby | 587 |
-| [chrome-webstore-upload-cli](https://github.com/fregante/chrome-webstore-upload-cli) | Command-line tool for uploading Chrome extensions to the Chrome Web Store. | fregante | 516 |
+| [chrome-webstore-upload-cli](https://github.com/fregante/chrome-webstore-upload-cli) | Command-line tool for uploading Chrome extensions to the Chrome Web Store. | fregante | 517 |
 | [chrome-webstore-upload](https://github.com/fregante/chrome-webstore-upload) | Command-line and Node.js tool to upload Chrome extensions to the Chrome Web Store. | fregante | 414 |
-| [Spicetify-stuff](https://github.com/daksh2k/Spicetify-stuff) | Collection of Spicetify extensions for customizing the Spotify desktop client. | daksh2k | 276 |
+| [Spicetify-stuff](https://github.com/daksh2k/Spicetify-stuff) | Collection of Spicetify extensions for customizing the Spotify desktop client. | daksh2k | 275 |
 | [spicetify-hide-podcasts](https://github.com/theRealPadster/spicetify-hide-podcasts) | Spicetify extension that hides podcast content from the Spotify interface. | theRealPadster | 257 |
 | [stream-bypass](https://github.com/bytedream/stream-bypass) | Browser extension that redirects streaming provider pages directly to the source video file. | bytedream | 237 |
 | [clear-browsing-data](https://github.com/dessant/clear-browsing-data) | Browser extension for clearing browsing data in Chrome, Edge, and Firefox. | dessant | 234 |

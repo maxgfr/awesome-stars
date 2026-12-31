@@ -22,7 +22,7 @@
 | [jdk](https://github.com/openjdk/jdk) | Main-line development repository of the Java Development Kit (JDK). | openjdk | 23.7k |
 | [RustPython](https://github.com/RustPython/RustPython) | Python interpreter written in Rust, with a compiler and JIT for running Python code. | RustPython | 22.6k |
 | [wasmer](https://github.com/wasmerio/wasmer) | Runtime for running WebAssembly sandboxes for apps and AI agents, supporting WASI and WASIX. | wasmerio | 21.3k |
-| [triton](https://github.com/triton-lang/triton) | Development repository for the Triton language and compiler. | triton-lang | 20.8k |
+| [triton](https://github.com/triton-lang/triton) | Development repository for the Triton language and compiler. | triton-lang | 20.9k |
 | [pyscript](https://github.com/pyscript/pyscript) | Open source platform for running Python in the browser via WebAssembly, with HTML integration. | pyscript | 18.7k |
 | [tinygo](https://github.com/tinygo-org/tinygo) | Go compiler for microcontrollers, WebAssembly, and command-line tools, based on LLVM. | tinygo-org | 18.3k |
 | [nix](https://github.com/NixOS/nix) | Purely functional package manager for declarative, reproducible software installation and configuration. | NixOS | 18.3k |

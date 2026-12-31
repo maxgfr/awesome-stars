@@ -6,7 +6,7 @@
 - [latent-spaces/brag](https://github.com/latent-spaces/brag) (2) — Generates a short, shareable launch video for a project with a single command.
 - [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) (2) — Creates cinematic launch films and motion design from code, directed by a coding agent.
 - [feitangyuan/onetake](https://github.com/feitangyuan/onetake) (1) — Agent skill for launch films in one continuous shot, with continuity checked by an oracle.
-- [digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) (18) — Lets coding agents script, voiceover, score and render videos using low-cost open-source models.
+- [digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) (19) — Lets coding agents script, voiceover, score and render videos using low-cost open-source models.
 - [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) (18) — Curated collection of over 100 open-source AI agent and RAG applications using LLMs.
 - [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) (864) — Curated list of Claude Skills, resources, and tools for customizing Claude AI workflows.
 - [nucliweb/webperf-snippets](https://github.com/nucliweb/webperf-snippets) (12) — Tested JavaScript snippets for measuring and debugging web performance in DevTools or via AI agents.
@@ -50,7 +50,7 @@
 - [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) (928) — Open-source registry and CLI for installing Claude Code agents, commands, skills, hooks and MCPs.
 - [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) (2) — Code-made film style prompts for Claude Code, each with a demo film built entirely in code.
 - [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) (1) — Agent skill that generates interactive isometric SVG illustrations of machines and systems.
-- [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) (407) — Library of 400+ skills, agents, and plugins for Claude Code, Codex, Gemini CLI, and Cursor.
+- [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) (415) — Library of 400+ skills, agents, and plugins for Claude Code, Codex, Gemini CLI, and Cursor.
 - [phuryn/pm-skills](https://github.com/phuryn/pm-skills) (72) — Marketplace of over 100 agentic skills, commands, and plugins for product management tasks.
 - [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) (23) — Collection of agent skills for Claude, Codex, and OpenClaw.
 - [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) (30) — Agent skills for context engineering, multi-agent architectures and production agent systems.
@@ -77,16 +77,16 @@
 - [trailofbits/skills](https://github.com/trailofbits/skills) (98) — Agent skills for security research, vulnerability detection, and audit workflows.
 - [morluto/rea](https://github.com/morluto/rea) (8) — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools
 - [langgenius/dify](https://github.com/langgenius/dify) (12) — Platform for building agentic workflows and RAG pipelines with broad AI model and tool support.
-- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) (23) — Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) (24) — Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
 - [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) (10) — Turns code into interactive knowledge graphs that can be explored, searched, and queried with AI agents.
 - [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) (2) — Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.
 - [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) (2) — A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
 - [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) (1) — The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.
 - [blader/humanizer](https://github.com/blader/humanizer) (1) — Agent skill that removes signs of AI-generated writing from text.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (4340+) — 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (4520+) — 4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) (48) — Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.
 - [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) (2) — Open-source resume builder focused on privacy, with customizable templates and AI features.
-- [volcengine/OpenViking](https://github.com/volcengine/OpenViking) (33) — Context database for AI agents that unifies agent memory, knowledge retrieval and skills.
+- [volcengine/OpenViking](https://github.com/volcengine/OpenViking) (44) — Context database for AI agents that unifies agent memory, knowledge retrieval and skills.
 - [wshobson/agents](https://github.com/wshobson/agents) (186) — Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
 - [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) (88) — A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
 - [heydamir/unslop](https://github.com/heydamir/unslop) (1) — A Claude skill that turns vibecoded, AI-looking UI into a designed interface
@@ -94,7 +94,7 @@
 - [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) (18) — Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) (83) — Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.
 - [backnotprop/plannotator](https://github.com/backnotprop/plannotator) (25) — The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click.
-- [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) (110) — Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
+- [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) (118) — Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
 - [android/skills](https://github.com/android/skills) (46) — Agent skills for Android development.
 - [melonjs/melonJS](https://github.com/melonjs/melonJS) (28) — HTML5 game engine for building 2D and 3D games in JavaScript and TypeScript with WebGL rendering.
 - [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) (3) — Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.

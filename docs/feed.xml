@@ -3,8 +3,21 @@
   <title>maxgfr's latest GitHub stars</title>
   <link href="https://awesome-stars.maxgfr.fr/"/>
   <id>https://awesome-stars.maxgfr.fr/</id>
-  <updated>2026-12-30T17:40:36Z</updated>
+  <updated>2026-12-31T18:05:53Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>pingdotgg/t3os</title>
+    <link href="https://github.com/pingdotgg/t3os"/>
+    <id>https://github.com/pingdotgg/t3os</id>
+    <updated>2026-12-31T18:05:53Z</updated>
+    <author><name>pingdotgg</name></author>
+    <summary>An OS for your agents. Pretty sloppy. Early alpha. Be careful. · Python · ai-agents, autoinstall, claude-code, codex, computer-use</summary>
+    <category term="ai-agents"/>
+    <category term="autoinstall"/>
+    <category term="claude-code"/>
+    <category term="codex"/>
+    <category term="computer-use"/>
+  </entry>
   <entry>
     <title>agentclientprotocol/agent-client-protocol</title>
     <link href="https://github.com/agentclientprotocol/agent-client-protocol"/>
@@ -568,18 +581,5 @@
     <category term="rust"/>
     <category term="schnorr"/>
     <category term="taproot"/>
-  </entry>
-  <entry>
-    <title>dalek-cryptography/curve25519-dalek</title>
-    <link href="https://github.com/dalek-cryptography/curve25519-dalek"/>
-    <id>https://github.com/dalek-cryptography/curve25519-dalek</id>
-    <updated>2026-12-04T07:58:33Z</updated>
-    <author><name>dalek-cryptography</name></author>
-    <summary>Pure Rust implementation of group operations on Ristretto and Curve25519 for elliptic curve cryptography. · Lean · cryptography, curve25519, edwards-curve, elliptic-curves, montgomery</summary>
-    <category term="cryptography"/>
-    <category term="curve25519"/>
-    <category term="edwards-curve"/>
-    <category term="elliptic-curves"/>
-    <category term="montgomery"/>
   </entry>
 </feed>
