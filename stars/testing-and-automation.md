@@ -9,7 +9,7 @@
 | [puppeteer](https://github.com/puppeteer/puppeteer) | JavaScript API for controlling Chrome and Firefox, mainly for browser automation and headless testing. | puppeteer | 96k |
 | [cypress](https://github.com/cypress-io/cypress) | Testing framework for end-to-end and component tests of anything that runs in a browser. | cypress-io | 51.1k |
 | [jest](https://github.com/jestjs/jest) | JavaScript testing framework focused on simplicity, with built-in mocking and assertions. | jestjs | 45.5k |
-| [browser](https://github.com/lightpanda-io/browser) | Headless browser written in Zig, built for AI agents and automation via CDP and Playwright. | lightpanda-io | 44.1k |
+| [browser](https://github.com/lightpanda-io/browser) | Headless browser written in Zig, built for AI agents and automation via CDP and Playwright. | lightpanda-io | 44.2k |
 | [selenium](https://github.com/SeleniumHQ/selenium) | Browser automation framework and ecosystem for testing web applications across languages and browsers. | SeleniumHQ | 34.7k |
 | [k6](https://github.com/grafana/k6) | Load testing tool that runs test scripts written in JavaScript on a Go-based engine. | grafana | 32.7k |
 | [lighthouse](https://github.com/GoogleChrome/lighthouse) | Automated tool that audits web pages for performance, accessibility, SEO, and best practices. | GoogleChrome | 31.5k |
@@ -38,7 +38,7 @@
 | [super-linter](https://github.com/super-linter/super-linter) | Combines multiple linters into one GitHub Action or standalone tool for code quality checks. | super-linter | 10.7k |
 | [webdriverio](https://github.com/webdriverio/webdriverio) | Browser and mobile automation test framework for Node.js. | webdriverio | 9.9k |
 | [sinon](https://github.com/sinonjs/sinon) | Standalone test spies, stubs, and mocks for JavaScript. | sinonjs | 9.7k |
-| [jmeter](https://github.com/apache/jmeter) | Open-source Java application for load testing and measuring the performance of web and other services. | apache | 9.6k |
+| [jmeter](https://github.com/apache/jmeter) | Open-source Java application for load testing and measuring the performance of web and other services. | apache | 9.7k |
 | [artillery](https://github.com/artilleryio/artillery) | Load testing platform for HTTP, GraphQL, WebSocket, and gRPC APIs, supporting distributed runs. | artilleryio | 9.1k |
 | [chai](https://github.com/chaijs/chai) | BDD and TDD assertion library for Node.js and the browser, usable with any test framework. | chaijs | 8.3k |
 | [axe-core](https://github.com/dequelabs/axe-core) | Accessibility testing engine for automated checks of web user interfaces. | dequelabs | 8.1k |
@@ -58,13 +58,13 @@
 | [jest-puppeteer](https://github.com/argos-ci/jest-puppeteer) | Jest preset that runs integration tests using Puppeteer to control Chrome. | argos-ci | 3.5k |
 | [cypress-example-recipes](https://github.com/cypress-io/cypress-example-recipes) | Collection of example recipes for testing common scenarios with Cypress. | cypress-io | 3.5k |
 | [react-native-testing-library](https://github.com/callstack/react-native-testing-library) | Testing utilities for React Native components that encourage tests resembling user behavior. | callstack | 3.4k |
-| [common](https://github.com/cucumber/common) | Repository for issues shared across multiple Cucumber projects. | cucumber | 3.4k |
 | [dom-testing-library](https://github.com/testing-library/dom-testing-library) | Utilities for querying and testing DOM elements in a way that encourages good testing practices. | testing-library | 3.4k |
+| [common](https://github.com/cucumber/common) | Repository for issues shared across multiple Cucumber projects. | cucumber | 3.4k |
 | [vscode-jest](https://github.com/jest-community/vscode-jest) | VS Code extension that provides an integrated workflow for running and debugging Jest tests. | jest-community | 2.9k |
 | [loadtest](https://github.com/alexfernandez/loadtest) | Node.js tool that runs load tests against a given URL, usable from the command line or its API. | alexfernandez | 2.6k |
 | [tinybench](https://github.com/tinylibs/tinybench) | Small TypeScript library for benchmarking JavaScript code performance. | tinylibs | 2.4k |
 | [jest-preview](https://github.com/nvh95/jest-preview) | Debugging tool that shows the rendered output of Jest tests in the browser. | nvh95 | 2.4k |
-| [user-event](https://github.com/testing-library/user-event) | Simulates user interactions such as typing, clicking and selecting on DOM elements for testing. | testing-library | 2.3k |
+| [user-event](https://github.com/testing-library/user-event) | Simulates user interactions such as typing, clicking and selecting on DOM elements for testing. | testing-library | 2.4k |
 | [jest-extended](https://github.com/jest-community/jest-extended) | Additional matchers for Jest to extend its assertion library. | jest-community | 2.3k |
 | [c8](https://github.com/bcoe/c8) | Coverage reporting tool for Node.js that uses the built-in V8 coverage data. | bcoe | 2.1k |
 | [sentry-react-native](https://github.com/getsentry/sentry-react-native) | Official Sentry SDK for capturing crashes and errors in React Native apps. | getsentry | 1.8k |
@@ -79,7 +79,7 @@
 | [S3Mock](https://github.com/adobe/S3Mock) | Mock implementation of the AWS S3 API for testing, runnable as Docker container or JUnit extension. | adobe | 1.2k |
 | [data](https://github.com/mswjs/data) | Data querying library for modeling mock data and fixtures in JavaScript application tests. | mswjs | 1.1k |
 | [eslint-plugin-testing-library](https://github.com/testing-library/eslint-plugin-testing-library) | ESLint rules enforcing best practices and catching common mistakes when testing with Testing Library. | testing-library | 1.1k |
-| [vscode](https://github.com/vitest-dev/vscode) | VS Code extension for running and debugging Vitest tests within the editor. | vitest-dev | 932 |
+| [vscode](https://github.com/vitest-dev/vscode) | VS Code extension for running and debugging Vitest tests within the editor. | vitest-dev | 933 |
 | [jest-mock-extended](https://github.com/marchaos/jest-mock-extended) | Type-safe mocking extensions for Jest, with support for calledWith and TypeScript. | marchaos | 907 |
 | [cypress-real-events](https://github.com/dmtrKovalenko/cypress-real-events) | Cypress plugin that fires native system events, such as real keyboard and mouse input, in tests. | dmtrKovalenko | 841 |
 | [node-mocks-http](https://github.com/eugef/node-mocks-http) | Mock HTTP request and response objects for testing Express, Next.js and Koa route handlers. | eugef | 772 |

@@ -3,8 +3,56 @@
   <title>maxgfr's latest GitHub stars</title>
   <link href="https://awesome-stars.maxgfr.fr/"/>
   <id>https://awesome-stars.maxgfr.fr/</id>
-  <updated>2026-12-31T18:05:53Z</updated>
+  <updated>2027-01-01T17:49:07Z</updated>
   <generator uri="https://github.com/maxgfr/starsmith">starsmith</generator>
+  <entry>
+    <title>focus-trap/focus-trap</title>
+    <link href="https://github.com/focus-trap/focus-trap"/>
+    <id>https://github.com/focus-trap/focus-trap</id>
+    <updated>2027-01-01T17:49:07Z</updated>
+    <author><name>focus-trap</name></author>
+    <summary>Trap focus within a DOM node. · JavaScript · dependabot</summary>
+    <category term="dependabot"/>
+  </entry>
+  <entry>
+    <title>dkaraush/tinyasr</title>
+    <link href="https://github.com/dkaraush/tinyasr"/>
+    <id>https://github.com/dkaraush/tinyasr</id>
+    <updated>2027-01-01T17:34:25Z</updated>
+    <author><name>dkaraush</name></author>
+    <summary>Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly). · HTML · english, farsi, italian, khmer, model</summary>
+    <category term="english"/>
+    <category term="farsi"/>
+    <category term="italian"/>
+    <category term="khmer"/>
+    <category term="model"/>
+  </entry>
+  <entry>
+    <title>PycKamil/skyfall</title>
+    <link href="https://github.com/PycKamil/skyfall"/>
+    <id>https://github.com/PycKamil/skyfall</id>
+    <updated>2027-01-01T17:33:26Z</updated>
+    <author><name>PycKamil</name></author>
+    <summary>A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud. · Swift · ai, apple-silicon, computer-use, desktop-automation, litert-lm</summary>
+    <category term="ai"/>
+    <category term="apple-silicon"/>
+    <category term="computer-use"/>
+    <category term="desktop-automation"/>
+    <category term="litert-lm"/>
+  </entry>
+  <entry>
+    <title>Twigpine/openclaude</title>
+    <link href="https://github.com/Twigpine/openclaude"/>
+    <id>https://github.com/Twigpine/openclaude</id>
+    <updated>2027-01-01T17:26:46Z</updated>
+    <author><name>Twigpine</name></author>
+    <summary>Open terminal for any LLM · TypeScript · ai, ai-agent, ai-tools, cli, coding</summary>
+    <category term="ai"/>
+    <category term="ai-agent"/>
+    <category term="ai-tools"/>
+    <category term="cli"/>
+    <category term="coding"/>
+  </entry>
   <entry>
     <title>pingdotgg/t3os</title>
     <link href="https://github.com/pingdotgg/t3os"/>
@@ -264,12 +312,12 @@
     <id>https://github.com/FortoGraphy/prism-download-manager</id>
     <updated>2026-12-15T18:02:19Z</updated>
     <author><name>FortoGraphy</name></author>
-    <summary>Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video &amp; MP3 downloads, torrents, crash-safe resume. · Rust · bittorrent, browser-extension, cross-platform, download-accelerator, download-manager</summary>
+    <summary>Free, open-source IDM alternative for Windows, macOS and Linux, now also for Android and iPhone (beta) — up to 32 connections, browser integration, video &amp; MP3 downloads, torrents, crash-safe resume. · Rust · android, bittorrent, browser-extension, cross-platform, download-accelerator</summary>
+    <category term="android"/>
     <category term="bittorrent"/>
     <category term="browser-extension"/>
     <category term="cross-platform"/>
     <category term="download-accelerator"/>
-    <category term="download-manager"/>
   </entry>
   <entry>
     <title>SocialGouv-OpenSource/ultra11y</title>
@@ -535,51 +583,5 @@
     <category term="focus-trap"/>
     <category term="react-a11y"/>
     <category term="tappable"/>
-  </entry>
-  <entry>
-    <title>celabshq/libcrux</title>
-    <link href="https://github.com/celabshq/libcrux"/>
-    <id>https://github.com/celabshq/libcrux</id>
-    <updated>2026-12-04T07:58:45Z</updated>
-    <author><name>celabshq</name></author>
-    <summary>Formally verified cryptography library providing verified implementations of cryptographic primitives and signatures. · C · cryptography, encryption, formal-verification, signatures</summary>
-    <category term="cryptography"/>
-    <category term="encryption"/>
-    <category term="formal-verification"/>
-    <category term="signatures"/>
-  </entry>
-  <entry>
-    <title>RustCrypto/KEMs</title>
-    <link href="https://github.com/RustCrypto/KEMs"/>
-    <id>https://github.com/RustCrypto/KEMs</id>
-    <updated>2026-12-04T07:58:41Z</updated>
-    <author><name>RustCrypto</name></author>
-    <summary>Collection of pure Rust implementations of key encapsulation mechanisms. · Rust</summary>
-  </entry>
-  <entry>
-    <title>RustCrypto/signatures</title>
-    <link href="https://github.com/RustCrypto/signatures"/>
-    <id>https://github.com/RustCrypto/signatures</id>
-    <updated>2026-12-04T07:58:36Z</updated>
-    <author><name>RustCrypto</name></author>
-    <summary>Pure Rust implementations of digital signature algorithms, including DSA, ECDSA, and Ed25519. · Rust · dsa, ecdsa, ed25519, rust, signatures</summary>
-    <category term="dsa"/>
-    <category term="ecdsa"/>
-    <category term="ed25519"/>
-    <category term="rust"/>
-    <category term="signatures"/>
-  </entry>
-  <entry>
-    <title>RustCrypto/elliptic-curves</title>
-    <link href="https://github.com/RustCrypto/elliptic-curves"/>
-    <id>https://github.com/RustCrypto/elliptic-curves</id>
-    <updated>2026-12-04T07:58:34Z</updated>
-    <author><name>RustCrypto</name></author>
-    <summary>Pure Rust implementations of elliptic curves, including NIST P-curves, secp256k1, and SM2. · Rust · ecdsa, nist, rust, schnorr, taproot</summary>
-    <category term="ecdsa"/>
-    <category term="nist"/>
-    <category term="rust"/>
-    <category term="schnorr"/>
-    <category term="taproot"/>
   </entry>
 </feed>
